@@ -28,7 +28,7 @@ ADR-0006 决定 schema-render 补 cjs + 改 peer，但在动手过程中暴露�
 ### 6c — schema-render 元数据补齐
 
 - 原 schema-render 的 `package.json` 缺 `homepage` / `bugs` / `repository` / `author`。
-- 复用 antd-ms 主包那套（`https://github.com/JayTam/antd-ms`、`JayTam`），与其它两个子包对齐。
+- 复用 antd-ms 主包那套（`https://github.com/JayTam/antd-neo`、`JayTam`），与其它两个子包对齐。
 
 ### 6d — antd-ms 主包 deps 对齐
 

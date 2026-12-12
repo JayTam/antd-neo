@@ -90,7 +90,7 @@ ADR-0008 把首次发布执行链固化成全套手动步骤，并在末尾显�
 
 ### D9 — 文档站：迁 Vercel（与本 ADR 同覆盖）
 
-- Vercel 项目绑 `JayTam/antd-ms`，Framework = **Other**，Build Command = `pnpm install --frozen-lockfile && pnpm build:docs`，Output Directory = `dist`（来自 `.dumirc.ts` `outputPath: 'dist'`）。
+- Vercel 项目绑 `JayTam/antd-neo`，Framework = **Other**，Build Command = `pnpm install --frozen-lockfile && pnpm build:docs`，Output Directory = `dist`（来自 `.dumirc.ts` `outputPath: 'dist'`）。
 - 触发 = Vercel 默认：PR 预览部署 + `main` 合入生产部署。Vercel 直连 GitHub，**不增加任何仓库 Secret**。
 - ms-flow↔antd-ms 的 dev-dep 循环是**伪命题**：pnpm workspace 就地链接本地 `packages/ms-flow`（同名 1.0.0），`pnpm install` 不向 npm 回拉，`build:docs` 与 ms-flow 是否已发布无关。撤回 grilling 中一度标注的卡点。
 - **作废**：老 DevOps/S3 文档站发布链。`@aws-sdk/client-s3` 保留（`src/fields/MsPartUpload` 引用，非遗留）。`design/` 目录与 `scripts/ci-design-site.ts` 搬运脚本已删除（`build:docs` 不再调它）。
@@ -174,7 +174,7 @@ jobs:
 
 ### Configs 新增/改动
 
-- 新增 `.changeset/config.json`：`{ "changelog": ["@changesets/changelog-github", { "repo": "JayTam/antd-ms" }], "commit": false, "fixed": [], "linked": [], "access": "public", "baseBranch": "main", "updateInternalDependencies": "patch", "ignore": [] }`。
+- 新增 `.changeset/config.json`：`{ "changelog": ["@changesets/changelog-github", { "repo": "JayTam/antd-neo" }], "commit": false, "fixed": [], "linked": [], "access": "public", "baseBranch": "main", "updateInternalDependencies": "patch", "ignore": [] }`。
 - 新增 `.changeset/README.md`（changesets 模板说明）。
 - `scripts/inject-changelog-header.ts`：读取 `.versionrc.js` 那段 frontmatter 头模板，prepend 到根 `CHANGELOG.md`；支持 `--check`（仅校验已存在）。
 - `scripts/trigger-notify.ts` / `scripts/utils/changelog.ts` 的 `generateRobotData` / 根 `package.json` 的 `notify` / `notify:test` 脚本：不再被 CI 调用，是否删除留 Phase E 评估（若无别的用途则删，并顺带评估 devDep `axios` 是否还需保留）。
