@@ -315,7 +315,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
                               class="ant-form-item-control-input-content"
                             >
                               <span
-                                class="ms-digit ant-input-affix-wrapper"
+                                class="ms-digit"
                                 style="width: 100%;"
                               >
                                 <span
@@ -2521,7 +2521,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm basic.tsx 1`] = `
                         style="display: flex; align-items: center; white-space: nowrap;"
                       >
                         <span
-                          class="ms-digit ant-input-affix-wrapper"
+                          class="ms-digit"
                           style="width: 100%;"
                         >
                           <span
@@ -3061,7 +3061,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm column-set.tsx 1`] = `
                         style="display: flex; align-items: center; white-space: nowrap;"
                       >
                         <span
-                          class="ms-digit ant-input-affix-wrapper"
+                          class="ms-digit"
                           style="width: 100%;"
                         >
                           <span
@@ -9529,7 +9529,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm grid.tsx 1`] = `
                       class="ant-form-item-control-input-content"
                     >
                       <span
-                        class="ms-digit ant-input-affix-wrapper"
+                        class="ms-digit"
                         style="width: 100%;"
                       >
                         <span
@@ -12148,7 +12148,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm should-update.tsx 1`] = `
                         style="display: flex; align-items: center; white-space: nowrap;"
                       >
                         <span
-                          class="ms-digit ant-input-affix-wrapper"
+                          class="ms-digit"
                           style="width: 100%;"
                         >
                           <span
@@ -13239,7 +13239,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                                       class="ant-form-item-control-input-content"
                                     >
                                       <span
-                                        class="ms-digit ant-input-affix-wrapper"
+                                        class="ms-digit"
                                         style="width: 100%;"
                                       >
                                         <span
@@ -13771,7 +13771,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                                                 class="ant-form-item-control-input-content"
                                               >
                                                 <span
-                                                  class="ms-digit ant-input-affix-wrapper"
+                                                  class="ms-digit"
                                                   style="width: 100%;"
                                                 >
                                                   <span
@@ -14309,7 +14309,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                                                 class="ant-form-item-control-input-content"
                                               >
                                                 <span
-                                                  class="ms-digit ant-input-affix-wrapper"
+                                                  class="ms-digit"
                                                   style="width: 100%;"
                                                 >
                                                   <span
