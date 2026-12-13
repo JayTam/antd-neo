@@ -23,9 +23,13 @@ class LayoutErrorBoundary extends React.Component<
     return { hasError: true };
   }
 
+  resetError = () => {
+    this.setState({ hasError: false });
+  };
+
   render() {
     if (this.state.hasError) {
-      return <LayoutFallback />;
+      return <LayoutFallback resetError={this.resetError} />;
     }
     return this.props.children;
   }
