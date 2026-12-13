@@ -24,7 +24,7 @@ export default function Footer() {
               <span className="ams-footer-pkg-tag">antd-neo@1.0.0-beta.1</span>
             </div>
             <p className="ams-footer-lead">
-              面向中后台与云原生控制台的 Schema 驱动 React 业务组件系统。基于 Ant Design 6 CSS-in-JS
+              面向企业级中后台的通用 Schema 驱动 React 业务组件系统。基于 Ant Design 6 CSS-in-JS
               构建，让表单、表格与详情在同一份字段契约下演进。
             </p>
           </div>

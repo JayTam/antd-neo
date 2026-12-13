@@ -113,7 +113,7 @@ const PRIMITIVE_META: Record<
   paginationSelect: {
     id: 'MsPaginationSelect',
     cn: '远程分页搜索选择器',
-    scene: '万级云主机与租户资源绑定',
+    scene: '万级业务数据与多租户资源绑定',
     tags: ['远程关键字防抖检索', '下拉内嵌分页器', '已选项跨页回显'],
     schemaCode: (mode) => `<MsField
   valueType="paginationSelect"
@@ -135,9 +135,9 @@ const BLUEPRINT_LAYERS: Record<
     desc: 'L 型应用级骨架：同时接管左侧多级可折叠菜单（支持 childShow 二级导航）与顶部面包屑导航栏（含 extraRender 插槽）。',
     link: '/components/ms-layout',
     code: `<MsLayout
-  title="云原生控制台"
+  title="企业管理中台"
   routes={routes}
-  extraRender={<RegionSelect />}
+  extraRender={<TenantSelect />}
 >
   <MsPage ... />
 </MsLayout>`,
@@ -149,10 +149,10 @@ const BLUEPRINT_LAYERS: Record<
     desc: '嵌于 MsLayout 主内容区内，统一管理页头（标题、状态徽标、返回箭头、extra）及页面级 Tabs 页签与子区块间距。',
     link: '/components/ms-page',
     code: `<MsPage
-  title="集群实例管理"
+  title="业务项目管理"
   backButton
   tabs={[
-    { key: 'list', label: '实例列表', children: <MsTable /> },
+    { key: 'list', label: '项目列表', children: <MsTable /> },
   ]}
 />`,
   },
@@ -365,9 +365,8 @@ export default function CustomHomePage() {
               </h1>
 
               <p className="ams-hero-subtitle">
-                面向企业级中后台与云原生控制台的 Schema 业务组件系统。用一份 <code>columns</code>{' '}
-                声明，同步驱动 <strong>19 个高阶业务容器</strong> 与{' '}
-                <strong>28 种强语义字段原语</strong>。
+                面向企业级中后台的通用 Schema 业务组件系统。用一份 <code>columns</code> 声明，同步驱动{' '}
+                <strong>19 个高阶业务容器</strong> 与 <strong>28 种强语义字段原语</strong>。
               </p>
 
               <div className="ams-hero-actions">
@@ -1205,8 +1204,8 @@ export default function CustomHomePage() {
               <div className="ams-eyebrow">DOMAIN FIELD PRIMITIVES · 28 VALUETYPES</div>
               <h2 className="ams-section-title">内置 28 种中台强语义业务原语</h2>
               <p className="ams-section-desc">
-                针对云原生网段、策略规则树、配置 Diff
-                审计与内嵌子表深度定制，原生自带编辑校验与只读格式化。
+                覆盖网络地址、策略规则树、配置 Diff
+                对比与内嵌子表等通用及高阶业务场景，原生自带编辑校验与只读格式化。
               </p>
             </div>
 
@@ -1299,7 +1298,7 @@ export default function CustomHomePage() {
                           }}
                         >
                           <span style={{ color: 'var(--site-muted)' }}>
-                            切换常用云网络网段预设:
+                            切换常用网段预设:
                           </span>
                           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
                             {IP_PRESETS.map((p, idx) => (
@@ -2097,7 +2096,7 @@ export default function CustomHomePage() {
                           justifyContent: 'space-between',
                         }}
                       >
-                        <span style={{ fontWeight: 800 }}>云原生平台</span>
+                        <span style={{ fontWeight: 800 }}>企业管理中台</span>
                         <span className="ams-mono" style={badgeStyle(isLayout)}>
                           01
                         </span>
@@ -2112,10 +2111,10 @@ export default function CustomHomePage() {
                             fontWeight: 600,
                           }}
                         >
-                          集群实例
+                          业务项目
                         </div>
                         <div style={{ padding: '6px 10px', color: 'var(--site-muted)' }}>
-                          虚拟专有网
+                          组织架构
                         </div>
                         <div style={{ padding: '6px 10px', color: 'var(--site-muted)' }}>
                           访问控制
@@ -2158,8 +2157,8 @@ export default function CustomHomePage() {
                         <span className="ams-mono" style={badgeStyle(isLayout)}>
                           01 · Nav
                         </span>
-                        <span style={{ color: 'var(--site-muted)' }}>首页 / 计算引擎 /</span>
-                        <span style={{ fontWeight: 600 }}>集群实例</span>
+                        <span style={{ color: 'var(--site-muted)' }}>首页 / 业务中心 /</span>
+                        <span style={{ fontWeight: 600 }}>业务项目</span>
                       </div>
                       <span
                         className="ams-mono"
@@ -2171,7 +2170,7 @@ export default function CustomHomePage() {
                           color: 'var(--site-muted)',
                         }}
                       >
-                        extraRender: 华东一区 ▾
+                        extraRender: 默认租户 ▾
                       </span>
                     </div>
 
@@ -2224,7 +2223,7 @@ export default function CustomHomePage() {
                                 02
                               </span>
                               <span style={{ fontSize: 13.5, fontWeight: 700 }}>
-                                ← 集群实例管理
+                                ← 业务项目管理
                               </span>
                               <span
                                 style={{
