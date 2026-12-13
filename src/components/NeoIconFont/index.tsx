@@ -4,20 +4,15 @@ import { useConfig } from 'antd-neo';
 import { isArray } from 'lodash-es';
 import React, { useMemo } from 'react';
 import type { NeoIconFontPropsType } from './type.ts';
-// @ts-ignore
-import * as iconfontDemo from '../../assets/iconfontDemo.js';
-// @ts-ignore
-import * as iconfontDevops from '../../assets/iconfontDevops.js';
 
 const Icon: React.FC<IconFontProps> = (props) => {
   const { type, ...otherIconprops } = props;
 
   const { iconScriptUrl = [] } = useConfig();
+  const scriptUrl = isArray(iconScriptUrl) ? iconScriptUrl : [iconScriptUrl];
 
   const IconItem = createFromIconfontCN({
-    scriptUrl: isArray(iconScriptUrl)
-      ? [iconfontDevops, iconfontDemo, ...iconScriptUrl]
-      : [iconfontDevops, iconfontDemo, iconScriptUrl],
+    scriptUrl,
   });
   return <IconItem type={type} {...otherIconprops} />;
 };

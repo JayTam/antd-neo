@@ -73,8 +73,6 @@
   "packageManager": "pnpm@10.11.0",
   "dependencies": {
     "@antd-neo/schema-render": "workspace:^",
-    "@sentry/react": "7.43.0",
-    "@sentry/tracing": "7.43.0",
     "@wangeditor/editor": "^5.1.23",
     "@wangeditor/editor-for-react": "^1.0.6",
     "ahooks": "^3.7.2",

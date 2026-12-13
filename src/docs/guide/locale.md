@@ -56,7 +56,6 @@ export default function App({ children }: { children: React.ReactNode }) {
 | `iconScriptUrl` | `string \| string[]` | - | 注册自定义 iconfont 图标资源，供 [`NeoIconFont`](/components/neo-icon-font) 全局调用 |
 | `storeNameSpace` | `string` | - | 浏览器本地持久化（`localforage`）命名空间，用于隔离不同子应用的 `NeoTable` 列配置缓存 |
 | `pageAutoBack` | `boolean` | - | 全局控制 [`NeoPage`](/components/neo-page) 是否自动显示返回按钮 |
-| `sentryInfo` | `SentryConfigType` | - | 可选的 Sentry 错误监控集成配置 |
 
 ## 3. 运行时读取与命令式更新
 

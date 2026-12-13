@@ -5,7 +5,7 @@ import { useState } from 'react';
 import { MemoryRouter } from 'react-router';
 
 describe('NeoTable 业务功能点', () => {
-  test('resetDepsParmaKeys 当依赖项值变更之后，重置NeoTable组件，默认值=["region", "regionCode"]，主要用于当地域切换时可用区也要清空', async () => {
+  test('resetDepsParmaKeys 在声明的 params key 变化后重置表格', async () => {
     const TestResetDepsParmaKeys = (props: NeoTableProps) => {
       const { request } = props;
       const [region, setRegion] = useState(1);
@@ -16,6 +16,7 @@ describe('NeoTable 业务功能点', () => {
             <NeoTable
               request={request}
               params={{ region }}
+              resetDepsParmaKeys={['region']}
               columns={[
                 {
                   title: '可用区',

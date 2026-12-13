@@ -7,7 +7,6 @@ import { createContext, useContext } from 'react';
 import { antdNeoTheme } from '../../design/antdTheme';
 import { defaultLocaleData, LocaleContext } from '../../locale';
 import { Provider as NiceModalProvider } from '../NiceModal';
-import useSentry from './hooks/useSentry';
 import useStore, { DB_NAME } from './hooks/useStore';
 import type { NeoConfigContextType, NeoConfigProviderProps } from './types';
 
@@ -15,7 +14,6 @@ import type { NeoConfigContextType, NeoConfigProviderProps } from './types';
  * NeoConfigProvider 默认值
  */
 export const defaultContextValue: NeoConfigContextType = {
-  resourceApiVersion: 'v1',
   store: LocalForage.createInstance({ name: DB_NAME }),
   prefixCls: 'ant',
   theme: antdNeoTheme,
@@ -43,7 +41,6 @@ export const useConfig = () => {
 
 const NeoConfigProvider = (props: NeoConfigProviderProps) => {
   const {
-    sentryInfo = {},
     storeNameSpace = 'neo-space',
     children,
     locale,
@@ -52,8 +49,6 @@ const NeoConfigProvider = (props: NeoConfigProviderProps) => {
     withApp = true,
     ...restProps
   } = props;
-
-  useSentry(sentryInfo);
 
   const store = useStore(storeNameSpace);
 
@@ -67,7 +62,6 @@ const NeoConfigProvider = (props: NeoConfigProviderProps) => {
     ...restProps,
     store,
     storeNameSpace,
-    sentryInfo,
     prefixCls,
     theme,
     withApp,

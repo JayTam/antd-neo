@@ -1,7 +1,6 @@
 import { useElementOffsetTop } from 'antd-neo/hooks';
 import classNames from 'classnames';
 import React, { useEffect, useRef, useState } from 'react';
-import { ErrorBoundary } from '@sentry/react';
 import { useLocation } from 'react-router-dom';
 
 import Breadcrumb from './components/Breadcrumb';
@@ -13,6 +12,24 @@ import './index.less';
 
 import type { BreadcrumbsProps, NeoLayoutProps, NeoMenuProps, RoutesItem } from './types';
 import { breadcrumbs, filterBreadcrumbs, getMenuWidth, isChildShow, isPage } from './utils/index';
+
+class LayoutErrorBoundary extends React.Component<
+  { children?: React.ReactNode },
+  { hasError: boolean }
+> {
+  state = { hasError: false };
+
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+
+  render() {
+    if (this.state.hasError) {
+      return <LayoutFallback />;
+    }
+    return this.props.children;
+  }
+}
 
 const NeoLayout: React.FC<NeoLayoutProps & NeoMenuProps & BreadcrumbsProps> = ({
   menu,
@@ -121,8 +138,7 @@ const NeoLayout: React.FC<NeoLayoutProps & NeoMenuProps & BreadcrumbsProps> = ({
               />
             )}
             <div className="neo-content" ref={pageRef}>
-              {/* @ts-ignore */}
-              <ErrorBoundary fallback={<LayoutFallback />}>{children}</ErrorBoundary>
+              <LayoutErrorBoundary>{children}</LayoutErrorBoundary>
             </div>
           </div>
         </div>
