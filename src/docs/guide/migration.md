@@ -13,12 +13,12 @@ group:
 
 ## 升级前检查清单
 
-| 依赖项 | 旧版 2.x（`@jaytam/antd-ms`） | 新版 1.0 Beta（`antd-neo`） |
-| --- | --- | --- |
-| `react` / `react-dom` | `>= 16.9.0` | `>= 18.0.0` |
-| `antd` | `4.x` | `^6.0.0` |
-| `@ant-design/icons` | `4.x` | `^6.0.0` |
-| `react-router-dom` | `5.x / 6.x` | `^6.30.0` |
+| 依赖项                | 旧版 2.x（`@jaytam/antd-ms`） | 新版 1.0 Beta（`antd-neo`） |
+| --------------------- | ----------------------------- | --------------------------- |
+| `react` / `react-dom` | `>= 16.9.0`                   | `>= 18.0.0`                 |
+| `antd`                | `4.x`                         | `^6.0.0`                    |
+| `@ant-design/icons`   | `4.x`                         | `^6.0.0`                    |
+| `react-router-dom`    | `5.x / 6.x`                   | `^6.30.0`                   |
 
 ## 步骤一：切换包名并升级依赖
 
@@ -35,14 +35,45 @@ pnpm add antd-neo@beta antd@^6.0.0 @ant-design/icons@^6.0.0 react-router-dom@^6.
 + import { SchemaRender } from '@antd-neo/schema-render';
 ```
 
-## 步骤二：组件前缀平滑迁移（`Neo*` 首推，`Ms*` 兼容保留）
+## 步骤二：组件前缀 `Ms*` → `Neo*`（破坏性变更）
 
-Antd Neo 1.0 Beta 为所有业务组件与类型提供了一等 **`Neo*`** 导出（如 `NeoTable`、`NeoForm`、`NeoLayout`、`NeoDescriptions`、`NeoField`、`NeoActions`、`NeoConfigProvider`），同时**100% 保留原有 `Ms*` 兼容别名**，你可以先换包上线，再按页面渐进替换前缀：
+Antd Neo 统一使用 **`Neo*`** 前缀，**不再提供 `Ms*` 兼容别名**。所有组件、类型与主题导出均需改名，规则是把前缀 `Ms` 直接替换为 `Neo`：
 
 ```diff
-- import { MsConfigProvider, MsTable, MsForm } from '@jaytam/antd-ms';
-+ import { NeoConfigProvider, NeoTable, NeoForm } from 'antd-neo';
+- import { MsConfigProvider, MsTable, MsForm, antdMsTheme } from '@jaytam/antd-ms';
+- import type { MsTableColumns, MsFormProps } from '@jaytam/antd-ms';
++ import { NeoConfigProvider, NeoTable, NeoForm, antdNeoTheme } from 'antd-neo';
++ import type { NeoTableColumns, NeoFormProps } from 'antd-neo';
 ```
+
+| 旧名称 | 新名称 |
+| --- | --- |
+| `MsXxx`（组件，如 `MsTable`、`MsCodeEditor`） | `NeoXxx`（如 `NeoTable`、`NeoCodeEditor`） |
+| `MsXxxProps` / `MsXxxColumns` / `MsXxxActionType` 等类型 | `NeoXxxProps` / `NeoXxxColumns` / `NeoXxxActionType` |
+| `antdMsTheme` / `AntdMsTheme` | `antdNeoTheme` / `AntdNeoTheme` |
+| `MsIpRef` / `MsRulesConfigProps` | `NeoIpRef` / `NeoRulesConfigProps` |
+
+可借助一行命令批量替换业务代码（替换后请人工复核 diff）：
+
+```bash
+grep -rlE '\bMs[A-Z]|antdMsTheme|@jaytam/antd-ms' src | xargs perl -pi -e 's/(?<![A-Za-z])Ms(?=[A-Z])/Neo/g; s/antdMsTheme/antdNeoTheme/g; s/AntdMsTheme/AntdNeoTheme/g; s#\@jaytam/antd-ms#antd-neo#g'
+```
+
+> `columns` / `valueType` 等 Schema 字段取值（如 `'select'`、`'digit'`）不带前缀，**无需修改**。
+
+### CSS 类名 `ms-*` → `neo-*`
+
+组件渲染出的自定义类名前缀同步由 `ms-` 改为 `neo-`，如果业务中对这些类名做了样式覆盖或 DOM 查询，需要一并替换：
+
+| 旧类名 | 新类名 |
+| --- | --- |
+| `.ms-table`、`.ms-table-filter`、`.ms-table-content` | `.neo-table`、`.neo-table-filter`、`.neo-table-content` |
+| `.ms-form`、`.ms-form-list`、`.ms-query-form` | `.neo-form`、`.neo-form-list`、`.neo-query-form` |
+| `.ms-field`、`.ms-title`、`.ms-status`、`.ms-actions` | `.neo-field`、`.neo-title`、`.neo-status`、`.neo-actions` |
+| `.ms-page`、`.ms-layout`、`.ms-descriptions` | `.neo-page`、`.neo-layout`、`.neo-descriptions` |
+| `.ms-devops-layout` | `.neo-devops-layout` |
+
+规则统一为把开头的 `ms-` 替换为 `neo-`。Ant Design 原生类名（`.ant-*`）不受影响。
 
 ## 步骤三：移除旧版 Less 主题注入
 
@@ -90,7 +121,5 @@ Ant Design 6 中静态调用 `message.success` / `Modal.confirm` 默认无法感
 
 ## 常见问题
 
-- **Q：原项目中仍在使用 `MsTable` / `MsForm` 或 `designToken` 怎么办？**
-  `antd-neo@1.0-beta` 完整保留了所有 `Ms*` 兼容别名与 `designToken` 导出，现有业务代码无需一次性重写；新代码优先推荐 `Neo*` 与 Ant Design 6 的 `theme.useToken()`。
-- **Q：组件级 API 有破坏性变更吗？**
-  `columns` 与 `valueType` 契约保持高度向后兼容；Ant Design 原生透传属性（如 `Modal` 的 `visible` → `open`、`Dropdown` 的 `overlay` → `menu`）请遵循 Ant Design 5/6 升级规范调整。
+- **Q：原项目中仍在使用 `MsTable` / `MsForm` 或 `designToken` 怎么办？** `Ms*` 兼容别名已移除，请按 [步骤二](#步骤二组件前缀-ms--neo破坏性变更) 统一替换为 `Neo*`；`designToken` 导出仍保留，新代码优先推荐 Ant Design 6 的 `theme.useToken()`。
+- **Q：组件级 API 有破坏性变更吗？** `columns` 与 `valueType` 契约保持高度向后兼容；Ant Design 原生透传属性（如 `Modal` 的 `visible` → `open`、`Dropdown` 的 `overlay` → `menu`）请遵循 Ant Design 5/6 升级规范调整。

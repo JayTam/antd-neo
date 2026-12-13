@@ -3,18 +3,17 @@ export * from './design/index';
 export * from './hooks/index';
 export * from './utils/index';
 
-// 只导出按需引入的重型编辑器组件（同时提供 Neo* 与 Ms* 兼容导出）
-export { default as NeoCodeEditor, default as MsCodeEditor } from './fields/MsCodeEditor';
-export { default as NeoDiffEditor, default as MsDiffEditor } from './fields/MsDiffEditor';
-export { default as NeoRichText, default as MsRichText } from './fields/MsRichText';
+// 只导出按需引入的重型编辑器组件
+export { default as NeoCodeEditor } from './fields/NeoCodeEditor';
+export { default as NeoDiffEditor } from './fields/NeoDiffEditor';
+export { default as NeoRichText } from './fields/NeoRichText';
 
-export type { MsIpRef as NeoIpRef, MsIpRef } from './fields/MsIp';
+export type { NeoIpRef } from './fields/NeoIp';
 
 export type {
   rulesConfigFormColumns,
   RcValueType,
-  MsRulesConfigProps as NeoRulesConfigProps,
-  MsRulesConfigProps,
-} from './fields/MsRulesConfig/type';
+  NeoRulesConfigProps,
+} from './fields/NeoRulesConfig/type';
 
-export { hashNamesFilter } from './fields/MsRulesConfig/utils';
+export { hashNamesFilter } from './fields/NeoRulesConfig/utils';

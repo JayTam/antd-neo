@@ -36,21 +36,21 @@ export const localeValues: LocaleType = {
     department: 'Department',
     position: 'Position',
   },
-  MsActions: {
+  NeoActions: {
     confirm: 'Confirm Action',
     depreciateTip:
       'Please use items for better performance, this API will be deprecated in future versions',
   },
-  MsPage: {
+  NeoPage: {
     pageError:
-      "'Neither MsPage nor MsSubPage have request configured. Please check all MsPage and MsSubPage in the current context.'",
+      "'Neither NeoPage nor NeoSubPage have request configured. Please check all NeoPage and NeoSubPage in the current context.'",
     empty: 'No Content',
     back: 'Home',
   },
-  MsEmpty: {
+  NeoEmpty: {
     empty: 'No Data',
   },
-  MsForm: {
+  NeoForm: {
     pleaseSelect: 'Please Select ',
     pleaseInput: 'Please Input ',
     operateSuccess: 'Operation Successful',
@@ -61,7 +61,7 @@ export const localeValues: LocaleType = {
     next: 'Next',
     requireNoDel: 'Required field cannot be deleted',
   },
-  MsTable: {
+  NeoTable: {
     tipSaveEdit: 'There are edited rows. Please save before continuing.',
     inEditNoOperate: 'Table is in edit mode, cannot operate',
     confirmCancel: 'Confirm Cancel',
@@ -100,11 +100,11 @@ export const localeValues: LocaleType = {
     emptyFieldTip: 'Field not found. Try searching again.',
     baseFields: 'Base Fields',
   },
-  MsLayout: {
+  NeoLayout: {
     errorTip: 'Sorry, something went wrong here. You can choose to',
     backHome: 'Back to Home',
   },
-  MsFormList: {
+  NeoFormList: {
     addOneRow: 'Add One Row',
     deleteOneRow: 'Delete Row',
     copyOneRow: 'Copy Row',
@@ -114,34 +114,34 @@ export const localeValues: LocaleType = {
     maxTip: 'Add failed, max limit is ${max}',
     minTip: 'Delete failed, min limit is ${min}',
   },
-  MsField: {
+  NeoField: {
     week: 'YYYY-WW Week',
     month: 'YYYY-MM Month',
     quarter: 'YYYY-Q Quarter',
     year: 'YYYY Year',
     dateSep: ' to ',
   },
-  MsFormTabs: {
+  NeoFormTabs: {
     delete: 'Confirm deleting this item?',
   },
-  MsPaginationSelect: {
+  NeoPaginationSelect: {
     search: 'Enter keywords to search',
     total: 'Total ${total}',
     prev: 'Previous Page',
     next: 'Next Page',
   },
-  MsUpload: {
+  NeoUpload: {
     clickHere: 'Click Here',
     dragHere: 'Or drag files here to upload',
     empty: 'No Data',
     dragPasteHere: 'Please click to paste or drag and drop the file to upload',
     clickAddlocalHeare: 'Add local files',
   },
-  MsSwitch: {
+  NeoSwitch: {
     open: 'Click Here',
     close: 'Off',
   },
-  MsRulesConfig: {
+  NeoRulesConfig: {
     verifyError: 'Verification Error!',
     conditionDelete: 'Confirm deleting this condition?',
     conditionsDelete: 'Confirm deleting this condition group?',
@@ -151,7 +151,7 @@ export const localeValues: LocaleType = {
     and: 'AND',
     or: 'OR',
   },
-  MsRichText: {
+  NeoRichText: {
     protoTip: 'Image URL must start with http/https',
     exitFullscreen: 'Exit Fullscreen',
   },

@@ -1,7 +1,7 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 
 /** 获取某个元素距离顶部高度
- * 用于 MsLayout 等页面容器
+ * 用于 NeoLayout 等页面容器
  */
 const useElementOffsetTop = <T extends HTMLElement>(initialVal = 0) => {
   const [offsetTop, setOffsetTop] = useState(initialVal);

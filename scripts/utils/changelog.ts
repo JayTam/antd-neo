@@ -43,11 +43,11 @@ export async function findCommitList(from: string, to: string = version, type: s
       })
       .join('');
 
-    if (words[0].toLowerCase() === 'ms') {
+    if (words[0].toLowerCase() === 'neo') {
       return baseName;
     }
 
-    return `Ms${baseName}`; // 将数组重新组合成字符串
+    return `Neo${baseName}`; // 将数组重新组合成字符串
   }
 
   const log = await git.log();
@@ -121,10 +121,10 @@ export async function findCommitList(from: string, to: string = version, type: s
   });
 
   const groupedCommitList = Object.entries(groupedCommits).sort((a, b) => {
-    const order = { ms: 0, default: 1, use: 2 };
+    const order = { neo: 0, default: 1, use: 2 };
     // 获取 a 和 b 的 scope 前缀
-    const aPrefix = a[0].startsWith('ms') ? 'ms' : a[0].startsWith('use') ? 'use' : 'default';
-    const bPrefix = b[0].startsWith('ms') ? 'ms' : b[0].startsWith('use') ? 'use' : 'default';
+    const aPrefix = a[0].startsWith('neo') ? 'neo' : a[0].startsWith('use') ? 'use' : 'default';
+    const bPrefix = b[0].startsWith('neo') ? 'neo' : b[0].startsWith('use') ? 'use' : 'default';
     // 比较顺序
     return order[aPrefix] - order[bPrefix];
   });

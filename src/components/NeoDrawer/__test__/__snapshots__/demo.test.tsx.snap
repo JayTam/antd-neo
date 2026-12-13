@@ -1,0 +1,202 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer basic.tsx 1`] = `
+<div>
+  <button
+    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+    type="button"
+  >
+    <span>
+      打 开
+    </span>
+  </button>
+</div>
+`;
+
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer dual.tsx 1`] = `
+<div>
+  <button
+    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+    type="button"
+  >
+    <span>
+      打 开
+    </span>
+  </button>
+</div>
+`;
+
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer handler.tsx 1`] = `
+<div>
+  <div
+    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        type="button"
+      >
+        <span>
+          普通抽屉
+        </span>
+      </button>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        type="button"
+      >
+        <span>
+          改过组件层级抽屉
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer loading.tsx 1`] = `
+<div>
+  <button
+    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+    type="button"
+  >
+    <span>
+      打 开
+    </span>
+  </button>
+</div>
+`;
+
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer promise.tsx 1`] = `
+<div>
+  <div
+    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        type="button"
+      >
+        <span>
+          Promise成功
+        </span>
+      </button>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        type="button"
+      >
+        <span>
+          Promise失败
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer self.tsx 1`] = `
+<div>
+  <button
+    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+    type="button"
+  >
+    <span>
+      打 开
+    </span>
+  </button>
+</div>
+`;
+
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer size.tsx 1`] = `
+<div>
+  <div
+    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        type="button"
+      >
+        <span>
+          small(500px)
+        </span>
+      </button>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        type="button"
+      >
+        <span>
+          middle(700px)
+        </span>
+      </button>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        type="button"
+      >
+        <span>
+          large(900px)
+        </span>
+      </button>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        type="button"
+      >
+        <span>
+          width=999px
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer switch.tsx 1`] = `
+<div>
+  <button
+    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+    type="button"
+  >
+    <span>
+      打 开
+    </span>
+  </button>
+</div>
+`;
+
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer three.tsx 1`] = `
+<div>
+  <button
+    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+    type="button"
+  >
+    <span>
+      打 开
+    </span>
+  </button>
+</div>
+`;

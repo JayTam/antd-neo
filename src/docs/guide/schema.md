@@ -49,13 +49,13 @@ const columns = [
 
 ### 三端自动映射规则
 
-同一份 `columns` 传入不同业务容器时，底层由 [`NeoField`](/components/ms-field) 自动切换 `mode`（`'read'` / `'edit'`）：
+同一份 `columns` 传入不同业务容器时，底层由 [`NeoField`](/components/neo-field) 自动切换 `mode`（`'read'` / `'edit'`）：
 
 | 容器组件 | 渲染模式 | 自动生成的界面能力 |
 | --- | --- | --- |
-| [`NeoTable`](/components/ms-table) | 顶部 `edit` + 表格 `read` | 自动生成筛选查询表单、表格列展示、状态圆点、一键复制与省略提示 |
-| [`NeoForm`](/components/ms-form) | `edit` | 自动渲染对应输入控件、校验规则、表单栅格与字段联动 |
-| [`NeoDescriptions`](/components/ms-descriptions) | `read`（支持切换 `edit`） | 自动分组呈现详情字段，开启编辑配置后可直接在详情页行内修改 |
+| [`NeoTable`](/components/neo-table) | 顶部 `edit` + 表格 `read` | 自动生成筛选查询表单、表格列展示、状态圆点、一键复制与省略提示 |
+| [`NeoForm`](/components/neo-form) | `edit` | 自动渲染对应输入控件、校验规则、表单栅格与字段联动 |
+| [`NeoDescriptions`](/components/neo-descriptions) | `read`（支持切换 `edit`） | 自动分组呈现详情字段，开启编辑配置后可直接在详情页行内修改 |
 
 当某个字段仅在特定视图展示时，可通过声明式开关精确控制：`hideInSearch`、`hideInTable`、`hideInForm`、`hideInDescriptions`。
 
@@ -75,7 +75,7 @@ const columns = [
 
 ## 3. 异步状态托管（`request` 协议）
 
-中后台列表页最繁琐的逻辑往往是重复维护 `dataSource`、`loading`、`current`、`pageSize`、`sorter` 与搜索参数同步。[`NeoTable`](/components/ms-table) 与下拉类字段（如 `MsSelect`、`MsCascader`）统一抽象了 `request` 协议：
+中后台列表页最繁琐的逻辑往往是重复维护 `dataSource`、`loading`、`current`、`pageSize`、`sorter` 与搜索参数同步。[`NeoTable`](/components/neo-table) 与下拉类字段（如 `NeoSelect`、`NeoCascader`）统一抽象了 `request` 协议：
 
 ```tsx | pure
 <NeoTable
@@ -93,6 +93,7 @@ const columns = [
 ```
 
 开启 `request` 后，容器自动接管：
+
 - **请求生命周期**：首次加载、刷新、分页切换、排序筛选自动维护 `loading` 态；
 - **URL 参数同步**：查询条件自动双向同步至浏览器 URL，刷新页面或分享链接即可复现筛选结果；
 - **进阶增强**：一行配置即可开启防抖（`debounceTime`）、定时轮询（`polling`）与列显隐持久化。
@@ -100,5 +101,6 @@ const columns = [
 ## 4. 渐进式扩展与自定义
 
 预设覆盖 80% 的高频中台场景，遇到特殊业务字段时无需抛弃框架，可通过以下方式平滑扩展：
+
 - **单列定制**：在单条 `column` 中传入 `render`（只读态）或 `renderFormItem`（编辑态）；
-- **全局复用**：通过 [`NeoField`](/components/ms-field) 扩展机制注册自定义 `valueType`，全站表格与表单均可直接复用。
+- **全局复用**：通过 [`NeoField`](/components/neo-field) 扩展机制注册自定义 `valueType`，全站表格与表单均可直接复用。

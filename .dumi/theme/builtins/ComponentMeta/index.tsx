@@ -1,5 +1,5 @@
 import { GithubOutlined } from '@ant-design/icons';
-import { MsCopy } from '@jaytam/antd-ms';
+import { NeoCopy } from 'antd-neo';
 import { Tooltip } from 'antd';
 import { useMatchedRoute, useRouteMeta } from 'dumi';
 
@@ -25,8 +25,7 @@ function ComponentMeta() {
 
   const githubAtomUrl = `https://github.com/JayTam/antd-neo/tree/main/src/${atomUrlName}`;
 
-  const neoAtom = atom?.startsWith('Ms') ? `Neo${atom.slice(2)}` : atom;
-  const importStatement = meta.frontmatter.import ?? `import { ${neoAtom} } from 'antd-neo';`;
+  const importStatement = meta.frontmatter.import ?? `import { ${atom} } from 'antd-neo';`;
 
   const catalogMeta = resolveCatalogMeta(atom);
   const fieldValueType =
@@ -40,24 +39,24 @@ function ComponentMeta() {
       {type === 'component' && !meta.frontmatter.hideImport && (
         <div className="component-meta-item">
           <span className="component-meta-item-label">引用</span>
-          <MsCopy text={importStatement}>
+          <NeoCopy text={importStatement}>
             <Tooltip title="点击复制" placement="right">
               <code className="component-meta-item-value is-code">{importStatement}</code>
             </Tooltip>
-          </MsCopy>
+          </NeoCopy>
         </div>
       )}
 
       {type === 'field' && fieldValueType && (
         <div className="component-meta-item">
           <span className="component-meta-item-label">类型</span>
-          <MsCopy text={`valueType: '${fieldValueType}'`}>
+          <NeoCopy text={`valueType: '${fieldValueType}'`}>
             <Tooltip title="点击复制 valueType 配置" placement="right">
               <code className="component-meta-item-value is-code">
                 {`valueType: '${fieldValueType}'`}
               </code>
             </Tooltip>
-          </MsCopy>
+          </NeoCopy>
         </div>
       )}
 

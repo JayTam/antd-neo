@@ -1,14 +1,14 @@
-import { useMsFormContext } from '@jaytam/antd-ms/components/MsForm/contexts/form';
-import { useMsTableContext } from '@jaytam/antd-ms/components/MsTable/contexts/table';
-import { useMsFormTableContext } from '@jaytam/antd-ms/fields/MsFormTable/context';
+import { useNeoFormContext } from 'antd-neo/components/NeoForm/contexts/form';
+import { useNeoTableContext } from 'antd-neo/components/NeoTable/contexts/table';
+import { useNeoFormTableContext } from 'antd-neo/fields/NeoFormTable/context';
 
 /**
- * MsTable 和 MsFormTable 组件下，选择器的挂载点不能是父元素
+ * NeoTable 和 NeoFormTable 组件下，选择器的挂载点不能是父元素
  */
 function useFieldPopupContainer() {
-  const formTableContext = useMsFormTableContext();
-  const tableContext = useMsTableContext();
-  const formContext = useMsFormContext();
+  const formTableContext = useNeoFormTableContext();
+  const tableContext = useNeoTableContext();
+  const formContext = useNeoFormContext();
 
   function getPopupContainer(triggerNode: HTMLElement): HTMLElement {
     if (formTableContext.inContext) {

@@ -1,0 +1,105 @@
+@ant-prefix: ant;
+// L4 pierce: depends on antd DOM (v5/v6); prefer L1–L3; Phase E cleanup
+
+.neo-picture-card {
+  white-space: normal;
+
+  .@{ant-prefix}-upload-list-picture-card {
+    .@{ant-prefix}-upload-list-item {
+      padding: 0;
+    }
+  }
+}
+
+.neo-upload-read {
+  .@{ant-prefix}-upload-list-item:first-child {
+    margin: 0;
+  }
+
+  .@{ant-prefix}-upload-list-text-container:first-child {
+    .neo-upload-item-render-content {
+      margin-top: 0;
+    }
+  }
+}
+
+.neo-upload-block {
+  .@{ant-prefix}-upload.@{ant-prefix}-upload-select {
+    display: block;
+  }
+}
+
+.neo-upload-item-render-content {
+  width: 100%;
+  margin-top: 6px;
+  height: 24px;
+  line-height: 24px;
+  background: #f7f8fa;
+  border-radius: 2px;
+
+  .neo-upload-item-render {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+
+    .neo-upload-item {
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+
+    .neo-upload-item-icon {
+      margin-right: 8px;
+    }
+
+    .neo-upload-item-icon-default {
+      color: #78858f;
+    }
+
+    .neo-upload-item-error-name {
+      color: #f54545;
+    }
+  }
+
+  .neo-upload-item-render-progress {
+    width: 100%;
+    height: 2px;
+    margin-top: 4px;
+    overflow: hidden;
+
+    .@{ant-prefix}-progress-inner {
+      vertical-align: top !important;
+    }
+  }
+}
+
+.neo-upload-drag {
+  background: #fafcff !important;
+
+  .neo-upload-drag-desc {
+    color: #78858f;
+    font-size: 12px;
+    line-height: 20px;
+  }
+}
+
+.neo-upload-drag-paste {
+  background: #fafcff !important;
+
+  .@{ant-prefix}-upload-btn {
+    padding: 8px 8px 0 8px !important;
+    background-color: #fff;
+  }
+  .neo-upload-drag-desc {
+    color: #78858f;
+    font-size: 12px;
+    line-height: 20px;
+  }
+}
+
+.neo-upload-drag-disabled {
+  .neo-upload-drag-desc {
+    color: #c2c6cc;
+  }
+}

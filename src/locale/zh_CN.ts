@@ -34,20 +34,20 @@ const localeValues = {
     department: '部门',
     position: '职位',
   },
-  MsActions: {
+  NeoActions: {
     confirm: '确认操作',
     depreciateTip: '请使用items传入，获得更高性能，此api在未来版本即将废弃',
   },
-  MsPage: {
+  NeoPage: {
     pageError:
-      "'MsPage 和 MsSubPage 都未设置 request，注意检查当前context所有的 MsPage 和 MsSubPage'",
+      "'NeoPage 和 NeoSubPage 都未设置 request，注意检查当前context所有的 NeoPage 和 NeoSubPage'",
     empty: '暂无内容',
     back: 'home',
   },
-  MsEmpty: {
+  NeoEmpty: {
     empty: '暂无数据',
   },
-  MsForm: {
+  NeoForm: {
     pleaseSelect: '请选择',
     pleaseInput: '请输入',
     operateSuccess: '操作成功',
@@ -58,7 +58,7 @@ const localeValues = {
     next: '下一步',
     requireNoDel: '必填项无法删除',
   },
-  MsTable: {
+  NeoTable: {
     tipSaveEdit: '当前有编辑行，请先保存后再操作',
     inEditNoOperate: '表格编辑中，不能操作',
     confirmCancel: '确认取消',
@@ -97,11 +97,11 @@ const localeValues = {
     emptyFieldTip: '找不到对应的字段，试下重新搜索。',
     baseFields: '基础字段',
   },
-  MsLayout: {
+  NeoLayout: {
     errorTip: '抱歉，这块内容可能出现了点意外，你可以选择',
     backHome: '回到首页',
   },
-  MsFormList: {
+  NeoFormList: {
     addOneRow: '新增一行',
     deleteOneRow: '删除整行',
     copyOneRow: '复制整行',
@@ -111,34 +111,34 @@ const localeValues = {
     maxTip: '添加失败，最大限制 ${max}',
     minTip: '删除失败，最小限制 ${min}',
   },
-  MsField: {
+  NeoField: {
     week: 'YYYY-WW周',
     month: 'YYYY-MM月',
     quarter: 'YYYY-Q季度',
     year: 'YYYY年',
     dateSep: ' 至 ',
   },
-  MsFormTabs: {
+  NeoFormTabs: {
     delete: '确定删除该项 ?',
   },
-  MsPaginationSelect: {
+  NeoPaginationSelect: {
     search: '请输入关键字搜索',
     total: '共${total}条',
     prev: '上一页',
     next: '下一页',
   },
-  MsUpload: {
+  NeoUpload: {
     clickHere: '请点击此处',
     dragHere: '或将文件拖入此处上传',
     empty: '暂无数据',
     dragPasteHere: '请点击后粘贴或将文件拖拽上传',
     clickAddlocalHeare: '添加本地文件',
   },
-  MsSwitch: {
+  NeoSwitch: {
     open: '请点击此处',
     close: '关',
   },
-  MsRulesConfig: {
+  NeoRulesConfig: {
     verifyError: '验证出错啦！',
     conditionDelete: '确定要删除当前条件？',
     conditionsDelete: '确定要删除当前条件组？',
@@ -148,7 +148,7 @@ const localeValues = {
     and: '且',
     or: '或',
   },
-  MsRichText: {
+  NeoRichText: {
     protoTip: '图片网址必须以 http/https 开头',
     exitFullscreen: '缩屏',
   },

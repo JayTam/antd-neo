@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import type { MsFiledRequestProps } from './types';
+import type { NeoFiledRequestProps } from './types';
 import { isNil } from 'lodash-es';
 import { useControllableValue } from 'ahooks';
 
@@ -8,7 +8,7 @@ import { useControllableValue } from 'ahooks';
  * @param props - fieldProps 参数透传
  * @returns 包含搜索参数和重写搜索事件的对象
  */
-const useFieldSearch = <P = any>(props: MsFiledRequestProps<P>) => {
+const useFieldSearch = <P = any>(props: NeoFiledRequestProps<P>) => {
   const { fieldProps = {}, params } = props;
   const { requestSearchKey } = fieldProps;
 

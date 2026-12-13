@@ -5,12 +5,7 @@
 
 **Antd Neo**（`antd-neo`）—— 面向企业级中后台的通用 Schema 驱动 React 业务组件库，基于 **Ant Design 6** 原生 CSS-in-JS 架构构建。
 
-[![NPM version][npm-image]][npm-url]
-[![NPM downloads][download-image]][download-url]
-[![CI status][github-action-image]][github-action-url]
-[![GitHub stars][stars-image]][stars-url]
-[![MIT License][license-image]][license-url]
-[![PRs Welcome][prs-welcome-image]][prs-welcome-url]
+[![NPM version][npm-image]][npm-url] [![NPM downloads][download-image]][download-url] [![CI status][github-action-image]][github-action-url] [![GitHub stars][stars-image]][stars-url] [![MIT License][license-image]][license-url] [![PRs Welcome][prs-welcome-image]][prs-welcome-url]
 
 [文档站点][docs-url] · [组件总览][components-url] · [更新日志](./CHANGELOG.md) · [Report Bug][github-issues-url] · [Request Feature][github-issues-url]
 
@@ -23,7 +18,7 @@
 - 🎨 **Ant Design 6 运行时主题** —— 纯 CSS-in-JS Design Token，通过 `NeoConfigProvider` 与 `getAntdTheme()` 零 Less 动态换肤。
 - 🛡 **TypeScript** —— 全量 TypeScript 源码与完整类型推导。
 - 🌍 **国际化** —— 内置简体中文与英文语言包，支持按需扩展。
-- 🔄 **平滑兼容** —— 1.0 Beta 正式启用独立品牌 `antd-neo` 与 `Neo*` 前缀导出，同时完整保留 `Ms*` 兼容别名。
+- 🔄 **统一品牌** —— 1.0 Beta 正式启用独立品牌 `antd-neo`，组件统一使用 `Neo*` 前缀、样式类名统一使用 `neo-*` 前缀（从 Antd-MS 迁移见[迁移指南](https://antd-neo.jaytam.cloud/guide/migration)）。
 
 ## 🖥 浏览器支持
 
@@ -75,8 +70,8 @@ export default () => (
 
 本仓库采用 pnpm workspace 管理，除主包外还包含以下子包：
 
-| 包名 | 说明 |
-| --- | --- |
+| 包名                                                  | 说明            |
+| ----------------------------------------------------- | --------------- |
 | [`@antd-neo/schema-render`](./packages/schema-render) | Schema 渲染引擎 |
 
 ## 🔗 相关链接
@@ -172,7 +167,6 @@ pnpm commit
 [fields-url]: https://antd-neo.jaytam.cloud/fields
 [github-issues-url]: https://github.com/JayTam/antd-neo/issues
 [prs-welcome-url]: https://makeapullrequest.com
-
 [npm-image]: https://img.shields.io/npm/v/antd-neo.svg?style=flat-square
 [npm-url]: https://npmjs.org/package/antd-neo
 [download-image]: https://img.shields.io/npm/dm/antd-neo.svg?style=flat-square

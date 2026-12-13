@@ -49,7 +49,7 @@ yarn add antd-neo@beta
 
 ## 3. 全局入口配置
 
-在应用根节点包裹 [`NeoConfigProvider`](/components/ms-config-provider)。Ant Design 6 采用原生 CSS-in-JS，**无需**再手动引入 `antd.less` 或配置 `less-loader`：
+在应用根节点包裹 [`NeoConfigProvider`](/components/neo-config-provider)。Ant Design 6 采用原生 CSS-in-JS，**无需**再手动引入 `antd.less` 或配置 `less-loader`：
 
 ```tsx | pure
 import React from 'react';
@@ -69,7 +69,7 @@ export default function App({ children }: { children: React.ReactNode }) {
 
 ## 4. 编写第一个 Schema 页面
 
-只需声明一份 `columns`，即可用 [`NeoForm`](/components/ms-form) 渲染出包含输入、下拉枚举与 IP 地址校验的完整表单；将同一份 `columns` 交给 [`NeoTable`](/components/ms-table) 或 [`NeoDescriptions`](/components/ms-descriptions)，即可直接复用为列表页与详情页。
+只需声明一份 `columns`，即可用 [`NeoForm`](/components/neo-form) 渲染出包含输入、下拉枚举与 IP 地址校验的完整表单；将同一份 `columns` 交给 [`NeoTable`](/components/neo-table) 或 [`NeoDescriptions`](/components/neo-descriptions)，即可直接复用为列表页与详情页。
 
 ```tsx | demo
 /**

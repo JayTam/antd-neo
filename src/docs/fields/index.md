@@ -10,7 +10,7 @@ group:
 
 # 字段原语总览
 
-字段组件是用户界面中用于收集用户输入的强语义交互原语，在 Schema 驱动架构中通过 `valueType` 字符串同步映射至 `MsTable`、`MsForm`、`MsDescriptions` 与 `MsField`。
+字段组件是用户界面中用于收集用户输入的强语义交互原语，在 Schema 驱动架构中通过 `valueType` 字符串同步映射至 `NeoTable`、`NeoForm`、`NeoDescriptions` 与 `NeoField`。
 
 <ComponentOverview></ComponentOverview>
 
@@ -28,9 +28,9 @@ group:
 
 ## 何时使用
 
-- **在表格和表单中**：通过 `column.valueType` 属性，在 `MsForm`, `MsTable`, `MsDescriptions` 等组件中指定列的输入类型（如 `"text"`, `"date"`, `"select"`），简化复杂结构中的表单元素配置。
+- **在表格和表单中**：通过 `column.valueType` 属性，在 `NeoForm`, `NeoTable`, `NeoDescriptions` 等组件中指定列的输入类型（如 `"text"`, `"date"`, `"select"`），简化复杂结构中的表单元素配置。
 
-- **单独使用的表单项**：使用 `MsField` 组件，通过 `valueType` 字符串配置快速实例化所需的字段组件，适用于独立于复杂表单或表格的场景，提供灵活的表单元素添加方式。
+- **单独使用的表单项**：使用 `NeoField` 组件，通过 `valueType` 字符串配置快速实例化所需的字段组件，适用于独立于复杂表单或表格的场景，提供灵活的表单元素添加方式。
 
 ## props
 

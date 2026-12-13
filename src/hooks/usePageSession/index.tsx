@@ -1,18 +1,18 @@
-import { MsLayout } from '@jaytam/antd-ms';
-import MsConfigProvider from '@jaytam/antd-ms/components/MsConfigProvider';
-import { breadcrumbs, filterBreadcrumbs } from '@jaytam/antd-ms/components/MsLayout/utils';
-import { getSessionItem } from '@jaytam/antd-ms/utils';
+import { NeoLayout } from 'antd-neo';
+import NeoConfigProvider from 'antd-neo/components/NeoConfigProvider';
+import { breadcrumbs, filterBreadcrumbs } from 'antd-neo/components/NeoLayout/utils';
+import { getSessionItem } from 'antd-neo/utils';
 import { isString, merge } from 'lodash-es';
 import type { LinkProps } from 'react-router-dom';
 import { useLocation } from 'react-router-dom';
 
 const usePageSession = () => {
   const { pathname } = useLocation();
-  const { pageAutoBack } = MsConfigProvider.useConfig();
-  const { routes } = MsLayout.useMsLayout();
+  const { pageAutoBack } = NeoConfigProvider.useConfig();
+  const { routes } = NeoLayout.useNeoLayout();
 
   /**
-   * 跳转到MsPage时调用的设置sessionStorage存储参数
+   * 跳转到NeoPage时调用的设置sessionStorage存储参数
    * @param url 跳转目标页面的url
    */
   const setUrlToSession = (url: LinkProps['to']) => {
@@ -26,8 +26,8 @@ const usePageSession = () => {
     const isChildRouter = breadcrumbList.some((item) => item.path === pathname);
     if (isChildRouter) {
       // 设置sessionStorage
-      const msPageUrlParams = getSessionItem('msPageUrlParams') || [];
-      const mergeParams = merge(breadcrumbList, msPageUrlParams)?.map(
+      const neoPageUrlParams = getSessionItem('neoPageUrlParams') || [];
+      const mergeParams = merge(breadcrumbList, neoPageUrlParams)?.map(
         (item: Record<string, any>) => {
           return {
             path: item.path,
@@ -35,9 +35,9 @@ const usePageSession = () => {
           };
         },
       );
-      // 设置延时的目的是当嵌套使用MsPage时，销毁MsPage时会清空session，所以需要设置延时等清空完再设置
+      // 设置延时的目的是当嵌套使用NeoPage时，销毁NeoPage时会清空session，所以需要设置延时等清空完再设置
       setTimeout(() => {
-        sessionStorage.setItem('msPageUrlParams', JSON.stringify(mergeParams));
+        sessionStorage.setItem('neoPageUrlParams', JSON.stringify(mergeParams));
       }, 100);
     }
   };

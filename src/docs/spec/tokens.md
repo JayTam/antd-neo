@@ -88,7 +88,7 @@ import { designToken } from 'antd-neo';
 
 ### 语义功能色
 
-在中台系统中严格绑定状态含义，配合 [`NeoStatus`](/components/ms-status) 与反馈组件使用，避免混用：
+在中台系统中严格绑定状态含义，配合 [`NeoStatus`](/components/neo-status) 与反馈组件使用，避免混用：
 
 | 色板 | 语义 | 主色值 | 浅底色 | Antd Token | 典型场景 |
 | --- | --- | --- | --- | --- | --- |
@@ -114,35 +114,36 @@ import { designToken } from 'antd-neo';
 - **字体族**：优先调用操作系统原生无衬线字体（`-apple-system, BlinkMacSystemFont, 'Inter', 'PingFang SC', 'Segoe UI', sans-serif`），保证跨平台渲染清晰且零额外字体加载开销；IP 地址、CIDR、ID 编号、代码片段与日志内容使用等宽字体（`JetBrains Mono` / 系统等宽）。
 - **数字对齐**：表格金额、配额、百分比与时间列推荐开启 `font-variant-numeric: tabular-nums`，确保纵向扫描对齐。
 
-| 级别 | 字号 | 字重 | `designToken` | 使用场景 |
-| --- | --- | --- | --- | --- |
-| 页面大标题 | `20px` | `600` | `fontSize.large` | `NeoPage` 页头标题、大卡片核心指标 |
-| 模块标题 | `16px` | `600` | `fontSize.medium` | 分组标题（`NeoTitle`）、弹窗/抽屉标题 |
-| 常规正文 | `14px` | `400` / `500` | `fontSize.normal` | 表单输入、表格内容、按钮与常规文案 |
-| 辅助信息 | `12px` | `400` | `fontSize.small` | 表头说明、标签、页脚、时间与提示文案 |
+| 级别       | 字号   | 字重          | `designToken`     | 使用场景                              |
+| ---------- | ------ | ------------- | ----------------- | ------------------------------------- |
+| 页面大标题 | `20px` | `600`         | `fontSize.large`  | `NeoPage` 页头标题、大卡片核心指标    |
+| 模块标题   | `16px` | `600`         | `fontSize.medium` | 分组标题（`NeoTitle`）、弹窗/抽屉标题 |
+| 常规正文   | `14px` | `400` / `500` | `fontSize.normal` | 表单输入、表格内容、按钮与常规文案    |
+| 辅助信息   | `12px` | `400`         | `fontSize.small`  | 表头说明、标签、页脚、时间与提示文案  |
 
 ## 4. 间距、圆角与栅格
 
 ### 间距阶梯（`4px` 基准倍增）
 
-| 档位 | 尺寸 | `designToken` | 常见用途 |
-| --- | --- | --- | --- |
-| `xs` | `4px` | `space.xs` | 图标与文案间距、紧凑标签间隙 |
-| `sm` | `8px` | `space.sm` | 按钮组间距、表单项内部辅助提示 |
-| `md` | `16px` | `space.md` | 卡片内边距、表格与工具栏间距、栅格 Gutter |
-| `lg` | `24px` | `space.lg` | 页面主区块间距、表单分组间隔 |
+| 档位 | 尺寸   | `designToken` | 常见用途                                  |
+| ---- | ------ | ------------- | ----------------------------------------- |
+| `xs` | `4px`  | `space.xs`    | 图标与文案间距、紧凑标签间隙              |
+| `sm` | `8px`  | `space.sm`    | 按钮组间距、表单项内部辅助提示            |
+| `md` | `16px` | `space.md`    | 卡片内边距、表格与工具栏间距、栅格 Gutter |
+| `lg` | `24px` | `space.lg`    | 页面主区块间距、表单分组间隔              |
 
 ### 圆角规范
 
-| 档位 | 尺寸 | `designToken` | 常见用途 |
-| --- | --- | --- | --- |
-| `sm` | `2px` | `borderRadius.sm` | 复选框、极小状态标签 |
-| `md` | `4px` | `borderRadius.md` | 输入框、按钮、下拉菜单项 |
-| `lg` | `8px` | `borderRadius.lg` | 卡片容器、弹窗、抽屉、代码块 |
-| `full` | `50%` | `borderRadius.full` | 头像、状态圆点、胶囊徽标 |
+| 档位   | 尺寸  | `designToken`       | 常见用途                     |
+| ------ | ----- | ------------------- | ---------------------------- |
+| `sm`   | `2px` | `borderRadius.sm`   | 复选框、极小状态标签         |
+| `md`   | `4px` | `borderRadius.md`   | 输入框、按钮、下拉菜单项     |
+| `lg`   | `8px` | `borderRadius.lg`   | 卡片容器、弹窗、抽屉、代码块 |
+| `full` | `50%` | `borderRadius.full` | 头像、状态圆点、胶囊徽标     |
 
 ### 24 栅格约定
 
 沿用 Ant Design 24 栅格体系（标准列间距 `16px` 或 `24px`）：
+
 - **表单页**：单列短表单建议限宽 `640px–720px`；多字段配置表单采用 `2` 列（`span={12}`）或 `3` 列（`span={8}`）栅格分组。
 - **详情页**：`NeoDescriptions` 默认 `3` 列排布，长文本字段（如备注、规则 JSON）单独占满整行（`span={3}`）。

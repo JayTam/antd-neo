@@ -121,7 +121,7 @@ const TokenStudio: React.FC = () => {
             </pre>
             <button
               type="button"
-              onClick={() => copyRaw(jsxSnippet, '已复制 MsConfigProvider 主题配置')}
+              onClick={() => copyRaw(jsxSnippet, '已复制 NeoConfigProvider 主题配置')}
               style={{
                 marginTop: 10,
                 width: '100%',
@@ -135,7 +135,7 @@ const TokenStudio: React.FC = () => {
                 cursor: 'pointer',
               }}
             >
-              复制 MsConfigProvider 配置代码
+              复制 NeoConfigProvider 配置代码
             </button>
           </div>
         </div>
@@ -217,7 +217,7 @@ const TokenStudio: React.FC = () => {
                   }}
                 >
                   <span>
-                    <Tag color={primary}>MsConfigProvider</Tag>
+                    <Tag color={primary}>NeoConfigProvider</Tag>
                     所有子组件自动继承当前动态 Token，无需重新编译样式
                   </span>
                   <span style={{ fontFamily: 'var(--ams-mono)', color: primary, fontWeight: 600 }}>

@@ -1,5 +1,5 @@
-import { getPathValueBySingleLeafValue } from '@jaytam/antd-ms/components/MsField/tools/valueInOptions';
-import { useValueEnumCache } from '@jaytam/antd-ms/components/MsForm/contexts/enum';
+import { getPathValueBySingleLeafValue } from 'antd-neo/components/NeoField/tools/valueInOptions';
+import { useValueEnumCache } from 'antd-neo/components/NeoForm/contexts/enum';
 import { useDeepCompareEffect } from 'ahooks';
 import { MD5 } from 'crypto-js';
 import { isArray, isNil } from 'lodash-es';

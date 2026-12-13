@@ -55,11 +55,11 @@ const PRIMITIVE_META: Record<
   { id: string; cn: string; scene: string; tags: string[]; schemaCode: (mode: string) => string }
 > = {
   ip: {
-    id: 'MsIp',
+    id: 'NeoIp',
     cn: 'IPv4 / CIDR 网段原语',
     scene: 'VPC 子网与白名单规划',
     tags: ['四段自动跳格', 'CIDR 掩码范围校验', '只读态一键复制'],
-    schemaCode: (mode) => `<MsField
+    schemaCode: (mode) => `<NeoField
   valueType="ip"
   mode="${mode}"
   fieldProps={{
@@ -69,11 +69,11 @@ const PRIMITIVE_META: Record<
 />`,
   },
   rulesConfig: {
-    id: 'MsRulesConfig',
+    id: 'NeoRulesConfig',
     cn: '可视化逻辑规则树',
     scene: '告警引擎与流量路由编排',
     tags: ['AND / OR 嵌套组合', '字段操作符联动', '结构化 AST 输出'],
-    schemaCode: (mode) => `<MsField
+    schemaCode: (mode) => `<NeoField
   valueType="rulesConfig"
   mode="${mode}"
   fieldProps={{
@@ -83,11 +83,11 @@ const PRIMITIVE_META: Record<
 />`,
   },
   diff: {
-    id: 'MsDiffEditor',
+    id: 'NeoDiffEditor',
     cn: '配置版本差异比对',
     scene: '配置中心发布与变更审计',
     tags: ['双栏 / 行内 Diff', '增删行语义高亮', 'YAML / JSON 语法支持'],
-    schemaCode: (mode) => `<MsField
+    schemaCode: (mode) => `<NeoField
   valueType="diffEditor"
   mode="${mode}"
   fieldProps={{
@@ -97,11 +97,11 @@ const PRIMITIVE_META: Record<
 />`,
   },
   formTable: {
-    id: 'MsFormTable',
+    id: 'NeoFormTable',
     cn: '表单内嵌可编辑子表',
     scene: '环境变量与端口映射录入',
     tags: ['表单内二维明细录入', '行级实时校验', '动态增删行联动'],
-    schemaCode: (mode) => `<MsField
+    schemaCode: (mode) => `<NeoField
   valueType="formTable"
   mode="${mode}"
   fieldProps={{
@@ -111,11 +111,11 @@ const PRIMITIVE_META: Record<
 />`,
   },
   paginationSelect: {
-    id: 'MsPaginationSelect',
+    id: 'NeoPaginationSelect',
     cn: '远程分页搜索选择器',
     scene: '万级业务数据与多租户资源绑定',
     tags: ['远程关键字防抖检索', '下拉内嵌分页器', '已选项跨页回显'],
-    schemaCode: (mode) => `<MsField
+    schemaCode: (mode) => `<NeoField
   valueType="paginationSelect"
   mode="${mode}"
   request={fetchHostNodes}
@@ -130,39 +130,39 @@ const BLUEPRINT_LAYERS: Record<
 > = {
   layout: {
     num: '01',
-    compId: 'MsLayout',
-    name: 'MsLayout · 侧栏菜单 + 顶部导航外壳',
+    compId: 'NeoLayout',
+    name: 'NeoLayout · 侧栏菜单 + 顶部导航外壳',
     desc: 'L 型应用级骨架：同时接管左侧多级可折叠菜单（支持 childShow 二级导航）与顶部面包屑导航栏（含 extraRender 插槽）。',
-    link: '/components/ms-layout',
-    code: `<MsLayout
+    link: '/components/neo-layout',
+    code: `<NeoLayout
   title="企业管理中台"
   routes={routes}
   extraRender={<TenantSelect />}
 >
-  <MsPage ... />
-</MsLayout>`,
+  <NeoPage ... />
+</NeoLayout>`,
   },
   page: {
     num: '02',
-    compId: 'MsPage',
-    name: 'MsPage · 标准页面容器',
-    desc: '嵌于 MsLayout 主内容区内，统一管理页头（标题、状态徽标、返回箭头、extra）及页面级 Tabs 页签与子区块间距。',
-    link: '/components/ms-page',
-    code: `<MsPage
+    compId: 'NeoPage',
+    name: 'NeoPage · 标准页面容器',
+    desc: '嵌于 NeoLayout 主内容区内，统一管理页头（标题、状态徽标、返回箭头、extra）及页面级 Tabs 页签与子区块间距。',
+    link: '/components/neo-page',
+    code: `<NeoPage
   title="业务项目管理"
   backButton
   tabs={[
-    { key: 'list', label: '项目列表', children: <MsTable /> },
+    { key: 'list', label: '项目列表', children: <NeoTable /> },
   ]}
 />`,
   },
   table: {
     num: '03',
-    compId: 'MsTable',
-    name: 'MsTable · 查询筛选与表格主体',
+    compId: 'NeoTable',
+    name: 'NeoTable · 查询筛选与表格主体',
     desc: '由同一份 columns 自动渲染顶部 Query 搜索栏、新建按钮、工具栏及数据行，并支持筛选参数自动同步至 URL。',
-    link: '/components/ms-table',
-    code: `<MsTable
+    link: '/components/neo-table',
+    code: `<NeoTable
   columns={columns}
   creatorRender={<Button type="primary">新建实例</Button>}
   request={fetchClusterList}
@@ -171,15 +171,15 @@ const BLUEPRINT_LAYERS: Record<
   },
   actions: {
     num: '04',
-    compId: 'MsActions',
-    name: 'MsActions · 表格末列操作区',
-    desc: '位于 MsTable 最后一列「操作」单元格中，通过 limit={2} 控制外露按钮数，多余项自动折叠至“更多”下拉并集成二次确认。',
-    link: '/components/ms-actions',
-    code: `// MsTable columns 最后一列
+    compId: 'NeoActions',
+    name: 'NeoActions · 表格末列操作区',
+    desc: '位于 NeoTable 最后一列「操作」单元格中，通过 limit={2} 控制外露按钮数，多余项自动折叠至“更多”下拉并集成二次确认。',
+    link: '/components/neo-actions',
+    code: `// NeoTable columns 最后一列
 {
   title: '操作',
   render: (_, row) => (
-    <MsActions
+    <NeoActions
       limit={2}
       items={[
         { label: '编辑', onClick: () => edit(row) },
@@ -192,7 +192,14 @@ const BLUEPRINT_LAYERS: Record<
   },
 };
 
-const SPOTLIGHT_IDS = ['MsLayout', 'MsTable', 'MsForm', 'MsDescriptions', 'MsActions', 'MsModal'];
+const SPOTLIGHT_IDS = [
+  'NeoLayout',
+  'NeoTable',
+  'NeoForm',
+  'NeoDescriptions',
+  'NeoActions',
+  'NeoModal',
+];
 
 export default function CustomHomePage() {
   const [heroScene, setHeroScene] = useState<HeroScene>('table');
@@ -365,8 +372,9 @@ export default function CustomHomePage() {
               </h1>
 
               <p className="ams-hero-subtitle">
-                面向企业级中后台的通用 Schema 业务组件系统。用一份 <code>columns</code> 声明，同步驱动{' '}
-                <strong>19 个高阶业务容器</strong> 与 <strong>28 种强语义字段原语</strong>。
+                面向企业级中后台的通用 Schema 业务组件系统。用一份 <code>columns</code>{' '}
+                声明，同步驱动 <strong>19 个高阶业务容器</strong> 与{' '}
+                <strong>28 种强语义字段原语</strong>。
               </p>
 
               <div className="ams-hero-actions">
@@ -462,9 +470,9 @@ export default function CustomHomePage() {
               <div className="ams-segmented">
                 {(
                   [
-                    { k: 'table', label: 'MsTable 列表' },
-                    { k: 'form', label: 'MsForm 表单' },
-                    { k: 'desc', label: 'MsDescriptions 详情' },
+                    { k: 'table', label: 'NeoTable 列表' },
+                    { k: 'form', label: 'NeoForm 表单' },
+                    { k: 'desc', label: 'NeoDescriptions 详情' },
                   ] as const
                 ).map((tab) => (
                   <button
@@ -495,7 +503,7 @@ export default function CustomHomePage() {
             </div>
 
             <div className="ams-console-body">
-              {/* Mini MsLayout Sidebar Rail */}
+              {/* Mini NeoLayout Sidebar Rail */}
               <div className="ams-console-rail">
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
                   <div
@@ -529,7 +537,7 @@ export default function CustomHomePage() {
                     justifyContent: 'space-between',
                   }}
                 >
-                  <span>MsLayout</span>
+                  <span>NeoLayout</span>
                   <span>v1-beta</span>
                 </div>
               </div>
@@ -628,7 +636,7 @@ export default function CustomHomePage() {
                               >
                                 存储配额
                               </th>
-                              <th style={{ textAlign: 'right' }}>操作 (MsActions)</th>
+                              <th style={{ textAlign: 'right' }}>操作 (NeoActions)</th>
                             </tr>
                           </thead>
                           <tbody>
@@ -763,7 +771,7 @@ export default function CustomHomePage() {
                       >
                         <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                           <span style={{ fontSize: 14, fontWeight: 700 }}>
-                            新建 / 编辑集群 · MsForm
+                            新建 / 编辑集群 · NeoForm
                           </span>
                           <span
                             className="ams-mono"
@@ -936,7 +944,7 @@ export default function CustomHomePage() {
                         </button>
                         <button
                           type="button"
-                          onClick={() => notify('MsForm 校验通过，已提交集群配置')}
+                          onClick={() => notify('NeoForm 校验通过，已提交集群配置')}
                           style={{
                             padding: '6px 14px',
                             borderRadius: 8,
@@ -982,7 +990,7 @@ export default function CustomHomePage() {
                               fontWeight: 600,
                             }}
                           >
-                            MsDescriptions · editable
+                            NeoDescriptions · editable
                           </span>
                         </div>
                         <button
@@ -1108,9 +1116,9 @@ export default function CustomHomePage() {
                         color: 'var(--site-muted)',
                       }}
                     >
-                      <span>自动复用 valueEnum 状态映射、MsCopy 一键复制与行内编辑</span>
+                      <span>自动复用 valueEnum 状态映射、NeoCopy 一键复制与行内编辑</span>
                       <Link
-                        to="/components/ms-descriptions"
+                        to="/components/neo-descriptions"
                         style={{ color: heroAccent, fontWeight: 600, textDecoration: 'none' }}
                       >
                         查看组件文档 →
@@ -1297,9 +1305,7 @@ export default function CustomHomePage() {
                             fontSize: 12,
                           }}
                         >
-                          <span style={{ color: 'var(--site-muted)' }}>
-                            切换常用网段预设:
-                          </span>
+                          <span style={{ color: 'var(--site-muted)' }}>切换常用网段预设:</span>
                           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
                             {IP_PRESETS.map((p, idx) => (
                               <button
@@ -1326,7 +1332,7 @@ export default function CustomHomePage() {
                           >
                             <div>
                               <div style={{ fontSize: 12, color: 'var(--site-muted)' }}>
-                                只读态格式化输出 (MsIp · mode=&quot;read&quot;)
+                                只读态格式化输出 (NeoIp · mode=&quot;read&quot;)
                               </div>
                               <div
                                 className="ams-mono"
@@ -1984,12 +1990,12 @@ export default function CustomHomePage() {
               </div>
             </div>
 
-            {/* Right 5 Cols: MsField Code + Live Structured JSON */}
+            {/* Right 5 Cols: NeoField Code + Live Structured JSON */}
             <div className="ams-code-dock">
               <div style={{ borderBottom: '1px solid var(--site-code-border)' }}>
                 <div className="ams-code-bar">
                   <span className="ams-mono" style={{ color: '#cbd5e1' }}>
-                    原子原语调用 · MsField
+                    原子原语调用 · NeoField
                   </span>
                   <span className="ams-mono" style={{ color: '#38bdf8' }}>
                     valueType=&quot;{primKey}&quot;
@@ -2038,7 +2044,7 @@ export default function CustomHomePage() {
         </div>
       </section>
 
-      {/* Chapter 2: Exploded Console Anatomy (Accurate L-shaped MsLayout + Last-Column MsActions) */}
+      {/* Chapter 2: Exploded Console Anatomy (Accurate L-shaped NeoLayout + Last-Column NeoActions) */}
       <section className="ams-section is-well">
         <div className="ams-container">
           <div className="ams-section-head">
@@ -2071,12 +2077,12 @@ export default function CustomHomePage() {
               </div>
 
               <div style={{ padding: 12, background: 'var(--site-well)' }}>
-                {/* 01 MsLayout Outer L-Frame */}
+                {/* 01 NeoLayout Outer L-Frame */}
                 <div
                   className={`ams-anatomy-shell ${isLayout ? 'ams-zone-ring' : ''}`}
                   onClick={() => setBpKey('layout')}
                 >
-                  {/* 01 MsLayout Left Menu Rail */}
+                  {/* 01 NeoLayout Left Menu Rail */}
                   <div
                     className={isLayout ? '' : 'ams-zone-dim'}
                     style={{
@@ -2138,7 +2144,7 @@ export default function CustomHomePage() {
 
                   {/* Right Side: 01 Top Breadcrumb Nav + Children Content Slot */}
                   <div style={{ display: 'flex', flexDirection: 'column', minWidth: 0 }}>
-                    {/* 01 MsLayout Top Breadcrumb & extraRender Nav */}
+                    {/* 01 NeoLayout Top Breadcrumb & extraRender Nav */}
                     <div
                       className={isLayout ? '' : 'ams-zone-dim'}
                       style={{
@@ -2174,7 +2180,7 @@ export default function CustomHomePage() {
                       </span>
                     </div>
 
-                    {/* MsLayout Inner L-Seam Content Slot */}
+                    {/* NeoLayout Inner L-Seam Content Slot */}
                     <div
                       style={{
                         padding: 14,
@@ -2190,7 +2196,7 @@ export default function CustomHomePage() {
                         }`,
                       }}
                     >
-                      {/* 02 MsPage Container */}
+                      {/* 02 NeoPage Container */}
                       <div
                         onClick={(e) => {
                           e.stopPropagation();
@@ -2242,7 +2248,7 @@ export default function CustomHomePage() {
                               className="ams-mono"
                               style={{ fontSize: 12, color: 'var(--site-muted)' }}
                             >
-                              MsPage
+                              NeoPage
                             </span>
                           </div>
                           <div
@@ -2263,7 +2269,7 @@ export default function CustomHomePage() {
                           </div>
                         </div>
 
-                        {/* 03 MsTable Container */}
+                        {/* 03 NeoTable Container */}
                         <div
                           onClick={(e) => {
                             e.stopPropagation();
@@ -2300,7 +2306,7 @@ export default function CustomHomePage() {
                                 03
                               </span>
                               <span className="ams-mono" style={{ fontWeight: 600 }}>
-                                MsTable
+                                NeoTable
                               </span>
                               <span
                                 style={{
@@ -2327,7 +2333,7 @@ export default function CustomHomePage() {
                             </span>
                           </div>
 
-                          {/* Data Columns + 04 MsActions Last Column */}
+                          {/* Data Columns + 04 NeoActions Last Column */}
                           <div
                             style={{
                               display: 'grid',
@@ -2383,7 +2389,7 @@ export default function CustomHomePage() {
                               </div>
                             </div>
 
-                            {/* 04 MsActions Inset in Last Column */}
+                            {/* 04 NeoActions Inset in Last Column */}
                             <div
                               style={{ padding: 6, display: 'flex' }}
                               onClick={(e) => {

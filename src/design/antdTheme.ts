@@ -2,11 +2,11 @@ import modifyVars from './modifyVars';
 
 /**
  * 将历史 less `modifyVars` 映射为 antd v5+ Design Token。
- * Phase A 导出供宿主预览；Phase B+ 由 `MsConfigProvider` 注入 `ConfigProvider.theme`。
+ * Phase A 导出供宿主预览；Phase B+ 由 `NeoConfigProvider` 注入 `ConfigProvider.theme`。
  *
  * @see docs/research/antd-v4-to-v6-upgrade-plan.md §6.2
  */
-export type AntdMsTheme = {
+export type AntdNeoTheme = {
   token: {
     colorPrimary: string;
     colorPrimaryHover: string;
@@ -26,7 +26,7 @@ export type AntdMsTheme = {
     colorErrorActive: string;
     colorErrorBg: string;
   };
-  /** L2 Component Token（可选；MsConfigProvider 以 `theme as any` 注入） */
+  /** L2 Component Token（可选；NeoConfigProvider 以 `theme as any` 注入） */
   components?: Record<string, any>;
 };
 
@@ -34,7 +34,7 @@ export type AntdMsTheme = {
 const PRODUCT_TAB_ITEM = '#78858F';
 const PRODUCT_TAB_HOVER = '#20242E';
 
-export function getAntdTheme(): AntdMsTheme {
+export function getAntdTheme(): AntdNeoTheme {
   return {
     token: {
       colorPrimary: modifyVars['primary-color'],
@@ -66,4 +66,4 @@ export function getAntdTheme(): AntdMsTheme {
 }
 
 /** 默认主题（与 modifyVars / designToken 主色对齐） */
-export const antdMsTheme = getAntdTheme();
+export const antdNeoTheme = getAntdTheme();

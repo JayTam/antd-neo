@@ -1,7 +1,7 @@
-import type { MsDescriptionsColumnType } from '@jaytam/antd-ms/components';
+import type { NeoDescriptionsColumnType } from 'antd-neo/components';
 import { Button, Tooltip } from 'antd';
 
-type ActionsFieldProps<D> = { column: MsDescriptionsColumnType<D> };
+type ActionsFieldProps<D> = { column: NeoDescriptionsColumnType<D> };
 
 /**
  * 自定义操作按钮组件

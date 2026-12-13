@@ -1,0 +1,85 @@
+@ant-prefix: ant;
+
+// Own chrome for antd v5/v6 css-in-js: do not cosplay `ant-input-affix-wrapper`
+// (those styles only inject when an Input is mounted).
+.neo-digit {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  color: rgba(0, 0, 0, 0.88);
+  background-color: #ffffff;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+
+  &:hover:not(.neo-digit-disabled) {
+    border-color: #006eff;
+  }
+
+  &.neo-digit-focused {
+    border-color: #006eff;
+    box-shadow: 0 0 0 2px rgba(0, 110, 255, 0.1);
+  }
+
+  &.neo-digit-disabled {
+    color: rgba(0, 0, 0, 0.25);
+    background-color: rgba(0, 0, 0, 0.04);
+    border-color: #d9d9d9;
+    cursor: not-allowed;
+  }
+}
+
+.neo-digit-btn {
+  flex: none;
+  padding: 0 8px;
+  user-select: none;
+  &:hover {
+    color: #388eff;
+    border-color: #388eff;
+    cursor: pointer;
+  }
+}
+
+.neo-digit-btn-disabled {
+  color: rgba(0, 0, 0, 0.25);
+  border-color: #d9d9d9;
+  cursor: not-allowed;
+  &:hover {
+    color: rgba(0, 0, 0, 0.25);
+    border-color: #d9d9d9;
+    cursor: not-allowed;
+  }
+}
+
+.neo-digit-input.@{ant-prefix}-input-number {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+
+  // Wrapper (.neo-digit-focused) owns the focus ring; suppress inner InputNumber chrome.
+  &,
+  &.@{ant-prefix}-input-number-focused,
+  &:focus,
+  &:focus-within {
+    outline: none !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+}
+
+// Hide built-in steppers; NeoDigit uses flanking +/- icons instead.
+// Prefer both legacy handler-* (rc-input-number) and actions-* (antd style tokens).
+.neo-digit-input .@{ant-prefix}-input-number-handler-wrap,
+.neo-digit-input .@{ant-prefix}-input-number-actions {
+  display: none !important;
+}
+
+.neo-digit-input .@{ant-prefix}-input-number-input {
+  text-align: center;
+}

@@ -67,14 +67,14 @@ pnpm run build:docs
 
 常用 `type` 说明：
 
-| type | 含义 | 示例 |
-| --- | --- | --- |
-| `feat` | 新增组件、字段或功能特性 | `feat(ms-table): 支持列宽拖拽持久化` |
-| `fix` | 修复 Bug 或样式回归 | `fix(ms-form): 修复分步表单校验状态未重置` |
-| `docs` | 文档、示例或站点 UI 改进 | `docs(guide): 重写快速上手与 1.0 Beta 迁移指南` |
-| `refactor` | 不改变外部行为的代码重构 | `refactor(ms-field): 抽离通用枚举格式化逻辑` |
-| `test` | 补充或修正单元测试 | `test(ms-actions): 补充折叠菜单交互用例` |
-| `chore` | 工程配置、构建或依赖维护 | `chore(deps): 升级 antd 至 6.7.3` |
+| type       | 含义                     | 示例                                            |
+| ---------- | ------------------------ | ----------------------------------------------- |
+| `feat`     | 新增组件、字段或功能特性 | `feat(neo-table): 支持列宽拖拽持久化`           |
+| `fix`      | 修复 Bug 或样式回归      | `fix(neo-form): 修复分步表单校验状态未重置`     |
+| `docs`     | 文档、示例或站点 UI 改进 | `docs(guide): 重写快速上手与 1.0 Beta 迁移指南` |
+| `refactor` | 不改变外部行为的代码重构 | `refactor(neo-field): 抽离通用枚举格式化逻辑`   |
+| `test`     | 补充或修正单元测试       | `test(neo-actions): 补充折叠菜单交互用例`       |
+| `chore`    | 工程配置、构建或依赖维护 | `chore(deps): 升级 antd 至 6.7.3`               |
 
 ## 4. 语义化版本约定
 
@@ -87,7 +87,7 @@ pnpm run build:docs
 
 ## 5. PR 提交流程
 
-1. 从最新 `main` 切出特性或修复分支（如 `feat/ms-table-xxx` 或 `fix/ms-form-xxx`）；
+1. 从最新 `main` 切出特性或修复分支（如 `feat/neo-table-xxx` 或 `fix/neo-form-xxx`）；
 2. 新增组件或字段时，务必同步补充 `index.md` 文档、可运行 `__demo__` 示例以及单元测试；
 3. 提交前确保 `pnpm run lint:type`、`pnpm test` 与 `pnpm run build:docs` 全部通过；
 4. 推送分支并提交 Pull Request，通过 CI（`lint` / `test` / `build`）与 Vercel 预览验收后采用 Squash Merge 合入 `main`。

@@ -1,4 +1,4 @@
-import { shouldSkipTypeHandling } from '@jaytam/antd-ms/utils';
+import { shouldSkipTypeHandling } from 'antd-neo/utils';
 import dayjs from 'dayjs';
 import { cloneDeepWith, isEmpty, isNil, isNumber, isObject } from 'lodash-es';
 import type { ReactNode } from 'react';

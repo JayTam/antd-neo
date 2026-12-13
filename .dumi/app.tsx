@@ -5,7 +5,7 @@ import dayjs from 'dayjs';
 import 'dayjs/locale/zh-cn';
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 
-import { MsConfigProvider } from '../src/components';
+import { NeoConfigProvider } from '../src/components';
 import en_US from '../src/locale/en_US';
 import zh_CN from '../src/locale/zh_CN';
 import { LocaleContext } from './theme/context/locale';
@@ -54,7 +54,7 @@ function scheduleSidebarScroll() {
 }
 
 /**
- * Phase B：库与文档统一 antd@5。外层 MsConfigProvider 注入 theme/prefixCls；
+ * Phase B：库与文档统一 antd@5。外层 NeoConfigProvider 注入 theme/prefixCls；
  * 再包一层 antd ConfigProvider 负责 locale。
  */
 export function rootContainer(container: ReactNode) {
@@ -111,9 +111,9 @@ function DocsProviders({ children }: { children: ReactNode }) {
 
   return (
     <LocaleContext.Provider value={contextValue}>
-      <MsConfigProvider locale={locale === 'zh' ? zh_CN : en_US}>
+      <NeoConfigProvider locale={locale === 'zh' ? zh_CN : en_US}>
         <ConfigProvider locale={locale === 'zh' ? zh : en}>{children}</ConfigProvider>
-      </MsConfigProvider>
+      </NeoConfigProvider>
     </LocaleContext.Provider>
   );
 }
