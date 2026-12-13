@@ -68,7 +68,7 @@ const columns = [
 | 文本与数值 | `text`、`textarea`、`digit`、`money`、`percent`、`password` | 名称、配额数字、计费金额、百分比与密钥输入 |
 | 选择与枚举 | `select`、`radio`、`checkbox`、`switch`、`cascader`、`treeSelect`、`segmented` | 状态筛选、地域级联、资源树选择与分段切换 |
 | 日期与时间 | `date`、`dateTime`、`dateRange`、`dateTimeRange`、`time`、`timeRange`、`fromNow` | 审计日志时间窗、有效期设置、相对时间展示 |
-| 运维与网络 | `ip`、`rulesConfig`、`code`、`diff` | IP/CIDR 网段录入、告警/路由规则编排、YAML/JSON 配置对比 |
+| 高阶与配置 | `ip`、`rulesConfig`、`code`、`diff` | 网络地址录入、业务/风控规则编排、JSON/YAML 配置对比 |
 | 富内容与媒体 | `richText`、`image`、`avatar`、`color` | 公告富文本编辑、资源缩略图与品牌色选择 |
 
 完整清单与交互示例请查看 [字段总览](/fields)。

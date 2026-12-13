@@ -3,7 +3,7 @@
 
   <img width="260" src="public/svgs/logo.svg" alt="Antd Neo logo">
 
-**Antd Neo**（`antd-neo`）—— 面向企业级中后台与云原生控制台的 Schema 驱动 React 业务组件库，基于 **Ant Design 6** 原生 CSS-in-JS 架构构建。
+**Antd Neo**（`antd-neo`）—— 面向企业级中后台的通用 Schema 驱动 React 业务组件库，基于 **Ant Design 6** 原生 CSS-in-JS 架构构建。
 
 [![NPM version][npm-image]][npm-url]
 [![NPM downloads][download-image]][download-url]
@@ -18,7 +18,7 @@
 
 ## ✨ 特性
 
-- 📦 **开箱即用** —— 19 个高阶中台业务容器 + 28 种强语义字段原语，覆盖列表、表单、详情与云原生运维高频场景。
+- 📦 **开箱即用** —— 19 个高阶中台业务容器 + 28 种强语义字段原语，覆盖列表、表单、详情与复杂业务配置等高频中后台场景。
 - 🧩 **Schema 驱动** —— 定义一次 `columns` 契约，同步驱动 `NeoTable` / `NeoForm` / `NeoDescriptions` 三端界面。
 - 🎨 **Ant Design 6 运行时主题** —— 纯 CSS-in-JS Design Token，通过 `NeoConfigProvider` 与 `getAntdTheme()` 零 Less 动态换肤。
 - 🛡 **TypeScript** —— 全量 TypeScript 源码与完整类型推导。
@@ -56,8 +56,8 @@ export default () => (
   <NeoConfigProvider theme={getAntdTheme()}>
     <NeoForm
       columns={[
-        { title: '集群名称', dataIndex: 'name' },
-        { title: '私网地址', dataIndex: 'ip', valueType: 'ip' },
+        { title: '项目名称', dataIndex: 'name' },
+        { title: '生效日期', dataIndex: 'effectiveDate', valueType: 'date' },
       ]}
       onFinish={async (values) => {
         console.log(values);

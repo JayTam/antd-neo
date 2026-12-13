@@ -1,7 +1,7 @@
 {
   "name": "antd-neo",
   "version": "1.0.0-beta.1",
-  "description": "Antd Neo — 面向中后台与云原生控制台的 Schema 驱动 React 业务组件库（基于 Ant Design 6）",
+  "description": "Antd Neo — 面向企业级中后台的通用 Schema 驱动 React 业务组件库（基于 Ant Design 6）",
   "keywords": [
     "antd",
     "antd-neo",

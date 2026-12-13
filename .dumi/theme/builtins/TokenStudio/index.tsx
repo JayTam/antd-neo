@@ -5,7 +5,7 @@ import './index.less';
 
 const PRESETS = [
   { name: '钴蓝科技 (默认)', color: '#0066FF', radius: 8 },
-  { name: '云原生青碧', color: '#0D9488', radius: 6 },
+  { name: '青碧翠绿', color: '#0D9488', radius: 6 },
   { name: '深海天青蓝', color: '#0284C7', radius: 10 },
   { name: '金融琥珀金', color: '#D97706', radius: 4 },
 ];
