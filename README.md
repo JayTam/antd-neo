@@ -13,7 +13,7 @@
 
 ## ✨ 特性
 
-- 📦 **开箱即用** —— 18 个高阶中台业务容器 + 28 种强语义字段原语，覆盖列表、表单、详情与复杂业务配置等高频中后台场景。
+- 📦 **开箱即用** —— 17 个高阶中台业务容器 + 28 种强语义字段原语，覆盖列表、表单、详情与复杂业务配置等高频中后台场景。
 - 🧩 **Schema 驱动** —— 定义一次 `columns` 契约，同步驱动 `NeoTable` / `NeoForm` / `NeoDescriptions` 三端界面。
 - 🎨 **Ant Design 6 运行时主题** —— 纯 CSS-in-JS Design Token，通过 `NeoConfigProvider` 与 `getAntdTheme()` 零 Less 动态换肤。
 - 🛡 **TypeScript** —— 全量 TypeScript 源码与完整类型推导。

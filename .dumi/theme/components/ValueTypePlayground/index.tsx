@@ -4,7 +4,7 @@ import NeoTable from '../../../../src/components/NeoTable';
 import type { NeoTableColumnType, NeoTableColumns } from '../../../../src/components/NeoTable';
 import NeoDescriptions from '../../../../src/components/NeoDescriptions';
 import type { NeoDescriptionsColumns } from '../../../../src/components/NeoDescriptions';
-import moment from 'moment';
+import dayjs from 'dayjs';
 import { useCallback, useMemo, useState } from 'react';
 import './index.less';
 
@@ -95,7 +95,7 @@ function buildField(valueType: DemoValueType): NeoFormColumnType {
         title: '到期日',
         dataIndex: 'expireAt',
         valueType: 'date',
-        initialValue: moment('2026-12-31'),
+        initialValue: dayjs('2026-12-31'),
       };
     case 'text':
     default:
@@ -205,7 +205,7 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
           return Number(cell) === Number(raw);
         }
         if (valueType === 'date') {
-          const want = moment.isMoment(raw) ? raw.format('YYYY-MM-DD') : String(raw).slice(0, 10);
+          const want = dayjs.isDayjs(raw) ? raw.format('YYYY-MM-DD') : String(raw).slice(0, 10);
           return String(cell).slice(0, 10) === want;
         }
         return String(cell) === String(raw);
