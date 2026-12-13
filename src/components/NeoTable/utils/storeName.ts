@@ -1,5 +1,5 @@
 import { MD5 } from 'crypto-js';
-import type { MsTableColumns } from '../types';
+import type { NeoTableColumns } from '../types';
 import { flatTableColumns } from './fomColumns';
 
 /**
@@ -7,7 +7,7 @@ import { flatTableColumns } from './fomColumns';
  * @param columns
  * @returns
  */
-export function generateStoreName(columns?: MsTableColumns): string {
+export function generateStoreName(columns?: NeoTableColumns): string {
   const flattedColumns = flatTableColumns(columns);
   const list = flattedColumns.map((column) => {
     if ('children' in column) {

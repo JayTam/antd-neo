@@ -2,7 +2,7 @@
  * title: 只读模式
  * description:
  */
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoForm } from 'antd-neo';
 import { Form } from 'antd';
 
 export default () => {
@@ -10,7 +10,7 @@ export default () => {
   const type = Form.useWatch('type', form);
 
   return (
-    <MsForm
+    <NeoForm
       noCard
       submitter={{ render: () => null }}
       form={form}

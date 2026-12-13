@@ -1,12 +1,12 @@
 ---
-title: MsActions
+title: NeoActions
 subtitle: 操作按钮
-description: MsActions 是一个用于管理操作按钮组件，支持通过 limit 参数控制显示的按钮数量，超出的按钮会自动收纳到“更多”下拉菜单中。该组件支持按钮、链接和文本等多种样式，并提供丰富的交互功能，如禁用状态、提示信息、嵌套菜单以及二次确认弹窗等。
+description: NeoActions 是一个用于管理操作按钮组件，支持通过 limit 参数控制显示的按钮数量，超出的按钮会自动收纳到“更多”下拉菜单中。该组件支持按钮、链接和文本等多种样式，并提供丰富的交互功能，如禁用状态、提示信息、嵌套菜单以及二次确认弹窗等。
 toc: content
 group:
   title: 操作
   order: 6
-cover: /images/msactions.png
+cover: /images/neoactions.png
 demo:
   cols: 2
 ---
@@ -42,14 +42,14 @@ demo:
 | 参数 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
 | limit | 显示几个操作按钮，剩余的则隐藏在更多菜单中，传入 `-1` 显示全部 | `number` | 2 |
-| items | 配置操作按钮，支持嵌套配置 | [MsActionsItemType](/components/ms-actions#msactionsitemtype)`[]` | - | 2.0.0 |
+| items | 配置操作按钮，支持嵌套配置 | [NeoActionsItemType](/components/neo-actions#neoactionsitemtype)`[]` | - | 2.0.0 |
 | actionsType | 操作按钮的样式 | `button \| link\|text` | link |
 | moreType | 更多按钮的样式 | `text \| ellipsis` | text | 2.21.2 |
 | moreText | 更多按钮的文案，仅修改文案不包括图标 | `string` | 更多 | 2.21.2 |
 | moreRender | 重写整个更多按钮，包括文案和图标 | `ReactNode` | - | 2.21.2 |
 | expendMoreWhenSingle | 当更多下拉菜单只有一个 item 时，展开更多按钮中的这个 item | `boolean` | - | 2.22.9 |
 
-### MsActionsItemType
+### NeoActionsItemType
 
 | 参数 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
@@ -60,10 +60,10 @@ demo:
 | tooltip | tooltip 提示内容 | `ReactNode` | - | 2.21.2 |
 | disabledTooltip | 禁用提示，disabled 才会显示，可与 tooltip 同时设置 | `ReactNode` | - | 2.21.7 |
 | tooltipProps | tooltip 组件参数透传 | `TooltipProps` | - | 2.21.2 |
-| confirmProps | 二次确认配置 | `MsActionsItemConfirmType` | - | 2.21.2 |
-| items | 配置嵌套 | `MsActionsItemType[]` | - | 2.7.8 |
+| confirmProps | 二次确认配置 | `NeoActionsItemConfirmType` | - | 2.21.2 |
+| items | 配置嵌套 | `NeoActionsItemType[]` | - | 2.7.8 |
 
-### MsActionsItemConfirmType
+### NeoActionsItemConfirmType
 
 | 参数              | 说明               | 类型                           | 默认值 | 版本   |
 | ----------------- | ------------------ | ------------------------------ | ------ | ------ |
@@ -78,7 +78,7 @@ demo:
 | onConfirm         | 点击确认的回调     | `ReactNode`                    | -      | 2.21.2 |
 | onCancel          | 点击取消的回调     | `ReactNode`                    | -      | 2.21.2 |
 
-## MsActions.MsActionButton
+## NeoActions.NeoActionButton
 
 | 参数 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |

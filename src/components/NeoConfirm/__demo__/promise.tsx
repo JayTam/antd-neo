@@ -2,7 +2,7 @@
  * title: Promise用法
  * description:
  */
-import { MsConfirm } from '@jaytam/antd-ms';
+import { NeoConfirm } from 'antd-neo';
 import { Button, Space } from 'antd';
 
 const sleep = (time = 1000) =>
@@ -10,9 +10,9 @@ const sleep = (time = 1000) =>
     setTimeout(() => resolve(''), time);
   });
 
-const PromiseResolveConfirm = MsConfirm.create((props: { title: string }) => {
+const PromiseResolveConfirm = NeoConfirm.create((props: { title: string }) => {
   const { title } = props;
-  const confirm = MsConfirm.useConfirm();
+  const confirm = NeoConfirm.useConfirm();
 
   const handleOk = async () => {
     await sleep(1000);
@@ -21,15 +21,15 @@ const PromiseResolveConfirm = MsConfirm.create((props: { title: string }) => {
   };
 
   return (
-    <MsConfirm {...confirm.props} title={title} onOk={handleOk}>
+    <NeoConfirm {...confirm.props} title={title} onOk={handleOk}>
       <p>点击确认按钮等待1S之后，查看控制台的消息</p>
-    </MsConfirm>
+    </NeoConfirm>
   );
 });
 
-const PromiseRejectConfirm = MsConfirm.create((props: { title: string }) => {
+const PromiseRejectConfirm = NeoConfirm.create((props: { title: string }) => {
   const { title } = props;
-  const confirm = MsConfirm.useConfirm();
+  const confirm = NeoConfirm.useConfirm();
 
   const handleOk = async () => {
     await sleep(1000);
@@ -38,9 +38,9 @@ const PromiseRejectConfirm = MsConfirm.create((props: { title: string }) => {
   };
 
   return (
-    <MsConfirm {...confirm.props} title={title} onOk={handleOk}>
+    <NeoConfirm {...confirm.props} title={title} onOk={handleOk}>
       <p>点击确认按钮等待1S之后，查看控制台的消息</p>
-    </MsConfirm>
+    </NeoConfirm>
   );
 });
 
@@ -49,14 +49,14 @@ export default () => {
     <Space>
       <Button
         onClick={() =>
-          MsConfirm.open(PromiseResolveConfirm, { title: 'Resolve 成功' }).then(console.log)
+          NeoConfirm.open(PromiseResolveConfirm, { title: 'Resolve 成功' }).then(console.log)
         }
       >
         Resolve 成功
       </Button>
       <Button
         onClick={() =>
-          MsConfirm.open(PromiseRejectConfirm, { title: 'Reject 失败' }).catch(console.log)
+          NeoConfirm.open(PromiseRejectConfirm, { title: 'Reject 失败' }).catch(console.log)
         }
       >
         Reject 失败

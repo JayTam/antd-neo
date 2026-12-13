@@ -2,7 +2,7 @@ import { isArray, isObject } from 'lodash-es';
 
 import type { ReactNode } from 'react';
 import React from 'react';
-import MsStatus from '../../MsStatus';
+import NeoStatus from '../../NeoStatus';
 
 type OptionType = {
   label?: ReactNode;
@@ -44,9 +44,9 @@ function getOptionValue(value: any, options: OptionType[], disableStatus = false
 
   if (!disableStatus && (option?.status || option?.icon)) {
     return (
-      <MsStatus icon={option?.icon} color={option?.status}>
+      <NeoStatus icon={option?.icon} color={option?.status}>
         {option?.label}
-      </MsStatus>
+      </NeoStatus>
     );
   }
 

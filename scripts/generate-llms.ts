@@ -54,7 +54,7 @@ function generateComponentMarkdown() {
   if (!fs.existsSync(OutputDir)) fs.mkdirSync(OutputDir);
 
   fs.readdirSync(componentReadDir)
-    .filter((dir) => dir.startsWith('Ms'))
+    .filter((dir) => dir.startsWith('Neo'))
     .map((name) => [path.join(componentReadDir, name), path.join(OutputDir, name + '.md')])
     .forEach(([readDir, writePath]) => {
       try {

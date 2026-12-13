@@ -1,11 +1,11 @@
-import { isValueEmpty } from '@jaytam/antd-ms/utils';
+import { isValueEmpty } from 'antd-neo/utils';
 import { Button, Empty } from 'antd';
 import { IMAGE_LIST } from './constants';
 import './index.less';
-import type { ImageInfo, ImageKey, MsEmptyProps } from './types';
-import { useLocale } from '@jaytam/antd-ms/locale';
-const MsEmpty = (props: MsEmptyProps) => {
-  const { currentLocale } = useLocale('MsEmpty');
+import type { ImageInfo, ImageKey, NeoEmptyProps } from './types';
+import { useLocale } from 'antd-neo/locale';
+const NeoEmpty = (props: NeoEmptyProps) => {
+  const { currentLocale } = useLocale('NeoEmpty');
   const {
     size = 'middle',
     image = 'default',
@@ -34,20 +34,20 @@ const MsEmpty = (props: MsEmptyProps) => {
   return (
     <Empty
       {...resetProps}
-      className={['ms-empty', className].join(' ')}
+      className={['neo-empty', className].join(' ')}
       image={imgInfo?.src || image}
       imageStyle={isValueEmpty(imageStyle) ? imgInfo?.imgSize[size] : imageStyle}
       description=""
     >
-      {title && <div className="ms-empty-title">{title}</div>}
-      {description && <div className="ms-empty-desc">{description}</div>}
+      {title && <div className="neo-empty-title">{title}</div>}
+      {description && <div className="neo-empty-desc">{description}</div>}
       {linkText?.trim() && (
         <Button onClick={onLink} type="link" size="small" {...linkButtonProps}>
           {linkText}
         </Button>
       )}
       {(cancelText?.trim() || okText?.trim()) && (
-        <div className="ms-empty-btn">
+        <div className="neo-empty-btn">
           {cancelText && (
             <Button onClick={onCancel} size="small" {...cancelButtonProps}>
               {cancelText}
@@ -64,4 +64,4 @@ const MsEmpty = (props: MsEmptyProps) => {
   );
 };
 
-export default MsEmpty;
+export default NeoEmpty;

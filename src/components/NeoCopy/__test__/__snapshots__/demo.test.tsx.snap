@@ -1,9 +1,9 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy basic.tsx 1`] = `
+exports[`NeoCopy 组件 demo 测试 正确渲染 NeoCopy basic.tsx 1`] = `
 <div>
   <div
-    class="ms-copy"
+    class="neo-copy"
   >
     <button
       class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
@@ -17,7 +17,7 @@ exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy basic.tsx 1`] = `
 </div>
 `;
 
-exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy copyable.tsx 1`] = `
+exports[`NeoCopy 组件 demo 测试 正确渲染 NeoCopy copyable.tsx 1`] = `
 <div>
   <div
     class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-root"
@@ -26,11 +26,11 @@ exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy copyable.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ms-copy-copyable"
+        class="neo-copy-copyable"
       >
         我是需要复制的文本
         <button
-          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only ms-copy-action"
+          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only neo-copy-action"
           type="button"
         >
           <span
@@ -64,11 +64,11 @@ exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy copyable.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ms-copy-copyable"
+        class="neo-copy-copyable"
       >
         我是展示的元素，需要复制的文本在text配置
         <button
-          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only ms-copy-action"
+          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only neo-copy-action"
           type="button"
         >
           <span
@@ -102,11 +102,11 @@ exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy copyable.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ms-copy-copyable"
+        class="neo-copy-copyable"
       >
         改变复制按钮颜色
         <button
-          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only ms-copy-action"
+          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only neo-copy-action"
           type="button"
         >
           <span
@@ -140,23 +140,23 @@ exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy copyable.tsx 1`] = `
 </div>
 `;
 
-exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy dom.tsx 1`] = `
+exports[`NeoCopy 组件 demo 测试 正确渲染 NeoCopy dom.tsx 1`] = `
 <div>
   <div
-    class="ms-copy"
+    class="neo-copy"
   >
     如果 children 是字符串，不用传 text 参数，children 会被当成复制内容
   </div>
 </div>
 `;
 
-exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy ellipsis.tsx 1`] = `
+exports[`NeoCopy 组件 demo 测试 正确渲染 NeoCopy ellipsis.tsx 1`] = `
 <div>
   <div
     style="width: 150px;"
   >
     <span
-      class="ms-copy-copyable ms-copy-ellipsis"
+      class="neo-copy-copyable neo-copy-ellipsis"
     >
       <div
         class="ellipsis-content"
@@ -165,7 +165,7 @@ exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy ellipsis.tsx 1`] = `
         我是超长的文字描述，我是超长的文字描述，我是超长的文字描述，我是超长的文字描述
       </div>
       <button
-        class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only ms-copy-action"
+        class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only neo-copy-action"
         type="button"
       >
         <span
@@ -198,14 +198,14 @@ exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy ellipsis.tsx 1`] = `
 </div>
 `;
 
-exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy hover.tsx 1`] = `
+exports[`NeoCopy 组件 demo 测试 正确渲染 NeoCopy hover.tsx 1`] = `
 <div>
   <span
-    class="ms-copy-copyable"
+    class="neo-copy-copyable"
   >
     hover 显示复制按钮
     <button
-      class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only ms-copy-action ms-copy-hover-action"
+      class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only neo-copy-action neo-copy-hover-action"
       type="button"
     >
       <span

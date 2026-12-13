@@ -1,9 +1,9 @@
-import type { LocaleType } from '@jaytam/antd-ms/locale';
-import type { AntdMsTheme } from '../../design/antdTheme';
+import type { LocaleType } from 'antd-neo/locale';
+import type { AntdNeoTheme } from '../../design/antdTheme';
 import type { BrowserOptions } from '@sentry/react';
 import type { ReactNode } from 'react';
 
-export type MsConfigContextType = {
+export type NeoConfigContextType = {
   /**
    * 额外的icon资源
    */
@@ -31,7 +31,7 @@ export type MsConfigContextType = {
 
   children?: React.ReactNode;
   /**
-   * MsPage是否开启自动返回
+   * NeoPage是否开启自动返回
    */
   pageAutoBack?: boolean;
 
@@ -49,7 +49,7 @@ export type MsConfigContextType = {
    * Phase A：写入 context，并在 antd≥5 时注入 ConfigProvider；antd4 下仅透传存储，不生效。
    * 未传时默认使用 `getAntdTheme()`（由历史 modifyVars 映射）。
    */
-  theme?: AntdMsTheme | Record<string, unknown>;
+  theme?: AntdNeoTheme | Record<string, unknown>;
 
   /**
    * 是否用 antd `App` 包裹子树（静态 message/notification/modal 走 hooks 上下文）。
@@ -58,7 +58,7 @@ export type MsConfigContextType = {
   withApp?: boolean;
 };
 
-export type MsConfigProviderProps = Omit<MsConfigContextType, 'store'> & { children?: ReactNode };
+export type NeoConfigProviderProps = Omit<NeoConfigContextType, 'store'> & { children?: ReactNode };
 
 export interface SentryConfigType extends BrowserOptions {
   /**

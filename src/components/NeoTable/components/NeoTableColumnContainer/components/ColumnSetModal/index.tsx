@@ -1,33 +1,33 @@
-import MsModal from '@jaytam/antd-ms/components/MsModal';
+import NeoModal from 'antd-neo/components/NeoModal';
 import { CloseOutlined } from '@ant-design/icons';
 import { Button, Col, Popconfirm, Row, Space } from 'antd';
 import { isNil } from 'lodash-es';
 import { useState } from 'react';
-import type { ColumnStateListType, MsTableColumnsWithKey } from '../../types';
+import type { ColumnStateListType, NeoTableColumnsWithKey } from '../../types';
 import { columnsToColumnState } from '../../utils/state';
 import ColumnSelect from '../ColumnSelect';
 import ColumnSort from '../ColumnSort';
 import './index.less';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 type ColumnSetModalProps = {
-  columns: MsTableColumnsWithKey;
+  columns: NeoTableColumnsWithKey;
   defaultState: ColumnStateListType;
   resetState: ColumnStateListType;
   onFinish: (state: ColumnStateListType) => Promise<void>;
 };
 
-const ColumnSetModal = MsModal.create((props: ColumnSetModalProps) => {
+const ColumnSetModal = NeoModal.create((props: ColumnSetModalProps) => {
   const { columns, defaultState, resetState, onFinish } = props;
 
-  const modal = MsModal.useModal();
-  const { currentLocale, globalLocale } = useLocale('MsForm');
+  const modal = NeoModal.useModal();
+  const { currentLocale, globalLocale } = useLocale('NeoForm');
 
   const [columnState, setColumnState] = useState(defaultState);
   const [loading, setLoading] = useState(false);
 
   return (
-    <MsModal
+    <NeoModal
       {...modal.props}
       width="800px"
       footer={null}
@@ -91,7 +91,7 @@ const ColumnSetModal = MsModal.create((props: ColumnSetModalProps) => {
           </Button>
         </Space>
       </div>
-    </MsModal>
+    </NeoModal>
   );
 });
 

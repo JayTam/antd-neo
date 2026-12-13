@@ -1,14 +1,14 @@
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { MemoryRouter } from 'react-router';
-import type { MsTableProps } from '../..';
-import { MsTable } from '../..';
+import type { NeoTableProps } from '../..';
+import { NeoTable } from '../..';
 
 let request: any;
 
-const setup = async (props: MsTableProps) => {
+const setup = async (props: NeoTableProps) => {
   await act(async () => {
     render(
-      <MsTable
+      <NeoTable
         rowSelection={{
           selectionButtons: () => ({
             items: [{ label: '批量删除' }, { label: '批量警告' }],
@@ -33,7 +33,7 @@ const setup = async (props: MsTableProps) => {
   });
 };
 
-describe('MsTable 表格选择', () => {
+describe('NeoTable 表格选择', () => {
   beforeEach(() => {
     request = jest.fn().mockReturnValue({
       data: {

@@ -3,11 +3,11 @@ import { forwardRef } from 'react';
 import useFieldRequest from '../../hooks/useFieldRequest';
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
-import type { MsAutoCompleteProps, MsAutoCompleteRef } from './types';
-import { DefaultReadSkeleton, TagsReadSkeleton } from '../MsSelect/skeletons';
-import { useFieldModeContext } from '@jaytam/antd-ms/components/MsForm/contexts/mode';
+import type { NeoAutoCompleteProps, NeoAutoCompleteRef } from './types';
+import { DefaultReadSkeleton, TagsReadSkeleton } from '../NeoSelect/skeletons';
+import { useFieldModeContext } from 'antd-neo/components/NeoForm/contexts/mode';
 
-const MsAutoComplete = forwardRef((props: MsAutoCompleteProps, ref: MsAutoCompleteRef) => {
+const NeoAutoComplete = forwardRef((props: NeoAutoCompleteProps, ref: NeoAutoCompleteRef) => {
   const { fieldProps, label, loading } = useFieldRequest(props, { defaultAutoSelect: false });
   const { mode, enumLoadingType } = useFieldModeContext(props);
 
@@ -27,4 +27,4 @@ const MsAutoComplete = forwardRef((props: MsAutoCompleteProps, ref: MsAutoComple
   return dom;
 });
 
-export default enhanceField(MsAutoComplete);
+export default enhanceField(NeoAutoComplete);

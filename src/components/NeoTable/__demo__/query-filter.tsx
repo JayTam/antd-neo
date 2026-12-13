@@ -3,8 +3,8 @@
  * description: query-filter 的外观和 filter 比较相似，下面是 query-filter 和 filter 的差异点：<br/> 1. 是按顺序排列筛选项，前3项在筛选栏展示，后面的筛选项在气泡弹窗展示，可通 column.order 调整顺序；<br/>2. 筛选栏和气泡弹窗不会展示重复的筛选项；<br/> 3. 超过3项时（showNumberInQueryFilter可以配置），会在筛选栏下方出现当前生效的筛选条件；<br/> 4. 默认是不合并输入框的，可配置 column.mergeInputIncludeQuery 合并。
  * background: "#f0f3f4"
  */
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button, Radio, Switch } from 'antd';
 import { useState } from 'react';
 import { networkRequest, statusRequest } from './utils/enumRequest';
@@ -14,7 +14,7 @@ function App() {
   const [mergeInputIncludeQuery, setMergeInputIncludeQuery] = useState(false);
   const [showMenu, setShowMenu] = useState(false);
 
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -74,12 +74,12 @@ function App() {
     {
       title: '操作',
       fixed: false,
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
   return (
-    <MsTable
+    <NeoTable
       title={
         <>
           <div style={{ fontSize: 16, fontWeight: 600, display: 'inline-block', marginRight: 8 }}>

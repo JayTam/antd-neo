@@ -1,9 +1,9 @@
-import type { MsFormProps } from '@jaytam/antd-ms';
-import type { MsTableSearchType } from '../../../../../types';
+import type { NeoFormProps } from 'antd-neo';
+import type { NeoTableSearchType } from '../../../../../types';
 
-export type PopoverFormProps<P, R, D> = Omit<MsFormProps<P, R, D>, 'actionRef'> & {
+export type PopoverFormProps<P, R, D> = Omit<NeoFormProps<P, R, D>, 'actionRef'> & {
   filterNum?: number;
-  searchConfig?: MsTableSearchType<P, R, D>;
+  searchConfig?: NeoTableSearchType<P, R, D>;
   onSubmit?: () => void;
   onReset?: () => void;
   onClear?: () => void;

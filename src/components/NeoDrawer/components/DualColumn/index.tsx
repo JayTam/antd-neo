@@ -3,10 +3,10 @@
  * 分栏抽屉Layout
  */
 import { Spin } from 'antd';
-import type { MsDrawerProps } from '../../types';
+import type { NeoDrawerProps } from '../../types';
 import './index.less';
 
-const DualColumn = (props: MsDrawerProps) => {
+const DualColumn = (props: NeoDrawerProps) => {
   // 定义一个正则表达式来验证宽度值
   const validWidthRegex = /^(?:\d+(px)|\d+(\.\d+)?%)$/;
 
@@ -35,17 +35,17 @@ const DualColumn = (props: MsDrawerProps) => {
 
   return (
     <Spin spinning={dualColumnLoading}>
-      <div className="ms-dual-column-drawer-layout">
-        <div className="ms-dual-column-drawer-left" style={{ ...leftContentStyle }}>
+      <div className="neo-dual-column-drawer-layout">
+        <div className="neo-dual-column-drawer-left" style={{ ...leftContentStyle }}>
           {children}
         </div>
         {rightContentRender && (
-          <div className="ms-dual-column-drawer-right" style={{ width, ...rightContentStyle }}>
+          <div className="neo-dual-column-drawer-right" style={{ width, ...rightContentStyle }}>
             {rightContentRender}
           </div>
         )}
         {bottomContentRender && (
-          <div style={{ ...bottomContentStyle }} className="ms-dual-column-drawer-bottom">
+          <div style={{ ...bottomContentStyle }} className="neo-dual-column-drawer-bottom">
             {bottomContentRender}
           </div>
         )}

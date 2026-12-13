@@ -1,14 +1,14 @@
-import { useFieldModeContext } from '@jaytam/antd-ms/components/MsForm/contexts/mode';
-import { transformColumnsToSchema } from '@jaytam/antd-ms/components/MsForm/utils/schema';
-import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
+import { useFieldModeContext } from 'antd-neo/components/NeoForm/contexts/mode';
+import { transformColumnsToSchema } from 'antd-neo/components/NeoForm/utils/schema';
+import { cloneDeepWithReactNode } from 'antd-neo/utils';
 import { SchemaRender } from '@antd-neo/schema-render';
 import { Form } from 'antd';
 import cls from 'classnames';
 import { merge } from 'lodash-es';
 
 import './index.less';
-import { useMsFormListContext } from '@jaytam/antd-ms/fields/MsFormList/context';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useNeoFormListContext } from 'antd-neo/fields/NeoFormList/context';
+import { useLocale } from 'antd-neo/locale';
 
 type EditableCellProps = Record<string, any> & {
   index: number;
@@ -22,7 +22,7 @@ type EditableCellProps = Record<string, any> & {
 function EditableCell(props: EditableCellProps) {
   const { index, column, list, className, ...restProps } = props;
 
-  const { formItemProps, valuesNormal, loading } = useMsFormListContext();
+  const { formItemProps, valuesNormal, loading } = useNeoFormListContext();
   const { fullLocale } = useLocale();
 
   const form = Form.useFormInstance();
@@ -53,8 +53,8 @@ function EditableCell(props: EditableCellProps) {
     return (
       <td
         {...restProps}
-        className={cls(className, 'ms-form-table-cell', {
-          ['ms-form-table-click-edit-cell']: isClickEditMode,
+        className={cls(className, 'neo-form-table-cell', {
+          ['neo-form-table-click-edit-cell']: isClickEditMode,
         })}
       >
         <SchemaRender schema={schema} />
@@ -66,7 +66,7 @@ function EditableCell(props: EditableCellProps) {
     <td
       {...restProps}
       className={cls(className, {
-        ['ms-form-table-click-edit-cell']: isClickEditMode,
+        ['neo-form-table-click-edit-cell']: isClickEditMode,
       })}
     >
       {props.children}

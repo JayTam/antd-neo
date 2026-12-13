@@ -13,7 +13,7 @@ import React, {
 } from 'react';
 import CidrSelect from './components/CidrSelect';
 import IpCell from './components/IpCell';
-import type { IpProps, MsIpRef } from './types';
+import type { IpProps, NeoIpRef } from './types';
 import {
   cidrPrefixToBinary,
   generateIpCellRange,
@@ -27,7 +27,7 @@ import IpSelectCell from './components/IpSelectCell';
 
 const ipV4Config = [{ dot: true }, { dot: true }, { dot: true }, { dot: false }];
 
-const Ip = forwardRef((props: IpProps, ref: Ref<MsIpRef>) => {
+const Ip = forwardRef((props: IpProps, ref: Ref<NeoIpRef>) => {
   const {
     className,
     style,
@@ -41,7 +41,7 @@ const Ip = forwardRef((props: IpProps, ref: Ref<MsIpRef>) => {
   const context = useContext(ConfigProvider.ConfigContext);
   const prefixCls = context.getPrefixCls();
 
-  const ipRefs = useRef<MsIpRef['ips']>([]);
+  const ipRefs = useRef<NeoIpRef['ips']>([]);
 
   const [value, onChange] = useControllableValue<string>(props);
 
@@ -124,7 +124,7 @@ const Ip = forwardRef((props: IpProps, ref: Ref<MsIpRef>) => {
   return (
     <span
       className={cls(
-        'ms-ip',
+        'neo-ip',
         prefixCls + '-input-affix-wrapper',
         focused ? prefixCls + '-input-affix-wrapper-focused' : undefined,
         className,

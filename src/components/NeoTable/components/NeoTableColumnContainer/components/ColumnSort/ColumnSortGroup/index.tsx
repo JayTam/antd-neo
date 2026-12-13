@@ -1,5 +1,5 @@
 import { Droppable } from 'react-beautiful-dnd';
-import type { ColumnStateGroupType, MsTableColumnsWithKey } from '../../../types';
+import type { ColumnStateGroupType, NeoTableColumnsWithKey } from '../../../types';
 import type { ColumnSortItemProps } from '../ColumnSortItem';
 import ColumnSortItem from '../ColumnSortItem';
 import cls from 'classnames';
@@ -7,7 +7,7 @@ import './index.less';
 
 type ColumnSortGroupProps = ColumnStateGroupType &
   Pick<ColumnSortItemProps, 'onRemove' | 'onFixed'> & {
-    columns?: MsTableColumnsWithKey;
+    columns?: NeoTableColumnsWithKey;
     columnFixed?: boolean;
   };
 

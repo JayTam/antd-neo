@@ -3,7 +3,7 @@
  * description:
  */
 
-import { MsStatus } from '@jaytam/antd-ms';
+import { NeoStatus } from 'antd-neo';
 import { Space } from 'antd';
 
 export default () => {
@@ -11,18 +11,18 @@ export default () => {
     <>
       <div>
         <Space wrap>
-          <MsStatus type="tag" size="mini">
+          <NeoStatus type="tag" size="mini">
             迷你尺寸
-          </MsStatus>
-          <MsStatus type="tag" size="small">
+          </NeoStatus>
+          <NeoStatus type="tag" size="small">
             默认尺寸
-          </MsStatus>
-          <MsStatus type="tag" size="middle">
+          </NeoStatus>
+          <NeoStatus type="tag" size="middle">
             中型尺寸
-          </MsStatus>
-          <MsStatus type="tag" size="large">
+          </NeoStatus>
+          <NeoStatus type="tag" size="large">
             大型尺寸
-          </MsStatus>
+          </NeoStatus>
         </Space>
       </div>
     </>

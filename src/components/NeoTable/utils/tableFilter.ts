@@ -2,16 +2,16 @@ import { cloneDeep, forOwn, isArray } from 'lodash-es';
 
 import { MULTIPLE_SELECT_MULTIPLE_FILTER } from '../constants';
 
-import type { MsTableColumns, MsTableColumnsNoGroup } from '../types';
+import type { NeoTableColumns, NeoTableColumnsNoGroup } from '../types';
 import { flatTableColumns } from './fomColumns';
 
 /**
  * 表头筛选项目，是否是单选
  * @param filedName 字段名
- * @param columns MsTable columns
+ * @param columns NeoTable columns
  * @returns
  */
-export const isSingleSelector = (filedName: string, columns: MsTableColumnsNoGroup) => {
+export const isSingleSelector = (filedName: string, columns: NeoTableColumnsNoGroup) => {
   const column = columns
     .filter((column) => column.filters)
     .map((column) => ({
@@ -40,7 +40,7 @@ export const isSingleSelector = (filedName: string, columns: MsTableColumnsNoGro
 export const mergeFilters = (
   query: any,
   filters: Record<string, (React.Key | boolean)[] | null>,
-  columns: MsTableColumns,
+  columns: NeoTableColumns,
 ) => {
   const flattedColumns = flatTableColumns(columns);
   const newQuery = cloneDeep(query);

@@ -1,5 +1,5 @@
-import type { MsFormColumns, MsFormColumnType } from '@jaytam/antd-ms';
-import { cloneDeepWithReactNode, leafValueNotNil } from '@jaytam/antd-ms/utils';
+import type { NeoFormColumns, NeoFormColumnType } from 'antd-neo';
+import { cloneDeepWithReactNode, leafValueNotNil } from 'antd-neo/utils';
 import { SchemaRender } from '@antd-neo/schema-render';
 import type { FormInstance, FormListFieldData } from 'antd';
 import type { NamePath } from 'rc-field-form/lib/interface';
@@ -13,10 +13,10 @@ import {
   getPropertyMaybeFunction,
 } from './columnSchemaUtil';
 import { getDefaultColumnProps } from './defaultPropsUtil';
-import type { LocaleType } from '@jaytam/antd-ms/locale';
+import type { LocaleType } from 'antd-neo/locale';
 
 export type TransformColumnsToSchemaProps<D> = {
-  columns: MsFormColumns<D>;
+  columns: NeoFormColumns<D>;
   columnNumber: number;
   loading: boolean;
   form: FormInstance;
@@ -50,7 +50,7 @@ const transformColumnsToSchema = <D,>(
    * 分组：group, collapsed
    * 普通组件等
    */
-  function generateColumnSchema(component: string, column: MsFormColumnType, schemaObject: any) {
+  function generateColumnSchema(component: string, column: NeoFormColumnType, schemaObject: any) {
     const { col: ColSchema, formItem: FormItemSchema, field: FieldSchema } = schemaObject;
 
     // Object组件

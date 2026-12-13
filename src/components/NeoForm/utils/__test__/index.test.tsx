@@ -1,10 +1,10 @@
 import dayjs from 'dayjs';
-import { isTimeInstance } from '@jaytam/antd-ms/utils';
+import { isTimeInstance } from 'antd-neo/utils';
 
 import { parseFormValues } from '../formValues';
 import { mergeNamePath } from '../namePath';
 
-describe('MsForm Utils', () => {
+describe('NeoForm Utils', () => {
   test('初始值 time', () => {
     const values = parseFormValues(
       {

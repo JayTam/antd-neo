@@ -1,4 +1,4 @@
-import { MsEmpty } from '@jaytam/antd-ms/components';
+import { NeoEmpty } from 'antd-neo/components';
 import { DownOutlined, RightOutlined } from '@ant-design/icons';
 import type { GetProp } from 'antd';
 import { Checkbox, Collapse, Input, Typography } from 'antd';
@@ -9,7 +9,7 @@ import { groupColumns } from '../../utils/group';
 import ColumnSelectCheckboxes from './ColumnSelectCheckboxes';
 import './index.less';
 import type { ColumnSelectProps } from './types';
-import { replaceMessage, useLocale } from '@jaytam/antd-ms/locale';
+import { replaceMessage, useLocale } from 'antd-neo/locale';
 
 const { Text } = Typography;
 
@@ -18,7 +18,7 @@ const { Panel } = Collapse;
 function ColumnSelect(props: ColumnSelectProps) {
   const { columns, columnState, setColumnState } = props;
 
-  const { currentLocale } = useLocale('MsTable');
+  const { currentLocale } = useLocale('NeoTable');
 
   // 输入框的受控状态
   const [searchValue, setSearchValue] = useState<string>();
@@ -100,9 +100,7 @@ function ColumnSelect(props: ColumnSelectProps) {
               expandIconPosition="end"
               ghost
               defaultActiveKey={defaultActiveKey}
-              expandIcon={({ isActive }) =>
-                isActive ? <DownOutlined /> : <RightOutlined />
-              }
+              expandIcon={({ isActive }) => (isActive ? <DownOutlined /> : <RightOutlined />)}
             >
               {matchedGroupList.map((group) => (
                 <Panel key={group.groupId} header={group.groupName} className="column-select-group">
@@ -120,7 +118,7 @@ function ColumnSelect(props: ColumnSelectProps) {
           </Checkbox.Group>
         ) : (
           <div className="column-select-empty">
-            <MsEmpty image="search" description={currentLocale.emptyFieldTip} />
+            <NeoEmpty image="search" description={currentLocale.emptyFieldTip} />
           </div>
         )}
       </div>

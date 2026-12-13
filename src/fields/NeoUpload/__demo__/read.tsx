@@ -2,8 +2,8 @@
  * title: 只读模式
  * description:
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsForm } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { NeoForm } from 'antd-neo';
 
 export default () => {
   // 只读模式下默认：不可下载、不可删除、不可预览
@@ -11,7 +11,7 @@ export default () => {
     console.log('submit', values);
   };
 
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '用户上传',
       dataIndex: 'uploadRead',
@@ -99,5 +99,5 @@ export default () => {
     },
   ];
 
-  return <MsForm onFinish={onFinish} mode="read" columns={columns} />;
+  return <NeoForm onFinish={onFinish} mode="read" columns={columns} />;
 };

@@ -2,7 +2,7 @@
  * title: 异步加载数据
  * description:
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 import { useState } from 'react';
 
 const enumRequest = () => {
@@ -23,7 +23,7 @@ export default () => {
   const [value, onChange] = useState<string[]>();
 
   return (
-    <MsField
+    <NeoField
       valueType="cascader"
       request={enumRequest}
       fieldProps={{

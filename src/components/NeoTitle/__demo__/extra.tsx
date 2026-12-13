@@ -3,13 +3,13 @@
  * description:
  */
 
-import { MsTitle } from '@jaytam/antd-ms';
+import { NeoTitle } from 'antd-neo';
 
 export default () => {
   return (
     <>
-      <MsTitle title="标题" extra={<div>自定义节点</div>} />
-      <MsTitle
+      <NeoTitle title="标题" extra={<div>自定义节点</div>} />
+      <NeoTitle
         title="标题"
         extra={{
           items: [
@@ -21,7 +21,7 @@ export default () => {
           ],
         }}
       />
-      <MsTitle
+      <NeoTitle
         title="标题"
         extra={{
           actionsType: 'button',

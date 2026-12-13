@@ -1,5 +1,5 @@
-import MsUpload from './upload';
+import NeoUpload from './upload';
 
-export default MsUpload;
+export default NeoUpload;
 
-export type { MsUploadProps, MsUploadRef, UploadProps } from './types';
+export type { NeoUploadProps, NeoUploadRef, UploadProps } from './types';

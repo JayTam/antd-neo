@@ -3,15 +3,15 @@
  * description:
  * debug: true
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsForm } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { NeoForm } from 'antd-neo';
 
 export default () => {
   const onFinish = async (values: any) => {
     console.log('submit', values);
   };
 
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '基础配置',
       valueType: 'group',
@@ -129,5 +129,5 @@ export default () => {
     },
   ];
 
-  return <MsForm onFinish={onFinish} columns={columns} valuesNormal anchorGroup />;
+  return <NeoForm onFinish={onFinish} columns={columns} valuesNormal anchorGroup />;
 };

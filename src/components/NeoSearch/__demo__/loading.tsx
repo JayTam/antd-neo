@@ -3,7 +3,7 @@
  * description: showSpinning 可以关闭组件内置的加载效果，再基于 Skeleton 渲染骨架屏效果。
  * background: "#f0f3f4"
  */
-import { MsSearch, MsStatus } from '@jaytam/antd-ms';
+import { NeoSearch, NeoStatus } from 'antd-neo';
 import { Col, Row, Skeleton } from 'antd';
 
 type RecordType = { id: number; name: string; network: number; status: string };
@@ -18,7 +18,7 @@ interface ResType {
 }
 
 const request = (params: any): Promise<ResType> => {
-  console.log('[MsSearch] request params', params);
+  console.log('[NeoSearch] request params', params);
   return new Promise((resolve) => {
     setTimeout(() => {
       resolve({
@@ -79,7 +79,7 @@ function InstanceCard(props: { instance: RecordType }) {
         <p>网络类型：{NETWORK_ENUM.get(instance?.network)}</p>
         <Row justify="space-between">
           <div />
-          <MsStatus color={statusEnum.status}>{statusEnum.text}</MsStatus>
+          <NeoStatus color={statusEnum.status}>{statusEnum.text}</NeoStatus>
         </Row>
       </div>
     </Col>
@@ -88,7 +88,7 @@ function InstanceCard(props: { instance: RecordType }) {
 
 export default function App() {
   return (
-    <MsSearch
+    <NeoSearch
       title="骨架加载"
       request={request}
       showSpinning={false}
@@ -133,6 +133,6 @@ export default function App() {
           </Row>
         );
       }}
-    </MsSearch>
+    </NeoSearch>
   );
 }

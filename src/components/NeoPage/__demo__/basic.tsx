@@ -4,19 +4,19 @@
  * background: "#f0f3f4"
  */
 
-import { MsPage } from '@jaytam/antd-ms';
+import { NeoPage } from 'antd-neo';
 
 export default () => {
   return (
     <>
-      <MsPage
+      <NeoPage
         title="标题"
         extra={{
           items: [{ label: '操作1' }, { label: '操作2' }, { label: '操作3' }, { label: '操作4' }],
         }}
       >
         <div>我是内容渲染区域</div>
-      </MsPage>
+      </NeoPage>
     </>
   );
 };

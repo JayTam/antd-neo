@@ -1,27 +1,27 @@
-import { EditingActionController } from '@jaytam/antd-ms/components/MsTable/components/MsTableEditable';
-import { TABLE_SPACE } from '@jaytam/antd-ms/components/MsTable/constants';
-import useFilterNumber from '@jaytam/antd-ms/components/MsTable/hooks/useFilterNumber';
-import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
+import { EditingActionController } from 'antd-neo/components/NeoTable/components/NeoTableEditable';
+import { TABLE_SPACE } from 'antd-neo/components/NeoTable/constants';
+import useFilterNumber from 'antd-neo/components/NeoTable/hooks/useFilterNumber';
+import { cloneDeepWithReactNode } from 'antd-neo/utils';
 import { SchemaRender } from '@antd-neo/schema-render';
 import { Form, Row } from 'antd';
 import { get, isNil, omit, pick } from 'lodash-es';
 import { useMemo } from 'react';
-import MsBaseForm from '../../components/MsBaseForm';
+import NeoBaseForm from '../../components/NeoBaseForm';
 import { transformColumnsToSchema } from '../../utils/schema';
 import { isRequired } from '../../utils/validate';
 import TagsField from './TagsField';
 import './index.less';
-import type { MsTagsFormProps } from './types';
+import type { NeoTagsFormProps } from './types';
 
 import React from 'react';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 /**
  * 筛选标签表单
  * @param props
  * @returns
  */
-function MsTagsForm<P, R, D>(props: MsTagsFormProps<P, R, D>) {
+function NeoTagsForm<P, R, D>(props: NeoTagsFormProps<P, R, D>) {
   const { form: formInstance, columns = [], query, onClear, onDelete } = props;
   const [form] = Form.useForm(formInstance);
 
@@ -37,7 +37,7 @@ function MsTagsForm<P, R, D>(props: MsTagsFormProps<P, R, D>) {
     ]);
 
     newColumn._colProps = (colProps) => {
-      // @ts-ignore MsTable Column 的属性，开启 splitFilterTags 不再套一层 Col
+      // @ts-ignore NeoTable Column 的属性，开启 splitFilterTags 不再套一层 Col
       if (newColumn.splitFilterTags) {
         return { ...pick(colProps, 'key'), component: React.Fragment };
       }
@@ -102,7 +102,7 @@ function MsTagsForm<P, R, D>(props: MsTagsFormProps<P, R, D>) {
     component: 'col',
     children: {
       component: 'a',
-      className: 'ms-tags-form-btn',
+      className: 'neo-tags-form-btn',
       onClick: handleClear,
       children: globalLocale.clear,
     },
@@ -113,9 +113,9 @@ function MsTagsForm<P, R, D>(props: MsTagsFormProps<P, R, D>) {
   }
 
   return (
-    <div className="ms-tags-form">
+    <div className="neo-tags-form">
       <EditingActionController wrapperDisplay="inline-block">
-        <MsBaseForm
+        <NeoBaseForm
           {...props}
           request={undefined}
           // 注意：表单的实际状态是 query，不能绑定 form
@@ -139,4 +139,4 @@ function MsTagsForm<P, R, D>(props: MsTagsFormProps<P, R, D>) {
   );
 }
 
-export default MsTagsForm;
+export default NeoTagsForm;

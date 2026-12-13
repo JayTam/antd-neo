@@ -2,13 +2,13 @@
  * title: 基本使用
  * description:
  */
-import { MsCodeEditor, MsField, setField } from '@jaytam/antd-ms';
+import { NeoCodeEditor, NeoField, setField } from 'antd-neo';
 
-setField('codeEditor', MsCodeEditor);
+setField('codeEditor', NeoCodeEditor);
 
 export default () => {
   return (
-    <MsField
+    <NeoField
       valueType="codeEditor"
       value={['function helloWorld() {', '   console.log("Hello world!");', '}'].join('\n')}
       onChange={(e: string) => {

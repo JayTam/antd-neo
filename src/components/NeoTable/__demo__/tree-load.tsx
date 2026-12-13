@@ -3,8 +3,8 @@
  * description: 要确保 request 返回的 dataSource 中的元素含有 children，否则不会出现展开按钮。
  * background: "#f0f3f4"
  */
-import type { MsTableActionType, MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableActionType, NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button } from 'antd';
 import { useRef } from 'react';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
@@ -49,9 +49,9 @@ const request = () => {
 };
 
 function App() {
-  const actionRef = useRef<MsTableActionType>(null);
+  const actionRef = useRef<NeoTableActionType>(null);
 
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -78,12 +78,12 @@ function App() {
     },
     {
       title: '操作',
-      render: (record) => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: (record) => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
   return (
-    <MsTable
+    <NeoTable
       title="树形数据异步加载"
       actionRef={actionRef}
       request={request}

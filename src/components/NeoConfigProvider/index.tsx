@@ -1,17 +1,17 @@
 import type { ComponentType } from 'react';
-import InternalMsModal, { setConfig, useConfig } from './provider';
-import type { MsConfigProviderProps } from './types';
+import InternalNeoModal, { setConfig, useConfig } from './provider';
+import type { NeoConfigProviderProps } from './types';
 
-type MsConfigProviderComponent = ComponentType<MsConfigProviderProps> & {
+type NeoConfigProviderComponent = ComponentType<NeoConfigProviderProps> & {
   useConfig: typeof useConfig;
   setConfig: typeof setConfig;
 };
 
-const MsConfigProvider = InternalMsModal as unknown as MsConfigProviderComponent;
+const NeoConfigProvider = InternalNeoModal as unknown as NeoConfigProviderComponent;
 
-MsConfigProvider.useConfig = useConfig;
-MsConfigProvider.setConfig = setConfig;
+NeoConfigProvider.useConfig = useConfig;
+NeoConfigProvider.setConfig = setConfig;
 
 export { useConfig };
 
-export default MsConfigProvider;
+export default NeoConfigProvider;

@@ -3,7 +3,7 @@
  * description:
  * iframe: 600
  */
-import { MsForm, MsLayout } from '@jaytam/antd-ms';
+import { NeoForm, NeoLayout } from 'antd-neo';
 import { notification } from 'antd';
 
 const submitRequest = (params: any) => {
@@ -27,8 +27,8 @@ export default () => {
   };
 
   return (
-    <MsLayout routes={[]}>
-      <MsForm
+    <NeoLayout routes={[]}>
+      <NeoForm
         formType="StepsForm"
         onFinish={onFinish}
         onFinishFailed={console.log}
@@ -77,6 +77,6 @@ export default () => {
           },
         ]}
       />
-    </MsLayout>
+    </NeoLayout>
   );
 };

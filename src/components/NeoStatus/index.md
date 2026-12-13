@@ -1,5 +1,5 @@
 ---
-title: MsStatus
+title: NeoStatus
 subtitle: 状态
 description: 标记状态字段更醒目，有 5 种状态颜色 `success`，`warning`，`processing`，`error`，`default`，根据语义设置状态颜色。
 toc: content
@@ -12,7 +12,7 @@ version: 2.16.0
 
 ## 何时使用
 
-在 MsTable 中展示状态列，在 MsDescriptions 中展示状态字段，在 MsPage 的标题后展示状态。
+在 NeoTable 中展示状态列，在 NeoDescriptions 中展示状态字段，在 NeoPage 的标题后展示状态。
 
 ## 代码演示
 
@@ -22,9 +22,9 @@ version: 2.16.0
 
 <code src="./__demo__/lightTag.tsx"></code>
 
-<code src="./__demo__/ms-table.tsx"></code>
+<code src="./__demo__/neo-table.tsx"></code>
 
-<code src="./__demo__/ms-page.tsx"></code>
+<code src="./__demo__/neo-page.tsx"></code>
 
 <code src="./__demo__/size.tsx"></code>
 

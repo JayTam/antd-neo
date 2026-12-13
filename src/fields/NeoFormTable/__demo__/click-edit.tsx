@@ -2,11 +2,11 @@
  * title: 点击编辑
  * description: 鼠标点击时进入编辑态
  */
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoForm } from 'antd-neo';
 
 export default () => {
   return (
-    <MsForm
+    <NeoForm
       initialValues={{
         list: [
           {

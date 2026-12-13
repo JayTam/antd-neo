@@ -2,7 +2,7 @@
  * title: 基本使用
  */
 
-import { MsActions } from '@jaytam/antd-ms';
+import { NeoActions } from 'antd-neo';
 import { Segmented, Space } from 'antd';
 import { useState } from 'react';
 
@@ -23,7 +23,7 @@ export default () => {
             { label: '5', value: 5 },
           ]}
         />
-        <MsActions
+        <NeoActions
           limit={count}
           items={[
             { label: '按钮1' },

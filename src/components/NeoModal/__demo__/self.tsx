@@ -3,15 +3,15 @@
  * description: 需使用 ModalHolder 将递归弹窗的组件层级设置在父弹窗组件中。
  */
 
-import type { MsModalHandlerType } from '@jaytam/antd-ms';
-import { MsModal } from '@jaytam/antd-ms';
+import type { NeoModalHandlerType } from 'antd-neo';
+import { NeoModal } from 'antd-neo';
 import { Button } from 'antd';
 
-const NestModal = MsModal.create(({ index }: { index: number }) => {
-  const modal = MsModal.useModal();
-  const modalHandler: MsModalHandlerType = {};
+const NestModal = NeoModal.create(({ index }: { index: number }) => {
+  const modal = NeoModal.useModal();
+  const modalHandler: NeoModalHandlerType = {};
   return (
-    <MsModal {...modal.props} title={`弹窗层级： ${index} 层`} footer={null}>
+    <NeoModal {...modal.props} title={`弹窗层级： ${index} 层`} footer={null}>
       <Button
         onClick={() => {
           modalHandler.open?.({ index: index + 1 });
@@ -19,15 +19,15 @@ const NestModal = MsModal.create(({ index }: { index: number }) => {
       >
         循环打开
       </Button>
-      <MsModal.ModalHolder modal={NestModal} handler={modalHandler} />
-    </MsModal>
+      <NeoModal.ModalHolder modal={NestModal} handler={modalHandler} />
+    </NeoModal>
   );
 });
 
 export default () => {
   return (
     <>
-      <Button onClick={() => MsModal.open(NestModal, { index: 1 })}>打开</Button>
+      <Button onClick={() => NeoModal.open(NestModal, { index: 1 })}>打开</Button>
     </>
   );
 };

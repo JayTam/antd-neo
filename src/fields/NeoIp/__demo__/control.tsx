@@ -3,19 +3,19 @@
  * description: ipInputs 是输入框的 props； ipSelects 是选择器的 props；ipInputRef.current?.ips 是四个输入框的 ref，可对其每个输入框灵活控制；cidrPrefixSelectProps 是对选择器的控制属性。
  */
 
-import type { MsFormColumns, MsIpRef } from '@jaytam/antd-ms';
-import { MsForm } from '@jaytam/antd-ms';
+import type { NeoFormColumns, NeoIpRef } from 'antd-neo';
+import { NeoForm } from 'antd-neo';
 import { Button } from 'antd';
 import { useRef } from 'react';
 
 export default () => {
-  const ipInputRef = useRef<MsIpRef>(null);
+  const ipInputRef = useRef<NeoIpRef>(null);
 
   const handleClick = (index: number) => {
     ipInputRef.current?.ips[index].focus();
   };
 
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: 'props',
       dataIndex: 'disableIndex',
@@ -103,5 +103,5 @@ export default () => {
     },
   ];
 
-  return <MsForm noCard submitter={{ render: () => null }} columns={columns} />;
+  return <NeoForm noCard submitter={{ render: () => null }} columns={columns} />;
 };

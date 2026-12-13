@@ -1,13 +1,13 @@
-import type { MsTableColumns, MsTableColumnType, MsTableProps } from '@jaytam/antd-ms';
+import type { NeoTableColumns, NeoTableColumnType, NeoTableProps } from 'antd-neo';
 import type { ReactNode } from 'react';
 
-export type MsTableColumnContainerProps<P, R, D> = Omit<MsTableProps<P, R, D>, 'children'> & {
-  children: (columns: MsTableColumns<D>) => ReactNode;
+export type NeoTableColumnContainerProps<P, R, D> = Omit<NeoTableProps<P, R, D>, 'children'> & {
+  children: (columns: NeoTableColumns<D>) => ReactNode;
 };
 
-export type MsTableColumnWithKey<D = any> = MsTableColumnType<D> & { _key: string };
+export type NeoTableColumnWithKey<D = any> = NeoTableColumnType<D> & { _key: string };
 
-export type MsTableColumnsWithKey<D = any> = MsTableColumnWithKey<D>[];
+export type NeoTableColumnsWithKey<D = any> = NeoTableColumnWithKey<D>[];
 
 /** 列分组列表类型，基于 columnSet.groupName 进行分组 */
 export type ColumnGroupList<D = any> = {
@@ -20,7 +20,7 @@ export type ColumnGroupList<D = any> = {
   /** 分组开始索引 */
   groupStartIndex?: number;
   /** 分组子项 */
-  columns: MsTableColumnsWithKey<D>;
+  columns: NeoTableColumnsWithKey<D>;
 }[];
 
 /**

@@ -3,7 +3,7 @@
  * description:
  */
 import { GithubOutlined } from '@ant-design/icons';
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoForm } from 'antd-neo';
 import { Form, message } from 'antd';
 
 const networkRequest = (params: any) => {
@@ -31,7 +31,7 @@ export default () => {
 
   return (
     <>
-      <MsForm
+      <NeoForm
         form={form}
         labelCol={{ span: 4 }}
         onFinish={onFinish}

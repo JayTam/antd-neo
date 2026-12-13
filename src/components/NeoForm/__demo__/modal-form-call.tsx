@@ -2,7 +2,7 @@
  * title: 弹窗表单-ModalForm
  * description:
  */
-import { MsForm, MsModal } from '@jaytam/antd-ms';
+import { NeoForm, NeoModal } from 'antd-neo';
 import { Button, Form } from 'antd';
 
 const request = () => {
@@ -25,10 +25,10 @@ const MODE_ENUM = {
   read: '只读',
 };
 
-const NetworkModal = MsModal.create((props: { name: string }) => {
+const NetworkModal = NeoModal.create((props: { name: string }) => {
   const { name } = props;
 
-  const modal = MsModal.useModal();
+  const modal = NeoModal.useModal();
   const [form] = Form.useForm();
 
   const mode = Form.useWatch('mode', form);
@@ -39,7 +39,7 @@ const NetworkModal = MsModal.create((props: { name: string }) => {
   };
 
   return (
-    <MsForm
+    <NeoForm
       title={name}
       form={form}
       mode={mode}
@@ -81,7 +81,7 @@ const NetworkModal = MsModal.create((props: { name: string }) => {
 
 export default () => {
   const openModal = () => {
-    MsModal.open(NetworkModal, { name: 'ECS-0001' }).then(console.log);
+    NeoModal.open(NetworkModal, { name: 'ECS-0001' }).then(console.log);
   };
 
   return <Button onClick={openModal}>打开弹窗</Button>;

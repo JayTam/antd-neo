@@ -1,8 +1,8 @@
 /**
  * title: 依赖option
- * description: 从 2.22.0 开始修复了回显无法通过 `form.getFieldValue([MsForm.VALUE_ENUM_SYNC_BASE_PATH, 'xxx']` 获取依赖 option 值，这个版本之前都存在该问题。
+ * description: 从 2.22.0 开始修复了回显无法通过 `form.getFieldValue([NeoForm.VALUE_ENUM_SYNC_BASE_PATH, 'xxx']` 获取依赖 option 值，这个版本之前都存在该问题。
  */
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoForm } from 'antd-neo';
 
 const enumRequest = (params: any) => {
   console.log('enum request', params);
@@ -27,7 +27,7 @@ export default () => {
 
   return (
     <>
-      <MsForm
+      <NeoForm
         onFinish={onFinish}
         labelCol={{ span: 4 }}
         columns={[
@@ -46,7 +46,7 @@ export default () => {
             formItemProps: (form) => ({
               extra:
                 '依赖选择器选中的 option.other: ' +
-                form.getFieldValue([MsForm.VALUE_ENUM_SYNC_BASE_PATH, 'network'])?.other,
+                form.getFieldValue([NeoForm.VALUE_ENUM_SYNC_BASE_PATH, 'network'])?.other,
             }),
           },
         ]}

@@ -2,7 +2,7 @@ import type { ButtonProps, DrawerProps } from 'antd';
 import type { ReactNode } from 'react';
 export type ValidWidth = number | `${number}${'px' | '%'}`; // 定义有效的宽度类型
 
-export type MsDrawerProps = Omit<DrawerProps, 'size' | 'onClose'> & {
+export type NeoDrawerProps = Omit<DrawerProps, 'size' | 'onClose'> & {
   size?: 'small' | 'middle' | 'large';
   trigger?: React.ReactNode;
   okText?: React.ReactNode;
@@ -32,7 +32,7 @@ export type MsDrawerProps = Omit<DrawerProps, 'size' | 'onClose'> & {
   suffixContentRender?: ReactNode;
 };
 
-export type MsDrawerHandlerType = {
+export type NeoDrawerHandlerType = {
   open?: (args?: any) => void;
   close?: () => void;
 };

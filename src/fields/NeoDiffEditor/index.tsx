@@ -1,10 +1,10 @@
 import { Skeleton } from 'antd';
 import { forwardRef, lazy, Suspense } from 'react';
-import type { MsDiffEditorProps, MsDiffEditorRef } from './types';
+import type { NeoDiffEditorProps, NeoDiffEditorRef } from './types';
 
 const DiffEditor = lazy(() => import('./diff'));
 
-const MsDiffEditorLazy = forwardRef((props: MsDiffEditorProps, ref: MsDiffEditorRef) => {
+const NeoDiffEditorLazy = forwardRef((props: NeoDiffEditorProps, ref: NeoDiffEditorRef) => {
   return (
     <Suspense fallback={<Skeleton.Input style={{ height: 250 }} active block />}>
       <DiffEditor {...props} ref={ref} />
@@ -12,6 +12,6 @@ const MsDiffEditorLazy = forwardRef((props: MsDiffEditorProps, ref: MsDiffEditor
   );
 });
 
-export default MsDiffEditorLazy;
+export default NeoDiffEditorLazy;
 
-export type { MsDiffEditorProps, MsDiffEditorRef } from './types';
+export type { NeoDiffEditorProps, NeoDiffEditorRef } from './types';

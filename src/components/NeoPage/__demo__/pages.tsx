@@ -3,9 +3,9 @@
  * description:
  * background: "#f0f3f4"
  */
-import { MsPage } from '@jaytam/antd-ms';
+import { NeoPage } from 'antd-neo';
 
-const { SubPage } = MsPage;
+const { SubPage } = NeoPage;
 
 export default () => {
   const request = () => {
@@ -19,7 +19,7 @@ export default () => {
   };
   return (
     <>
-      <MsPage title="主标题">
+      <NeoPage title="主标题">
         <SubPage title="子标题 - common" titleType="common" request={request} divider>
           我是内容渲染区域
         </SubPage>
@@ -32,7 +32,7 @@ export default () => {
         <SubPage title="子标题 - block" titleType="block" request={request}>
           我是内容渲染区域
         </SubPage>
-      </MsPage>
+      </NeoPage>
     </>
   );
 };

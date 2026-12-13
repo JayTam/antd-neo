@@ -1,7 +1,7 @@
 import { isArray, isNil } from 'lodash-es';
 import { useMemo, useRef } from 'react';
 
-import type { MsFiledRequestProps } from './types';
+import type { NeoFiledRequestProps } from './types';
 import { findOption } from './utils';
 
 /**
@@ -10,7 +10,7 @@ import { findOption } from './utils';
  * @param options 可选项，除 select 的 onChange 事件第二个参数会提供 option，其他只能通过 options 反查对应 option 的 label
  * @returns
  */
-function useLabelInValue<T = any>(props: MsFiledRequestProps<T>, options: any) {
+function useLabelInValue<T = any>(props: NeoFiledRequestProps<T>, options: any) {
   const { fieldProps = {} } = props;
   const { value, onChange, labelInValue } = fieldProps;
   /** 是否发生过修改，应用于判断在初始化时，如果 value=undefined 则剔除 value 属性 */

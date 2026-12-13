@@ -1,9 +1,9 @@
 import { createFromIconfontCN } from '@ant-design/icons';
 import type { IconFontProps } from '@ant-design/icons/lib/components/IconFont.js';
-import { useConfig } from '@jaytam/antd-ms';
+import { useConfig } from 'antd-neo';
 import { isArray } from 'lodash-es';
 import React, { useMemo } from 'react';
-import type { MsIconFontPropsType } from './type.ts';
+import type { NeoIconFontPropsType } from './type.ts';
 // @ts-ignore
 import * as iconfontDemo from '../../assets/iconfontDemo.js';
 // @ts-ignore
@@ -22,7 +22,7 @@ const Icon: React.FC<IconFontProps> = (props) => {
   return <IconItem type={type} {...otherIconprops} />;
 };
 
-const IconFont: React.FC<MsIconFontPropsType> = (props) => {
+const IconFont: React.FC<NeoIconFontPropsType> = (props) => {
   const { type, currentRender, compatibleType, ...otherIconprops } = props;
 
   const WINDOWSICONTYPESTR = useMemo(() => {

@@ -1,15 +1,15 @@
 import { TimePicker } from 'antd';
 import { forwardRef } from 'react';
 
-import { FORMATE_TYPE, formateTimeRange } from '../../components/MsField/tools/formateDate';
+import { FORMATE_TYPE, formateTimeRange } from '../../components/NeoField/tools/formateDate';
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
-import type { MsTimeRangeProps, MsTimeRangeRef } from './types';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import type { NeoTimeRangeProps, NeoTimeRangeRef } from './types';
+import { useLocale } from 'antd-neo/locale';
 
-const MsTimeRange = forwardRef((props: MsTimeRangeProps, ref: MsTimeRangeRef) => {
+const NeoTimeRange = forwardRef((props: NeoTimeRangeProps, ref: NeoTimeRangeRef) => {
   const { fieldProps } = props;
-  const { currentLocale } = useLocale('MsField');
+  const { currentLocale } = useLocale('NeoField');
 
   const editDom = <TimePicker.RangePicker ref={ref} allowClear {...fieldProps} />;
 
@@ -18,4 +18,4 @@ const MsTimeRange = forwardRef((props: MsTimeRangeProps, ref: MsTimeRangeRef) =>
   return useModeRender(props, editDom, readDom);
 });
 
-export default enhanceField(MsTimeRange);
+export default enhanceField(NeoTimeRange);

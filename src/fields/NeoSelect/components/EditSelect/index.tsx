@@ -1,12 +1,12 @@
 import { forwardRef } from 'react';
-import type { MsSelectRef, SelectProps } from '../../types';
+import type { NeoSelectRef, SelectProps } from '../../types';
 import CheckboxSelect from './CheckboxSelect';
 import BaseSelect from './BaseSelect';
 import { Button } from 'antd';
 import { SyncOutlined } from '@ant-design/icons';
 
 const EditSelect = forwardRef(
-  (props: SelectProps & { onRefresh?: () => void }, ref: MsSelectRef) => {
+  (props: SelectProps & { onRefresh?: () => void }, ref: NeoSelectRef) => {
     const { checkbox, refreshButton, onRefresh, style, ...restProps } = props;
 
     const selectProps = { ref, ...restProps, style: refreshButton ? { width: '100%' } : style };

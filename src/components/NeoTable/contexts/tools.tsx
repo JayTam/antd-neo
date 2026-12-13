@@ -1,6 +1,6 @@
 import React, { useContext } from 'react';
 
-type MsToolsContextType = {
+type NeoToolsContextType = {
   reload: {
     loading: boolean;
     onReload: () => void;
@@ -15,7 +15,7 @@ type MsToolsContextType = {
   };
 };
 
-export const MsTableToolsContext = React.createContext<MsToolsContextType>({
+export const NeoTableToolsContext = React.createContext<NeoToolsContextType>({
   reload: {
     loading: false,
     onReload() {},
@@ -30,6 +30,6 @@ export const MsTableToolsContext = React.createContext<MsToolsContextType>({
   },
 });
 
-export const useMsTableToolsContext = () => {
-  return useContext(MsTableToolsContext);
+export const useNeoTableToolsContext = () => {
+  return useContext(NeoTableToolsContext);
 };

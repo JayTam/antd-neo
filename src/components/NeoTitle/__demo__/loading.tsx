@@ -3,13 +3,13 @@
  * description:
  */
 
-import { MsTitle } from '@jaytam/antd-ms';
+import { NeoTitle } from 'antd-neo';
 
 export default () => {
   return (
     <>
-      <MsTitle loading title="标题" />
-      <MsTitle loading title="标题" extra={<div />} />
+      <NeoTitle loading title="标题" />
+      <NeoTitle loading title="标题" extra={<div />} />
     </>
   );
 };

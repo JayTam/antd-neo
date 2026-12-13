@@ -3,24 +3,24 @@
  * description:
  */
 
-import { MsDrawer } from '@jaytam/antd-ms';
+import { NeoDrawer } from 'antd-neo';
 import { Button } from 'antd';
 
-const MyDrawer = MsDrawer.create(() => {
-  const drawer = MsDrawer.useDrawer();
+const MyDrawer = NeoDrawer.create(() => {
+  const drawer = NeoDrawer.useDrawer();
   return (
-    <MsDrawer {...drawer.props} title={'抽屉标题'}>
+    <NeoDrawer {...drawer.props} title={'抽屉标题'}>
       <p>一些描述...</p>
       <p>一些描述...</p>
       <p>一些描述...</p>
-    </MsDrawer>
+    </NeoDrawer>
   );
 });
 
 export default () => {
   return (
     <>
-      <Button onClick={() => MsDrawer.open(MyDrawer)}>打开</Button>
+      <Button onClick={() => NeoDrawer.open(MyDrawer)}>打开</Button>
     </>
   );
 };

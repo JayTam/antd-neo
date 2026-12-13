@@ -3,10 +3,10 @@ import { forwardRef } from 'react';
 
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
-import type { MsInputNumberProps, MsInputNumberRef } from './type';
+import type { NeoInputNumberProps, NeoInputNumberRef } from './type';
 import { omit } from 'lodash-es';
 
-const MsInputNumber = forwardRef((props: MsInputNumberProps, ref: MsInputNumberRef) => {
+const NeoInputNumber = forwardRef((props: NeoInputNumberProps, ref: NeoInputNumberRef) => {
   const { fieldProps } = props;
 
   const editDom = (
@@ -27,4 +27,4 @@ const MsInputNumber = forwardRef((props: MsInputNumberProps, ref: MsInputNumberR
   return useModeRender(props, editDom, readDom);
 });
 
-export default enhanceField(MsInputNumber);
+export default enhanceField(NeoInputNumber);

@@ -4,7 +4,7 @@ import { isNil } from 'lodash-es';
 import { forwardRef } from 'react';
 
 import type { SelectProps } from '../../types';
-import { useFieldPopupContainer } from '@jaytam/antd-ms/hooks';
+import { useFieldPopupContainer } from 'antd-neo/hooks';
 import useMutipleClearBlur from '../../hooks/useMutipleClearBlur';
 
 const BaseSelect = forwardRef<any, SelectProps>((props, ref) => {

@@ -1,4 +1,4 @@
-import type { LocaleType } from '@jaytam/antd-ms/locale';
+import type { LocaleType } from 'antd-neo/locale';
 import type { MenuProps } from 'antd';
 
 export const INIT_PK = '0';
@@ -6,12 +6,12 @@ export const INIT_PK = '0';
 export const getItem = (locale: LocaleType): MenuProps['items'] => {
   return [
     {
-      label: locale?.MsRulesConfig?.addCondition,
+      label: locale?.NeoRulesConfig?.addCondition,
       key: '1',
       disabled: false,
     },
     {
-      label: locale?.MsRulesConfig?.addConditions,
+      label: locale?.NeoRulesConfig?.addConditions,
       key: '2',
       disabled: false,
     },

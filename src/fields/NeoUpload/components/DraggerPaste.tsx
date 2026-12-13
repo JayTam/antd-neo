@@ -1,6 +1,6 @@
 /* 拖拽上传 */
 
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 import { PlusOutlined } from '@ant-design/icons';
 import type { UploadFile } from 'antd';
 import { Button, Upload } from 'antd';
@@ -10,8 +10,8 @@ import { forwardRef, useCallback, useEffect, useMemo, useRef } from 'react';
 import type { UploadEditProps } from '../types';
 import { itemRender } from '../utils/itemRender';
 
-const DragDisabledImg = require('@jaytam/antd-ms/assets/images/upload/drag-disabled.png');
-const DragImg = require('@jaytam/antd-ms/assets/images/upload/drag.png');
+const DragDisabledImg = require('antd-neo/assets/images/upload/drag-disabled.png');
+const DragImg = require('antd-neo/assets/images/upload/drag.png');
 
 const { Dragger } = Upload;
 
@@ -19,7 +19,7 @@ const DraggerPasteUpload = forwardRef<any, UploadEditProps>((props) => {
   const { uploadConfig, loading, uploadRender = '' } = props;
   const clipContainer = useRef<HTMLDivElement>(null);
   const uploadRef = useRef<any>();
-  const { currentLocale } = useLocale('MsUpload');
+  const { currentLocale } = useLocale('NeoUpload');
 
   // 处理粘贴上传文件
   const handlePasteFile = useCallback(
@@ -68,10 +68,10 @@ const DraggerPasteUpload = forwardRef<any, UploadEditProps>((props) => {
             }}
           >
             {uploadRender ? (
-              <p className={cs('ms-upload-drag-desc')}>{uploadRender}</p>
+              <p className={cs('neo-upload-drag-desc')}>{uploadRender}</p>
             ) : (
               <>
-                <p className={cs('ms-upload-drag-desc')}>
+                <p className={cs('neo-upload-drag-desc')}>
                   {currentLocale.dragPasteHere}
                   <span>
                     {uploadConfig?.maxCount
@@ -98,8 +98,8 @@ const DraggerPasteUpload = forwardRef<any, UploadEditProps>((props) => {
     <Dragger
       ref={uploadRef}
       {...uploadConfig}
-      className={cs('ms-upload-drag-paste', uploadConfig?.className, {
-        'ms-upload-drag-disabled': uploadConfig?.disabled,
+      className={cs('neo-upload-drag-paste', uploadConfig?.className, {
+        'neo-upload-drag-disabled': uploadConfig?.disabled,
       })}
       itemRender={(originNode: any, file: UploadFile, fileList: object[], actions: any) => {
         return itemRender({

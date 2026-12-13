@@ -1,4 +1,4 @@
-import type { MsTableSearchType } from '../types';
+import type { NeoTableSearchType } from '../types';
 
 /** col 响应式默认值 */
 export const DEFAULT_COL_CONFIG = {
@@ -25,7 +25,7 @@ export const DEFAULT_PAGINATION_FIELD_NAMES = {
 export const DEFAULT_SORT_NAMES = { ascend: 'ascend', descend: 'descend' };
 
 /** 表格中的筛选表单 name，避免和抽屉和弹窗表单中的字段 id 冲突 */
-export const TABLE_FORM_NAME = 'MsTableForm';
+export const TABLE_FORM_NAME = 'NeoTableForm';
 
 /** 行高 */
 export const SPACE_SIZE = {
@@ -59,8 +59,8 @@ export const TABLE_INTERNAL_KEYS = [
 export const SINGLE_SELECT_TABLE_FILTER = ['select', 'radio'];
 export const MULTIPLE_SELECT_MULTIPLE_FILTER = ['checkbox'];
 
-/** MsTable.search 配置的默认值 */
-export const DEFAULT_SEARCH_CONFIG: MsTableSearchType<any, any, any> = {
+/** NeoTable.search 配置的默认值 */
+export const DEFAULT_SEARCH_CONFIG: NeoTableSearchType<any, any, any> = {
   filterType: 'query',
   labelWidth: '80px',
   filterStyle: {},

@@ -6,7 +6,7 @@ import type { FormTabsProps } from '../../types';
 import { PlusOutlined } from '@ant-design/icons';
 import cls from 'classnames';
 import './index.less';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 type FormTabsAddButtonProps = {
   fields?: FormListFieldData[];

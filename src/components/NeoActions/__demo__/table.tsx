@@ -3,12 +3,12 @@
  * compact: true
  */
 
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { request } from './request';
 
 export default () => {
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -26,7 +26,7 @@ export default () => {
       fixed: false,
       width: 150,
       render: () => (
-        <MsActions
+        <NeoActions
           items={[
             { label: '编辑' },
             { label: '删除' },
@@ -39,14 +39,14 @@ export default () => {
     },
   ];
   return (
-    <MsTable
+    <NeoTable
       title="表格操作列和批量操作"
       request={request}
       columns={columns}
       rowSelection={{}}
       selectionButtonsRender={() => {
         return (
-          <MsActions
+          <NeoActions
             actionsType="button"
             items={[
               { label: '批量删除', onClick: () => console.log(888) },

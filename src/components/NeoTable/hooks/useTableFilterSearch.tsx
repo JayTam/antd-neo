@@ -4,8 +4,8 @@ import { Button, Input, Row } from 'antd';
 import type { TableColumnType as ColumnType } from 'antd';
 import { isString } from 'lodash-es';
 import { useRef } from 'react';
-import type { MsTableColumnType } from '../types';
-import { replaceMessage, useLocale } from '@jaytam/antd-ms/locale';
+import type { NeoTableColumnType } from '../types';
+import { replaceMessage, useLocale } from 'antd-neo/locale';
 
 /**
  * 表头筛选，自定义筛选组件，目前仅支持 text
@@ -13,9 +13,9 @@ import { replaceMessage, useLocale } from '@jaytam/antd-ms/locale';
  */
 const useTableFilterSearch = () => {
   const searchInput = useRef<InputRef>(null);
-  const { currentLocale, globalLocale } = useLocale('MsTable');
+  const { currentLocale, globalLocale } = useLocale('NeoTable');
 
-  const getColumnSearchProps = (column: MsTableColumnType): ColumnType<any> => ({
+  const getColumnSearchProps = (column: NeoTableColumnType): ColumnType<any> => ({
     filterDropdown: ({ setSelectedKeys, selectedKeys, confirm, clearFilters }) => {
       const placeholder =
         (column.fieldProps as any)?.placeholder ??

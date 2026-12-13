@@ -1,15 +1,15 @@
 import { LeftOutlined } from '@ant-design/icons';
-import { MsConfigProvider, MsTitle } from '@jaytam/antd-ms';
-import { valueEnumToOptions } from '@jaytam/antd-ms/utils/valueEnum';
+import { NeoConfigProvider, NeoTitle } from 'antd-neo';
+import { valueEnumToOptions } from 'antd-neo/utils/valueEnum';
 import { Tooltip } from 'antd';
 import { get, isFunction, isNil } from 'lodash-es';
 import React from 'react';
-import MsStatus from '../../../MsStatus';
-import type { MsBasePageProps } from '../../types';
+import NeoStatus from '../../../NeoStatus';
+import type { NeoBasePageProps } from '../../types';
 import PageExtra from './PageExtra';
 import './index.less';
 import usePagePathname from '../../hooks/usePagePathname';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 export const CLASS_NAME_TYPE = {
   common: 'title-common',
@@ -18,7 +18,7 @@ export const CLASS_NAME_TYPE = {
   block: 'title-block',
 };
 
-type PageTitleProps<P, R, D> = MsBasePageProps<P, R, D> & {
+type PageTitleProps<P, R, D> = NeoBasePageProps<P, R, D> & {
   loading?: boolean;
   refreshLoading?: boolean;
   onRefresh?: () => void;
@@ -39,9 +39,9 @@ const PageTitle = <P, R, D>(props: PageTitleProps<P, R, D>) => {
     extra,
   } = props;
 
-  const { back } = usePagePathname(props as MsBasePageProps);
-  const { pageAutoBack } = MsConfigProvider.useConfig();
-  const { currentLocale } = useLocale('MsPage');
+  const { back } = usePagePathname(props as NeoBasePageProps);
+  const { pageAutoBack } = NeoConfigProvider.useConfig();
+  const { currentLocale } = useLocale('NeoPage');
   const hideTitle = !(isFunction(title) ? title(dataSource) : title);
   const hideExtra = !(isFunction(extra) ? extra(dataSource) : extra);
 
@@ -67,7 +67,7 @@ const PageTitle = <P, R, D>(props: PageTitleProps<P, R, D>) => {
 
     return (
       <Tooltip title={currentLocale.back} {...backTooltipProps}>
-        <a className={'ms-page-back-btn'} onClick={() => handleOnBack()}>
+        <a className={'neo-page-back-btn'} onClick={() => handleOnBack()}>
           <LeftOutlined color="#1890ff" />
         </a>
       </Tooltip>
@@ -80,7 +80,7 @@ const PageTitle = <P, R, D>(props: PageTitleProps<P, R, D>) => {
   function titleStatusRender() {
     if (titleStatus) {
       return (
-        <div className="ms-page-status">
+        <div className="neo-page-status">
           {isFunction(titleStatus) ? titleStatus(dataSource) : titleStatus}
         </div>
       );
@@ -94,14 +94,14 @@ const PageTitle = <P, R, D>(props: PageTitleProps<P, R, D>) => {
       if (isNil(item)) return;
 
       return (
-        <MsStatus
-          className="ms-page-status"
+        <NeoStatus
+          className="neo-page-status"
           color={item.color ?? item.status}
           icon={item.icon}
           type="tag"
         >
           {item.label ?? item.value}
-        </MsStatus>
+        </NeoStatus>
       );
     }
   }
@@ -116,7 +116,7 @@ const PageTitle = <P, R, D>(props: PageTitleProps<P, R, D>) => {
   const titleSize = pageType === 'page' ? 'XLarge' : 'middle';
 
   return (
-    <MsTitle
+    <NeoTitle
       titleSize={titleSize}
       titleType={type}
       loading={loading}
@@ -125,7 +125,7 @@ const PageTitle = <P, R, D>(props: PageTitleProps<P, R, D>) => {
       extra={<PageExtra {...props} />}
     >
       {titleDom}
-    </MsTitle>
+    </NeoTitle>
   );
 };
 

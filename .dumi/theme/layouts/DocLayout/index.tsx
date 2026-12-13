@@ -16,7 +16,7 @@ import CustomHomePage from '../CustomHomePage';
 /**
  * 覆盖主题 DocLayout：
  * - 文档页仍用主题 SidebarLayout
- * - 首页用 CustomHomePage（品牌首屏 + 真实 MsForm 双屏），不再拼默认 HomePageLayout
+ * - 首页用 CustomHomePage（品牌首屏 + 真实 NeoForm 双屏），不再拼默认 HomePageLayout
  */
 const DocLayout: FC = () => {
   const locale = useLocale();

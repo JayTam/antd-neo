@@ -1,4 +1,4 @@
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { useState } from 'react';
 
@@ -19,9 +19,7 @@ const clickOption = (label: string) => {
     (document.querySelector(
       `.ant-select-dropdown:not(.ant-select-dropdown-hidden) .ant-select-item-option[title="${label}"]`,
     ) as HTMLElement | null) ||
-    (document.querySelector(
-      `.ant-select-item-option[title="${label}"]`,
-    ) as HTMLElement | null) ||
+    (document.querySelector(`.ant-select-item-option[title="${label}"]`) as HTMLElement | null) ||
     screen.getByText(label);
   fireEvent.click(option);
 };
@@ -33,7 +31,7 @@ const setup = async (initialValue: any, fieldProps: any = {}) => {
     return (
       <>
         <div data-testid="value">{typeof value === 'string' ? value : JSON.stringify(value)}</div>
-        <MsField
+        <NeoField
           value={value}
           onChange={onChange}
           valueType="select"
@@ -57,7 +55,7 @@ const setup = async (initialValue: any, fieldProps: any = {}) => {
   });
 };
 
-describe('MsSelect labelInValue', () => {
+describe('NeoSelect labelInValue', () => {
   test('labelInValue未开启，初始化以及选择功能正常', async () => {
     await setup('1');
     const valueNode = screen.getByTestId('value');

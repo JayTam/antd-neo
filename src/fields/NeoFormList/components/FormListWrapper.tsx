@@ -1,13 +1,13 @@
-import { MsForm } from '@jaytam/antd-ms/components';
-import { mergeNamePath } from '@jaytam/antd-ms/components/MsForm/utils/namePath';
+import { NeoForm } from 'antd-neo/components';
+import { mergeNamePath } from 'antd-neo/components/NeoForm/utils/namePath';
 import type { FormListFieldData, FormListOperation } from 'antd';
 import { Form, message } from 'antd';
 import type { NamePath } from 'rc-field-form/lib/interface';
 import { isFunction, isNumber } from 'lodash-es';
-import type { FormTableProps } from '../../MsFormTable/types';
+import type { FormTableProps } from '../../NeoFormTable/types';
 import type { FormListOperationAction, FormListProps } from '../types';
-import { MsFormListContext } from '../context';
-import { replaceMessage, useLocale } from '@jaytam/antd-ms/locale';
+import { NeoFormListContext } from '../context';
+import { replaceMessage, useLocale } from 'antd-neo/locale';
 
 type FormListWrapperProps = (FormListProps & FormTableProps) & {
   children?: (
@@ -44,7 +44,7 @@ const FormListWrapper = (props: FormListWrapperProps) => {
 
   const formListName = formItemProps?.name;
 
-  const { currentLocale } = useLocale('MsFormList');
+  const { currentLocale } = useLocale('NeoFormList');
 
   const form = Form.useFormInstance();
 
@@ -67,7 +67,7 @@ const FormListWrapper = (props: FormListWrapperProps) => {
     });
 
   return (
-    <MsFormListContext.Provider
+    <NeoFormListContext.Provider
       value={{
         inContext: true,
         formItemProps,
@@ -86,19 +86,19 @@ const FormListWrapper = (props: FormListWrapperProps) => {
               originOperation.remove(index);
               /** 后面同步修改 ValueEnum */
               const listValue = form.getFieldValue([
-                MsForm.VALUE_ENUM_SYNC_BASE_PATH,
+                NeoForm.VALUE_ENUM_SYNC_BASE_PATH,
                 formListName,
               ]);
               if (listValue) {
                 listValue?.splice(index, 1);
-                form.setFieldValue([MsForm.VALUE_ENUM_SYNC_BASE_PATH, formListName], listValue);
+                form.setFieldValue([NeoForm.VALUE_ENUM_SYNC_BASE_PATH, formListName], listValue);
               }
             },
             move: (from, to) => {
               originOperation.move(from, to);
               /** 后面同步修改 ValueEnum */
               const listValue = form.getFieldValue([
-                MsForm.VALUE_ENUM_SYNC_BASE_PATH,
+                NeoForm.VALUE_ENUM_SYNC_BASE_PATH,
                 formListName,
               ]);
               if (listValue) {
@@ -106,7 +106,7 @@ const FormListWrapper = (props: FormListWrapperProps) => {
                 const toValue = listValue[to];
                 listValue?.splice(to, 1, formValue);
                 listValue?.splice(from, 1, toValue);
-                form.setFieldValue([MsForm.VALUE_ENUM_SYNC_BASE_PATH, formListName], listValue);
+                form.setFieldValue([NeoForm.VALUE_ENUM_SYNC_BASE_PATH, formListName], listValue);
               }
             },
           };
@@ -172,7 +172,7 @@ const FormListWrapper = (props: FormListWrapperProps) => {
           return children?.(fields, originOperation, meta, action);
         }}
       </Form.List>
-    </MsFormListContext.Provider>
+    </NeoFormListContext.Provider>
   );
 };
 

@@ -1,5 +1,5 @@
 ---
-title: MsLayout
+title: NeoLayout
 subtitle: 布局
 description: 整合左侧菜单和面包屑与一体的布局组件。
 toc: content
@@ -24,7 +24,7 @@ group:
 
 ## API
 
-### MsLayout
+### NeoLayout
 
 | 参数 | 说明 | 类型 | 默认值 | 版本号 |
 | --- | --- | --- | --- | --- |
@@ -44,8 +44,8 @@ group:
 | menu | 自定义导航菜单 | `ReactNode` | - |
 | breadcrumb | 自定义面包屑 | `ReactNode` | - |
 | children | 内容区域 | `ReactNode` | - |
-| style | MsLayout 样式 | `CSSProperties` | - |
-| className | MsLayout 类名 | `string` | - |
+| style | NeoLayout 样式 | `CSSProperties` | - |
+| className | NeoLayout 类名 | `string` | - |
 | routesParams | 配置动态路由的真实替换数据 | `Record<string, string>` | - |
 
 ### RoutesItem
@@ -62,7 +62,7 @@ group:
 | hidden | 是否在菜单中隐藏，如果搭配 childShow=true，匹配到 childShow=true 的路径，此时该路由会在菜单中单独显示 | `boolean` | - |
 | link | 超链接 | `string` | - |
 | preventDefault | 超链接阻止默认行为 | `boolean` | - |
-| childShow | 使用场景，在左侧菜单不展示此路由，当 childShow=true,当前页面匹配到此路由，内容区域内放置 MsLayout.Menu 时 会展示此路由以及兄弟路由 (常常用于子路由在详情页渲染，而不在左侧主菜单渲染) | `boolean` | - |
+| childShow | 使用场景，在左侧菜单不展示此路由，当 childShow=true,当前页面匹配到此路由，内容区域内放置 NeoLayout.Menu 时 会展示此路由以及兄弟路由 (常常用于子路由在详情页渲染，而不在左侧主菜单渲染) | `boolean` | - |
 | redirect | 重定向路由， 只能用于 path='/'的路由 | `string` | - |
 | roles | 当前路由角色 | `string[]` | - |
 | alias | 收缩状态菜单的展示文字 | `string` | - | 2.2.1 |

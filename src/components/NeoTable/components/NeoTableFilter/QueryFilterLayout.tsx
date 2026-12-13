@@ -52,7 +52,7 @@ function QueryFilterLayout(props: QueryFilterLayoutProps) {
           <div style={{ paddingBottom: TABLE_SPACE }}>{menuRender}</div>
         )}
         {isUndefined(barRender) ? (
-          <div className="ms-table-filter">
+          <div className="neo-table-filter">
             <Row
               {...baseRowProps}
               justify="space-between"
@@ -85,7 +85,7 @@ function QueryFilterLayout(props: QueryFilterLayoutProps) {
   return (
     <>
       {isUndefined(barRender) ? (
-        <div className="ms-table-filter">
+        <div className="neo-table-filter">
           <Row
             {...baseRowProps}
             justify="space-between"

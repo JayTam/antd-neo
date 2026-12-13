@@ -4,7 +4,7 @@ import React, { useEffect, useMemo, useRef } from 'react';
 import type { MonacoDiffEditorProps } from './types';
 import { noop, processSize } from './utils';
 
-const MsDiffEditor = React.forwardRef<HTMLInputElement, MonacoDiffEditorProps>((props, ref) => {
+const NeoDiffEditor = React.forwardRef<HTMLInputElement, MonacoDiffEditorProps>((props, ref) => {
   const {
     width = '100%',
     height = '100%',
@@ -246,4 +246,4 @@ const MsDiffEditor = React.forwardRef<HTMLInputElement, MonacoDiffEditorProps>((
   return <div ref={containerElement} style={style} />;
 });
 
-export default MsDiffEditor;
+export default NeoDiffEditor;

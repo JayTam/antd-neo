@@ -2,8 +2,8 @@
  * title: 基本使用
  * description:
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsForm } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { NeoForm } from 'antd-neo';
 import { DeleteOutlined } from '@ant-design/icons';
 
 export default () => {
@@ -11,7 +11,7 @@ export default () => {
     console.log('submit', values);
   };
 
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '用户上传',
       dataIndex: 'upload',
@@ -120,5 +120,5 @@ export default () => {
     },
   ];
 
-  return <MsForm onFinish={onFinish} columns={columns} labelCol={{ flex: '140px' }} />;
+  return <NeoForm onFinish={onFinish} columns={columns} labelCol={{ flex: '140px' }} />;
 };

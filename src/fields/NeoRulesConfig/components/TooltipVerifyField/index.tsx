@@ -1,5 +1,5 @@
 import React, { useMemo, useRef, useState, useCallback, memo } from 'react';
-import { MsField, valueEnumToOptions } from '@jaytam/antd-ms';
+import { NeoField, valueEnumToOptions } from 'antd-neo';
 import { ExclamationCircleOutlined } from '@ant-design/icons';
 import {
   useCreation,
@@ -18,8 +18,8 @@ import type { BaseRule, RcBasicItem, RcFieldItem } from '../RulesConfig';
 
 import './index.less';
 import dayjs from 'dayjs';
-import { isTimeInstance } from '@jaytam/antd-ms/utils';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { isTimeInstance } from 'antd-neo/utils';
+import { useLocale } from 'antd-neo/locale';
 
 type TooltipVerifyFieldProps = {
   pk: string;
@@ -66,7 +66,7 @@ const TooltipVerifyField: React.FC<TooltipVerifyFieldProps> = ({
 
   const form = Form.useFormInstance();
   const isHovering = useHover(ref);
-  const { currentLocale } = useLocale('MsRulesConfig');
+  const { currentLocale } = useLocale('NeoRulesConfig');
 
   const getFieldRender = useMemo(() => (fieldRender ? { fieldRender } : {}), [fieldRender]);
   const getFieldReadRender = useMemo(
@@ -221,7 +221,7 @@ const TooltipVerifyField: React.FC<TooltipVerifyFieldProps> = ({
   return (
     <>
       {!hiddenField && (
-        <div className="ms-rules-config-field" ref={ref}>
+        <div className="neo-rules-config-field" ref={ref}>
           <Popover
             open={isHovering && tooltipOpen}
             content={
@@ -242,7 +242,7 @@ const TooltipVerifyField: React.FC<TooltipVerifyFieldProps> = ({
               rules={[{ validator: verifyFieldRules }]}
               dependencies={dependencies?.map((depIndex) => `${pk}_${depIndex}`) ?? []}
             >
-              <MsField
+              <NeoField
                 {...other}
                 {...getFieldRender}
                 {...getFieldReadRender}

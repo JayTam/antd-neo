@@ -1,6 +1,6 @@
-import type { MsFormColumnType } from '@jaytam/antd-ms';
-import { MsForm, type MsFormProps } from '@jaytam/antd-ms';
-import { asyncRenderPreset } from '@jaytam/antd-ms/tests/utils';
+import type { NeoFormColumnType } from 'antd-neo';
+import { NeoForm, type NeoFormProps } from 'antd-neo';
+import { asyncRenderPreset } from 'antd-neo/tests/utils';
 import { fireEvent, renderHook } from '@testing-library/react';
 import dayjs from 'dayjs';
 import useFormRequest from '../hooks/useFormRequest';
@@ -13,7 +13,7 @@ import { Form } from 'antd';
  * @param valueType 字段类型
  * @returns
  */
-function genColumn(valueType: MsFormColumnType['valueType']): MsFormColumnType {
+function genColumn(valueType: NeoFormColumnType['valueType']): NeoFormColumnType {
   return {
     title: valueType,
     dataIndex: valueType,
@@ -22,7 +22,7 @@ function genColumn(valueType: MsFormColumnType['valueType']): MsFormColumnType {
 }
 
 /** 基础类型的 columns 配置，便于后面嵌套  */
-const baseColumns: MsFormProps['columns'] = [
+const baseColumns: NeoFormProps['columns'] = [
   // 字符串
   genColumn('text'),
   // 数字
@@ -47,7 +47,7 @@ const baseColumns: MsFormProps['columns'] = [
 ];
 
 /** 预设 columns */
-const columns: MsFormProps['columns'] = [
+const columns: NeoFormProps['columns'] = [
   ...baseColumns,
   {
     title: 'formList',
@@ -173,7 +173,7 @@ function genTestData(valuesNormal = false) {
 
 type TestActionType = { getFormInstance: () => FormInstance; getFinishValues: () => any };
 
-type TestProps = MsFormProps & { testRef?: React.Ref<TestActionType> };
+type TestProps = NeoFormProps & { testRef?: React.Ref<TestActionType> };
 
 function Test(props: TestProps) {
   const { testRef, ...restProps } = props;
@@ -186,7 +186,7 @@ function Test(props: TestProps) {
   }));
 
   return (
-    <MsForm
+    <NeoForm
       {...restProps}
       form={form}
       onFinish={async (values) => {
@@ -196,7 +196,7 @@ function Test(props: TestProps) {
   );
 }
 
-async function setup(props?: MsFormProps) {
+async function setup(props?: NeoFormProps) {
   const ref = createRef<TestActionType>();
 
   const result = await asyncRenderPreset(<Test columns={columns} testRef={ref} {...props} />);

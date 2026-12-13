@@ -1,5 +1,5 @@
 import { LeftOutlined, RightOutlined } from '@ant-design/icons';
-import { replaceMessage, useLocale } from '@jaytam/antd-ms/locale';
+import { replaceMessage, useLocale } from 'antd-neo/locale';
 import { Button, Space } from 'antd';
 import { max } from 'lodash-es';
 
@@ -13,7 +13,7 @@ type PaginationProps = {
 function Pagination(props: PaginationProps) {
   const { current = 1, pageSize = 10, total = 0, onChange } = props;
 
-  const { currentLocale } = useLocale('MsPaginationSelect');
+  const { currentLocale } = useLocale('NeoPaginationSelect');
   // 最小1页
   const totalPage = max([Math.ceil(total / pageSize), 1]) ?? 1;
 

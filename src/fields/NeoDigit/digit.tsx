@@ -6,17 +6,17 @@ import { useComposeRef } from 'rc-util/lib/ref';
 
 import type { Ref } from 'react';
 import { forwardRef, useContext, useMemo, useRef, useState } from 'react';
-import type { DigitProps, MsDigitRef } from './types';
+import type { DigitProps, NeoDigitRef } from './types';
 
 import { useUpdateEffect } from 'ahooks';
 import './index.less';
 
-const Digit = forwardRef((props: DigitProps, ref: Ref<MsDigitRef>) => {
+const Digit = forwardRef((props: DigitProps, ref: Ref<NeoDigitRef>) => {
   const { className, style, onFocus, onBlur, onSearch, value, onChange, max, min, disabled } =
     props;
   const context = useContext(ConfigProvider.ConfigContext);
   const prefixCls = context.getPrefixCls();
-  const innerRef = useRef<MsDigitRef>(null);
+  const innerRef = useRef<NeoDigitRef>(null);
   const composeRef = useComposeRef(ref, innerRef);
 
   const [focused, setFocused] = useState(false);
@@ -93,18 +93,18 @@ const Digit = forwardRef((props: DigitProps, ref: Ref<MsDigitRef>) => {
   return (
     <span
       className={cls(
-        'ms-digit',
-        focused ? 'ms-digit-focused' : undefined,
-        disabled ? 'ms-digit-disabled' : undefined,
+        'neo-digit',
+        focused ? 'neo-digit-focused' : undefined,
+        disabled ? 'neo-digit-disabled' : undefined,
         className,
       )}
       style={style}
     >
       <MinusOutlined
         className={cls(
-          'ms-digit-btn',
-          'ms-digit-minus-btn',
-          disabled || disabledMinus ? 'ms-digit-btn-disabled' : undefined,
+          'neo-digit-btn',
+          'neo-digit-minus-btn',
+          disabled || disabledMinus ? 'neo-digit-btn-disabled' : undefined,
         )}
         onClick={handleClickMinus}
         role="button"
@@ -113,7 +113,7 @@ const Digit = forwardRef((props: DigitProps, ref: Ref<MsDigitRef>) => {
         {...omit(props, 'onSearch')}
         variant="borderless"
         controls
-        className="ms-digit-input"
+        className="neo-digit-input"
         ref={composeRef}
         onChange={(event) => {
           onChange?.(event);
@@ -135,9 +135,9 @@ const Digit = forwardRef((props: DigitProps, ref: Ref<MsDigitRef>) => {
       />
       <PlusOutlined
         className={cls(
-          'ms-digit-btn',
-          'ms-digit-plus-btn',
-          disabled || disabledPlus ? 'ms-digit-btn-disabled' : undefined,
+          'neo-digit-btn',
+          'neo-digit-plus-btn',
+          disabled || disabledPlus ? 'neo-digit-btn-disabled' : undefined,
         )}
         onClick={handleClickPlus}
         role="button"

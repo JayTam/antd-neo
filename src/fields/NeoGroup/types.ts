@@ -1,9 +1,9 @@
-import type { MsTitleProps } from '@jaytam/antd-ms/components/MsTitle/types';
+import type { NeoTitleProps } from 'antd-neo/components/NeoTitle/types';
 import type { TooltipProps } from 'antd';
 import type { CSSProperties, ReactNode } from 'react';
-import type { MsFieldBasePropsWithGroup } from '../../components/MsField/types';
+import type { NeoFieldBasePropsWithGroup } from '../../components/NeoField/types';
 
-export type GroupProps = MsTitleProps & {
+export type GroupProps = NeoTitleProps & {
   id?: string;
   /** 容器背景类型 */
   containerType?: 'background' | 'line';
@@ -25,6 +25,6 @@ export type GroupProps = MsTitleProps & {
   contentStyle?: CSSProperties;
 };
 
-export type MsGroupProps = MsFieldBasePropsWithGroup<GroupProps>;
+export type NeoGroupProps = NeoFieldBasePropsWithGroup<GroupProps>;
 
-export type MsGroupRef = HTMLDivElement;
+export type NeoGroupRef = HTMLDivElement;

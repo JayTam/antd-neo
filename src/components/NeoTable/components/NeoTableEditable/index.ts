@@ -1,11 +1,11 @@
 import EditingActionController from './EditingActionController';
-import MsTableEditableCell from './MsTableEditableCell';
-import MsTableEditableContainer from './MsTableEditableContainer';
-import MsTableEditableRow from './MsTableEditableRow';
+import NeoTableEditableCell from './NeoTableEditableCell';
+import NeoTableEditableContainer from './NeoTableEditableContainer';
+import NeoTableEditableRow from './NeoTableEditableRow';
 
 export {
-  MsTableEditableCell,
-  MsTableEditableRow,
-  MsTableEditableContainer,
+  NeoTableEditableCell,
+  NeoTableEditableRow,
+  NeoTableEditableContainer,
   EditingActionController,
 };

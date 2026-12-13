@@ -1,11 +1,11 @@
 import { FilterOutlined } from '@ant-design/icons';
-import { PopoverContext } from '@jaytam/antd-ms/components/MsTable/contexts/popover';
+import { PopoverContext } from 'antd-neo/components/NeoTable/contexts/popover';
 import { Badge, Button, Popover } from 'antd';
 import { useImperativeHandle, useRef, useState } from 'react';
 import EditForm from '../EditorForm';
 import './index.less';
 import type { PopoverFormProps } from './types';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 function PopoverForm<P, R, D>(props: PopoverFormProps<P, R, D>) {
   const {
@@ -54,9 +54,9 @@ function PopoverForm<P, R, D>(props: PopoverFormProps<P, R, D>) {
 
   return (
     <PopoverContext.Provider value={{ popoverRef: popoverRef }}>
-      <Badge className="ms-table-filter-num-badge" color="#388eff" count={filterNum}>
+      <Badge className="neo-table-filter-num-badge" color="#388eff" count={filterNum}>
         <Popover
-          overlayClassName="ms-popover-form-wrapper"
+          overlayClassName="neo-popover-form-wrapper"
           open={clickOpen}
           onOpenChange={handleOpen}
           placement="bottom"

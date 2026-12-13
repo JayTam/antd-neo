@@ -1,52 +1,52 @@
 @font-size-base: 14px;
 @ant-prefix: ant;
 
-.ms-status {
+.neo-status {
   display: inline-flex;
   align-items: center;
 
-  .ms-status-text {
+  .neo-status-text {
     font-size: @font-size-base;
   }
 }
 
 .@{ant-prefix}-tag {
-  &.ms-status-tag {
+  &.neo-status-tag {
     margin-right: 0;
     padding: 4px 8px;
     font-size: 12px;
     line-height: 16px;
     border: none;
 
-    & + .ms-status-tag {
+    & + .neo-status-tag {
       margin-left: 8px;
     }
   }
 
-  &.ms-status-tag-xm {
+  &.neo-status-tag-xm {
     padding: 2px 6px;
   }
 
-  &.ms-status-tag-m {
+  &.neo-status-tag-m {
     padding: 6px 8px;
   }
 
-  &.ms-status-tag-lg {
+  &.neo-status-tag-lg {
     padding: 8px 12px;
   }
 }
 
-.ms-status-close {
+.neo-status-close {
   display: none;
 }
 
-.ms-status-text {
+.neo-status-text {
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
 }
 
-.ms-status-ellipsis {
+.neo-status-ellipsis {
   display: inline-flex;
   width: 88px;
 
@@ -54,13 +54,13 @@
     display: none;
   }
 
-  .ms-status-text {
+  .neo-status-text {
     display: inline-block;
     width: 100%;
   }
 }
 
-.ms-status-round {
+.neo-status-round {
   flex-shrink: 0;
   width: 8px;
   height: 8px;
@@ -69,7 +69,7 @@
   border-radius: 8px;
 }
 
-.ms-status-processing {
+.neo-status-processing {
   animation: blink 2s linear infinite;
 }
 
@@ -87,7 +87,7 @@
   }
 }
 
-.ms-status-close-icon {
+.neo-status-close-icon {
   margin-left: 8px;
   color: rgba(0, 0, 0, 0.45);
   font-size: 10px;
@@ -98,7 +98,7 @@
   }
 }
 
-.ms-status-tooltip {
+.neo-status-tooltip {
   margin-left: 4px;
   font-size: 12px;
 }

@@ -1,7 +1,7 @@
 import { createContext, useContext } from 'react';
 import type { RoutesItem } from './types';
 
-export type MsLayoutContextProps = {
+export type NeoLayoutContextProps = {
   // 主菜单折叠
   collapsed: boolean;
   // 子菜单折叠
@@ -19,7 +19,7 @@ export type MsLayoutContextProps = {
   routes?: RoutesItem[];
 };
 
-export const MsLayoutContext = createContext<MsLayoutContextProps>({
+export const NeoLayoutContext = createContext<NeoLayoutContextProps>({
   collapsed: true,
   childCollapsed: false,
   haveChildRouters: false,
@@ -30,6 +30,6 @@ export const MsLayoutContext = createContext<MsLayoutContextProps>({
   menuWidth: 0,
 });
 
-export function useMsLayout() {
-  return useContext(MsLayoutContext);
+export function useNeoLayout() {
+  return useContext(NeoLayoutContext);
 }

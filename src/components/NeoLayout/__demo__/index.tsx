@@ -3,12 +3,12 @@
  * iframe: 600
  */
 
-import type { MsLayoutRoutes } from '@jaytam/antd-ms';
-import { MsLayout } from '@jaytam/antd-ms';
+import type { NeoLayoutRoutes } from 'antd-neo';
+import { NeoLayout } from 'antd-neo';
 import { Card, Select } from 'antd';
 
 export default () => {
-  const routes: MsLayoutRoutes = [
+  const routes: NeoLayoutRoutes = [
     {
       path: '/',
       exact: true,
@@ -89,10 +89,10 @@ export default () => {
     },
   ];
   return (
-    <MsLayout
+    <NeoLayout
       routes={routes}
       title="文件存储NAS"
-      className="ms-layout-demo"
+      className="neo-layout-demo"
       onClick={(e) => {
         console.log(e, 888);
       }}
@@ -127,6 +127,6 @@ export default () => {
       }
     >
       <Card style={{ height: '500px' }}>我是内容渲染区域</Card>
-    </MsLayout>
+    </NeoLayout>
   );
 };

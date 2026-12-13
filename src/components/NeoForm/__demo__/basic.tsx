@@ -2,9 +2,9 @@
  * title: 基本使用
  * description:
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
 
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoForm } from 'antd-neo';
 
 const enumRequest = (params: any) => {
   console.log('enum request', params);
@@ -27,7 +27,7 @@ export default () => {
     console.log('submit', values);
   };
 
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -62,5 +62,5 @@ export default () => {
     },
   ];
 
-  return <MsForm valuesNormal onFinish={onFinish} columns={columns} />;
+  return <NeoForm valuesNormal onFinish={onFinish} columns={columns} />;
 };

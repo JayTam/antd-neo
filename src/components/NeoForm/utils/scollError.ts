@@ -1,11 +1,11 @@
 import { isArray, isEqual, isNil } from 'lodash-es';
-import type { MsFormColumns } from '..';
+import type { NeoFormColumns } from '..';
 import { LIST_VALUE_TYPES } from '../constants';
 import type { NamePath } from 'rc-field-form/lib/interface';
 import type { FormInstance, FormProps } from 'antd';
 
-export function findFormTabsNamePathList(columns: MsFormColumns = []) {
-  const resultColumns: MsFormColumns = [];
+export function findFormTabsNamePathList(columns: NeoFormColumns = []) {
+  const resultColumns: NeoFormColumns = [];
 
   columns?.forEach((column) => {
     const component = column.valueType ?? 'text';
@@ -25,7 +25,7 @@ export function findFormTabsNamePathList(columns: MsFormColumns = []) {
  * @param columns
  * @returns
  */
-export function getFormTabsNamePath(namePath: NamePath, columns: MsFormColumns = []) {
+export function getFormTabsNamePath(namePath: NamePath, columns: NeoFormColumns = []) {
   const formTabsNamePathList = findFormTabsNamePathList(columns);
 
   for (const formTabsNamePath of formTabsNamePathList) {
@@ -39,7 +39,7 @@ export function scrollToError(config: {
   error: any;
   scrollToFirstError: FormProps['scrollToFirstError'];
   form: FormInstance;
-  columns: MsFormColumns;
+  columns: NeoFormColumns;
 }) {
   const { error, scrollToFirstError, form, columns = [] } = config;
 

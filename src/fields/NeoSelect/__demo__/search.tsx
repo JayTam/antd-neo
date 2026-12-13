@@ -2,7 +2,7 @@
  * title: 服务端搜索
  * description: 设置 `fieldProps.requestSearchKey` 开启服务端筛选同时关闭前端筛选，每次输入会重新请求并携带上 `requestSearchKey` 参数
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 
 const enumRequest = (params: any) => {
   console.log('enumRequest', params);
@@ -21,7 +21,7 @@ const enumRequest = (params: any) => {
 
 export default () => {
   return (
-    <MsField
+    <NeoField
       valueType="select"
       request={enumRequest}
       fieldProps={{

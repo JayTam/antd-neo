@@ -1,20 +1,20 @@
 import { DatePicker } from 'antd';
 import { forwardRef, useMemo } from 'react';
 
-import { FORMATE_TYPE, formateTime } from '../../components/MsField/tools/formateDate';
+import { FORMATE_TYPE, formateTime } from '../../components/NeoField/tools/formateDate';
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
 
 import './index.less';
 
-import type { MsDateProps, MsDateRef } from './types';
-import { useFieldPopupContainer } from '@jaytam/antd-ms/hooks';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import type { NeoDateProps, NeoDateRef } from './types';
+import { useFieldPopupContainer } from 'antd-neo/hooks';
+import { useLocale } from 'antd-neo/locale';
 
-const MsDate = forwardRef((props: MsDateProps, ref: MsDateRef) => {
+const NeoDate = forwardRef((props: NeoDateProps, ref: NeoDateRef) => {
   const { fieldProps = {} } = props;
   const { getPopupContainer } = useFieldPopupContainer();
-  const { currentLocale } = useLocale('MsField');
+  const { currentLocale } = useLocale('NeoField');
 
   // 只读模式的时间格式化类型
   const formate = useMemo(() => {
@@ -44,4 +44,4 @@ const MsDate = forwardRef((props: MsDateProps, ref: MsDateRef) => {
   return useModeRender(props, editDom, readDom);
 });
 
-export default enhanceField(MsDate);
+export default enhanceField(NeoDate);

@@ -1,5 +1,5 @@
 import { forOwn, isEmpty } from 'lodash-es';
-import type { MsFormColumns } from '../../MsForm';
+import type { NeoFormColumns } from '../../NeoForm';
 import type { QueryType } from '../types';
 
 /**
@@ -8,7 +8,7 @@ import type { QueryType } from '../types';
  * @param query
  * @returns
  */
-function useFilterNumber<D>(columns: MsFormColumns<D> = [], query: QueryType = {}) {
+function useFilterNumber<D>(columns: NeoFormColumns<D> = [], query: QueryType = {}) {
   let count = 0;
   const keys = columns
     .filter((column: any) => column.search || column.filters)

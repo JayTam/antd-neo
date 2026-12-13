@@ -1,5 +1,5 @@
 ---
-title: MsForm
+title: NeoForm
 subtitle: 表单
 description: Schema 表单，可快速配置出各种表单。
 toc: content
@@ -12,7 +12,7 @@ group:
 
 ## 组件介绍
 
-MsForm 基于 MsTable 的 columns 配置体系实现统一性设计，针对企业级表单场景进行增强封装。通过标准化配置同步支持 ​**抽屉表单、弹窗表单、分步表单** 等布局模式，开发者仅需调整布局类型参数即可切换形态，同时提供以下核心能力：
+NeoForm 基于 NeoTable 的 columns 配置体系实现统一性设计，针对企业级表单场景进行增强封装。通过标准化配置同步支持 ​**抽屉表单、弹窗表单、分步表单** 等布局模式，开发者仅需调整布局类型参数即可切换形态，同时提供以下核心能力：
 
 - **​ 声明式异步数据绑定**：自动管理请求时序、加载状态与异常处理（无需手动维护 loading/error 状态）
 - **​ 动态表单引擎**：支持字段级联更新、跨步骤数据传递、条件渲染等复杂交互
@@ -30,29 +30,29 @@ MsForm 基于 MsTable 的 columns 配置体系实现统一性设计，针对企�
 
 | 参数 | 说明 | 类型 | 默认值 | 版本号 |
 | --- | --- | --- | --- | --- |
-| valuesNormal | 表单值正常，不再转换成字符串，默认未开启。<br>由于历史原因 MsForm 的初始值，以及 column.valueEnum 的值都会自动转换成字符串，现在这个配置关闭这种行为。 | `boolean` | - | 2.21.8 |
+| valuesNormal | 表单值正常，不再转换成字符串，默认未开启。<br>由于历史原因 NeoForm 的初始值，以及 column.valueEnum 的值都会自动转换成字符串，现在这个配置关闭这种行为。 | `boolean` | - | 2.21.8 |
 | **布局** |  |  |  |  |
 | title | 表单标题 | `ReactNode` | - |
 | titleType | 标题样式类型，仅 `noCard=true` 作为子容器生效 | `gradient` \| `common` \| `flag`\| `block` | gradient |
 | noCard | 关闭 Card 组件包裹 | `boolean` | - |
 | divider | 间隔，`noCard=true`作为子容器才生效，`true` 是空白间隔，`line` 是分割线间隔 | `boolean` \| `'line'` | - |
 | mode | 只读和编辑模式，`column.mode` 的优先级更高 | `'edit' \| 'read'` | 'edit' |
-| emptyText | 只读模式的缺省提示。emptyText 作用于整个 MsForm，column.emptyText 仅作用于当前字段 | `ReactNode` | '-' |
-| columnSet | 显示字段相关设置 | [MsFormColumnSetType](#columnset) | '-' |
+| emptyText | 只读模式的缺省提示。emptyText 作用于整个 NeoForm，column.emptyText 仅作用于当前字段 | `ReactNode` | '-' |
+| columnSet | 显示字段相关设置 | [NeoFormColumnSetType](#columnset) | '-' |
 | column | 响应式布局，一行的 `FormItem` 数量，可以写成像素值或支持响应式的对象写法 `{ xs: 8, sm: 16, md: 24}` | `number \| ColProps` | 1 |
 | rowProps | 表单项是栅格布局，可配置表单项之间的间隔 | `RowProps` | {gutter:24} | 2.20.3 |
 | successNotify | 默认开启成功提示, 提示内容为 `操作成功` | `boolean` | true |
 | successNotifyProps | 自定义成功的消息内容 | [NotifyArgsProps](https://4x.ant.design/components/notification-cn/#API) | { message: "操作成功" } |
-| getPopupContainer | 表单中字段组件的 getPopupContainer 统一设置，注意仅对 MsField 组件生效，直接使用 Antd Select 无效。 | `(triggerNode: HTMLElement) => HTMLElement` | (triggerNode) => triggerNode.parentElement | 2.23.4 |
+| getPopupContainer | 表单中字段组件的 getPopupContainer 统一设置，注意仅对 NeoField 组件生效，直接使用 Antd Select 无效。 | `(triggerNode: HTMLElement) => HTMLElement` | (triggerNode) => triggerNode.parentElement | 2.23.4 |
 | **表单类型** |  |  |  |
 | formType | 表单类型，支持普通表单，弹窗表单，抽屉表单，分步表单，弹窗分步表单，抽屉分步表单 | `'Form' \| 'StepsForm' \|` <br> `'ModalForm' \| 'DrawerForm' \|` <br>` 'ModalStepsForm' \| 'DrawerStepsForm'` | Form |
-| columns | 表单项配置，当 `Form \| ModalForm \| DrawerForm` 生效 | [MsFormColumnType ](#column)`[]` | - |
-| modalProps | 弹窗参数，当 `ModalForm \| ModalStepsForm` 生效 | [MsModalProps](/components/ms-modal#api) | - |
-| drawerProps | 抽屉参数，当 `DrawerForm \| DrawerStepsForm` 生效 | [MsDrawerProps](/components/ms-drawer#api) | - |
-| stepsProps | 分步器参数，当 `StepsForm \| ModalStepsForm \| DrawerStepsForm` 生效 | [Steps](/components/ms-form#steps) | - |
-| steps | 分步表单配置，当 `StepsForm \| ModalStepsForm \| DrawerStepsForm` 生效 | [MsFormStepsProps](/components/ms-form#stepitem)`[]` | - |
+| columns | 表单项配置，当 `Form \| ModalForm \| DrawerForm` 生效 | [NeoFormColumnType ](#column)`[]` | - |
+| modalProps | 弹窗参数，当 `ModalForm \| ModalStepsForm` 生效 | [NeoModalProps](/components/neo-modal#api) | - |
+| drawerProps | 抽屉参数，当 `DrawerForm \| DrawerStepsForm` 生效 | [NeoDrawerProps](/components/neo-drawer#api) | - |
+| stepsProps | 分步器参数，当 `StepsForm \| ModalStepsForm \| DrawerStepsForm` 生效 | [Steps](/components/neo-form#steps) | - |
+| steps | 分步表单配置，当 `StepsForm \| ModalStepsForm \| DrawerStepsForm` 生效 | [NeoFormStepsProps](/components/neo-form#stepitem)`[]` | - |
 | **提交** |  |  |  |
-| submitter | 提交相关的配置 | [Submitter](/components/ms-form#submitter) | - |
+| submitter | 提交相关的配置 | [Submitter](/components/neo-form#submitter) | - |
 | onFinish | 提交表单且数据验证成功后回调事件 | `(values: object) => void` | - |
 | omitNilValues | 剔除 `null` 和 `undefined`，只影响 onFinish，不影响 form 获取的值 | `boolean` | true |
 | omitEmptyValues | 剔除空元素，只影响 onFinish，不影响 form 获取的值 | `boolean` | false |
@@ -80,10 +80,10 @@ MsForm 基于 MsTable 的 columns 配置体系实现统一性设计，针对企�
 | colSize | 仅`search.filterType = search \| filter`生效， 在 Grid 布局中占几列 | `number` | 1 |
 | colProps | 透传 Col 组件的 props | [ColProps](https://4x.ant.design/components/grid-cn/#Col) | - |
 | **表单项** |  |  |  |
-| valueType | 值的类型，会用不同类型组件渲染 | [ValueType](/components/ms-field#组件列表) | text |
+| valueType | 值的类型，会用不同类型组件渲染 | [ValueType](/components/neo-field#组件列表) | text |
 | valuePrimitiveType | 提交给后端的数据类型，不指定的话都是 string 类型 | `number \| boolean` | - |
 | formItemProps | 透传 Form.Item 组件的 props | [FormItemProps](https://4x.ant.design/components/form-cn#formitem) \| `(form) => FormItemProps` | - |
-| fieldProps | 透传 表单项(field) 组件的 props , 具体文档查看 [MsField](/components/ms-field#msfield---表单项) | `object \| (form) => object` | - |
+| fieldProps | 透传 表单项(field) 组件的 props , 具体文档查看 [NeoField](/components/neo-field#neofield---表单项) | `object \| (form) => object` | - |
 | initialValue | 查询表单项初始值，和 `formItemProps.initialValue`效果一样 | `any` | - |
 | dependencies | 所依赖项的值发生变化时，将触发函数 `params \| hideInForm \| fieldProps \| fieldRender \| formItemProps \| formItemProps.rules.ruleRender` 重新执行。<br> **注意**: `form.setFieldValue` 不会触发 `dependencies` 更新，但是 `form.setFieldsValue` 可以。 | `string[]` | - |
 | shouldUpdate | 补充 `dependencies` 无法实现的场景，效果和 `dependencies` 一样 | `boolean \| (prevValue, curValue) => boolean` | false |
@@ -92,18 +92,18 @@ MsForm 基于 MsTable 的 columns 配置体系实现统一性设计，针对企�
 | hideInForm | 在 Form 中不展示此项 | `boolean \| (form) => boolean` | false |
 | **自定义** |  |  |  |
 | mode | 只读和编辑模式 | `'edit' \| 'read'` | 'edit' |
-| emptyText | 只读模式的缺省提示。emptyText 作用于整个 MsForm，column.emptyText 仅作用于当前字段 | `ReactNode` | '-' |
+| emptyText | 只读模式的缺省提示。emptyText 作用于整个 NeoForm，column.emptyText 仅作用于当前字段 | `ReactNode` | '-' |
 | fieldRender | 重写**编辑模式**Field 组件 | `ReactNode \| (form, config: {formItemProps, fieldProps}) => ReactNode` | - |
 | fieldReadRender | 重写**只读模式**Field 组件 | `ReactNode \| (form, config: {formItemProps, fieldProps}) => ReactNode` | - |
 | **只读模式特有** |  |  |  |
 | ellipsis | 是否自动缩略 | `boolean` | true |
-| editable | 是否支持编辑，设置 `true` 是用弹窗打开当前字段的编辑框 | `boolean` \| [EditConfig](/components/ms-descriptions#editconfig) | - |
-| copyable | 是否支持复制 | `boolean` \| [CopyConfig](/components/ms-descriptions#copyconfig) | - |
+| editable | 是否支持编辑，设置 `true` 是用弹窗打开当前字段的编辑框 | `boolean` \| [EditConfig](/components/neo-descriptions#editconfig) | - |
+| copyable | 是否支持复制 | `boolean` \| [CopyConfig](/components/neo-descriptions#copyconfig) | - |
 | actions | 自定义操作按钮 | `({label?: ReactNode, title?: string}`<br>`& ButtonProps) []` | - |
 | **枚举/可选项** |  |  |  |
 | valueEnum | 值的枚举，支持三种数据结构 object, map 和 array | `ValueEnum` | - |
 | valueEnumFiledNames | valueEnum 为数组类型时，自定义值的 label、value 字段 | `{ label: string, value: string, children: string }` | { label: label, value: value, children: children } |
-| valueEnumSyncToForm | 自动创建一个 `[MsForm.VALUE_ENUM_SYNC_BASE_PATH, dataIndex]` 的隐藏字段，当选中之后会将整个 option 设置到这个隐藏字段。若其他字段依赖该隐藏字段时：<br>依赖声明：`dependencies=[dataIndex]`，<br>值获取： `form.getFieldValue([MsForm.VALUE_ENUM_SYNC_BASE_PATH, dataIndex])` | `boolean` | false |
+| valueEnumSyncToForm | 自动创建一个 `[NeoForm.VALUE_ENUM_SYNC_BASE_PATH, dataIndex]` 的隐藏字段，当选中之后会将整个 option 设置到这个隐藏字段。若其他字段依赖该隐藏字段时：<br>依赖声明：`dependencies=[dataIndex]`，<br>值获取： `form.getFieldValue([NeoForm.VALUE_ENUM_SYNC_BASE_PATH, dataIndex])` | `boolean` | false |
 | request | 远程获取 `valueEnum` 的方法 | `(params: object) => Promise<any>` | - |
 | skipRequest | 控制是否跳过触发 `request` | `(params: object) => boolean` | - | 2.21.11 |
 | params | 用于 `request` 查询的额外参数，一旦变化会触发重新加载 | `object \| (form) => object` | - |
@@ -148,7 +148,7 @@ MsForm 基于 MsTable 的 columns 配置体系实现统一性设计，针对企�
 | 参数 | 说明 | 类型 | 默认值 |
 | --- | --- | --- | --- |
 | title | 分步标题 | `ReactNode` | - |
-| columns | 表单项配置 | [MsFormColumnType ](#column)`[]` | - |
+| columns | 表单项配置 | [NeoFormColumnType ](#column)`[]` | - |
 | [...StepItemProps](https://4x.ant.design/components/steps-cn/#StepItem) | 继承 antd StepItemProps |  |  |
 
 ### ColumnSet

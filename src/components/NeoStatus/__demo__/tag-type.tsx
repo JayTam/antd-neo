@@ -4,7 +4,7 @@
  */
 
 import { AccountBookOutlined } from '@ant-design/icons';
-import { MsStatus } from '@jaytam/antd-ms';
+import { NeoStatus } from 'antd-neo';
 import { Space } from 'antd';
 import { useState } from 'react';
 
@@ -24,38 +24,38 @@ export default () => {
       <Space direction="vertical" size="large" wrap>
         <div>
           <h3>基础标签</h3>
-          <MsStatus type="tag">标签一</MsStatus>
+          <NeoStatus type="tag">标签一</NeoStatus>
         </div>
         <div>
           <h3>省略文本的标签</h3>
-          <MsStatus ellipsis type="tag">
+          <NeoStatus ellipsis type="tag">
             可省略文本的标签
-          </MsStatus>
+          </NeoStatus>
         </div>
         <div>
           <h3>带删除的标签</h3>
-          <MsStatus type="tag" closable>
+          <NeoStatus type="tag" closable>
             标签
-          </MsStatus>
+          </NeoStatus>
         </div>
         <div>
           <h3>可选中的标签</h3>
           {tagsData.map((tag) => (
-            <MsStatus
+            <NeoStatus
               checkable
               key={tag}
               checked={selectedTags.indexOf(tag) > -1}
               checkedChange={(checked) => handleChange(tag, checked)}
             >
               {tag}
-            </MsStatus>
+            </NeoStatus>
           ))}
         </div>
         <div>
           <h3>带图标的标签</h3>
-          <MsStatus type="tag" icon={<AccountBookOutlined />}>
+          <NeoStatus type="tag" icon={<AccountBookOutlined />}>
             已逾期
-          </MsStatus>
+          </NeoStatus>
         </div>
       </Space>
     </>

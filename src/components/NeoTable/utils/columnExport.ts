@@ -1,12 +1,12 @@
-import type { ColumnStateListType } from '../components/MsTableColumnContainer/types';
-import type { MsTableColumnType } from '../types';
+import type { ColumnStateListType } from '../components/NeoTableColumnContainer/types';
+import type { NeoTableColumnType } from '../types';
 
 /**
  *
  */
 export function columnExportStateToItems(
   state: ColumnStateListType,
-  allColumns: MsTableColumnType[],
+  allColumns: NeoTableColumnType[],
 ) {
   const ids = state.filter((item) => !item.hidden).map((item) => item.id);
 

@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 
 export type ValidWidth = number | `${number}${'px' | '%'}`; // 定义有效的宽度类型
 
-export type MsModalProps = Omit<ModalProps, 'onOk' | 'onCancel'> & {
+export type NeoModalProps = Omit<ModalProps, 'onOk' | 'onCancel'> & {
   onOk?: () => Promise<any>;
   onCancel?: () => Promise<any>;
   onClose?: () => void;
@@ -18,9 +18,9 @@ export type MsModalProps = Omit<ModalProps, 'onOk' | 'onCancel'> & {
   suffixContentRender?: ReactNode;
 };
 
-export type MsInModalDrawerContext = { inContext: boolean };
+export type NeoInModalDrawerContext = { inContext: boolean };
 
-export type MsModalHandlerType = {
+export type NeoModalHandlerType = {
   open?: (args?: any) => void;
   close?: () => void;
 };

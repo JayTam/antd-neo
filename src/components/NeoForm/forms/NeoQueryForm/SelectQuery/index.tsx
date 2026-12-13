@@ -1,4 +1,4 @@
-import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
+import { cloneDeepWithReactNode } from 'antd-neo/utils';
 import { Col, Form } from 'antd';
 import { get, isFunction, isUndefined } from 'lodash-es';
 import { useMemo, useState } from 'react';
@@ -9,7 +9,7 @@ import './index.less';
 
 import type { NamePath } from 'rc-field-form/lib/interface';
 import type { SelectQueryProps } from './types';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 function SelectQuery<P, R, D>(props: SelectQueryProps<P, R, D>) {
   const {
@@ -21,7 +21,7 @@ function SelectQuery<P, R, D>(props: SelectQueryProps<P, R, D>) {
   } = props;
   const form = Form.useFormInstance();
 
-  const { currentLocale } = useLocale('MsForm');
+  const { currentLocale } = useLocale('NeoForm');
 
   // 处理默认值
   const columns = useMemo(

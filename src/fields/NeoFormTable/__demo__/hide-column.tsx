@@ -2,7 +2,7 @@
  * title: 隐藏列
  * description:
  */
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoForm } from 'antd-neo';
 import { Form } from 'antd';
 
 export default () => {
@@ -11,7 +11,7 @@ export default () => {
   const visible = Form.useWatch('visible', form);
 
   return (
-    <MsForm
+    <NeoForm
       form={form}
       columns={[
         {

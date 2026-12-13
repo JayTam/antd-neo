@@ -1,7 +1,7 @@
-import type { MsDrawerProps } from '../../types';
+import type { NeoDrawerProps } from '../../types';
 import DualColumn from '../DualColumn';
 
-const MsDrawerContainer = (props: MsDrawerProps) => {
+const NeoDrawerContainer = (props: NeoDrawerProps) => {
   const { preContentRender, suffixContentRender, type, children: _children } = props;
 
   const children = (
@@ -20,4 +20,4 @@ const MsDrawerContainer = (props: MsDrawerProps) => {
   return children;
 };
 
-export default MsDrawerContainer;
+export default NeoDrawerContainer;

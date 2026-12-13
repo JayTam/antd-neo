@@ -1,11 +1,11 @@
 import { Card } from 'antd';
 import classNames from 'classnames';
 import type { ReactNode } from 'react';
-import type { MsBasePageProps } from '../../types';
+import type { NeoBasePageProps } from '../../types';
 import './index.less';
 
-function MsPageCardContainer<P, R, D>(
-  props: Omit<MsBasePageProps<P, R, D>, 'children'> & { children?: ReactNode },
+function NeoPageCardContainer<P, R, D>(
+  props: Omit<NeoBasePageProps<P, R, D>, 'children'> & { children?: ReactNode },
 ) {
   const { noCard = false, pageType = 'page', divider, children } = props;
 
@@ -15,8 +15,8 @@ function MsPageCardContainer<P, R, D>(
     return (
       <div
         className={classNames(
-          !isMainPage && divider ? 'ms-sub-page-divider' : undefined,
-          !isMainPage && divider === 'line' ? 'ms-sub-page-divider-line' : undefined,
+          !isMainPage && divider ? 'neo-sub-page-divider' : undefined,
+          !isMainPage && divider === 'line' ? 'neo-sub-page-divider-line' : undefined,
         )}
       >
         {children}
@@ -26,4 +26,4 @@ function MsPageCardContainer<P, R, D>(
   return <Card bodyStyle={{ padding: 20 }}>{children}</Card>;
 }
 
-export default MsPageCardContainer;
+export default NeoPageCardContainer;

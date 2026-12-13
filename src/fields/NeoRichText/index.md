@@ -41,7 +41,7 @@ group:
 
 编辑器所有菜单可参考以下 key，也可参考[菜单配置](https://www.wangeditor.com/v5/menu-config.html)
 
-`bold`, `underline`, `italic`, `through`, `code`, `sub`, `sup`, `clearStyle`, `color`, `bgColor`, `fontSize`, `fontFamily`, `indent`, `delIndent`, `justifyLeft`, `justifyRight`, `justifyCenter`, `justifyJustify`, `lineHeight`, `insertImage`, `deleteImage`, `editImage`, `viewImageLink`, `imageWidth30`, `imageWidth50`, `imageWidth100`, `divider`, `emotion`, `insertLink`, `editLink`, `unLink`, `viewLink`, `codeBlock`, `blockquote`, `headerSelect`, `header1`, `header2`, `header3`, `header4`, `header5`, `todo`, `redo`, `undo`, `fullScreen`, `enter`, `bulletedList`, `numberedList`, `insertTable`, `deleteTable`, `insertTableRow`, `deleteTableRow`, `insertTableCol`, `deleteTableCol`, `tableHeader`, `tableFullWidth`, `insertVideo`, `uploadVideo`, `editVideoSize`, `uploadImage`, `codeSelectLang`, `ms-full-screen`, `ms-reduce-screen`, `ms-edit`, `ms-cancel`
+`bold`, `underline`, `italic`, `through`, `code`, `sub`, `sup`, `clearStyle`, `color`, `bgColor`, `fontSize`, `fontFamily`, `indent`, `delIndent`, `justifyLeft`, `justifyRight`, `justifyCenter`, `justifyJustify`, `lineHeight`, `insertImage`, `deleteImage`, `editImage`, `viewImageLink`, `imageWidth30`, `imageWidth50`, `imageWidth100`, `divider`, `emotion`, `insertLink`, `editLink`, `unLink`, `viewLink`, `codeBlock`, `blockquote`, `headerSelect`, `header1`, `header2`, `header3`, `header4`, `header5`, `todo`, `redo`, `undo`, `fullScreen`, `enter`, `bulletedList`, `numberedList`, `insertTable`, `deleteTable`, `insertTableRow`, `deleteTableRow`, `insertTableCol`, `deleteTableCol`, `tableHeader`, `tableFullWidth`, `insertVideo`, `uploadVideo`, `editVideoSize`, `uploadImage`, `codeSelectLang`, `neo-full-screen`, `neo-reduce-screen`, `neo-edit`, `neo-cancel`
 
 编辑器工具栏菜单组可参考以下 key
 
@@ -52,7 +52,7 @@ FAQ
 在主应用下弹窗中使用富文本编辑器如果遇到以下报错
 
 <div align="left">
-<img src="/MsField/richError.jpeg" width="50%">
+<img src="/NeoField/richError.jpeg" width="50%">
 </div>
 
 :::info{title=解决方案}

@@ -3,13 +3,13 @@
  * description:
  * background: "#f0f3f4"
  */
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
 import request from './utils/request';
 
 function App() {
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: 'id',
       dataIndex: 'id',
@@ -71,11 +71,11 @@ function App() {
       columnSet: {
         groupName: '分组三',
       },
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
-  return <MsTable title="列设置" request={request} columns={columns} />;
+  return <NeoTable title="列设置" request={request} columns={columns} />;
 }
 
 export default App;

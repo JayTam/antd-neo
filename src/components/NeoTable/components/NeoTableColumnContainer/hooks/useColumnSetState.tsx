@@ -1,14 +1,17 @@
 import { useControllableValue } from 'ahooks';
-import type { MsTableColumnStateType } from '../../../types';
-import type { ColumnStateListType, MsTableColumnsWithKey } from '../types';
+import type { NeoTableColumnStateType } from '../../../types';
+import type { ColumnStateListType, NeoTableColumnsWithKey } from '../types';
 import { isFunction, isNil } from 'lodash-es';
 import { useMemo, useState } from 'react';
-import { MsConfigProvider } from '@jaytam/antd-ms';
+import { NeoConfigProvider } from 'antd-neo';
 import { columnsToColumnState } from '../utils/state';
 
-function useColumnSetState(columnSetProps: MsTableColumnStateType, columns: MsTableColumnsWithKey) {
+function useColumnSetState(
+  columnSetProps: NeoTableColumnStateType,
+  columns: NeoTableColumnsWithKey,
+) {
   const { request, params, postRes = (res) => res?.data, storeName, onSave } = columnSetProps;
-  const { store } = MsConfigProvider.useConfig();
+  const { store } = NeoConfigProvider.useConfig();
 
   /**
    * 持久化模式

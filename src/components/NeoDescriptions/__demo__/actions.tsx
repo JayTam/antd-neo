@@ -4,8 +4,8 @@
  * background: "#f0f3f4"
  */
 import { PayCircleOutlined } from '@ant-design/icons';
-import type { MsDescriptionsActionType, MsDescriptionsColumns } from '@jaytam/antd-ms';
-import { MsDescriptions } from '@jaytam/antd-ms';
+import type { NeoDescriptionsActionType, NeoDescriptionsColumns } from 'antd-neo';
+import { NeoDescriptions } from 'antd-neo';
 import { message } from 'antd';
 import { useRef } from 'react';
 
@@ -43,9 +43,9 @@ const enumRequest = (params: any) => {
 };
 
 export default () => {
-  const actionRef = useRef<MsDescriptionsActionType>(null);
+  const actionRef = useRef<NeoDescriptionsActionType>(null);
 
-  const columns: MsDescriptionsColumns = [
+  const columns: NeoDescriptionsColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -86,7 +86,7 @@ export default () => {
   ];
 
   return (
-    <MsDescriptions
+    <NeoDescriptions
       actionRef={actionRef}
       titleColumn={{ title: '实例名称', dataIndex: 'name', actions: [{ label: '标题自定义' }] }}
       request={request}

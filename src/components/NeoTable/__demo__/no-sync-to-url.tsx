@@ -3,14 +3,14 @@
  * description: 使用场景：列表页需要同步到URL，一般情况下详情页不需要同步到URL上
  * background: "#f0f3f4"
  */
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button } from 'antd';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
 import request from './utils/request';
 
 function App() {
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -37,12 +37,12 @@ function App() {
     {
       title: '操作',
       fixed: false,
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
   return (
-    <MsTable
+    <NeoTable
       title="不同步到URL（一般用于详情页面）"
       request={request}
       columns={columns}

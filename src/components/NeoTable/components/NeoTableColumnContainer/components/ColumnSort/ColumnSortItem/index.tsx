@@ -7,15 +7,15 @@ import {
 import { Tooltip } from 'antd';
 import { isNil } from 'lodash-es';
 import { Draggable } from 'react-beautiful-dnd';
-import type { ColumnStateItemType, MsTableColumnsWithKey } from '../../../types';
+import type { ColumnStateItemType, NeoTableColumnsWithKey } from '../../../types';
 import { getNameById } from '../../../utils/column';
 import './index.less';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 export type ColumnSortItemProps = {
   index: number;
   columnState?: ColumnStateItemType;
-  columns?: MsTableColumnsWithKey;
+  columns?: NeoTableColumnsWithKey;
   /** fixed 分组类型 */
   groupId?: string;
   /** 移除选中项 */
@@ -28,7 +28,7 @@ export type ColumnSortItemProps = {
 function ColumnSortItem(props: ColumnSortItemProps) {
   const { index, columnState, groupId, columns, columnFixed, onRemove, onFixed } = props;
   const id = columnState?.id;
-  const { currentLocale } = useLocale('MsTable');
+  const { currentLocale } = useLocale('NeoTable');
 
   if (isNil(id)) return <></>;
 
@@ -69,10 +69,7 @@ function ColumnSortItem(props: ColumnSortItemProps) {
                     )}
                     {groupId === 'no_fixed' ? null : (
                       <Tooltip title={currentLocale.noFix} mouseLeaveDelay={0}>
-                        <LineHeightOutlined
-                          className="action-icon"
-                          onClick={() => onFixed?.(id)}
-                        />
+                        <LineHeightOutlined className="action-icon" onClick={() => onFixed?.(id)} />
                       </Tooltip>
                     )}
                     {groupId === 'right' ? null : (

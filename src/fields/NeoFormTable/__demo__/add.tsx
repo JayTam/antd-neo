@@ -2,8 +2,8 @@
  * title: 新增按钮
  * description:
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsForm } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { NeoForm } from 'antd-neo';
 import { Form } from 'antd';
 
 export default () => {
@@ -12,7 +12,7 @@ export default () => {
   const addButtonPosition = Form.useWatch('addButtonPosition', form);
   const hideAddButton = Form.useWatch('hideAddButton', form);
 
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '新增按钮位置',
       dataIndex: 'addButtonPosition',
@@ -52,5 +52,5 @@ export default () => {
     },
   ];
 
-  return <MsForm form={form} columns={columns} labelCol={{ flex: '120px' }} />;
+  return <NeoForm form={form} columns={columns} labelCol={{ flex: '120px' }} />;
 };

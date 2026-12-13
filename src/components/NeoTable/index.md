@@ -1,5 +1,5 @@
 ---
-title: MsTable
+title: NeoTable
 subtitle: 表格
 toc: content
 group:
@@ -9,7 +9,7 @@ group:
 
 ## 组件介绍
 
-MsTable 旨在统一中后台列表页的交互规范并减少冗余代码，其核心机制是通过将 **数据展示表格（Table）​** 与 **筛选查询表单（Form）​** 整合为统一的 columns 配置。开发者只需定义一次列结构，即可自动生成关联的搜索表单，同时内置高频业务功能：
+NeoTable 旨在统一中后台列表页的交互规范并减少冗余代码，其核心机制是通过将 **数据展示表格（Table）​** 与 **筛选查询表单（Form）​** 整合为统一的 columns 配置。开发者只需定义一次列结构，即可自动生成关联的搜索表单，同时内置高频业务功能：
 
 - **交互增强**：筛选条件与 URL 参数自动同步（支持浏览器书签状态回溯）
 - ​**效率工具**：分页控制器、列配置器（显隐/排序）、定时刷新、批量操作等 ​
@@ -23,7 +23,7 @@ MsTable 旨在统一中后台列表页的交互规范并减少冗余代码，其
 
 ## API
 
-MsTable 在 antd 的 Table 上进行了一层封装，支持了一些预设，并且封装了一些行为。这里只列出与 antd Table 不同的 API。
+NeoTable 在 antd 的 Table 上进行了一层封装，支持了一些预设，并且封装了一些行为。这里只列出与 antd Table 不同的 API。
 
 ### Table
 
@@ -58,7 +58,7 @@ MsTable 在 antd 的 Table 上进行了一层封装，支持了一些预设，�
 | showSpinning | 显示表格加载效果，关闭之后可在 `tableRender` 和 `contentRender` 自行渲染 | `boolean` | true |
 | columnEmptyText | 空值时的显示，不设置时显示 `-`， false 可以关闭此功能 | `string` \| `boolean` | - |
 | **表格/表单配置** |  |  |  |
-| columns | 表格列的配置描述，具体项见下表 | [MsTableColumnType](#column) `[]` | - |
+| columns | 表格列的配置描述，具体项见下表 | [NeoTableColumnType](#column) `[]` | - |
 | pagination | 隐藏分页器，分页器的配置 | `false \| ` [Pagination](#pagination) | - |
 | paginationType | 分页类型，支持常规分页和游标分页 | `'page' \| 'cursor'` | 'page' |
 | rowSelection | 打开/关闭选择器，对象属性和 Table 一致，无需设置 selectedRowKeys 和 onChange，已经内置处理了 | [RowSelection](#rowselection) | - |
@@ -69,10 +69,10 @@ MsTable 在 antd 的 Table 上进行了一层封装，支持了一些预设，�
 | pollingBy | 轮询条件，控制下次请求是否轮询，需要先开启轮询配置 `polling=true` | `(data: DataType[]) => boolean` | - |
 | scroll.y | 设置纵向滚动，也可用于指定滚动区域的高，可以设置为像素值，也可设置`auto-content` 用于自适应 table 滚动区域高度 | `string \| number` | - |
 | columnsResizable | 列宽度拖动开关 | `boolean` | true |
-| columnState | 表格显示列相关配置 | [MsTableColumnStateType](#columnstate) | - |
-| columnExport | 表格导出字段相关配置 | [MsTableColumnExportType](#columnstate) | - | 2.22.5 |
+| columnState | 表格显示列相关配置 | [NeoTableColumnStateType](#columnstate) | - |
+| columnExport | 表格导出字段相关配置 | [NeoTableColumnExportType](#columnstate) | - | 2.22.5 |
 | resetDepsParmaKeys | 重置整个筛选表单，当指定 `params` 中 keys 的值更新之后 | `string[]` | ['region', 'regionCode'] |
-| editable | 编辑表格配置 | [MsTableEditableType](#editable) | ['region', 'regionCode'] |
+| editable | 编辑表格配置 | [NeoTableEditableType](#editable) | ['region', 'regionCode'] |
 | **搜索** |  |  |  |
 | search | 筛选表单相关配置 | [SearchConfig](#search) | { filterType: "query" } |
 | beforeSearchSubmit | 搜索之前，对提交的数据结构修改 | `(params: T)=> T` | - |
@@ -115,7 +115,7 @@ MsTable 在 antd 的 Table 上进行了一层封装，支持了一些预设，�
 | render | 重写列渲染，参数分别为当前行的值，当前行数据，行索引 | `(text, record, index) => ReactNode` | - |
 | columnSet | 表格显示字段设置 | [ColumnSetType](#columnset) | - | 2.19.0 |
 | **表单** |  |  |  |
-| valueType | 值的类型,会生成不同的渲染器 | [ValueType](/components/ms-field#组件列表) | text |
+| valueType | 值的类型,会生成不同的渲染器 | [ValueType](/components/neo-field#组件列表) | text |
 | valuePrimitiveType | 提交给后端的数据类型，不指定的话都是 string 类型 | `"number" \| "boolean"` | - |
 | formItemProps | 传递给 Form.Item 的配置,可以配置 rules | [FormItemProps](https://4x.ant.design/components/form-cn#formitem) | - |
 | fieldProps | 筛选表单的 props，会透传给表单项,如果渲染出来是 Input,就支持 input 的所有 props | `object` | - |
@@ -221,7 +221,7 @@ const defaultColConfig = {
 
 | 参数 | 说明 | 类型 | 默认值 | 版本号 |
 | --- | --- | --- | --- | --- |
-| selectionButtons | 左下角批量操作的按钮，通过 MsActions 配置生成，只支持 `limit` 和 `items` 属性 | `(selectedRowKeys, selectedRows) =>` [MsActionsProps](/components/ms-actions#msactions) | - |
+| selectionButtons | 左下角批量操作的按钮，通过 NeoActions 配置生成，只支持 `limit` 和 `items` 属性 | `(selectedRowKeys, selectedRows) =>` [NeoActionsProps](/components/neo-actions#neoactions) | - |
 | selectionButtonsMode | `selectionButtons` 通过配置实现的模式，`default` 常规批量操作，`multiple` 有二次确认，每个批量可以分别设置状态 | `default \| multiple` | default |
 | selectionButtonsRender | 左下角批量操作的按钮，自定义渲染 | `(selectedRowKeys, selectedRows) => ReactNode` | - |
 | defaultSelectedRowKeys | 默认选中项的 key 数组，支持函数处理后端返回默认选中项的场景 | `string[] \| number[] \| (res, selectKey) => (string \| number)[] ` | - |
@@ -238,7 +238,7 @@ const defaultColConfig = {
 | cancelText | 自定义取消按钮文案   | `ReactNode`                                       | 取消   |
 | onSave     | 保存编辑行表单的事件 | `(values, record, rowKey, type) => Promise<void>` | -      |
 | onCancel   | 保取消编辑事件       | `(record) => void`                                | -      |
-| actionRef  | 编辑行的一些方法     | [MsTableEditableActionType](#editable-action)     | -      |
+| actionRef  | 编辑行的一些方法     | [NeoTableEditableActionType](#editable-action)    | -      |
 
 ### Expandable
 
@@ -321,7 +321,7 @@ function Page() {
     // ... 更多看上面文档
   };
 
-  return <MsTable actionRef={actionRef} />;
+  return <NeoTable actionRef={actionRef} />;
 }
 ```
 
@@ -351,7 +351,7 @@ function Page() {
     // ... 更多看上面文档
   };
 
-  return <MsTable formRef={formRef} />;
+  return <NeoTable formRef={formRef} />;
 }
 ```
 
@@ -369,14 +369,14 @@ const ROW_KEY = 'id';
 
 function ChildTable(props: any) {
   const { record } = props;
-  const rowContext = MsTable.useEditableRow(record[ROW_KEY]);
+  const rowContext = NeoTable.useEditableRow(record[ROW_KEY]);
 
   return <div> 是否正在编辑：{rowContext.editing} </div>;
 }
 
 function Page() {
   return (
-    <MsTable
+    <NeoTable
       rowKey={ROW_KEY}
       expandable={{ expandedRowRender: (record) => <ChildTable record={record} /> }}
     />
@@ -388,17 +388,17 @@ function Page() {
 
 ### column.width 设置的宽度和实际渲染宽度不一致
 
-MsTable 将 column 默认设置成 90px，所有列的宽度都是绝对单位，当所有 column.width 宽度 < MsTable 宽度 时，就会产生每列按比例拉伸效果。
+NeoTable 将 column 默认设置成 90px，所有列的宽度都是绝对单位，当所有 column.width 宽度 < NeoTable 宽度 时，就会产生每列按比例拉伸效果。
 
 若要避免每列按比例拉伸，设置 column.width=auto 拉伸指定列，其他列宽度将正常渲染。
 
 <div align="center">
-<img src="/MsTable/faq1.jpg" width="100%">
+<img src="/NeoTable/faq1.jpg" width="100%">
 </div>
 
 ### 数字和数字字符串
 
-MsTable 会将 valueEnum 和 initialValue 的 value 都转换成 strign 类型，所以提交到后端也是 string 类型。
+NeoTable 会将 valueEnum 和 initialValue 的 value 都转换成 strign 类型，所以提交到后端也是 string 类型。
 
 当后端接受的是 number 类型，则设置 valuePrimitiveType=number 进行转换，或者使用 beforeSearchSubmit 自行转换。
 
@@ -417,6 +417,6 @@ column.initialValue=["1","2"]
 
 ### column.initialValue 失效
 
-同一个页面禁止使用多个 MsTable.syncToUrl=true，将其他 MsTable.syncToUrl=false，只保留一个开启。
+同一个页面禁止使用多个 NeoTable.syncToUrl=true，将其他 NeoTable.syncToUrl=false，只保留一个开启。
 
-MsTable 同步请求参数到 URL 上依赖 ahooks useUrlState，由于 url state 是单例，多个 MsTable 同时使用会导致表单请求冲突。
+NeoTable 同步请求参数到 URL 上依赖 ahooks useUrlState，由于 url state 是单例，多个 NeoTable 同时使用会导致表单请求冲突。

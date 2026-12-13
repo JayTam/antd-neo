@@ -5,9 +5,9 @@ import { forwardRef } from 'react';
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
 import Digit from './digit';
-import type { MsDigitProps, MsDigitRef } from './types';
+import type { NeoDigitProps, NeoDigitRef } from './types';
 
-const MsDigital = forwardRef((props: MsDigitProps, ref: Ref<MsDigitRef>) => {
+const NeoDigital = forwardRef((props: NeoDigitProps, ref: Ref<NeoDigitRef>) => {
   const { fieldProps = {} } = props;
   const { controls = true } = fieldProps;
 
@@ -22,4 +22,4 @@ const MsDigital = forwardRef((props: MsDigitProps, ref: Ref<MsDigitRef>) => {
   return useModeRender(props, editDom, readDom);
 });
 
-export default enhanceField(MsDigital);
+export default enhanceField(NeoDigital);

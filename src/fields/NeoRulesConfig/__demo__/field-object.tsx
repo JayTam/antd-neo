@@ -2,14 +2,14 @@
  * title: FastX同步此组件需求实现
  */
 
-import { hashNamesFilter, MsForm } from '@jaytam/antd-ms';
+import { hashNamesFilter, NeoForm } from 'antd-neo';
 import { Button, Form, Space } from 'antd';
 import AddonInputNumber from './AddonInputNumber';
 
-import type { rulesConfigFormColumns, MsFormColumnType } from '@jaytam/antd-ms';
+import type { rulesConfigFormColumns, NeoFormColumnType } from 'antd-neo';
 // import { useEffect } from 'react';
 
-type MsColumns = MsFormColumnType | rulesConfigFormColumns;
+type NeoColumns = NeoFormColumnType | rulesConfigFormColumns;
 
 const sleep = (time = 1000) => new Promise((resolve) => setTimeout(() => resolve(''), time));
 
@@ -103,7 +103,7 @@ export default () => {
     };
   };
 
-  const columns: MsColumns[] = [
+  const columns: NeoColumns[] = [
     {
       title: '模式',
       dataIndex: 'mode',
@@ -358,7 +358,7 @@ export default () => {
           捕获错误
         </Button>
       </Space>
-      <MsForm
+      <NeoForm
         form={form}
         noCard
         request={getRulesData}

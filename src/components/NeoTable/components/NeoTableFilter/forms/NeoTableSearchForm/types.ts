@@ -1,8 +1,8 @@
-import type { MsTableProps } from '@jaytam/antd-ms';
-import type { MsSearchFormProps } from '@jaytam/antd-ms/components/MsForm/forms/MsSearchForm/types';
-import type { MsTableFormExtraProps } from '../../types';
+import type { NeoTableProps } from 'antd-neo';
+import type { NeoSearchFormProps } from 'antd-neo/components/NeoForm/forms/NeoSearchForm/types';
+import type { NeoTableFormExtraProps } from '../../types';
 
-export type MsTableSearchFormProps<P, R, D> = Omit<MsSearchFormProps<P, R, D>, 'columns'> & {
-  columns?: MsTableProps<P, R, D>['columns'];
-  extraProps?: MsTableFormExtraProps<P, R, D>;
+export type NeoTableSearchFormProps<P, R, D> = Omit<NeoSearchFormProps<P, R, D>, 'columns'> & {
+  columns?: NeoTableProps<P, R, D>['columns'];
+  extraProps?: NeoTableFormExtraProps<P, R, D>;
 };

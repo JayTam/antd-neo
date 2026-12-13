@@ -2,13 +2,13 @@
  * title: 基本使用
  * description:
  */
-import { MsDiffEditor, MsField, setField } from '@jaytam/antd-ms';
+import { NeoDiffEditor, NeoField, setField } from 'antd-neo';
 
-setField('diffEditor', MsDiffEditor);
+setField('diffEditor', NeoDiffEditor);
 
 export default () => {
   return (
-    <MsField
+    <NeoField
       valueType="diffEditor"
       value={{
         original: ['function helloWorld() {', '   console.log("Hello world!");', '}'].join('\n'),

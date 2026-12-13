@@ -3,8 +3,8 @@
  * description:
  * background: "#f0f3f4"
  */
-import type { MsDescriptionsColumns } from '@jaytam/antd-ms';
-import { MsDescriptions } from '@jaytam/antd-ms';
+import type { NeoDescriptionsColumns } from 'antd-neo';
+import { NeoDescriptions } from 'antd-neo';
 
 const sleep = (time = 1000) => new Promise((resolve) => setTimeout(() => resolve(''), time));
 
@@ -50,7 +50,7 @@ type DataType = {
 };
 
 export default () => {
-  const columns: MsDescriptionsColumns<DataType> = [
+  const columns: NeoDescriptionsColumns<DataType> = [
     {
       title: '网络类型',
       dataIndex: 'network',
@@ -87,5 +87,7 @@ export default () => {
     },
   ];
 
-  return <MsDescriptions titleColumn={{ dataIndex: 'name' }} request={request} columns={columns} />;
+  return (
+    <NeoDescriptions titleColumn={{ dataIndex: 'name' }} request={request} columns={columns} />
+  );
 };

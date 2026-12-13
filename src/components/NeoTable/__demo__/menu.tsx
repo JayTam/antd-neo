@@ -3,19 +3,19 @@
  * description:
  * background: "#f0f3f4"
  */
-import type { MsTableActionType, MsTableColumns } from '@jaytam/antd-ms';
-import { MsTable } from '@jaytam/antd-ms';
-import { useUrlState } from '@jaytam/antd-ms/hooks';
+import type { NeoTableActionType, NeoTableColumns } from 'antd-neo';
+import { NeoTable } from 'antd-neo';
+import { useUrlState } from 'antd-neo/hooks';
 import { Radio } from 'antd';
 import { useRef } from 'react';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
 import request from './utils/request';
 
 function App() {
-  const actionRef = useRef<MsTableActionType>(null);
+  const actionRef = useRef<NeoTableActionType>(null);
   const [params, setPrams] = useUrlState({ networkType: '1' });
 
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -42,7 +42,7 @@ function App() {
 
   return (
     <>
-      <MsTable
+      <NeoTable
         title="菜单类型"
         menuRender={
           <Radio.Group

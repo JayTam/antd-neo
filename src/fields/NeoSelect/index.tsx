@@ -1,10 +1,10 @@
-import { useFieldModeContext } from '@jaytam/antd-ms/components/MsForm/contexts/mode';
+import { useFieldModeContext } from 'antd-neo/components/NeoForm/contexts/mode';
 import { forwardRef } from 'react';
 import useFieldRequest from '../../hooks/useFieldRequest';
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
 import { TagsReadSkeleton, DefaultReadSkeleton } from './skeletons';
-import type { MsSelectProps, MsSelectRef } from './types';
+import type { NeoSelectProps, NeoSelectRef } from './types';
 import EditSelect from './components/EditSelect';
 import ClickEditSelect from './components/ClickEditSelect';
 
@@ -13,7 +13,7 @@ import './index.less';
 /**
  * Select 选择器组件
  */
-const MsSelect = forwardRef((props: MsSelectProps, ref: MsSelectRef) => {
+const NeoSelect = forwardRef((props: NeoSelectProps, ref: NeoSelectRef) => {
   const { initialLoading, loading, label, refreshRequest, fieldProps } = useFieldRequest(props);
 
   const selectFieldProps = { loading, initialLoading, ref, ...fieldProps };
@@ -38,4 +38,4 @@ const MsSelect = forwardRef((props: MsSelectProps, ref: MsSelectRef) => {
   return dom;
 });
 
-export default enhanceField(MsSelect);
+export default enhanceField(NeoSelect);

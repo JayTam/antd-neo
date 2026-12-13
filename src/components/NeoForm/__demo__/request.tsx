@@ -2,8 +2,8 @@
  * title: 远程请求初始值
  * description:
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsForm } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { NeoForm } from 'antd-neo';
 import { Button } from 'antd';
 import { useState } from 'react';
 
@@ -41,7 +41,7 @@ type DataType = {
 export default () => {
   const [key, setKey] = useState(0);
 
-  const columns: MsFormColumns<DataType> = [
+  const columns: NeoFormColumns<DataType> = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -59,7 +59,7 @@ export default () => {
   ];
 
   return (
-    <MsForm
+    <NeoForm
       key={key}
       title={
         <p>

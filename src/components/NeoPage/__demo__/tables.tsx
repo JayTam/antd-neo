@@ -4,7 +4,7 @@
  * background: "#f0f3f4"
  */
 
-import { MsActions, MsPage, MsTable } from '@jaytam/antd-ms';
+import { NeoActions, NeoPage, NeoTable } from 'antd-neo';
 
 const sleep = (time = 1000) => new Promise((resolve) => setTimeout(() => resolve(''), time));
 
@@ -45,10 +45,10 @@ const request = async () => {
 export default () => {
   return (
     <>
-      <MsPage title="主标题">
-        <MsPage.SubPage title="子表格（页面容器请求）" request={request}>
+      <NeoPage title="主标题">
+        <NeoPage.SubPage title="子表格（页面容器请求）" request={request}>
           {(data) => (
-            <MsTable
+            <NeoTable
               divider
               noCard
               syncToUrl={false}
@@ -96,14 +96,14 @@ export default () => {
                 {
                   title: '操作',
                   fixed: false,
-                  render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+                  render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
                 },
               ]}
             />
           )}
-        </MsPage.SubPage>
+        </NeoPage.SubPage>
 
-        <MsTable
+        <NeoTable
           noCard
           title="子表格（组件请求）"
           request={request}
@@ -152,11 +152,11 @@ export default () => {
             {
               title: '操作',
               fixed: false,
-              render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+              render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
             },
           ]}
         />
-      </MsPage>
+      </NeoPage>
     </>
   );
 };

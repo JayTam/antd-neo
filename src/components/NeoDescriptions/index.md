@@ -1,7 +1,7 @@
 ---
-title: MsDescriptions
+title: NeoDescriptions
 subtitle: 描述
-description: 基于 MsForm 扩展，绝大部分属性都是继承 MsForm，将 MsForm 组件替换成 MsDescriptions 即可得到基础的描述组件。
+description: 基于 NeoForm 扩展，绝大部分属性都是继承 NeoForm，将 NeoForm 组件替换成 NeoDescriptions 即可得到基础的描述组件。
 toc: content
 order: 2
 group:
@@ -34,7 +34,7 @@ group:
 
 <code src="./__demo__/actions.tsx"></code>
 
-## MsPage 组合使用
+## NeoPage 组合使用
 
 <code src="./__demo__/page.tsx"></code>
 
@@ -43,36 +43,36 @@ group:
 ## 业务组件
 
 
-### [标签/资源](/fields/ms-resource-tags#src-fields-ms-resource-tags-demo-detail)
+### [标签/资源](/fields/neo-resource-tags#src-fields-neo-resource-tags-demo-detail)
 
 
 ## API
 
-### Descriptions <Badge>[继承 MsForm](/components/ms-form#form)</Badge>
+### Descriptions <Badge>[继承 NeoForm](/components/neo-form#form)</Badge>
 
 | 参数 | 说明 | 类型 | 默认值 | 版本 | 
 | --- | --- | --- | --- | --- |
-| valuesNormal | 表单值正常，不再转换成字符串，默认未开启。<br>由于历史原因 MsForm 的初始值，以及 column.valueEnum 的值都会自动转换成字符串，现在这个配置关闭这种行为。 | `boolean` | - | 2.21.8 |
+| valuesNormal | 表单值正常，不再转换成字符串，默认未开启。<br>由于历史原因 NeoForm 的初始值，以及 column.valueEnum 的值都会自动转换成字符串，现在这个配置关闭这种行为。 | `boolean` | - | 2.21.8 |
 | **布局** |  |  |  |
 | title | 详情标题 | `ReactNode` | - |
 | titleType | 标题样式类型，仅 `noCard=true` 作为子容器生效  | `gradient` \| `common` \| `flag` \| `block`| gradient |
-| noCard | 关闭 Card 组件包裹，在MsPage下自动关闭降级为子容器 | `boolean` | - |
-| extra | 标题右侧的操作区 | `React.ReactNode` \| [MsActionsProps](https://github.com/JayTam/antd-ms/blob/main/src/components/MsActions) \| <br> `(pageData?: DataType) => React.ReactNode \| MsActionsProps` | - |
+| noCard | 关闭 Card 组件包裹，在NeoPage下自动关闭降级为子容器 | `boolean` | - |
+| extra | 标题右侧的操作区 | `React.ReactNode` \| [NeoActionsProps](https://github.com/JayTam/antd-neo/blob/main/src/components/NeoActions) \| <br> `(pageData?: DataType) => React.ReactNode \| NeoActionsProps` | - |
 | divider | 间隔，`noCard=true`作为子容器才生效，`true` 是空白间隔，`line` 是分割线间隔 | `boolean` \| `'line'` | -      |
 | refreshButton | 显示刷新按钮，设置 `request` 会自动显示 | `boolean` | true |
 | column | 响应式布局，一行的 `FormItem` 数量，可以写成像素值或支持响应式的对象写法 `{ xs: 8, sm: 16, md: 24}` | `number \| ColProps` | 3 |
 | rowProps | 表单项是栅格布局，可配置表单项之间的间隔 | `RowProps` | {gutter:24} | 2.20.3 |
-| emptyText | 缺省提示。emptyText 作用于整个 MsDescriptions，column.emptyText 仅作用于当前字段 | `ReactNode` | '-' |
+| emptyText | 缺省提示。emptyText 作用于整个 NeoDescriptions，column.emptyText 仅作用于当前字段 | `ReactNode` | '-' |
 | successNotify | 默认开启成功提示, 提示内容为 `操作成功` | `boolean` | true |
 | successNotifyProps | 自定义成功的消息内容 | [NotifyArgsProps](https://4x.ant.design/components/notification-cn/#API) | { message: "编辑成功" } |
-| modalProps | 编辑弹窗的自定义配置  | `MsModalProps` | - |
-| drawerProps | 编辑抽屉的自定义配置  | `MsDrawerProps` | - |
-| editFormProps | 弹窗/抽屉编辑表单属性，不传则使用 MsDescriptionsProps 的表单属性  | `MsFormProps` | - |
+| modalProps | 编辑弹窗的自定义配置  | `NeoModalProps` | - |
+| drawerProps | 编辑抽屉的自定义配置  | `NeoDrawerProps` | - |
+| editFormProps | 弹窗/抽屉编辑表单属性，不传则使用 NeoDescriptionsProps 的表单属性  | `NeoFormProps` | - |
 | **字段配置** |  |  |  |
-| titleColumn | 标题配置 | [MsDescriptionsColumnType ](#column)`[]` | - |
-| columns | 详情项配置 | [MsDescriptionsColumnType ](#column)`[]` | - |
+| titleColumn | 标题配置 | [NeoDescriptionsColumnType ](#column)`[]` | - |
+| columns | 详情项配置 | [NeoDescriptionsColumnType ](#column)`[]` | - |
 | **提交** |  |  |  |
-| submitter | 提交相关的配置 | [Submitter](/components/ms-form#submitter) | - |
+| submitter | 提交相关的配置 | [Submitter](/components/neo-form#submitter) | - |
 | onFinish | 提交表单且数据验证成功后回调事件，values 是修改之后的表单数据，data 是修改之后的全量数据 | `(values: object, data: object) => void` | - |
 | omitNilValues | 剔除 `null` 和 `undefined`，只影响 onFinish，不影响 form 获取的值 | `boolean` | true |
 | omitEmptyValues | 剔除空元素，只影响 onFinish，不影响 form 获取的值 | `boolean` | false |
@@ -88,7 +88,7 @@ group:
 | debounceTime | `request` 防抖时间，单位 ms | `number` | - |
 | refreshOnWindowFocus | 在屏幕重新获取焦点或重新显示时，重新发起请求 | `boolean` | false |
 
-### Column <Badge>[继承 MsForm Column](/components/ms-form#form)</Badge>
+### Column <Badge>[继承 NeoForm Column](/components/neo-form#form)</Badge>
 
 | 参数 | 说明 | 类型 | 默认值 | 版本号 |
 | --- | --- | --- | --- | --- |
@@ -99,7 +99,7 @@ group:
 | colSize | 包含列的数量	 | `number` | 1 |
 | colProps | 透传 Col 组件的 props | [ColProps](https://4x.ant.design/components/grid-cn/#Col) | - |
 | **表单项** |  |  |  |
-| valueType | 值的类型,会生成不同的渲染器 | [ValueType](/components/ms-field#组件列表) | text |
+| valueType | 值的类型,会生成不同的渲染器 | [ValueType](/components/neo-field#组件列表) | text |
 | valuePrimitiveType | 提交给后端的数据类型，不指定的话都是 string 类型 | `number \| boolean` | - |
 | formItemProps | 透传 Form.Item 组件的 props | [FormItemProps](https://4x.ant.design/components/form-cn#formitem) \| `(form) => FormItemProps` | - |
 | fieldProps | 透传 表单项(field) 组件的 props ,如果渲染出来是 Input,就支持 input 的所有 props | `object \| (form) => object` | - |
@@ -112,13 +112,13 @@ group:
 | fieldReadRender | 重写**只读模式**Field 组件 | `ReactNode \| (form, config: {formItemProps, fieldProps}) => ReactNode` | - |
 | **功能** |  |  |  |
 | ellipsis	 | 是否自动缩略	 | `boolean` | true |
-| editable | 是否支持编辑，设置 `true` 是用弹窗打开当前字段的编辑框	 | `boolean` \| [EditConfig](/components/ms-descriptions#editconfig) | - |
-| copyable | 是否支持复制 | `boolean` \| [CopyConfig](/components/ms-descriptions#copyconfig) | - |
+| editable | 是否支持编辑，设置 `true` 是用弹窗打开当前字段的编辑框	 | `boolean` \| [EditConfig](/components/neo-descriptions#editconfig) | - |
+| copyable | 是否支持复制 | `boolean` \| [CopyConfig](/components/neo-descriptions#copyconfig) | - |
 | actions | 自定义操作按钮 | `({label?: ReactNode, title?: string}`<br>`& ButtonProps) []` | - |
 | **枚举/可选项** |  |  |  |
 | valueEnum | 值的枚举，支持三种数据结构 object, map 和 array | `ValueEnum` | - |
 | valueEnumFiledNames | valueEnum 为数组类型时，自定义值的 label、value 字段 | `{ label: string, value: string, children: string }` | { label: label, value: value, children: children } |
-| valueEnumSyncToForm | 自动创建一个 `[MsForm.VALUE_ENUM_SYNC_BASE_PATH, dataIndex]` 的隐藏字段，当选中之后会将整个 option 设置到这个隐藏字段。若其他字段依赖该隐藏字段时：<br>依赖声明：`dependencies=[dataIndex]`，<br>值获取： `form.getFieldValue([MsForm.VALUE_ENUM_SYNC_BASE_PATH, dataIndex])` | `boolean` | false |
+| valueEnumSyncToForm | 自动创建一个 `[NeoForm.VALUE_ENUM_SYNC_BASE_PATH, dataIndex]` 的隐藏字段，当选中之后会将整个 option 设置到这个隐藏字段。若其他字段依赖该隐藏字段时：<br>依赖声明：`dependencies=[dataIndex]`，<br>值获取： `form.getFieldValue([NeoForm.VALUE_ENUM_SYNC_BASE_PATH, dataIndex])` | `boolean` | false |
 | request | 远程获取 `valueEnum` 的方法 | `(params: object) => Promise<any>` | - |
 | skipRequest | 控制是否跳过触发 `request` | `(params: object) => boolean` | - | 2.21.11 |
 | params | 用于 `request` 查询的额外参数，一旦变化会触发重新加载 | `object \| (form) => object` | - |
@@ -138,7 +138,7 @@ group:
 | editTooltip | 编辑按钮tooltip | `ReactNode` | 编辑 |
 | openFields | 打开编辑字段 | `NamePath[]` | - |
 | openSelfField | 是否打开当前字段 | `boolean` | true |
-| submitter | 自定义字段编辑的提交按钮 | [Submitter](/components/ms-descriptions#submitter) | - |
+| submitter | 自定义字段编辑的提交按钮 | [Submitter](/components/neo-descriptions#submitter) | - |
 | formItemProps | 编辑字段的表单配置，如果没有配置则默认使用 `column.formItemProps` | `FormItemProps` | column.formItemProps |
 | fieldProps | 编辑字段的配置，如果没有配置则默认使用 `column.fieldProps` | `object` | column.fieldProps |
 | onClick | 点击编辑按钮的事件 | `() => void` | - |

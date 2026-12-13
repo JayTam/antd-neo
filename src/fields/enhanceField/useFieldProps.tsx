@@ -1,5 +1,5 @@
-import { MsForm } from '@jaytam/antd-ms';
-import { mergeNamePath } from '@jaytam/antd-ms/components/MsForm/utils/namePath';
+import { NeoForm } from 'antd-neo';
+import { mergeNamePath } from 'antd-neo/components/NeoForm/utils/namePath';
 import { Form } from 'antd';
 import { isUndefined, omit } from 'lodash-es';
 import { useRef } from 'react';
@@ -31,7 +31,7 @@ export function useFieldProps(props: any): any {
     // onChange时同步修改存储在form中对应namePath的option
     if (valueEnumSyncToForm) {
       const valueEnumNamePath = mergeNamePath(
-        MsForm.VALUE_ENUM_SYNC_BASE_PATH,
+        NeoForm.VALUE_ENUM_SYNC_BASE_PATH,
         props._listNamePath,
         formItemProps.name,
       );

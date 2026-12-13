@@ -1,6 +1,6 @@
 import { resolveRender } from '../../utils/render';
 
-describe('MsTable utils resolveRender', () => {
+describe('NeoTable utils resolveRender', () => {
   test('JSX.Element', () => {
     const input = <div />;
     const output = resolveRender(input, { dataSource: [], loading: true, values: {} });

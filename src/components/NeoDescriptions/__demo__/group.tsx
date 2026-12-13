@@ -3,11 +3,11 @@
  * description:
  * background: "#f0f3f4"
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsDescriptions } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { NeoDescriptions } from 'antd-neo';
 
 export default () => {
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '分组 - gradient（默认）',
       valueType: 'group',
@@ -115,5 +115,5 @@ export default () => {
     },
   ];
 
-  return <MsDescriptions columns={columns} />;
+  return <NeoDescriptions columns={columns} />;
 };

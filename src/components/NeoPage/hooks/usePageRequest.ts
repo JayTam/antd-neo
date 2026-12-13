@@ -1,10 +1,10 @@
 import { useControllableValue, useDeepCompareEffect, useRequest } from 'ahooks';
 import { isFunction } from 'lodash-es';
-import { useMsPage } from '../contexts/page';
-import type { MsBasePageProps } from '../types';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useNeoPage } from '../contexts/page';
+import type { NeoBasePageProps } from '../types';
+import { useLocale } from 'antd-neo/locale';
 
-function usePageRequest<P, R, D>(props: MsBasePageProps<P, R, D>) {
+function usePageRequest<P, R, D>(props: NeoBasePageProps<P, R, D>) {
   const {
     request,
     skipRequest,
@@ -16,13 +16,13 @@ function usePageRequest<P, R, D>(props: MsBasePageProps<P, R, D>) {
     tabsProps = {},
   } = props;
   const { defaultActiveKey } = tabsProps;
-  const { currentLocale } = useLocale('MsPage');
+  const { currentLocale } = useLocale('NeoPage');
 
   const activeKey =
     new URLSearchParams(location.search).get(tabsProps.tabKeyName ?? 'tabKey') ?? defaultActiveKey;
 
   const params = isFunction(propsParams) ? propsParams(activeKey) : propsParams;
-  const pageContext = useMsPage();
+  const pageContext = useNeoPage();
 
   const [loading, setLoading] = useControllableValue(props, {
     valuePropName: 'loading',

@@ -1,11 +1,11 @@
 import { QuestionCircleOutlined } from '@ant-design/icons';
-import { MsTitle } from '@jaytam/antd-ms';
-import type { MsTitleProps } from '@jaytam/antd-ms/components/MsTitle/types';
+import { NeoTitle } from 'antd-neo';
+import type { NeoTitleProps } from 'antd-neo/components/NeoTitle/types';
 import { Popover } from 'antd';
 import { isNil } from 'lodash-es';
 import type { ReactNode } from 'react';
 
-type GroupTitleProps = MsTitleProps & {
+type GroupTitleProps = NeoTitleProps & {
   tooltip?: ReactNode;
 };
 
@@ -15,7 +15,7 @@ function GroupTitle(props: GroupTitleProps) {
   if (isNil(title)) return;
 
   return (
-    <MsTitle
+    <NeoTitle
       {...restProps}
       title={title}
       titleType={titleType}

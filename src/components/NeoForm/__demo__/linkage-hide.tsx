@@ -2,8 +2,8 @@
  * title: 联动隐藏
  * description:
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsForm } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { NeoForm } from 'antd-neo';
 import React from 'react';
 
 const SELECT_ENUM = {
@@ -17,7 +17,7 @@ export default () => {
     console.log('submit', values);
   };
 
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '显隐',
       dataIndex: 'parent',
@@ -33,5 +33,5 @@ export default () => {
     },
   ];
 
-  return <MsForm onFinish={onFinish} columns={columns} column={2} />;
+  return <NeoForm onFinish={onFinish} columns={columns} column={2} />;
 };

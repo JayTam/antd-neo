@@ -2,8 +2,8 @@
  * title: 周
  * description:
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 
 export default () => {
-  return <MsField valueType="date" fieldProps={{ picker: 'week' }} />;
+  return <NeoField valueType="date" fieldProps={{ picker: 'week' }} />;
 };

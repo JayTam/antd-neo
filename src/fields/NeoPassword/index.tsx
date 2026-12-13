@@ -3,9 +3,9 @@ import { forwardRef, type ReactNode } from 'react';
 
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
-import type { MsPasswordProps, MsPasswordRef } from './types';
+import type { NeoPasswordProps, NeoPasswordRef } from './types';
 
-const MsFieldPassword = forwardRef((props: MsPasswordProps, ref: MsPasswordRef) => {
+const NeoFieldPassword = forwardRef((props: NeoPasswordProps, ref: NeoPasswordRef) => {
   const { fieldProps } = props;
 
   const editDom = <Input.Password ref={ref} allowClear {...fieldProps} />;
@@ -15,4 +15,4 @@ const MsFieldPassword = forwardRef((props: MsPasswordProps, ref: MsPasswordRef) 
   return useModeRender(props, editDom, readDom);
 });
 
-export default enhanceField(MsFieldPassword);
+export default enhanceField(NeoFieldPassword);

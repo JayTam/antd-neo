@@ -195,7 +195,7 @@ const Header: FC = () => {
             type="button"
             className="ams-icon-pill ams-locale-btn"
             onClick={toggleLocale}
-            title="切换组件示例国际化语言 (MsConfigProvider locale)"
+            title="切换组件示例国际化语言 (NeoConfigProvider locale)"
           >
             {demoLocale === 'zh' ? 'zh-CN' : 'en-US'}
           </button>

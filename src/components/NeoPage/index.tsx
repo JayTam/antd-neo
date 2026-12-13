@@ -1,13 +1,13 @@
 import Page from './Page';
 import SubPage from './SubPage';
-import type { MsPageActionType, MsPageProps } from './types';
+import type { NeoPageActionType, NeoPageProps } from './types';
 
 type CompoundedComponent = typeof Page & { SubPage: typeof SubPage };
 
-const MsPage = Page as CompoundedComponent;
+const NeoPage = Page as CompoundedComponent;
 
-MsPage.SubPage = SubPage;
+NeoPage.SubPage = SubPage;
 
-export default MsPage;
+export default NeoPage;
 
-export type { MsPageActionType, MsPageProps };
+export type { NeoPageActionType, NeoPageProps };

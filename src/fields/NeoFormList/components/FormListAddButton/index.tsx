@@ -5,7 +5,7 @@ import { useMemo, type CSSProperties } from 'react';
 import type { FormListOperationAction, FormListProps } from '../../types';
 import cls from 'classnames';
 import './index.less';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 export type FormListAddButtonProps = {
   fields: FormListFieldData[];
@@ -60,11 +60,11 @@ function FormListAddButton(props: FormListAddButtonProps) {
       // 超过最大限制，禁用新增按钮
       disabled={!isNil(max) && fields.length >= max}
       {...addButtonProps}
-      className={cls('ms-form-list-add-btn', addButtonProps?.className)}
+      className={cls('neo-form-list-add-btn', addButtonProps?.className)}
     >
-      <div className="ms-form-list-add-btn-content">
-        <PlusOutlined className="ms-form-list-add-icon" />
-        <span className="ms-form-list-add-text">
+      <div className="neo-form-list-add-btn-content">
+        <PlusOutlined className="neo-form-list-add-icon" />
+        <span className="neo-form-list-add-text">
           {isFunction(addButtonText) ? addButtonText(form) : addButtonText}
         </span>
         {lengLimitText}

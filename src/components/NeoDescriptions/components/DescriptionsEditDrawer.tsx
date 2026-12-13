@@ -1,24 +1,24 @@
 import { Form } from 'antd';
-import MsDrawer from '../../MsDrawer';
-import type { MsFormProps } from '../../MsForm';
-import { deepMerge } from '@jaytam/antd-ms/utils';
+import NeoDrawer from '../../NeoDrawer';
+import type { NeoFormProps } from '../../NeoForm';
+import { deepMerge } from 'antd-neo/utils';
 
-import MsForm from '../../MsForm/forms/MsForm';
-import type { MsDescriptionsProps } from '../types';
+import NeoForm from '../../NeoForm/forms/NeoForm';
+import type { NeoDescriptionsProps } from '../types';
 
-type DescriptionsEditDrawerProps = Omit<MsFormProps, 'onFinish'> &
-  Pick<MsDescriptionsProps<any, any, any>, 'onFinish'>;
+type DescriptionsEditDrawerProps = Omit<NeoFormProps, 'onFinish'> &
+  Pick<NeoDescriptionsProps<any, any, any>, 'onFinish'>;
 
 /**
  * 弹窗编辑抽屉，主要用于所有字段编辑
  */
-const DescriptionsEditDrawer = MsDrawer.create((props: DescriptionsEditDrawerProps) => {
+const DescriptionsEditDrawer = NeoDrawer.create((props: DescriptionsEditDrawerProps) => {
   const { drawerProps, modalProps, ...formProps } = props;
   const [form] = Form.useForm();
-  const drawer = MsDrawer.useDrawer();
+  const drawer = NeoDrawer.useDrawer();
 
   return (
-    <MsForm
+    <NeoForm
       {...formProps}
       column={1}
       form={form}

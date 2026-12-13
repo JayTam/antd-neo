@@ -1,8 +1,7 @@
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoTable } from 'antd-neo';
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { MemoryRouter } from 'react-router';
-
 
 /** antd5: sorter icons are role=img inside aria-hidden; prefer class queries. */
 const getSorterUp = () => document.querySelector('.ant-table-column-sorter-up') as HTMLElement;
@@ -12,8 +11,7 @@ const clickColumnTitle = (title: string) => {
   fireEvent.click(el);
 };
 
-
-const setup = async (columns: MsTableColumns) => {
+const setup = async (columns: NeoTableColumns) => {
   const request = jest.fn().mockReturnValue({
     data: {
       pageNo: 1,
@@ -40,13 +38,13 @@ const setup = async (columns: MsTableColumns) => {
   });
 
   await act(async () => {
-    render(<MsTable request={request} columns={columns} />, { wrapper: MemoryRouter });
+    render(<NeoTable request={request} columns={columns} />, { wrapper: MemoryRouter });
   });
 
   return { request };
 };
 
-describe('MsTable 表头排序', () => {
+describe('NeoTable 表头排序', () => {
   test('默认不排序', async () => {
     await setup([
       {

@@ -1,6 +1,6 @@
-import { useFieldModeContext } from '@jaytam/antd-ms/components/MsForm/contexts/mode';
-import { DEFAULT_PAGINATION_FIELD_NAMES } from '@jaytam/antd-ms/components/MsTable/constants';
-import { valueEnumToOptions } from '@jaytam/antd-ms/utils';
+import { useFieldModeContext } from 'antd-neo/components/NeoForm/contexts/mode';
+import { DEFAULT_PAGINATION_FIELD_NAMES } from 'antd-neo/components/NeoTable/constants';
+import { valueEnumToOptions } from 'antd-neo/utils';
 import { useRequest } from 'ahooks';
 
 import type { InputProps } from 'antd';
@@ -10,20 +10,20 @@ import { forwardRef, useState } from 'react';
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
 import Pagination from './components/Pagination';
-import type { MsPaginationSelectProps, MsPaginationSelectRef } from './types';
-import { useMsFormContext } from '@jaytam/antd-ms/components/MsForm/contexts/form';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import type { NeoPaginationSelectProps, NeoPaginationSelectRef } from './types';
+import { useNeoFormContext } from 'antd-neo/components/NeoForm/contexts/form';
+import { useLocale } from 'antd-neo/locale';
 
 /**
  * Select 选择器组件
  */
-const MsPaginationSelect = forwardRef(
-  (props: MsPaginationSelectProps, ref: MsPaginationSelectRef) => {
+const NeoPaginationSelect = forwardRef(
+  (props: NeoPaginationSelectProps, ref: NeoPaginationSelectRef) => {
     const { request, params, debounceTime = 500, postRes, valueEnumFiledNames } = props;
     const { fieldProps } = props;
 
-    const { valuesNormal } = useMsFormContext();
-    const { currentLocale } = useLocale('MsPaginationSelect');
+    const { valuesNormal } = useNeoFormContext();
+    const { currentLocale } = useLocale('NeoPaginationSelect');
 
     const SEARCH_KEY = fieldProps?.searchKey ?? 'searchKey';
 
@@ -140,4 +140,4 @@ const MsPaginationSelect = forwardRef(
   },
 );
 
-export default enhanceField(MsPaginationSelect);
+export default enhanceField(NeoPaginationSelect);

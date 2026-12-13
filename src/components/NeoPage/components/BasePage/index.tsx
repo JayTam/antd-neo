@@ -1,26 +1,26 @@
-import { MsEmpty } from '@jaytam/antd-ms';
+import { NeoEmpty } from 'antd-neo';
 import { Skeleton } from 'antd';
 import classNames from 'classnames';
 import { isFunction, isUndefined } from 'lodash-es';
 import React, { useImperativeHandle } from 'react';
 import type { DefaultPostRes } from '../../../types';
-import { MsPageContext, useMsPage } from '../../contexts/page';
+import { NeoPageContext, useNeoPage } from '../../contexts/page';
 import usePageRequest from '../../hooks/usePageRequest';
 import useTabsProps from '../../hooks/useTabsProps';
-import type { MsBasePageProps } from '../../types';
-import MsPageCardContainer from '../MsPageCardContainer';
+import type { NeoBasePageProps } from '../../types';
+import NeoPageCardContainer from '../NeoPageCardContainer';
 import PageTabs from '../PageTabs';
 import PageTitle from '../PageTitle';
 import './index.less';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
-function MsBasePage<P, R, D = DefaultPostRes<R>>(props: MsBasePageProps<P, R, D>) {
+function NeoBasePage<P, R, D = DefaultPostRes<R>>(props: NeoBasePageProps<P, R, D>) {
   const { children, pageType = 'page', actionRef, empty } = props;
 
   const isMainPage = pageType === 'page';
 
-  const pageContext = useMsPage();
-  const { currentLocale } = useLocale('MsPage');
+  const pageContext = useNeoPage();
+  const { currentLocale } = useLocale('NeoPage');
 
   const { loading, data, refresh } = usePageRequest(props);
 
@@ -40,7 +40,7 @@ function MsBasePage<P, R, D = DefaultPostRes<R>>(props: MsBasePageProps<P, R, D>
       return React.isValidElement(empty) ? (
         empty
       ) : (
-        <MsEmpty
+        <NeoEmpty
           image="empty"
           description={currentLocale.empty}
           size="large"
@@ -58,15 +58,15 @@ function MsBasePage<P, R, D = DefaultPostRes<R>>(props: MsBasePageProps<P, R, D>
 
   // 没有设置 request 的 SubPage，需要穿透到 Page 的 request，所以透传了 pageContext
   return (
-    <MsPageContext.Provider value={isMainPage ? { inPage: true, refresh } : pageContext}>
-      <MsPageCardContainer {...props}>
-        <div className={classNames(isMainPage ? 'ms-page' : 'ms-sub-page')}>
+    <NeoPageContext.Provider value={isMainPage ? { inPage: true, refresh } : pageContext}>
+      <NeoPageCardContainer {...props}>
+        <div className={classNames(isMainPage ? 'neo-page' : 'neo-sub-page')}>
           <PageTitle {...props} loading={loading} onRefresh={refresh} dataSource={data} />
           {contentRender()}
         </div>
-      </MsPageCardContainer>
-    </MsPageContext.Provider>
+      </NeoPageCardContainer>
+    </NeoPageContext.Provider>
   );
 }
 
-export default MsBasePage;
+export default NeoBasePage;

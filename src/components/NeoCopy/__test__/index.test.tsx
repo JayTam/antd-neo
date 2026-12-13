@@ -1,13 +1,13 @@
-import { MsCopy } from '@jaytam/antd-ms';
-import { asyncRenderPreset } from '@jaytam/antd-ms/tests/utils';
+import { NeoCopy } from 'antd-neo';
+import { asyncRenderPreset } from 'antd-neo/tests/utils';
 import { act, fireEvent, screen } from '@testing-library/react';
 
-describe('MsCopy', () => {
+describe('NeoCopy', () => {
   test('渲染节点无法复制', async () => {
     await asyncRenderPreset(
-      <MsCopy>
+      <NeoCopy>
         <button>copy text</button>
-      </MsCopy>,
+      </NeoCopy>,
     );
 
     await act(async () => {
@@ -19,7 +19,7 @@ describe('MsCopy', () => {
   });
 
   test('默认提示：复制成功', async () => {
-    await asyncRenderPreset(<MsCopy>copy text</MsCopy>);
+    await asyncRenderPreset(<NeoCopy>copy text</NeoCopy>);
 
     await act(async () => {
       const el = screen.getByText('copy text');
@@ -31,9 +31,9 @@ describe('MsCopy', () => {
 
   test('copyable 类型复制', async () => {
     await asyncRenderPreset(
-      <MsCopy type="copyable" text="复制内容" ellipsis>
+      <NeoCopy type="copyable" text="复制内容" ellipsis>
         copy text
-      </MsCopy>,
+      </NeoCopy>,
     );
 
     await act(async () => {
@@ -46,9 +46,9 @@ describe('MsCopy', () => {
 
   test('copyable 类型连续点击两次按钮', async () => {
     await asyncRenderPreset(
-      <MsCopy type="copyable" text="复制内容" ellipsis>
+      <NeoCopy type="copyable" text="复制内容" ellipsis>
         <div>copy text</div>
-      </MsCopy>,
+      </NeoCopy>,
     );
 
     await act(async () => {

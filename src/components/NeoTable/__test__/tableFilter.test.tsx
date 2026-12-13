@@ -1,5 +1,5 @@
-import type { MsTableProps } from '@jaytam/antd-ms';
-import { MsTable } from '@jaytam/antd-ms';
+import type { NeoTableProps } from 'antd-neo';
+import { NeoTable } from 'antd-neo';
 import {
   act,
   fireEvent,
@@ -42,9 +42,9 @@ const globalRequest = jest.fn().mockReturnValue({
   },
 });
 
-const setup = async (props: MsTableProps) => {
+const setup = async (props: NeoTableProps) => {
   await act(async () => {
-    render(<MsTable request={globalRequest} {...props} />, { wrapper: MemoryRouter });
+    render(<NeoTable request={globalRequest} {...props} />, { wrapper: MemoryRouter });
   });
 };
 
@@ -59,7 +59,7 @@ const STATUS_ENUM = {
   fail: '启动失败',
 };
 
-describe('MsTable 表头筛选', () => {
+describe('NeoTable 表头筛选', () => {
   test('默认不激活筛选状态', async () => {
     await setup({
       columns: [
@@ -182,8 +182,7 @@ describe('MsTable 表头筛选', () => {
     const dropdowns = Array.from(
       document.querySelectorAll('.ant-table-filter-dropdown'),
     ) as HTMLElement[];
-    const statusMenu =
-      dropdowns.reverse().find((el) => el.offsetParent !== null) ?? dropdowns[0];
+    const statusMenu = dropdowns.reverse().find((el) => el.offsetParent !== null) ?? dropdowns[0];
     await act(async () => fireEvent.click(getByText(statusMenu, '运行中')));
     await act(async () => fireEvent.click(getByText(statusMenu, 'OK')));
     expect(getByRole(theadNetworkElement, 'img', { name: 'filter' }).parentElement).toHaveClass(

@@ -2,18 +2,18 @@
  * title: 粘贴IP
  * description:
  */
-import { MsCopy, MsForm } from '@jaytam/antd-ms';
+import { NeoCopy, NeoForm } from 'antd-neo';
 
 export default () => {
   return (
     <>
-      <MsForm
+      <NeoForm
         noCard
         submitter={{ render: () => null }}
         columns={[
           {
             title: '复制IP',
-            fieldRender: <MsCopy type="copyable">192.168.0.1</MsCopy>,
+            fieldRender: <NeoCopy type="copyable">192.168.0.1</NeoCopy>,
           },
           {
             title: 'ip',
@@ -22,7 +22,7 @@ export default () => {
           },
           {
             title: '复制网段',
-            fieldRender: <MsCopy type="copyable">192.168.0.1/16</MsCopy>,
+            fieldRender: <NeoCopy type="copyable">192.168.0.1/16</NeoCopy>,
           },
           {
             title: '网段地址',

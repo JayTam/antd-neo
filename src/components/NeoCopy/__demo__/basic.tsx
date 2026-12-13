@@ -2,13 +2,13 @@
  * title: 基本使用
  */
 
-import { MsCopy } from '@jaytam/antd-ms';
+import { NeoCopy } from 'antd-neo';
 import { Button } from 'antd';
 
 export default () => {
   return (
-    <MsCopy text="abcdefg">
+    <NeoCopy text="abcdefg">
       <Button>点击复制</Button>
-    </MsCopy>
+    </NeoCopy>
   );
 };

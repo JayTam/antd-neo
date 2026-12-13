@@ -1,24 +1,24 @@
 import { Form } from 'antd';
 
-import type { MsFormProps } from '../../MsForm';
-import MsForm from '../../MsForm/forms/MsForm';
-import MsModal from '../../MsModal';
-import { deepMerge } from '@jaytam/antd-ms/utils';
-import type { MsDescriptionsProps } from '../types';
+import type { NeoFormProps } from '../../NeoForm';
+import NeoForm from '../../NeoForm/forms/NeoForm';
+import NeoModal from '../../NeoModal';
+import { deepMerge } from 'antd-neo/utils';
+import type { NeoDescriptionsProps } from '../types';
 
-type DescriptionsEditModalProps = Omit<MsFormProps, 'onFinish'> &
-  Pick<MsDescriptionsProps<any, any, any>, 'onFinish'>;
+type DescriptionsEditModalProps = Omit<NeoFormProps, 'onFinish'> &
+  Pick<NeoDescriptionsProps<any, any, any>, 'onFinish'>;
 
 /**
  * 弹窗编辑框，主要用于单项编辑
  */
-const DescriptionsEditModal = MsModal.create((props: DescriptionsEditModalProps) => {
+const DescriptionsEditModal = NeoModal.create((props: DescriptionsEditModalProps) => {
   const { modalProps, drawerProps, ...formProps } = props;
-  const modal = MsModal.useModal();
+  const modal = NeoModal.useModal();
   const [form] = Form.useForm();
 
   return (
-    <MsForm
+    <NeoForm
       {...formProps}
       column={1}
       form={form}

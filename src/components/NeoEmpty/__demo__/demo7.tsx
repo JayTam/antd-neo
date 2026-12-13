@@ -4,23 +4,23 @@
  * iframe: 400
  */
 
-import { MsEmpty, MsPage } from '@jaytam/antd-ms';
+import { NeoEmpty, NeoPage } from 'antd-neo';
 import { Select } from 'antd';
 
 export default () => {
   return (
     <>
-      <MsPage title="标题">
+      <NeoPage title="标题">
         <div>
           <Select
             style={{ width: 200 }}
             options={[]}
             placeholder="请选择"
             notFoundContent={
-              <MsEmpty image="select" linkText="去创建" imageStyle={{ height: 50 }} />
+              <NeoEmpty image="select" linkText="去创建" imageStyle={{ height: 50 }} />
             }
           />
-          <MsEmpty
+          <NeoEmpty
             image="empty"
             title="描述性标题"
             description={
@@ -31,7 +31,7 @@ export default () => {
             }
           />
         </div>
-      </MsPage>
+      </NeoPage>
     </>
   );
 };

@@ -26,9 +26,9 @@ columns 此配置和 valueType 同层级。
 
 :::
 
-| 参数    | 说明                       | 类型           | 默认值 | 版本号  |
-| ------- | -------------------------- | -------------- | ------ | ------- |
-| columns | 表单项配置，可参考 MsField | `MsColumnType` | -      | 2.21.11 |
+| 参数    | 说明                        | 类型            | 默认值 | 版本号  |
+| ------- | --------------------------- | --------------- | ------ | ------- |
+| columns | 表单项配置，可参考 NeoField | `NeoColumnType` | -      | 2.21.11 |
 
 ### fieldProps
 
@@ -46,12 +46,12 @@ columns 此配置和 valueType 同层级。
 | defaultCombinator | 且或的默认显示 | `and \| or` | `and` | 2.23.0 |
 | combinatorValue | 且或的值替换 | `combinatorValueType` | ['and', 'or'] |
 | fileNames | 自定义节点 combinator、rules 的字段键值 | `object` | `{ combinator: 'combinator', rules: 'rules' }` |
-| footer | MsRulesConfig 底部添加可自定义渲染节点 | `string \| ReactNode` | - | 2.21.11 |
+| footer | NeoRulesConfig 底部添加可自定义渲染节点 | `string \| ReactNode` | - | 2.21.11 |
 | conditionRender | 重写条件按钮区域 | `ReactNode` | - | 2.22.5 |
 | deleteRender | 重写删除按钮区域 | `ReactNode` | - | 2.22.6 |
 | wrap | 表单行自动换行 | `boolean` | `false` | 2.22.6 |
-| value | 数据回显到 MsRulesConfig 组件 | `RcDataSourceType` | - |
-| onChange | MsRulesConfig 值发生 change 的事件 | `(value: RcDataSourceType) => void` | - |
+| value | 数据回显到 NeoRulesConfig 组件 | `RcDataSourceType` | - |
+| onChange | NeoRulesConfig 值发生 change 的事件 | `(value: RcDataSourceType) => void` | - |
 
 ### props
 
@@ -61,11 +61,11 @@ columns 此配置和 valueType 同层级。
 
 ### 如何使用此组件？
 
-此组件必须在 MsForm 中或者被 antd 的 Form 包裹使用，如有报错请及时反馈。
+此组件必须在 NeoForm 中或者被 antd 的 Form 包裹使用，如有报错请及时反馈。
 
 ### 字段验证如何使用？
 
-MsRulesConfig 的 `columns` 中的字段验证为 antd 的 Form.Item 字段验证的`阉割版`！支持验证类型如：
+NeoRulesConfig 的 `columns` 中的字段验证为 antd 的 Form.Item 字段验证的`阉割版`！支持验证类型如：
 
 | 参数      | 说明                                      | 类型             | 默认值 | 版本      |
 | --------- | ----------------------------------------- | ---------------- | ------ | --------- |

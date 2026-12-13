@@ -2,7 +2,7 @@
  * title: 抽屉上传
  * description:
  */
-import { MsDrawer, MsForm } from '@jaytam/antd-ms';
+import { NeoDrawer, NeoForm } from 'antd-neo';
 import { Button, Form } from 'antd';
 
 const request = () => {
@@ -23,10 +23,10 @@ const request = () => {
   });
 };
 
-const UploadDrawer = MsDrawer.create((props: { name: string }) => {
+const UploadDrawer = NeoDrawer.create((props: { name: string }) => {
   const { name } = props;
 
-  const drawer = MsDrawer.useDrawer();
+  const drawer = NeoDrawer.useDrawer();
   const [form] = Form.useForm();
 
   const onFinish = async (values: any) => {
@@ -34,7 +34,7 @@ const UploadDrawer = MsDrawer.create((props: { name: string }) => {
   };
 
   return (
-    <MsForm
+    <NeoForm
       title={name}
       form={form}
       request={request}
@@ -70,7 +70,7 @@ const UploadDrawer = MsDrawer.create((props: { name: string }) => {
 
 export default () => {
   const openDrawer = () => {
-    MsDrawer.open(UploadDrawer, { name: '抽屉上传' }).then(console.log);
+    NeoDrawer.open(UploadDrawer, { name: '抽屉上传' }).then(console.log);
   };
 
   return <Button onClick={openDrawer}>打开抽屉</Button>;

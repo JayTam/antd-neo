@@ -1,16 +1,16 @@
 import type { PropsWithChildren, ReactElement } from 'react';
 import { forwardRef } from 'react';
-import type { MsTreeSelectRef, TreeSelectProps } from '../types';
+import type { NeoTreeSelectRef, TreeSelectProps } from '../types';
 import { Row, Spin, TreeSelect } from 'antd';
 import cls from 'classnames';
-import { useFieldPopupContainer } from '@jaytam/antd-ms/hooks';
-import useMutipleClearBlur from '../../MsSelect/hooks/useMutipleClearBlur';
+import { useFieldPopupContainer } from 'antd-neo/hooks';
+import useMutipleClearBlur from '../../NeoSelect/hooks/useMutipleClearBlur';
 
 type EditTreeSelectComponentType = (
-  props: PropsWithChildren<TreeSelectProps> & { ref?: MsTreeSelectRef },
+  props: PropsWithChildren<TreeSelectProps> & { ref?: NeoTreeSelectRef },
 ) => ReactElement;
 
-const EditTreeSelect = forwardRef((props: TreeSelectProps, ref: MsTreeSelectRef) => {
+const EditTreeSelect = forwardRef((props: TreeSelectProps, ref: NeoTreeSelectRef) => {
   const { className, loading, initialLoading, ...restProps } = props;
 
   const { getPopupContainer } = useFieldPopupContainer();

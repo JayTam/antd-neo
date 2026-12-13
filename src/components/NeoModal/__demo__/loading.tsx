@@ -2,7 +2,7 @@
  * title: 内置loading
  * description: onOk 和 onCancel 都是异步函数，组件内会控制loading的状态
  */
-import { MsModal } from '@jaytam/antd-ms';
+import { NeoModal } from 'antd-neo';
 import { Button } from 'antd';
 
 const sleep = (time = 1000) =>
@@ -10,8 +10,8 @@ const sleep = (time = 1000) =>
     setTimeout(() => resolve(''), time);
   });
 
-const MyModal = MsModal.create(() => {
-  const modal = MsModal.useModal();
+const MyModal = NeoModal.create(() => {
+  const modal = NeoModal.useModal();
 
   const handleOk = async () => {
     await sleep();
@@ -22,14 +22,14 @@ const MyModal = MsModal.create(() => {
   };
 
   return (
-    <MsModal {...modal.props} title={'弹窗标题'} onOk={handleOk} onCancel={handleCancel}>
+    <NeoModal {...modal.props} title={'弹窗标题'} onOk={handleOk} onCancel={handleCancel}>
       <p>一些描述...</p>
       <p>一些描述...</p>
       <p>一些描述...</p>
-    </MsModal>
+    </NeoModal>
   );
 });
 
 export default () => {
-  return <Button onClick={() => MsModal.open(MyModal)}>打开</Button>;
+  return <Button onClick={() => NeoModal.open(MyModal)}>打开</Button>;
 };

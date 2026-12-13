@@ -1,9 +1,9 @@
-import { transformToStringDeep } from '@jaytam/antd-ms/utils';
+import { transformToStringDeep } from 'antd-neo/utils';
 import {} from '@antd-neo/schema-render';
 import type { FormInstance, FormItemProps } from 'antd';
 import { isFunction, isNil, omit } from 'lodash-es';
 import { LIST_VALUE_TYPES } from '../../constants';
-import type { MsFormColumnType } from '../../types';
+import type { NeoFormColumnType } from '../../types';
 import ContentSkeleton from './Skeletons/ContentSkeleton';
 import LabelSkeleton from './Skeletons/LabelSkeleton';
 import { parseInitialValue } from './initialValueUtil';
@@ -21,7 +21,7 @@ type ComposeSchemaType = {
  * @returns column schema
  */
 export function composeColumnSchema(
-  column: MsFormColumnType,
+  column: NeoFormColumnType,
   { col, formItem, field }: ComposeSchemaType,
 ) {
   if (isNil(formItem)) {
@@ -81,8 +81,8 @@ export function generateLoadingColumnSchema(schema: any, component: string, load
  */
 export const getPropertyMaybeFunction = (
   property: 'formItemProps' | 'params' | 'fieldProps',
-  column: MsFormColumnType,
-  originColumn: MsFormColumnType,
+  column: NeoFormColumnType,
+  originColumn: NeoFormColumnType,
   formInstance: FormInstance,
   valuesNormal?: boolean,
 ) => {

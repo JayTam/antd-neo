@@ -1,9 +1,9 @@
-import { LIST_VALUE_TYPES, OBJECT_VALUE_TYPES } from '@jaytam/antd-ms/components/MsForm/constants';
+import { LIST_VALUE_TYPES, OBJECT_VALUE_TYPES } from 'antd-neo/components/NeoForm/constants';
 import { Col, Form, Row, Typography } from 'antd';
 import { isFunction, isUndefined, omit, pick } from 'lodash-es';
 import React, { cloneElement, forwardRef, isValidElement } from 'react';
 
-import { useFieldModeContext } from '../../components/MsForm/contexts/mode';
+import { useFieldModeContext } from '../../components/NeoForm/contexts/mode';
 import ActionsField from './components/ActionsField';
 import CopyField from './components/CopyField';
 import EditField from './components/EditField';
@@ -22,7 +22,7 @@ const FIELD_RENDER_TYPES = [...LIST_VALUE_TYPES, ...OBJECT_VALUE_TYPES, 'empty']
 const NO_ELLIPSIS_TYPES = ['upload', 'codeEditor', 'diffEditor', 'richText'];
 
 /**
- * Field 组件增强，MsField components 所有组件都要使用该组件包裹
+ * Field 组件增强，NeoField components 所有组件都要使用该组件包裹
  * @param WrappedComponent
  * @returns
  */

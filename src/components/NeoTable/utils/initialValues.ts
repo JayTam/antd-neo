@@ -1,7 +1,7 @@
 import { isFunction, isUndefined, set } from 'lodash-es';
-import type { MsFormColumns } from '../../MsForm';
-import { parseFormValues } from '../../MsForm/utils/formValues';
-import type { MsTableColumns } from '../types';
+import type { NeoFormColumns } from '../../NeoForm';
+import { parseFormValues } from '../../NeoForm/utils/formValues';
+import type { NeoTableColumns } from '../types';
 import { flatTableColumns } from './fomColumns';
 
 /**
@@ -9,7 +9,7 @@ import { flatTableColumns } from './fomColumns';
  * @param columns
  * @returns
  */
-export function mergeColumnsInitialValues(columns: MsTableColumns) {
+export function mergeColumnsInitialValues(columns: NeoTableColumns) {
   const flattedColumns = flatTableColumns(columns);
   const values = flattedColumns.reduce((prev, next) => {
     if (next.dataIndex) {
@@ -24,5 +24,5 @@ export function mergeColumnsInitialValues(columns: MsTableColumns) {
     return prev;
   }, {} as any);
 
-  return parseFormValues(values, columns as MsFormColumns);
+  return parseFormValues(values, columns as NeoFormColumns);
 }

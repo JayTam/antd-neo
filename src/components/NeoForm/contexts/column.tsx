@@ -1,12 +1,12 @@
 import React, { useContext } from 'react';
 
-import type { MsFormColumnContextType } from '../types';
+import type { NeoFormColumnContextType } from '../types';
 
 // 用于全局控制编辑模式
-export const MsFormColumnContext = React.createContext<MsFormColumnContextType>({
+export const NeoFormColumnContext = React.createContext<NeoFormColumnContextType>({
   openColumnSet: () => {
     throw new Error(
-      '[MsForm]: 在使用 actionRef.openColumnSet 之前必须开启 columnSet.enable=true 配置',
+      '[NeoForm]: 在使用 actionRef.openColumnSet 之前必须开启 columnSet.enable=true 配置',
     );
   },
 });
@@ -16,6 +16,6 @@ export const MsFormColumnContext = React.createContext<MsFormColumnContextType>(
  * @param column
  * @returns
  */
-export const useMsFormColumnContext = () => {
-  return useContext(MsFormColumnContext);
+export const useNeoFormColumnContext = () => {
+  return useContext(NeoFormColumnContext);
 };

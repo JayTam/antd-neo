@@ -1,39 +1,39 @@
-import MsModal from '@jaytam/antd-ms/components/MsModal';
+import NeoModal from 'antd-neo/components/NeoModal';
 import { CloseOutlined } from '@ant-design/icons';
 import { Button, Col, Popconfirm, Row, Space } from 'antd';
 import { isNil } from 'lodash-es';
 import { useMemo, useState } from 'react';
 import type {
   ColumnStateListType,
-  MsTableColumnsWithKey,
-} from '../../../../MsTable/components/MsTableColumnContainer/types';
-import { columnsToColumnState } from '../../../../MsTable/components/MsTableColumnContainer/utils/state';
-import ColumnSelect from '../../../../MsTable/components/MsTableColumnContainer/components/ColumnSelect';
-import ColumnSort from '../../../../MsTable/components/MsTableColumnContainer/components/ColumnSort';
-import type { MsTableColumns } from '@jaytam/antd-ms/components/MsTable';
-import { useLocale } from '@jaytam/antd-ms/locale';
+  NeoTableColumnsWithKey,
+} from '../../../../NeoTable/components/NeoTableColumnContainer/types';
+import { columnsToColumnState } from '../../../../NeoTable/components/NeoTableColumnContainer/utils/state';
+import ColumnSelect from '../../../../NeoTable/components/NeoTableColumnContainer/components/ColumnSelect';
+import ColumnSort from '../../../../NeoTable/components/NeoTableColumnContainer/components/ColumnSort';
+import type { NeoTableColumns } from 'antd-neo/components/NeoTable';
+import { useLocale } from 'antd-neo/locale';
 
 type ColumnSetModalProps = {
-  columns: MsTableColumns;
+  columns: NeoTableColumns;
   defaultState: ColumnStateListType;
   resetState: ColumnStateListType;
   onFinish: (state: ColumnStateListType) => Promise<void>;
 };
 
-const ColumnSetModal = MsModal.create((props: ColumnSetModalProps) => {
+const ColumnSetModal = NeoModal.create((props: ColumnSetModalProps) => {
   const { columns: formColumns, defaultState, resetState, onFinish } = props;
 
-  const columns = useMemo(() => formColumns as MsTableColumnsWithKey, [formColumns]);
+  const columns = useMemo(() => formColumns as NeoTableColumnsWithKey, [formColumns]);
 
-  const { currentLocale, globalLocale } = useLocale('MsForm');
+  const { currentLocale, globalLocale } = useLocale('NeoForm');
 
-  const modal = MsModal.useModal();
+  const modal = NeoModal.useModal();
 
   const [columnState, setColumnState] = useState(defaultState);
   const [loading, setLoading] = useState(false);
 
   return (
-    <MsModal
+    <NeoModal
       {...modal.props}
       width="800px"
       footer={null}
@@ -102,7 +102,7 @@ const ColumnSetModal = MsModal.create((props: ColumnSetModalProps) => {
           </Button>
         </Space>
       </div>
-    </MsModal>
+    </NeoModal>
   );
 });
 

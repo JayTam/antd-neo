@@ -1,17 +1,17 @@
-import MsModal from '../../../MsModal';
-import MsStepsFormContainer from '../../components/MsStepsFormContainer';
-import type { MsFormProps } from '../../types';
+import NeoModal from '../../../NeoModal';
+import NeoStepsFormContainer from '../../components/NeoStepsFormContainer';
+import type { NeoFormProps } from '../../types';
 
 /**
  * 分步弹窗表单
  * @param props
  * @returns
  */
-function MsModalStepsForm<P, R, D>(props: MsFormProps<P, R, D>) {
+function NeoModalStepsForm<P, R, D>(props: NeoFormProps<P, R, D>) {
   const { title, width, modalProps } = props;
 
   return (
-    <MsStepsFormContainer
+    <NeoStepsFormContainer
       {...props}
       titleRender={null}
       footerRender={null}
@@ -20,7 +20,7 @@ function MsModalStepsForm<P, R, D>(props: MsFormProps<P, R, D>) {
       }}
     >
       {(formDom, submitDom) => (
-        <MsModal
+        <NeoModal
           title={title}
           width={width}
           footer={submitDom}
@@ -28,10 +28,10 @@ function MsModalStepsForm<P, R, D>(props: MsFormProps<P, R, D>) {
           {...modalProps}
         >
           {formDom}
-        </MsModal>
+        </NeoModal>
       )}
-    </MsStepsFormContainer>
+    </NeoStepsFormContainer>
   );
 }
 
-export default MsModalStepsForm;
+export default NeoModalStepsForm;

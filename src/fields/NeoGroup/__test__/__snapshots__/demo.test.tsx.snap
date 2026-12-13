@@ -1,6 +1,6 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup basic.tsx 1`] = `
+exports[`NeoFieldNeoGroup 组件 demo 测试 正确渲染 NeoFieldNeoGroup basic.tsx 1`] = `
 <div>
   <div
     class=""
@@ -17,24 +17,24 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup basic.tsx
           style="padding-inline: 16px;"
         >
           <div
-            class="ms-group"
+            class="neo-group"
             style="width: 100%;"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                 >
                   分组
                 </h3>
               </div>
             </div>
             <div
-              class="ms-group-content"
+              class="neo-group-content"
             >
               <div
                 class="ant-row css-var-root"
@@ -211,7 +211,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup basic.tsx
 </div>
 `;
 
-exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container.tsx 1`] = `
+exports[`NeoFieldNeoGroup 组件 demo 测试 正确渲染 NeoFieldNeoGroup container.tsx 1`] = `
 <div>
   <div
     class=""
@@ -228,24 +228,24 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
           style="padding-inline: 16px;"
         >
           <div
-            class="ms-group ms-group-background"
+            class="neo-group neo-group-background"
             style="width: 100%;"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle css-var-root"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-middle css-var-root"
                 >
                   背景 - background
                 </h3>
               </div>
             </div>
             <div
-              class="ms-group-content"
+              class="neo-group-content"
             >
               <div
                 class="ant-row css-var-root"
@@ -362,12 +362,12 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ms-digit"
+                              class="neo-digit"
                               style="width: 100%;"
                             >
                               <span
                                 aria-label="minus"
-                                class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                                class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                                 role="button"
                                 tabindex="-1"
                               >
@@ -386,7 +386,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                                 </svg>
                               </span>
                               <div
-                                class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                                class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                 style="width: 100%;"
                               >
                                 <input
@@ -459,7 +459,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                               </div>
                               <span
                                 aria-label="plus"
-                                class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                                class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                                 role="button"
                                 tabindex="-1"
                               >
@@ -496,24 +496,24 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
           style="padding-inline: 16px;"
         >
           <div
-            class="ms-group ms-group-line"
+            class="neo-group neo-group-line"
             style="width: 100%;"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle css-var-root"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-middle css-var-root"
                 >
                   线框 - line
                 </h3>
               </div>
             </div>
             <div
-              class="ms-group-content"
+              class="neo-group-content"
             >
               <div
                 class="ant-row css-var-root"
@@ -630,12 +630,12 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ms-digit"
+                              class="neo-digit"
                               style="width: 100%;"
                             >
                               <span
                                 aria-label="minus"
-                                class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                                class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                                 role="button"
                                 tabindex="-1"
                               >
@@ -654,7 +654,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                                 </svg>
                               </span>
                               <div
-                                class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                                class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                 style="width: 100%;"
                               >
                                 <input
@@ -727,7 +727,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                               </div>
                               <span
                                 aria-label="plus"
-                                class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                                class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                                 role="button"
                                 tabindex="-1"
                               >
@@ -768,7 +768,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
 </div>
 `;
 
-exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hidden.tsx 1`] = `
+exports[`NeoFieldNeoGroup 组件 demo 测试 正确渲染 NeoFieldNeoGroup depend-hidden.tsx 1`] = `
 <div>
   <div
     class=""
@@ -812,7 +812,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
                     class="ant-form-item-control-input-content"
                   >
                     <div
-                      class="ant-radio-group ant-radio-group-outline ms-radio css-var-root ant-radio-css-var"
+                      class="ant-radio-group ant-radio-group-outline neo-radio css-var-root ant-radio-css-var"
                       id="depended"
                       role="radiogroup"
                       style="width: 100%;"
@@ -868,24 +868,24 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
           style="padding-inline: 16px;"
         >
           <div
-            class="ms-group"
+            class="neo-group"
             style="width: 100%;"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                 >
                   分组
                 </h3>
               </div>
             </div>
             <div
-              class="ms-group-content"
+              class="neo-group-content"
             >
               <div
                 class="ant-row css-var-root"
@@ -1062,7 +1062,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
 </div>
 `;
 
-exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.tsx 1`] = `
+exports[`NeoFieldNeoGroup 组件 demo 测试 正确渲染 NeoFieldNeoGroup indent.tsx 1`] = `
 <div>
   <div
     class=""
@@ -1079,17 +1079,17 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
           style="padding-inline: 16px;"
         >
           <div
-            class="ms-group"
+            class="neo-group"
             style="width: 100%;"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                 >
                   分组 - 缩进内容
                 </h3>
@@ -1122,7 +1122,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ms-group-content"
+                        class="neo-group-content"
                       >
                         <div
                           class="ant-row css-var-root"
@@ -1296,7 +1296,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
           style="padding-inline: 16px;"
         >
           <div
-            class="ms-group"
+            class="neo-group"
             style="width: 100%;"
           >
             <div
@@ -1326,20 +1326,20 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ms-title-container"
+                        class="neo-title-container"
                       >
                         <div
-                          class="ms-title"
+                          class="neo-title"
                         >
                           <h3
-                            class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                            class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                           >
                             分组 - 整体缩进
                           </h3>
                         </div>
                       </div>
                       <div
-                        class="ms-group-content"
+                        class="neo-group-content"
                       >
                         <div
                           class="ant-row css-var-root"
@@ -1517,7 +1517,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
 </div>
 `;
 
-exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 1`] = `
+exports[`NeoFieldNeoGroup 组件 demo 测试 正确渲染 NeoFieldNeoGroup name.tsx 1`] = `
 <div>
   <div
     class=""
@@ -1534,24 +1534,24 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
           style="padding-inline: 16px;"
         >
           <div
-            class="ms-group"
+            class="neo-group"
             style="width: 100%;"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                 >
                   未声明 dataIndex
                 </h3>
               </div>
             </div>
             <div
-              class="ms-group-content"
+              class="neo-group-content"
             >
               <div
                 class="ant-row css-var-root"
@@ -1668,12 +1668,12 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ms-digit"
+                              class="neo-digit"
                               style="width: 100%;"
                             >
                               <span
                                 aria-label="minus"
-                                class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                                class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                                 role="button"
                                 tabindex="-1"
                               >
@@ -1692,7 +1692,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                                 </svg>
                               </span>
                               <div
-                                class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                                class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                 style="width: 100%;"
                               >
                                 <input
@@ -1765,7 +1765,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                               </div>
                               <span
                                 aria-label="plus"
-                                class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                                class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                                 role="button"
                                 tabindex="-1"
                               >
@@ -1802,24 +1802,24 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
           style="padding-inline: 16px;"
         >
           <div
-            class="ms-group"
+            class="neo-group"
             style="width: 100%;"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                 >
                   声明 dataIndex=user
                 </h3>
               </div>
             </div>
             <div
-              class="ms-group-content"
+              class="neo-group-content"
             >
               <div
                 class="ant-row css-var-root"
@@ -1936,12 +1936,12 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ms-digit"
+                              class="neo-digit"
                               style="width: 100%;"
                             >
                               <span
                                 aria-label="minus"
-                                class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                                class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                                 role="button"
                                 tabindex="-1"
                               >
@@ -1960,7 +1960,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                                 </svg>
                               </span>
                               <div
-                                class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                                class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                 style="width: 100%;"
                               >
                                 <input
@@ -2033,7 +2033,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                               </div>
                               <span
                                 aria-label="plus"
-                                class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                                class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                                 role="button"
                                 tabindex="-1"
                               >
@@ -2116,7 +2116,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
 </div>
 `;
 
-exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx 1`] = `
+exports[`NeoFieldNeoGroup 组件 demo 测试 正确渲染 NeoFieldNeoGroup title.tsx 1`] = `
 <div>
   <div
     class=""
@@ -2133,24 +2133,24 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
           style="padding-inline: 16px;"
         >
           <div
-            class="ms-group"
+            class="neo-group"
             style="width: 100%;"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle css-var-root"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-middle css-var-root"
                 >
                   标题 - common
                 </h3>
               </div>
             </div>
             <div
-              class="ms-group-content"
+              class="neo-group-content"
             >
               <div
                 class="ant-row css-var-root"
@@ -2244,24 +2244,24 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
           style="padding-inline: 16px;"
         >
           <div
-            class="ms-group"
+            class="neo-group"
             style="width: 100%;"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                 >
                   标题 - gradient
                 </h3>
               </div>
             </div>
             <div
-              class="ms-group-content"
+              class="neo-group-content"
             >
               <div
                 class="ant-row css-var-root"
@@ -2355,24 +2355,24 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
           style="padding-inline: 16px;"
         >
           <div
-            class="ms-group"
+            class="neo-group"
             style="width: 100%;"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-flag ms-title-middle css-var-root"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-flag neo-title-middle css-var-root"
                 >
                   标题 - flag
                 </h3>
               </div>
             </div>
             <div
-              class="ms-group-content"
+              class="neo-group-content"
             >
               <div
                 class="ant-row css-var-root"
@@ -2466,24 +2466,24 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
           style="padding-inline: 16px;"
         >
           <div
-            class="ms-group"
+            class="neo-group"
             style="width: 100%;"
           >
             <div
-              class="ms-title-container ms-title-block"
+              class="neo-title-container neo-title-block"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle css-var-root"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-middle css-var-root"
                 >
                   标题 - block
                 </h3>
               </div>
             </div>
             <div
-              class="ms-group-content"
+              class="neo-group-content"
             >
               <div
                 class="ant-row css-var-root"
@@ -2581,7 +2581,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
 </div>
 `;
 
-exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 1`] = `
+exports[`NeoFieldNeoGroup 组件 demo 测试 正确渲染 NeoFieldNeoGroup tool.tsx 1`] = `
 <div>
   <div
     class=""
@@ -2598,22 +2598,22 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 
           style="padding-inline: 16px;"
         >
           <div
-            class="ms-group"
+            class="neo-group"
             style="width: 100%;"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                 >
                   标题功能
                 </h3>
                 <div
-                  class="ms-title-suffix"
+                  class="neo-title-suffix"
                 >
                   <span
                     aria-label="question-circle"
@@ -2641,10 +2641,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 
                 </div>
               </div>
               <div
-                class="ms-title-extra"
+                class="neo-title-extra"
               >
                 <div
-                  class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+                  class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
                 >
                   <div
                     class="ant-space-item"
@@ -2686,7 +2686,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 
               </div>
             </div>
             <div
-              class="ms-group-content"
+              class="neo-group-content"
             >
               <div
                 class="ant-row css-var-root"

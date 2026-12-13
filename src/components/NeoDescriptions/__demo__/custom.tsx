@@ -2,8 +2,8 @@
  * title: 自定义渲染
  * background: "#f0f3f4"
  */
-import type { MsDescriptionsColumns } from '@jaytam/antd-ms';
-import { MsDescriptions } from '@jaytam/antd-ms';
+import type { NeoDescriptionsColumns } from 'antd-neo';
+import { NeoDescriptions } from 'antd-neo';
 import { Input, Row } from 'antd';
 
 const request = () => {
@@ -36,7 +36,7 @@ const CustomEditField = ({ value, onChange }: { value?: string; onChange?: () =>
 };
 
 export default () => {
-  const columns: MsDescriptionsColumns = [
+  const columns: NeoDescriptionsColumns = [
     {
       title: '自定义',
       dataIndex: 'ip',
@@ -46,5 +46,5 @@ export default () => {
     },
   ];
 
-  return <MsDescriptions request={request} columns={columns} column={2} />;
+  return <NeoDescriptions request={request} columns={columns} column={2} />;
 };

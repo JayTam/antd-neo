@@ -11,7 +11,7 @@ export type ImagesListType = {
   [K in ImageKey]: ImageInfo;
 };
 
-export type MsEmptyProps = Omit<EmptyProps, 'image'> & {
+export type NeoEmptyProps = Omit<EmptyProps, 'image'> & {
   size?: 'large' | 'middle' | 'small';
   image?: NonStringReactNode | ImageKey;
   title?: ReactNode;

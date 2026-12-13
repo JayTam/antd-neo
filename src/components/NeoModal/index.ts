@@ -2,13 +2,13 @@ import { Modal } from 'antd';
 import { omit } from 'lodash-es';
 import type { ComponentType } from 'react';
 import NiceModal, { antdModalV5, useModal } from '../NiceModal';
-import InternalMsModal from './modal';
-import type { MsModalProps, MsModalHandlerType } from './types';
+import InternalNeoModal from './modal';
+import type { NeoModalProps, NeoModalHandlerType } from './types';
 import ModalHolder from './components/ModalHolder';
 
-export type { MsModalProps, MsModalHandlerType };
+export type { NeoModalProps, NeoModalHandlerType };
 
-type MsModalHandler<Props = Record<string, unknown>> = {
+type NeoModalHandler<Props = Record<string, unknown>> = {
   props: {
     open: boolean;
     onCancel: () => Promise<any>;
@@ -22,9 +22,9 @@ type MsModalHandler<Props = Record<string, unknown>> = {
   reject: (args?: unknown) => void;
 };
 
-declare function UseModalFC(): MsModalHandler;
+declare function UseModalFC(): NeoModalHandler;
 
-type MsModalComponent = ComponentType<Omit<MsModalProps, 'useModal'>> & {
+type NeoModalComponent = ComponentType<Omit<NeoModalProps, 'useModal'>> & {
   create: typeof NiceModal.create;
   useModal: typeof UseModalFC;
   open: typeof NiceModal.show;
@@ -33,9 +33,9 @@ type MsModalComponent = ComponentType<Omit<MsModalProps, 'useModal'>> & {
   ModalHolder: typeof ModalHolder;
 } & typeof Modal;
 
-const MsModal = InternalMsModal as unknown as MsModalComponent;
+const NeoModal = InternalNeoModal as unknown as NeoModalComponent;
 
-MsModal.useModal = ((...props: any) => {
+NeoModal.useModal = ((...props: any) => {
   const modal = (useModal as any).apply(props);
   const modalProps = antdModalV5(modal);
   const onClose = modalProps.onCancel;
@@ -46,16 +46,16 @@ MsModal.useModal = ((...props: any) => {
   return modal;
 }) as any;
 
-MsModal.info = Modal.info;
-MsModal.success = Modal.success;
-MsModal.warning = Modal.warning;
-MsModal.error = Modal.error;
-MsModal.destroyAll = Modal.destroyAll;
+NeoModal.info = Modal.info;
+NeoModal.success = Modal.success;
+NeoModal.warning = Modal.warning;
+NeoModal.error = Modal.error;
+NeoModal.destroyAll = Modal.destroyAll;
 
-MsModal.create = NiceModal.create;
-MsModal.open = NiceModal.show;
-MsModal.close = NiceModal.hide;
-MsModal.destroy = NiceModal.remove;
-MsModal.ModalHolder = ModalHolder;
+NeoModal.create = NiceModal.create;
+NeoModal.open = NiceModal.show;
+NeoModal.close = NiceModal.hide;
+NeoModal.destroy = NiceModal.remove;
+NeoModal.ModalHolder = ModalHolder;
 
-export default MsModal;
+export default NeoModal;

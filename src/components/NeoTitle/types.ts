@@ -1,13 +1,13 @@
 import type { CSSProperties, ReactNode } from 'react';
-import type { MsActionsProps } from '../MsActions';
+import type { NeoActionsProps } from '../NeoActions';
 
-export type MsTitleProps = {
+export type NeoTitleProps = {
   title?: ReactNode;
   titlePrefix?: ReactNode;
   titleSuffix?: ReactNode;
   titleType?: 'common' | 'gradient' | 'flag' | 'block';
   titleSize?: 'middle' | 'small' | 'large' | 'XLarge';
-  extra?: MsActionsProps | ReactNode;
+  extra?: NeoActionsProps | ReactNode;
   className?: string;
   style?: CSSProperties;
   children?: ReactNode;

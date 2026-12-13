@@ -1,14 +1,14 @@
 import type { ComponentType } from 'react';
-import MsActionButton from './Components/MsActionButton';
+import NeoActionButton from './Components/NeoActionButton';
 import Component from './actions';
-import type { MsActionsProps } from './types';
+import type { NeoActionsProps } from './types';
 
-type CompoundedComponent = ComponentType<MsActionsProps> & { Button: typeof MsActionButton };
+type CompoundedComponent = ComponentType<NeoActionsProps> & { Button: typeof NeoActionButton };
 
-const MsActions = Component as CompoundedComponent;
+const NeoActions = Component as CompoundedComponent;
 
-MsActions.Button = MsActionButton;
+NeoActions.Button = NeoActionButton;
 
-export default MsActions;
+export default NeoActions;
 
-export type { MsActionsProps, MsActionsItemType, MsActionsItems } from './types';
+export type { NeoActionsProps, NeoActionsItemType, NeoActionsItems } from './types';

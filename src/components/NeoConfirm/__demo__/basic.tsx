@@ -1,23 +1,23 @@
 /**
  * title: 基本使用
  */
-import { MsConfirm } from '@jaytam/antd-ms';
+import { NeoConfirm } from 'antd-neo';
 import { Button } from 'antd';
 
-const MyConfirm = MsConfirm.create(() => {
-  const confirm = MsConfirm.useConfirm();
+const MyConfirm = NeoConfirm.create(() => {
+  const confirm = NeoConfirm.useConfirm();
 
   return (
-    <MsConfirm {...confirm.props} title="确认要删除该实例吗？">
+    <NeoConfirm {...confirm.props} title="确认要删除该实例吗？">
       一些描述...
-    </MsConfirm>
+    </NeoConfirm>
   );
 });
 
 export default () => {
   return (
     <>
-      <Button onClick={() => MsConfirm.open(MyConfirm)}>打开</Button>
+      <Button onClick={() => NeoConfirm.open(MyConfirm)}>打开</Button>
     </>
   );
 };

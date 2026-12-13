@@ -2,7 +2,7 @@
  * title: labelInValue
  * description:
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 import { useState } from 'react';
 
 const SELECT_ENUM = {
@@ -17,7 +17,7 @@ export default () => {
   return (
     <div>
       单选：
-      <MsField
+      <NeoField
         valueType="radio"
         valueEnum={SELECT_ENUM}
         fieldProps={{

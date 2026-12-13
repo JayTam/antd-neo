@@ -1,12 +1,12 @@
-import type { MsFormColumns, MsFormProps } from '@jaytam/antd-ms';
-import type { MsTableSearchType } from '../../../../MsTable/types';
+import type { NeoFormColumns, NeoFormProps } from 'antd-neo';
+import type { NeoTableSearchType } from '../../../../NeoTable/types';
 
 export type SelectQueryProps<P, R, D> = {
-  columns?: MsFormColumns<D>;
+  columns?: NeoFormColumns<D>;
   /** 是否检验表单 */
   isValidateForm?: boolean;
   onSearch?: () => void;
   loading?: boolean;
-  searchConfig?: MsTableSearchType<P, R, D>;
-  mountInitialValues?: MsFormProps<P, R, D>['initialValues'];
+  searchConfig?: NeoTableSearchType<P, R, D>;
+  mountInitialValues?: NeoFormProps<P, R, D>['initialValues'];
 };

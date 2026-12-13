@@ -2,7 +2,7 @@
  * title: 性能检测
  * description: 需要设置 EditableCell 的memo配置，待确认风险
  */
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoForm } from 'antd-neo';
 
 const genItem = (index: number) => {
   return {
@@ -15,7 +15,7 @@ const genItem = (index: number) => {
 
 export default () => {
   return (
-    <MsForm
+    <NeoForm
       initialValues={{
         list: new Array(100).fill(0).map((_, index) => genItem(index)),
       }}

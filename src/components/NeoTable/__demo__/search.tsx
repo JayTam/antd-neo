@@ -3,14 +3,14 @@
  * description: search 筛选器适用各种场景，它的筛选项是响应式排列，search.defaultCollapsed 可配置默认是否折叠。缺点是不够紧凑，当操作按钮较少时空白多，所以当没有操作按钮时默认隐藏（操作按钮 + 工具）这一栏。
  * background: "#f0f3f4"
  */
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button } from 'antd';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
 import request from './utils/request';
 
 function App() {
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -72,12 +72,12 @@ function App() {
     },
     {
       title: '操作',
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
   return (
-    <MsTable
+    <NeoTable
       title="search"
       request={request}
       columns={columns}

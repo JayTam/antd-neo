@@ -3,17 +3,17 @@
  * description: 当所有column的宽度不超过table的总宽时，表格会自动拉伸，所以会出现拖动不跟手的现象。建议当column较少时关闭改功能
  * background: "#f0f3f4"
  */
-import type { MsTableActionType, MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableActionType, NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button } from 'antd';
 import { useRef } from 'react';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
 import request from './utils/request';
 
 function App() {
-  const actionRef = useRef<MsTableActionType>(null);
+  const actionRef = useRef<NeoTableActionType>(null);
 
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -38,12 +38,12 @@ function App() {
     {
       title: '操作',
       fixed: false,
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
   return (
-    <MsTable
+    <NeoTable
       title="列宽度拖移"
       actionRef={actionRef}
       barRender={null}

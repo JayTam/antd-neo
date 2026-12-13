@@ -1,7 +1,7 @@
 ---
-title: MsSearch
+title: NeoSearch
 subtitle: 搜索
-description: 在 MsTable 组件的功能基础上构建，它聚焦于搜索功能的实现，剔除了与表格渲染相关的部分，旨在提供一个更为精炼且高效的搜索解决方案。
+description: 在 NeoTable 组件的功能基础上构建，它聚焦于搜索功能的实现，剔除了与表格渲染相关的部分，旨在提供一个更为精炼且高效的搜索解决方案。
 toc: content
 order: 1
 group:
@@ -58,7 +58,7 @@ version: 2.17.0
 | showSpinning | 是否显示组件内置加载效果，关闭之后可在 `tableRender` 和 `contentRender` 自行渲染 | `boolean` | true |
 | tableFooterLeftRender | 分页器左侧渲染节点 | `ReactNode` | - | 2.21.14 |
 | **表格/表单配置** |  |  |  |
-| columns | 搜索项的配置描述，具体项见下表 | [MsSearchColumnType](#column) `[]` | - |
+| columns | 搜索项的配置描述，具体项见下表 | [NeoSearchColumnType](#column) `[]` | - |
 | pagination | 隐藏分页器，分页器的配置 | `false \| ` [Pagination](#pagination) | - |
 | paginationType | 分页类型，支持常规分页和游标分页 | `'page' \| 'cursor'` | 'page' |
 | syncToUrl | 查询参数同步到 url 上，<mark>在弹窗或抽屉会自动关闭，无法打开</mark> | `boolean` | true |
@@ -92,7 +92,7 @@ version: 2.17.0
 | tooltipProps | 自定义 tooltip 的展示效果 | `TooltipProps` | - |
 | colSize | 仅`search.filterType = search \| filter`生效， 在 Grid 布局中占几列 | `number` | 1 |
 | **表单** |  |  |  |
-| valueType | 值的类型,会生成不同的渲染器 | [ValueType](/components/ms-field#组件列表) | text |
+| valueType | 值的类型,会生成不同的渲染器 | [ValueType](/components/neo-field#组件列表) | text |
 | valuePrimitiveType | 提交给后端的数据类型，不指定的话都是 string 类型 | `"number" \| "boolean"` | - |
 | formItemProps | 传递给 Form.Item 的配置,可以配置 rules | [FormItemProps](https://4x.ant.design/components/form-cn#formitem) | - |
 | fieldProps | 查询表单的 props，会透传给表单项,如果渲染出来是 Input,就支持 input 的所有 props | `object` | - |
@@ -121,8 +121,8 @@ version: 2.17.0
 
 | 参数 | 说明 | 类型 | 默认值 |
 | --- | --- | --- | --- |
-| filterType | 查询表单的不同的展示效果，[演示效果](#src-components-ms-table-demo-filter)<br> `query-filter` >= 2.19.0 | `'query' \| 'search' \| 'filter' \| 'query-filter' \| 'light-query' \| 'light-query-right'` | query |
-| column | 仅`filterType = filter \| search` 生效 Grid 布局，`filter`模式不是响应式，`search`模式是响应式，[演示效果](#src-components-ms-table-demo-grid) | `number \| ColProps` | filter 默认是 2，search 默认是响应式 defaultColConfig |
+| filterType | 查询表单的不同的展示效果，[演示效果](#src-components-neo-table-demo-filter)<br> `query-filter` >= 2.19.0 | `'query' \| 'search' \| 'filter' \| 'query-filter' \| 'light-query' \| 'light-query-right'` | query |
+| column | 仅`filterType = filter \| search` 生效 Grid 布局，`filter`模式不是响应式，`search`模式是响应式，[演示效果](#src-components-neo-table-demo-grid) | `number \| ColProps` | filter 默认是 2，search 默认是响应式 defaultColConfig |
 | labelWidth | 仅 `filterType = filter \| search` 生效，设置所有表单项 label 宽度，每项可通过 `column.formItemProps.labelCol.flex = "80px"` 设置 | `string` | - |
 | transform | 查询表单提交前，做数据格式转换或者 key 的映射 | `(values: T) => T` | - |
 | searchText | 查询按钮文案 | `ReactNode` | 查询 |
@@ -165,13 +165,13 @@ version: 2.17.0
 
 ```tsx | pure
 function Page() {
-  const actionRef = useRef<MsSearchActionType>(null);
+  const actionRef = useRef<NeoSearchActionType>(null);
 
   const handleRefresh = () => {
     actionRef.current?.reload();
     // ... 更多看上面文档
   };
 
-  return <MsSearch actionRef={actionRef} />;
+  return <NeoSearch actionRef={actionRef} />;
 }
 ```

@@ -1,4 +1,4 @@
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { useState } from 'react';
 
@@ -10,7 +10,7 @@ const setup = async (type: 'props' | 'fieldProps' = 'props') => {
 
     if (type === 'props') {
       FieldComponent = (
-        <MsField
+        <NeoField
           value={state}
           onChange={(event) => setState(event.target?.value)}
           fieldProps={{ placeholder: '文本' }}
@@ -19,7 +19,7 @@ const setup = async (type: 'props' | 'fieldProps' = 'props') => {
     }
 
     FieldComponent = (
-      <MsField
+      <NeoField
         fieldProps={{
           value: state,
           onChange: (event) => setState(event.target?.value),
@@ -49,7 +49,7 @@ const setup = async (type: 'props' | 'fieldProps' = 'props') => {
   };
 };
 
-describe('MsField', () => {
+describe('NeoField', () => {
   test('props.value 和 props.onChange 生效', async () => {
     const { input, changeBtn } = await setup('props');
 

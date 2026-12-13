@@ -1,12 +1,12 @@
 import { forwardRef } from 'react';
 import RulesConfig from './components/RulesConfig';
 import enhanceField from '../enhanceField';
-import { ModeContext, useFieldModeContext } from '@jaytam/antd-ms/components/MsForm/contexts/mode';
+import { ModeContext, useFieldModeContext } from 'antd-neo/components/NeoForm/contexts/mode';
 import useModeRender from '../../hooks/useModeRender';
 
-import type { MsRulesConfigProps, MsRulesConfigRef } from './type';
+import type { NeoRulesConfigProps, NeoRulesConfigRef } from './type';
 
-const MsRulesConfigLazy = forwardRef((props: MsRulesConfigProps, ref: MsRulesConfigRef) => {
+const NeoRulesConfigLazy = forwardRef((props: NeoRulesConfigProps, ref: NeoRulesConfigRef) => {
   const modeContext = useFieldModeContext(props);
   const { fieldProps, columns } = props || {};
 
@@ -16,4 +16,4 @@ const MsRulesConfigLazy = forwardRef((props: MsRulesConfigProps, ref: MsRulesCon
   return <ModeContext.Provider value={modeContext}>{dom}</ModeContext.Provider>;
 });
 
-export default enhanceField(MsRulesConfigLazy as React.ComponentType<any>);
+export default enhanceField(NeoRulesConfigLazy as React.ComponentType<any>);

@@ -1,13 +1,13 @@
 import type { FormInstance } from 'antd';
-import type { MsFormColumnType } from '../../../index';
-import type { MsTableColumnType } from '@jaytam/antd-ms/components/MsTable';
+import type { NeoFormColumnType } from '../../../index';
+import type { NeoTableColumnType } from 'antd-neo/components/NeoTable';
 
-export type MsAggrFieldProps = MsFormColumnType &
-  Pick<MsTableColumnType, 'splitFilterTags'> & {
+export type NeoAggrFieldProps = NeoFormColumnType &
+  Pick<NeoTableColumnType, 'splitFilterTags'> & {
     id?: string;
     form?: FormInstance;
     isShowValueInField?: boolean;
-    actionRef?: React.Ref<MsAggrFieldActionType>;
+    actionRef?: React.Ref<NeoAggrFieldActionType>;
   };
 
-export type MsAggrFieldActionType = { search: () => void };
+export type NeoAggrFieldActionType = { search: () => void };

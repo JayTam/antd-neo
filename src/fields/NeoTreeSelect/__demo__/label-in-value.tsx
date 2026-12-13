@@ -2,7 +2,7 @@
  * title: labelInValue
  * description:
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 import { Col, Row } from 'antd';
 import { useState } from 'react';
 
@@ -53,7 +53,7 @@ export default () => {
     <Row gutter={20}>
       <Col>
         单选：
-        <MsField
+        <NeoField
           valueType="treeSelect"
           valueEnum={CASCADER_ENUM}
           fieldProps={{
@@ -70,7 +70,7 @@ export default () => {
       <Col>
         <div>
           多选：
-          <MsField
+          <NeoField
             valueType="treeSelect"
             valueEnum={CASCADER_ENUM}
             fieldProps={{

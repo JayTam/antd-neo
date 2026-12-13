@@ -1,9 +1,9 @@
-import type { MsFormProps } from '..';
+import type { NeoFormProps } from '..';
 import type { FormInstance } from 'antd';
 import { useControllableValue, useThrottleFn } from 'ahooks';
 
 function useFormSubmit<P, R, D>(
-  props: Pick<MsFormProps<P, R, D>, 'onFinish'>,
+  props: Pick<NeoFormProps<P, R, D>, 'onFinish'>,
   form: FormInstance,
   onFinishSuccess?: () => void,
 ) {

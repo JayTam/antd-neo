@@ -1,9 +1,9 @@
-import type { MsFormColumns, MsFormProps } from '@jaytam/antd-ms';
+import type { NeoFormColumns, NeoFormProps } from 'antd-neo';
 
-export type MsSearchFormProps<P, R, D> = MsFormProps<P, R, D> & {
+export type NeoSearchFormProps<P, R, D> = NeoFormProps<P, R, D> & {
   submitLoading?: boolean;
   mountInitialValues?: D;
   defaultCollapsed?: boolean;
-  hiddenColumns?: MsFormColumns<D>;
+  hiddenColumns?: NeoFormColumns<D>;
   onSubmit?: () => void;
 };

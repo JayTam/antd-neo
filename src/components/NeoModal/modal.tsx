@@ -5,8 +5,8 @@ import { useState } from 'react';
 import { InModalDrawerContext } from './contexts/inModal';
 
 import './index.less';
-import type { MsModalProps } from './types';
-import MsModalContainer from './components/MsModalContainer';
+import type { NeoModalProps } from './types';
+import NeoModalContainer from './components/NeoModalContainer';
 
 const SIZE_WIDTH_MAP = {
   small: 500,
@@ -14,7 +14,7 @@ const SIZE_WIDTH_MAP = {
   large: 900,
 };
 
-const MsModal = (props: MsModalProps) => {
+const NeoModal = (props: NeoModalProps) => {
   const {
     destroyOnClose = true,
     maskClosable = false,
@@ -67,7 +67,7 @@ const MsModal = (props: MsModalProps) => {
         title: null,
         width: undefined,
         footer: null,
-        className: ['ms-dual-column-modal', className].join(' '),
+        className: ['neo-dual-column-modal', className].join(' '),
       }
     : {
         title,
@@ -90,7 +90,7 @@ const MsModal = (props: MsModalProps) => {
         {...restProps}
         {...devopsModalProps}
       >
-        <MsModalContainer {...props} />
+        <NeoModalContainer {...props} />
       </ModalWrap>
     </InModalDrawerContext.Provider>
   );
@@ -100,7 +100,7 @@ const MsModal = (props: MsModalProps) => {
  * 该组件用于将 onCancel 属性修改为 onClose 属性，与 drawer 保持一致
  */
 function ModalWrap(
-  props: Omit<MsModalProps, 'onCancel'> & {
+  props: Omit<NeoModalProps, 'onCancel'> & {
     onClose?: (e: React.MouseEvent | React.KeyboardEvent) => void;
   },
 ) {
@@ -108,4 +108,4 @@ function ModalWrap(
   return <Modal {...restProps} onCancel={onClose} />;
 }
 
-export default MsModal;
+export default NeoModal;

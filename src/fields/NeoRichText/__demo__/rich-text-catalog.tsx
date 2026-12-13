@@ -2,11 +2,11 @@
  * title: 渲染文档
  * description:
  */
-import { MsField, MsRichText, setField } from '@jaytam/antd-ms';
+import { NeoField, NeoRichText, setField } from 'antd-neo';
 import type { IDomEditor } from '@wangeditor/editor';
 import './style.less';
 
-setField('richText', MsRichText);
+setField('richText', NeoRichText);
 
 export default () => {
   const parseHeadings = (html: string, editor: IDomEditor) => {
@@ -44,7 +44,7 @@ export default () => {
     <>
       <div style={{ display: 'flex' }}>
         <div id="header-container" style={{ width: '200px' }} />
-        <MsField
+        <NeoField
           valueType="richText"
           fieldProps={{
             onCreated: (editorInstance) => {

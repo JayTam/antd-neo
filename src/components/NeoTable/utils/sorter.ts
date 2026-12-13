@@ -1,6 +1,6 @@
 import { cloneDeep, isArray, isUndefined } from 'lodash-es';
 
-import type { MsTableColumns, MsTableProps } from '../types';
+import type { NeoTableColumns, NeoTableProps } from '../types';
 import { flatTableColumns } from './fomColumns';
 
 /**
@@ -13,7 +13,7 @@ import { flatTableColumns } from './fomColumns';
 
 export const parseSorter = <P, R, D>(
   query: Record<string, any>,
-  sortNames: MsTableProps<P, R, D>['sortNames'],
+  sortNames: NeoTableProps<P, R, D>['sortNames'],
 ) => {
   const newQuery = cloneDeep(query);
   const fields = query.sorterFields;
@@ -70,7 +70,7 @@ export const findSortOrder = (query: Record<string, any>, filedName?: string) =>
  * 解析 columns 中的默认排序
  * @param columns 表格的 columns
  */
-export const getDefaultSortOrder = (columns: MsTableColumns) => {
+export const getDefaultSortOrder = (columns: NeoTableColumns) => {
   const flattedColumns = flatTableColumns(columns);
   const sorter = flattedColumns
     .filter((column) => column.defaultSortOrder)

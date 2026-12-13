@@ -2,13 +2,13 @@
  * title: 按钮类型
  */
 
-import { MsActions } from '@jaytam/antd-ms';
+import { NeoActions } from 'antd-neo';
 import { Space } from 'antd';
 
 export default () => {
   return (
     <Space direction="vertical">
-      <MsActions
+      <NeoActions
         actionsType="link"
         moreType="text"
         items={[
@@ -19,7 +19,7 @@ export default () => {
           { label: '按钮5' },
         ]}
       />
-      <MsActions
+      <NeoActions
         actionsType="button"
         moreType="text"
         items={[
@@ -31,7 +31,7 @@ export default () => {
         ]}
       />
 
-      <MsActions
+      <NeoActions
         actionsType="link"
         moreType="ellipsis"
         items={[
@@ -42,7 +42,7 @@ export default () => {
           { label: '按钮5' },
         ]}
       />
-      <MsActions
+      <NeoActions
         actionsType="button"
         moreType="ellipsis"
         items={[

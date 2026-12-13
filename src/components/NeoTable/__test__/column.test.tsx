@@ -1,5 +1,5 @@
-import type { MsTableColumns, MsTableProps } from '@jaytam/antd-ms';
-import { MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns, NeoTableProps } from 'antd-neo';
+import { NeoTable } from 'antd-neo';
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { getAntIcon } from '../../../tests/utils';
 import userEvent from '@testing-library/user-event';
@@ -7,7 +7,7 @@ import { useState } from 'react';
 import { MemoryRouter } from 'react-router';
 import { TABLE_FORM_NAME } from '../constants';
 
-const setup = async <P, R, D>(props?: MsTableProps<P, R, D>) => {
+const setup = async <P, R, D>(props?: NeoTableProps<P, R, D>) => {
   const request = jest.fn().mockResolvedValue({
     data: {
       pageNo: 1,
@@ -22,7 +22,7 @@ const setup = async <P, R, D>(props?: MsTableProps<P, R, D>) => {
   });
   let container;
   await act(async () => {
-    const result = render(<MsTable request={request} {...props} />, { wrapper: MemoryRouter });
+    const result = render(<NeoTable request={request} {...props} />, { wrapper: MemoryRouter });
     container = result.container;
   });
 
@@ -34,13 +34,13 @@ const setup = async <P, R, D>(props?: MsTableProps<P, R, D>) => {
   return { request, container };
 };
 
-describe('MsTable column 列项配置', () => {
+describe('NeoTable column 列项配置', () => {
   beforeEach(() => {
     jest.clearAllMocks();
   });
 
   test('column.title 和 column.tableTitle', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '表单名',
         tableTitle: '表格名',
@@ -55,7 +55,7 @@ describe('MsTable column 列项配置', () => {
 
   test('column.tooltip 和 column.tooltipProps', async () => {
     const user = userEvent.setup();
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '文本',
         dataIndex: 'text',
@@ -75,7 +75,7 @@ describe('MsTable column 列项配置', () => {
   });
 
   test('column.width = 1000', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -88,7 +88,7 @@ describe('MsTable column 列项配置', () => {
   });
 
   test('column.ellipsis = false', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -103,7 +103,7 @@ describe('MsTable column 列项配置', () => {
   });
 
   test('column.order，筛选项排序：文本1，文本2，表格排序：文本2，文本1', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '文本2',
         dataIndex: 'text2',
@@ -129,7 +129,7 @@ describe('MsTable column 列项配置', () => {
   });
 
   test('column.colSize=4，占满整行', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -143,7 +143,7 @@ describe('MsTable column 列项配置', () => {
   });
 
   test('column.formItemProps 配置生效', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -158,7 +158,7 @@ describe('MsTable column 列项配置', () => {
   });
 
   test('column.render 表格cell自定义渲染', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -170,7 +170,7 @@ describe('MsTable column 列项配置', () => {
   });
 
   test('column.fieldProps 配置生效', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -183,7 +183,7 @@ describe('MsTable column 列项配置', () => {
   });
 
   test('column.search 默认没有搜索项', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -194,7 +194,7 @@ describe('MsTable column 列项配置', () => {
   });
 
   test('column.fieldRender 自定义编辑组件', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -207,7 +207,7 @@ describe('MsTable column 列项配置', () => {
   });
 
   test('column.fieldReadRender 自定义只读组件', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -221,7 +221,7 @@ describe('MsTable column 列项配置', () => {
   });
 
   test('column.valueType=select，渲染 select 筛选项', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -235,7 +235,7 @@ describe('MsTable column 列项配置', () => {
   });
 
   test('column.valueEnum，表格列项能通过 valueEnum 映射，column.valueEnumFiledNames 修改映射', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -261,7 +261,7 @@ describe('MsTable column 列项配置', () => {
       ],
     });
 
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -291,7 +291,7 @@ describe('MsTable column 列项配置', () => {
       ],
     });
 
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -349,7 +349,7 @@ describe('MsTable column 列项配置', () => {
         },
       });
       const [count, setCount] = useState(0);
-      const columns: MsTableColumns = [
+      const columns: NeoTableColumns = [
         {
           title: '选择器',
           dataIndex: 'select',
@@ -365,7 +365,7 @@ describe('MsTable column 列项配置', () => {
         <>
           <button onClick={() => setCount((prev) => prev + 1)}>plus</button>
           <button onClick={() => setCount((prev) => prev - 1)}>minus</button>
-          <MsTable request={request} columns={columns} />
+          <NeoTable request={request} columns={columns} />
         </>
       );
     }
@@ -395,7 +395,7 @@ describe('MsTable column 列项配置', () => {
       ],
     });
 
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -420,7 +420,7 @@ describe('MsTable column 列项配置', () => {
   });
 
   test('column.search=true，出现搜索项', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -432,7 +432,7 @@ describe('MsTable column 列项配置', () => {
   });
 
   test('column.hideInTable=true，隐藏表格项', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -444,7 +444,7 @@ describe('MsTable column 列项配置', () => {
   });
 
   test('column.showInQueryWhenFilter=true，filter 模式下，在 query 查询表单中展示此项', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -458,7 +458,7 @@ describe('MsTable column 列项配置', () => {
   });
 
   test('column.showLabelWhenQuery=true，query 模式下，选择类表单项默认隐藏 label，该配置打开 label 显示	', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -473,7 +473,7 @@ describe('MsTable column 列项配置', () => {
   });
 });
 
-describe('MsTable column.initialRequest 初始化请求', () => {
+describe('NeoTable column.initialRequest 初始化请求', () => {
   test('不存在 dependencies 时，column.initialRequest默认值=true，初始化请求', async () => {
     const enumRequest = jest.fn().mockResolvedValue({
       data: [
@@ -482,7 +482,7 @@ describe('MsTable column.initialRequest 初始化请求', () => {
         { label: '自定义网络', value: 3 },
       ],
     });
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -503,7 +503,7 @@ describe('MsTable column.initialRequest 初始化请求', () => {
         { label: '自定义网络', value: 3 },
       ],
     });
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -529,7 +529,7 @@ describe('MsTable column.initialRequest 初始化请求', () => {
         { label: '自定义网络', value: 3 },
       ],
     });
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '输入框',
         dataIndex: 'text',

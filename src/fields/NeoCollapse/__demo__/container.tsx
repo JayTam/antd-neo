@@ -2,11 +2,11 @@
  * title: 容器类型
  * description: 设置容器之后，标题类型默认为 common。
  */
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoForm } from 'antd-neo';
 
 export default () => {
   return (
-    <MsForm
+    <NeoForm
       noCard
       submitter={{ render: () => null }}
       columns={[

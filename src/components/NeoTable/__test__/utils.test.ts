@@ -1,4 +1,4 @@
-import type { MsTableColumns } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
 import { filterFormColumns, flatTableColumns, resolveFormColumns } from '../utils/fomColumns';
 
 const NETWORK_ENUM = new Map([
@@ -21,9 +21,9 @@ const STATUS_ENUM = {
   },
 };
 
-describe('MsTable flatFormColumns', () => {
+describe('NeoTable flatFormColumns', () => {
   test('单层嵌套', () => {
-    const input: MsTableColumns = [
+    const input: NeoTableColumns = [
       {
         title: '分组',
         children: [
@@ -40,7 +40,7 @@ describe('MsTable flatFormColumns', () => {
         ],
       },
     ];
-    const output: MsTableColumns = [
+    const output: NeoTableColumns = [
       {
         title: '实例名称',
         dataIndex: 'name',
@@ -56,7 +56,7 @@ describe('MsTable flatFormColumns', () => {
   });
 
   test('两层嵌套', () => {
-    const input: MsTableColumns = [
+    const input: NeoTableColumns = [
       {
         title: '分组1',
         children: [
@@ -78,7 +78,7 @@ describe('MsTable flatFormColumns', () => {
         ],
       },
     ];
-    const output: MsTableColumns = [
+    const output: NeoTableColumns = [
       {
         title: '实例名称',
         dataIndex: 'name',
@@ -94,7 +94,7 @@ describe('MsTable flatFormColumns', () => {
   });
 
   test('多个分组', () => {
-    const input: MsTableColumns = [
+    const input: NeoTableColumns = [
       {
         title: '分组1',
         children: [
@@ -129,7 +129,7 @@ describe('MsTable flatFormColumns', () => {
         ],
       },
     ];
-    const output: MsTableColumns = [
+    const output: NeoTableColumns = [
       {
         title: '实例名称',
         dataIndex: 'name',
@@ -158,7 +158,7 @@ describe('MsTable flatFormColumns', () => {
   });
 
   test('嵌套顺序', () => {
-    const input: MsTableColumns = [
+    const input: NeoTableColumns = [
       {
         title: '分组1',
         children: [
@@ -213,7 +213,7 @@ describe('MsTable flatFormColumns', () => {
         ],
       },
     ];
-    const output: MsTableColumns = [
+    const output: NeoTableColumns = [
       {
         title: '实例名称',
         dataIndex: 'name',
@@ -252,9 +252,9 @@ describe('MsTable flatFormColumns', () => {
   });
 });
 
-describe('MsTable filterFormColumns', () => {
+describe('NeoTable filterFormColumns', () => {
   test('过滤', () => {
-    const input: MsTableColumns = [
+    const input: NeoTableColumns = [
       {
         title: '分组',
         children: [
@@ -271,7 +271,7 @@ describe('MsTable filterFormColumns', () => {
       },
     ];
 
-    const output: MsTableColumns = [
+    const output: NeoTableColumns = [
       {
         title: '分组',
         children: [
@@ -288,7 +288,7 @@ describe('MsTable filterFormColumns', () => {
   });
 
   test('修改顺序', () => {
-    const input: MsTableColumns = [
+    const input: NeoTableColumns = [
       {
         title: '分组',
         children: [
@@ -308,7 +308,7 @@ describe('MsTable filterFormColumns', () => {
       },
     ];
 
-    const output: MsTableColumns = [
+    const output: NeoTableColumns = [
       {
         title: '分组',
         children: [
@@ -332,9 +332,9 @@ describe('MsTable filterFormColumns', () => {
   });
 });
 
-describe('MsTable resolveFormColumns', () => {
+describe('NeoTable resolveFormColumns', () => {
   test('综合验证', () => {
-    const input: MsTableColumns = [
+    const input: NeoTableColumns = [
       {
         title: '分组1',
         children: [
@@ -373,7 +373,7 @@ describe('MsTable resolveFormColumns', () => {
         ],
       },
     ];
-    const output: MsTableColumns = [
+    const output: NeoTableColumns = [
       {
         title: '网络类型',
         dataIndex: 'networkType',

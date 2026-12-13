@@ -2,7 +2,7 @@
  * title: 基本使用
  * description:
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 import { useState } from 'react';
 
 const SELECT_ENUM = {
@@ -15,7 +15,7 @@ export default () => {
   const [value, onChange] = useState<string[]>([]);
 
   return (
-    <MsField
+    <NeoField
       valueType="checkbox"
       valueEnum={SELECT_ENUM}
       fieldProps={{ style: { width: 400 }, value, onChange }}

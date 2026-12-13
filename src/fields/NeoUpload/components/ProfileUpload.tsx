@@ -33,7 +33,7 @@ const ProfileUpload = forwardRef<any, UploadEditProps>((props, ref) => {
     <Upload
       ref={ref}
       {...uploadConfig}
-      className={classNames('ms-picture-card', uploadConfig.className)}
+      className={classNames('neo-picture-card', uploadConfig.className)}
       listType="picture-card"
     >
       {uploadButton}

@@ -1,16 +1,16 @@
 /**
- * title: 自适应滚动高度 - MsLayout
+ * title: 自适应滚动高度 - NeoLayout
  * description: 当 filterType=aggr 时会忽略自适应高度，因为高级筛选会将滚动区域压缩得太小。
  * iframe: 600
  * background: "#f0f3f4"
  */
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsLayout, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoLayout, NeoTable } from 'antd-neo';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
 import request from './utils/frontPaginationRequest';
 
 function App() {
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -38,14 +38,14 @@ function App() {
   ];
 
   return (
-    <MsLayout routes={[]}>
-      <MsTable
-        title="自适应滚动高度 - MsLayout"
+    <NeoLayout routes={[]}>
+      <NeoTable
+        title="自适应滚动高度 - NeoLayout"
         request={request}
         columns={columns}
         scroll={{ y: 'auto-content' }}
       />
-    </MsLayout>
+    </NeoLayout>
   );
 }
 

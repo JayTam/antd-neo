@@ -1,9 +1,9 @@
 import type { DefaultPostRes } from '../types';
-import MsBasePage from './components/BasePage';
-import type { MsPageProps } from './types';
+import NeoBasePage from './components/BasePage';
+import type { NeoPageProps } from './types';
 
-function MsPage<P, R, D = DefaultPostRes<R>>(props: MsPageProps<P, R, D>) {
-  return <MsBasePage<P, R, D> pageType="page" backButton {...props} />;
+function NeoPage<P, R, D = DefaultPostRes<R>>(props: NeoPageProps<P, R, D>) {
+  return <NeoBasePage<P, R, D> pageType="page" backButton {...props} />;
 }
 
-export default MsPage;
+export default NeoPage;

@@ -1,25 +1,25 @@
-import { transformColumnsToSchema } from '@jaytam/antd-ms/components/MsForm/utils/schema';
-import { omitEmptyDeep, omitNilDeep, omitPrivateDeep, trimValuesDeep } from '@jaytam/antd-ms/utils';
+import { transformColumnsToSchema } from 'antd-neo/components/NeoForm/utils/schema';
+import { omitEmptyDeep, omitNilDeep, omitPrivateDeep, trimValuesDeep } from 'antd-neo/utils';
 import { SchemaRender } from '@antd-neo/schema-render';
 import { useControllableValue } from 'ahooks';
 import { Button, Col, Form, Row, Skeleton, Steps } from 'antd';
 import { isArray, isFunction, omit } from 'lodash-es';
 import { useRef, useState } from 'react';
 
-import MsBaseForm from '../MsBaseForm';
-import MsSubmitterContainer from '../MsFormSubmitterContainer';
+import NeoBaseForm from '../NeoBaseForm';
+import NeoSubmitterContainer from '../NeoFormSubmitterContainer';
 
-import { MsTitle } from '@jaytam/antd-ms';
-import type { MsFormActionType, MsFormColumns } from '../../types';
+import { NeoTitle } from 'antd-neo';
+import type { NeoFormActionType, NeoFormColumns } from '../../types';
 import { transformPrimitiveType } from '../../utils/submitValues';
 import { resolveNamePathList } from '../../utils/validate';
-import type { MsStepsFormContainerProps } from './types';
+import type { NeoStepsFormContainerProps } from './types';
 import useFormInitLoading from '../../hooks/useFormLoading';
 import useFormSubmit from '../../hooks/useFormSubmit';
 import { useComposeRef } from 'rc-util/lib/ref';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
-function MsStepsFormContainer<P, R, D>(props: MsStepsFormContainerProps<P, R, D>) {
+function NeoStepsFormContainer<P, R, D>(props: NeoStepsFormContainerProps<P, R, D>) {
   const {
     form: formInstance,
     submitter,
@@ -40,9 +40,9 @@ function MsStepsFormContainer<P, R, D>(props: MsStepsFormContainerProps<P, R, D>
   } = props;
 
   const formProps = omit(props, 'children', 'onFinishSuccess');
-  const { currentLocale, globalLocale, fullLocale } = useLocale('MsForm');
+  const { currentLocale, globalLocale, fullLocale } = useLocale('NeoForm');
 
-  const innerRef = useRef<MsFormActionType>(null);
+  const innerRef = useRef<NeoFormActionType>(null);
   const composeRef = useComposeRef(actionRef ?? null, innerRef);
 
   const { afterChange, validateNextStep, disabledValidateStep, ...stepsProps } = _stepsProps;
@@ -64,7 +64,7 @@ function MsStepsFormContainer<P, R, D>(props: MsStepsFormContainerProps<P, R, D>
   // 合并分步表单的 columns
   const columns = steps
     .map((step) => step.columns)
-    .reduce((prev, next) => [...prev, ...next], []) as MsFormColumns<D>;
+    .reduce((prev, next) => [...prev, ...next], []) as NeoFormColumns<D>;
 
   const transformValues = (values: any): any => {
     const values1 = trimValues ? trimValuesDeep(values) : values;
@@ -182,7 +182,7 @@ function MsStepsFormContainer<P, R, D>(props: MsStepsFormContainerProps<P, R, D>
 
   // 提交按钮
   const submitNode = (
-    <MsSubmitterContainer {...props}>
+    <NeoSubmitterContainer {...props}>
       {loading ? (
         <>
           <Skeleton.Button active />
@@ -220,15 +220,15 @@ function MsStepsFormContainer<P, R, D>(props: MsStepsFormContainerProps<P, R, D>
           ) : null}
         </>
       )}
-    </MsSubmitterContainer>
+    </NeoSubmitterContainer>
   );
 
   // 整个表单
   const formNode = (
-    <MsBaseForm
+    <NeoBaseForm
       footerRender={submitNode}
       titleRender={
-        <MsTitle
+        <NeoTitle
           {...omit(formProps, 'children', 'className', 'style')}
           titleSize={formProps.noCard ? 'middle' : 'large'}
           titleType={formProps.titleType ?? (props.noCard ? 'gradient' : 'common')}
@@ -262,4 +262,4 @@ function MsStepsFormContainer<P, R, D>(props: MsStepsFormContainerProps<P, R, D>
   return children?.(formNode, submitNode, formProps);
 }
 
-export default MsStepsFormContainer;
+export default NeoStepsFormContainer;

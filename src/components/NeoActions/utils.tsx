@@ -1,16 +1,16 @@
 import type { MenuProps } from 'antd';
 import { isArray, isNil, isObject } from 'lodash-es';
 import React from 'react';
-import MsActionButton from './Components/MsActionButton';
-import type { MsActionsItemType, MsActionsProps, MsActionsRenderItem } from './types';
-import type { MsActionButtonProps } from './Components/MsActionButton/types';
+import NeoActionButton from './Components/NeoActionButton';
+import type { NeoActionsItemType, NeoActionsProps, NeoActionsRenderItem } from './types';
+import type { NeoActionButtonProps } from './Components/NeoActionButton/types';
 
 /**
  * 将 items 配置转换成可以渲染的 renderItems
  * @param props
  * @returns
  */
-export function itemsToRenderItems(props: MsActionsProps) {
+export function itemsToRenderItems(props: NeoActionsProps) {
   const { items, actionsType = 'link', limit, lint, expendMoreWhenSingle } = props;
 
   /** 限制数量，兼容以前 api lint */
@@ -19,20 +19,20 @@ export function itemsToRenderItems(props: MsActionsProps) {
   /** item 计数 */
   let count = 0;
 
-  function deepTransform(items: MsActionsProps['items']): MsActionsItemType[] {
+  function deepTransform(items: NeoActionsProps['items']): NeoActionsItemType[] {
     if (isNil(items)) return [];
 
     /** 实际生效的items，能在界面上看到的 */
     const showItems = items
-      .filter((item): item is MsActionsItemType => item && typeof item === 'object')
+      .filter((item): item is NeoActionsItemType => item && typeof item === 'object')
       .filter((item) => !item.hidden);
 
     return showItems.map((item) => {
       count++;
-      let itemDisabled: MsActionButtonProps['disabled'];
-      let itemDisabledTooltip: MsActionButtonProps['disabledTooltip'];
-      let itemTooltipProps: MsActionButtonProps['tooltipProps'];
-      let itemActionsType: MsActionButtonProps['actionsType'] = actionsType;
+      let itemDisabled: NeoActionButtonProps['disabled'];
+      let itemDisabledTooltip: NeoActionButtonProps['disabledTooltip'];
+      let itemTooltipProps: NeoActionButtonProps['tooltipProps'];
+      let itemActionsType: NeoActionButtonProps['actionsType'] = actionsType;
 
       const key = item.key ?? count;
 
@@ -70,7 +70,7 @@ export function itemsToRenderItems(props: MsActionsProps) {
         key,
         ...item,
         label: (
-          <MsActionButton
+          <NeoActionButton
             key={key}
             actionsType={itemActionsType}
             {...item}
@@ -83,7 +83,7 @@ export function itemsToRenderItems(props: MsActionsProps) {
             }}
           >
             {item.label}
-          </MsActionButton>
+          </NeoActionButton>
         ),
         items: isArray(item.items) ? deepTransform(item.items) : item.items,
       };
@@ -98,11 +98,11 @@ export function itemsToRenderItems(props: MsActionsProps) {
  * @param renderItems
  * @returns
  */
-export function renderItemsToMenuItems(renderItems: MsActionsRenderItem[]) {
+export function renderItemsToMenuItems(renderItems: NeoActionsRenderItem[]) {
   /** menu item 计数 */
   let count = 0;
 
-  function deepTransform(items: MsActionsRenderItem[]): MenuProps['items'] {
+  function deepTransform(items: NeoActionsRenderItem[]): MenuProps['items'] {
     return items.map((item) => {
       count++;
       if (isObject(item)) {

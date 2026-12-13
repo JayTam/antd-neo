@@ -6,15 +6,15 @@ import { forwardRef } from 'react';
 import useFieldRequest from '../../hooks/useFieldRequest';
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
-import type { MsRadioProps, MsRadioRef } from './types';
+import type { NeoRadioProps, NeoRadioRef } from './types';
 
-import { useFieldModeContext } from '@jaytam/antd-ms/components/MsForm/contexts/mode';
-import { TagsReadSkeleton, DefaultReadSkeleton } from '../MsSelect/skeletons';
+import { useFieldModeContext } from 'antd-neo/components/NeoForm/contexts/mode';
+import { TagsReadSkeleton, DefaultReadSkeleton } from '../NeoSelect/skeletons';
 import './index.less';
 /**
  * Radio 单选
  */
-const MsFieldRadio = forwardRef((props: MsRadioProps, ref: MsRadioRef) => {
+const NeoFieldRadio = forwardRef((props: NeoRadioProps, ref: NeoRadioRef) => {
   const { loading, options, label, fieldProps } = useFieldRequest(props);
   const { mode, enumLoadingType } = useFieldModeContext(props);
 
@@ -35,7 +35,7 @@ const MsFieldRadio = forwardRef((props: MsRadioProps, ref: MsRadioRef) => {
         disabled={loading}
         {...fieldProps}
         onChange={handleOnChange}
-        className={classnames('ms-radio', fieldProps?.className)}
+        className={classnames('neo-radio', fieldProps?.className)}
       />
     </>
   );
@@ -64,4 +64,4 @@ const MsFieldRadio = forwardRef((props: MsRadioProps, ref: MsRadioRef) => {
   return dom;
 });
 
-export default enhanceField(MsFieldRadio);
+export default enhanceField(NeoFieldRadio);

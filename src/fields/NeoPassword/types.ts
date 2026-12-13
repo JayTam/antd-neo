@@ -1,7 +1,7 @@
 import type { InputProps, InputRef } from 'antd';
 import type { Ref } from 'react';
-import type { MsFieldBaseProps } from '../../components/MsField/types';
+import type { NeoFieldBaseProps } from '../../components/NeoField/types';
 
-export type MsPasswordProps = MsFieldBaseProps<InputProps>;
+export type NeoPasswordProps = NeoFieldBaseProps<InputProps>;
 
-export type MsPasswordRef = Ref<InputRef>;
+export type NeoPasswordRef = Ref<InputRef>;

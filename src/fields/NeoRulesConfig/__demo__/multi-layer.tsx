@@ -1,17 +1,17 @@
 /**
  * title: 多层配置，图标自定义
  */
-import { hashNamesFilter, MsForm } from '@jaytam/antd-ms';
+import { hashNamesFilter, NeoForm } from 'antd-neo';
 import { Form, Button } from 'antd';
 
-import type { MsFormColumnType, rulesConfigFormColumns } from '@jaytam/antd-ms';
+import type { NeoFormColumnType, rulesConfigFormColumns } from 'antd-neo';
 import { DeleteOutlined, PlusCircleOutlined } from '@ant-design/icons';
 
-type MsColumns = MsFormColumnType | rulesConfigFormColumns;
+type NeoColumns = NeoFormColumnType | rulesConfigFormColumns;
 
 export default () => {
   const [form] = Form.useForm();
-  const columns: MsColumns[] = [
+  const columns: NeoColumns[] = [
     {
       title: '规则配置',
       valueType: 'rulesConfig',
@@ -80,7 +80,7 @@ export default () => {
   ];
   return (
     <div>
-      <MsForm
+      <NeoForm
         form={form}
         noCard
         colon={false}

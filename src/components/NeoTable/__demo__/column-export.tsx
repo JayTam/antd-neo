@@ -3,8 +3,8 @@
  * description:
  * background: "#f0f3f4"
  */
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
 import request from './utils/request';
 import { message } from 'antd';
@@ -12,7 +12,7 @@ import { message } from 'antd';
 const sleep = (time = 2000) => new Promise((resolve) => setTimeout(() => resolve(null), time));
 
 function App() {
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -38,12 +38,12 @@ function App() {
     },
     {
       title: '操作',
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
   return (
-    <MsTable
+    <NeoTable
       title="数据导出"
       request={request}
       columns={columns}

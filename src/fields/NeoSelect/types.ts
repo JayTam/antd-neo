@@ -1,7 +1,7 @@
-import type { MsFiledRequestFieldPropsType } from '@jaytam/antd-ms/hooks/useFieldRequest/types';
+import type { NeoFiledRequestFieldPropsType } from 'antd-neo/hooks/useFieldRequest/types';
 import type { SelectProps as AntSelectProps, RefSelectProps } from 'antd';
 import type { Ref } from 'react';
-import type { MsFieldBasePropsWithRequest } from '../../components/MsField/types';
+import type { NeoFieldBasePropsWithRequest } from '../../components/NeoField/types';
 
 export type SelectProps = AntSelectProps & {
   /** 显示刷新按钮 */
@@ -13,8 +13,8 @@ export type SelectProps = AntSelectProps & {
   /** 远程搜索字段名，设置之后开启远程搜索，且关闭 filterOption 前端筛选  */
   requestSearchKey?: string;
   readOnly?: boolean;
-} & MsFiledRequestFieldPropsType;
+} & NeoFiledRequestFieldPropsType;
 
-export type MsSelectProps = MsFieldBasePropsWithRequest<SelectProps>;
+export type NeoSelectProps = NeoFieldBasePropsWithRequest<SelectProps>;
 
-export type MsSelectRef = Ref<RefSelectProps>;
+export type NeoSelectRef = Ref<RefSelectProps>;

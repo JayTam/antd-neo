@@ -3,8 +3,8 @@
  * description:
  * background: "#f0f3f4"
  */
-import type { MsSearchActionType } from '@jaytam/antd-ms';
-import { MsSearch, MsStatus } from '@jaytam/antd-ms';
+import type { NeoSearchActionType } from 'antd-neo';
+import { NeoSearch, NeoStatus } from 'antd-neo';
 import { Button, Card, Col, Row, Space } from 'antd';
 import { useRef } from 'react';
 
@@ -18,7 +18,7 @@ interface ResType {
 }
 
 const request = (params: any): Promise<ResType> => {
-  console.log('[MsSearch] request params', params);
+  console.log('[NeoSearch] request params', params);
   return new Promise((resolve) => {
     const res = {
       data: {
@@ -80,7 +80,7 @@ function InstanceCard(props: any) {
         <p>网络类型：{NETWORK_ENUM.get(instance?.network)}</p>
         <Row justify="space-between">
           <div />
-          <MsStatus color={statusEnum.status}>{statusEnum.text}</MsStatus>
+          <NeoStatus color={statusEnum.status}>{statusEnum.text}</NeoStatus>
         </Row>
       </div>
     </Col>
@@ -88,7 +88,7 @@ function InstanceCard(props: any) {
 }
 
 export default function App() {
-  const actionRef = useRef<MsSearchActionType>(null);
+  const actionRef = useRef<NeoSearchActionType>(null);
   return (
     <>
       <Card style={{ marginBottom: 20 }} bordered={false}>
@@ -104,7 +104,7 @@ export default function App() {
         </Space>
       </Card>
 
-      <MsSearch
+      <NeoSearch
         actionRef={actionRef}
         title="基础使用"
         request={request}
@@ -134,7 +134,7 @@ export default function App() {
             ))}
           </Row>
         )}
-      </MsSearch>
+      </NeoSearch>
     </>
   );
 }

@@ -2,7 +2,7 @@
  * title: 开发调试
  * debug: true
  */
-import { MsConfirm } from '@jaytam/antd-ms';
+import { NeoConfirm } from 'antd-neo';
 import { Button } from 'antd';
 
 const sleep = (time = 2000) => {
@@ -11,12 +11,12 @@ const sleep = (time = 2000) => {
   });
 };
 
-const MyConfirm = MsConfirm.create(() => {
-  const confirm = MsConfirm.useConfirm();
+const MyConfirm = NeoConfirm.create(() => {
+  const confirm = NeoConfirm.useConfirm();
   console.log('confirm.props', confirm.props);
 
   return (
-    <MsConfirm
+    <NeoConfirm
       {...confirm.props}
       title="Do you Want to delete these items?"
       onOk={async () => {
@@ -27,14 +27,14 @@ const MyConfirm = MsConfirm.create(() => {
       }}
     >
       Some descriptions
-    </MsConfirm>
+    </NeoConfirm>
   );
 });
 
 export default () => {
   return (
     <>
-      <Button onClick={() => MsConfirm.open(MyConfirm)}>打开</Button>
+      <Button onClick={() => NeoConfirm.open(MyConfirm)}>打开</Button>
     </>
   );
 };

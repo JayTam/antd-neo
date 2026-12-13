@@ -1,9 +1,9 @@
-import type { MsTableProps } from '@jaytam/antd-ms';
-import { MsConfigProvider, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableProps } from 'antd-neo';
+import { NeoConfigProvider, NeoTable } from 'antd-neo';
 import { act, render } from '@testing-library/react';
 import { MemoryRouter } from 'react-router';
 
-const setup = async (props?: MsTableProps) => {
+const setup = async (props?: NeoTableProps) => {
   const request = jest.fn().mockResolvedValue({
     data: {
       pageNo: 1,
@@ -19,8 +19,8 @@ const setup = async (props?: MsTableProps) => {
   let container;
   await act(async () => {
     const result = render(
-      <MsConfigProvider>
-        <MsTable
+      <NeoConfigProvider>
+        <NeoTable
           request={request}
           columns={[
             {
@@ -34,7 +34,7 @@ const setup = async (props?: MsTableProps) => {
           ]}
           {...props}
         />
-      </MsConfigProvider>,
+      </NeoConfigProvider>,
       { wrapper: MemoryRouter },
     );
     container = result.container;

@@ -1,7 +1,7 @@
 import { render } from '@testing-library/react';
 
-import type { MsFormColumns } from '../index';
-import MsForm from '../index';
+import type { NeoFormColumns } from '../index';
+import NeoForm from '../index';
 
 const SELECT_ENUM = [
   { label: '选项一', value: 1 },
@@ -54,9 +54,9 @@ const CASCADER_ENUM = [
   },
 ];
 
-describe('MsForm初始值', () => {
+describe('NeoForm初始值', () => {
   test('表单默认值', async () => {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -143,7 +143,7 @@ describe('MsForm初始值', () => {
       },
     ];
 
-    const { findByPlaceholderText, findByRole } = render(<MsForm columns={columns} />);
+    const { findByPlaceholderText, findByRole } = render(<NeoForm columns={columns} />);
     // 输入
     expect(findByPlaceholderText('输入框')).resolves.toHaveValue('text');
     expect(findByPlaceholderText('文本框')).resolves.toHaveValue('textArea');
@@ -161,7 +161,7 @@ describe('MsForm初始值', () => {
   });
 
   test('时间范围初始值', () => {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '时间范围',
         dataIndex: 'timeRange',
@@ -176,13 +176,13 @@ describe('MsForm初始值', () => {
       //   fieldProps: { showTime: true },
       // },
     ];
-    const { findByDisplayValue } = render(<MsForm columns={columns} />);
+    const { findByDisplayValue } = render(<NeoForm columns={columns} />);
     expect(findByDisplayValue('15:25:19')).resolves.toBeInTheDocument();
     expect(findByDisplayValue('15:32:32')).resolves.toBeInTheDocument();
   });
 
   test('日期范围初始值', () => {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '日期范围',
         dataIndex: 'dateRange',
@@ -191,7 +191,7 @@ describe('MsForm初始值', () => {
         fieldProps: { showTime: true },
       },
     ];
-    const { findByDisplayValue } = render(<MsForm columns={columns} />);
+    const { findByDisplayValue } = render(<NeoForm columns={columns} />);
     expect(findByDisplayValue('2024-02-26 15:25:19')).resolves.toBeInTheDocument();
     expect(findByDisplayValue('2024-02-26 15:32:32')).resolves.toBeInTheDocument();
   });
@@ -205,7 +205,7 @@ describe('MsForm初始值', () => {
       ],
     });
 
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '选项',
         dataIndex: 'select',
@@ -215,7 +215,7 @@ describe('MsForm初始值', () => {
       },
     ];
 
-    const { findByTitle } = render(<MsForm columns={columns} />);
+    const { findByTitle } = render(<NeoForm columns={columns} />);
 
     expect(findByTitle('选项二')).resolves.toBeTruthy();
     expect(findByTitle('选项一')).resolves.toBeNull();
@@ -231,7 +231,7 @@ describe('MsForm初始值', () => {
       ],
     });
 
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -248,7 +248,7 @@ describe('MsForm初始值', () => {
       },
     ];
 
-    const { findByTitle } = render(<MsForm columns={columns} />);
+    const { findByTitle } = render(<NeoForm columns={columns} />);
 
     expect(findByTitle('选项三')).resolves.toBeNull();
     expect(findByTitle('选项二')).resolves.toBeNull();
@@ -256,7 +256,7 @@ describe('MsForm初始值', () => {
   });
 
   test('设置initialValues', () => {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -264,13 +264,13 @@ describe('MsForm初始值', () => {
       },
     ];
     const { findByDisplayValue } = render(
-      <MsForm initialValues={{ text: 'text' }} columns={columns} />,
+      <NeoForm initialValues={{ text: 'text' }} columns={columns} />,
     );
     expect(findByDisplayValue('text')).resolves.toBeInTheDocument();
   });
 
   test('initialValues优先级高于column.initialValue', () => {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '输入框',
         dataIndex: 'text',
@@ -279,7 +279,7 @@ describe('MsForm初始值', () => {
       },
     ];
     const { findByDisplayValue } = render(
-      <MsForm initialValues={{ text: 'text' }} columns={columns} />,
+      <NeoForm initialValues={{ text: 'text' }} columns={columns} />,
     );
     expect(findByDisplayValue('text')).resolves.toBeInTheDocument();
     expect(findByDisplayValue('hello')).resolves.not.toBeInTheDocument();

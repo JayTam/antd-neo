@@ -3,8 +3,8 @@
  * description: aggr 适应于各种场景，是比较全面的筛选器。<br>当开启 aggr 模式所有筛选项都会在高级筛选中展示，配置 column.showInQuery 在聚合筛选器中展示，column.mergeInputIncludeQuery=false 不合并到聚合筛选器中展示。<br> 注意：聚合筛选器中的表单，是不支持表单校验，不支持联动的，生成聚合筛选器时会忽略相关配置，但高级筛选器都能正常工作。
  * background: "#f0f3f4"
  */
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button } from 'antd';
 import { networkRequest, statusRequest } from './utils/enumRequest';
 import request from './utils/request';
@@ -49,7 +49,7 @@ const CASCADER_ENUM = [
 ];
 
 function App() {
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -119,12 +119,12 @@ function App() {
     },
     {
       title: '操作',
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
   return (
-    <MsTable
+    <NeoTable
       title="aggr"
       request={request}
       columns={columns}

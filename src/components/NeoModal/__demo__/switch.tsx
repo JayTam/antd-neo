@@ -3,8 +3,8 @@
  * description: 不重新打开弹窗，仅更新弹窗内容
  */
 
-import type { MsModalHandlerType } from '@jaytam/antd-ms';
-import { MsModal } from '@jaytam/antd-ms';
+import type { NeoModalHandlerType } from 'antd-neo';
+import { NeoModal } from 'antd-neo';
 import { useRequest } from 'ahooks';
 import { Button, Skeleton, Space } from 'antd';
 import { useState } from 'react';
@@ -27,16 +27,16 @@ const request = (params: { userIndex?: number }): Promise<any> => {
 
 type MyModalProps = { userIndex?: number; onPrev?: () => void; onNext?: () => void };
 
-const MyModal = MsModal.create((props: MyModalProps) => {
+const MyModal = NeoModal.create((props: MyModalProps) => {
   const { userIndex } = props;
-  const modal = MsModal.useModal();
+  const modal = NeoModal.useModal();
 
   const { data, loading } = useRequest(() => request({ userIndex }), {
     refreshDeps: [userIndex],
   });
 
   return (
-    <MsModal
+    <NeoModal
       {...modal.props}
       title="个人信息"
       footer={
@@ -59,19 +59,19 @@ const MyModal = MsModal.create((props: MyModalProps) => {
           <p>技能：{data.skills}</p>
         </>
       )}
-    </MsModal>
+    </NeoModal>
   );
 });
 
 export default () => {
   const [userIndex, setUserIndex] = useState(0);
-  const modalHandler: MsModalHandlerType = {};
+  const modalHandler: NeoModalHandlerType = {};
 
   return (
     <>
       {/* 不能在 open 中传参，要在 ModalHolder 组件上传参，否则不能动态更新 */}
       <Button onClick={() => modalHandler.open?.()}>打开</Button>
-      <MsModal.ModalHolder
+      <NeoModal.ModalHolder
         modal={MyModal}
         handler={modalHandler}
         // 传入自定义弹窗参数

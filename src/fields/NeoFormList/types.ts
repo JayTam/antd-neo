@@ -1,4 +1,4 @@
-import type { MsFormColumns } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
 import type {
   ButtonProps,
   FormInstance,
@@ -11,7 +11,7 @@ import type {
 import type { Form } from 'antd';
 import type { NamePath } from 'rc-field-form/lib/interface';
 import type { ReactNode, Ref } from 'react';
-import type { MsFieldBaseProps } from '../../components/MsField/types';
+import type { NeoFieldBaseProps } from '../../components/NeoField/types';
 
 type AntFormListProps = GetProps<typeof Form.List>;
 
@@ -76,18 +76,18 @@ export type FormListProps = {
 } & {
   /** 加载状态 */
   _loading?: boolean;
-  _columns?: MsFormColumns | ((baseNamePath: NamePath, index: number) => MsFormColumns);
+  _columns?: NeoFormColumns | ((baseNamePath: NamePath, index: number) => NeoFormColumns);
   _formItemProps?: Omit<AntFormListProps, 'name' | 'children' | 'initialValue'> & {
     name?: NamePath;
   };
   _valuesNormal?: boolean;
 };
 
-export type MsFormListProps = MsFieldBaseProps<FormListProps>;
+export type NeoFormListProps = NeoFieldBaseProps<FormListProps>;
 
-export type MsFormListRef = Ref<HTMLDivElement>;
+export type NeoFormListRef = Ref<HTMLDivElement>;
 
-export type MsFormListContextType = {
+export type NeoFormListContextType = {
   inContext: boolean;
   loading: boolean;
   formItemProps: Omit<AntFormListProps, 'name' | 'children' | 'initialValue'> & { name?: NamePath };

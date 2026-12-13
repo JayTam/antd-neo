@@ -3,8 +3,8 @@
  * description: light-query 是 query 的简版，适用于轻量表格筛选场景。它移除了工具区域，将其替换成菜单区域。light-query-right 就是 light-query 方向反转，功能是一致的。
  * background: "#f0f3f4"
  */
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button, Radio, Segmented, Switch } from 'antd';
 import { useState } from 'react';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
@@ -15,7 +15,7 @@ function App() {
   const [mergeInputIncludeQuery, setMergeInputIncludeQuery] = useState(false);
   const [showMenu, setShowMenu] = useState(false);
 
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -57,12 +57,12 @@ function App() {
     },
     {
       title: '操作',
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
   return (
-    <MsTable
+    <NeoTable
       title={
         <>
           <Segmented

@@ -1,5 +1,5 @@
 ---
-title: MsEmpty
+title: NeoEmpty
 subtitle: 空状态
 description: 基于 Ant Design 的 Empty 组件开发的空状态组件。
 toc: content
@@ -39,7 +39,7 @@ version: 2.19.0
 | --- | --- | --- | --- |
 | image | 设置显示图片，为 string 时表示自定义图片地址。 | `ReactNode \| add \| auth \| default \| empty \| search \| select` | default |
 | title | 描述性标题 | `ReactNode` | - |
-| size | 设置显示的图标大小 <br />目前仅[缺省图](/components/ms-empty#src-components-ms-empty-demo-demo4)支持设置 size ,其他尺寸大小需要使用`imageStyle`自定义 | `large \| middle \| small` | middle |
+| size | 设置显示的图标大小 <br />目前仅[缺省图](/components/neo-empty#src-components-neo-empty-demo-demo4)支持设置 size ,其他尺寸大小需要使用`imageStyle`自定义 | `large \| middle \| small` | middle |
 | okButtonProps | 延时显示 | [ButtonProps](https://4x.ant.design/components/button-cn/#API) | {} |
 | cancelButtonProps | 延时显示 | [ButtonProps](https://4x.ant.design/components/button-cn/#API) | {} |
 | linkButtonProps | 延时显示 | [ButtonProps](https://4x.ant.design/components/button-cn/#API) | {} |

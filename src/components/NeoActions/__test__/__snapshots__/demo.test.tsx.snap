@@ -1,6 +1,6 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`MsActions 组件 demo 测试 正确渲染 MsActions basic.tsx 1`] = `
+exports[`NeoActions 组件 demo 测试 正确渲染 NeoActions basic.tsx 1`] = `
 <div>
   <div
     class="ant-space ant-space-vertical ant-space-gap-row-large ant-space-gap-col-large css-var-root"
@@ -101,7 +101,7 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions basic.tsx 1`] = `
       class="ant-space-item"
     >
       <div
-        class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+        class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
       >
         <div
           class="ant-space-item"
@@ -191,7 +191,7 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions basic.tsx 1`] = `
 </div>
 `;
 
-exports[`MsActions 组件 demo 测试 正确渲染 MsActions button.tsx 1`] = `
+exports[`NeoActions 组件 demo 测试 正确渲染 NeoActions button.tsx 1`] = `
 <div>
   <div
     class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-root"
@@ -290,10 +290,10 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions button.tsx 1`] = `
 </div>
 `;
 
-exports[`MsActions 组件 demo 测试 正确渲染 MsActions confirm.tsx 1`] = `
+exports[`NeoActions 组件 demo 测试 正确渲染 NeoActions confirm.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+    class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
   >
     <div
       class="ant-space-item"
@@ -403,10 +403,10 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions confirm.tsx 1`] = `
 </div>
 `;
 
-exports[`MsActions 组件 demo 测试 正确渲染 MsActions disable.tsx 1`] = `
+exports[`NeoActions 组件 demo 测试 正确渲染 NeoActions disable.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+    class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
   >
     <div
       class="ant-space-item"
@@ -541,13 +541,13 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions disable.tsx 1`] = `
 </div>
 `;
 
-exports[`MsActions 组件 demo 测试 正确渲染 MsActions expand-more.tsx 1`] = `
+exports[`NeoActions 组件 demo 测试 正确渲染 NeoActions expand-more.tsx 1`] = `
 <div>
   <p>
     limit=2，展示 3 个 item
   </p>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+    class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
   >
     <div
       class="ant-space-item"
@@ -611,10 +611,10 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions expand-more.tsx 1`]
 </div>
 `;
 
-exports[`MsActions 组件 demo 测试 正确渲染 MsActions hidden.tsx 1`] = `
+exports[`NeoActions 组件 demo 测试 正确渲染 NeoActions hidden.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+    class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
   >
     <div
       class="ant-space-item"
@@ -656,10 +656,10 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions hidden.tsx 1`] = `
 </div>
 `;
 
-exports[`MsActions 组件 demo 测试 正确渲染 MsActions nesting.tsx 1`] = `
+exports[`NeoActions 组件 demo 测试 正确渲染 NeoActions nesting.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+    class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
   >
     <div
       class="ant-space-item"
@@ -747,7 +747,7 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions nesting.tsx 1`] = `
 </div>
 `;
 
-exports[`MsActions 组件 demo 测试 正确渲染 MsActions table.tsx 1`] = `
+exports[`NeoActions 组件 demo 测试 正确渲染 NeoActions table.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -757,23 +757,23 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions table.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-table"
+        class="neo-table"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large css-var-root"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-large css-var-root"
             >
               表格操作列和批量操作
             </h3>
           </div>
         </div>
         <div
-          class="ms-table-filter"
+          class="neo-table-filter"
         >
           <div
             class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top css-var-root"
@@ -792,8 +792,8 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions table.tsx 1`] = `
                   style="padding-inline: 4px;"
                 >
                   <form
-                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var ms-query-form"
-                    id="MsTableForm"
+                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var neo-query-form"
+                    id="NeoTableForm"
                   >
                     <div
                       class="ant-row css-var-root"
@@ -819,11 +819,11 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions table.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact ms-select-query"
+                                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact neo-select-query"
                                   >
                                     <div
-                                      class="ant-select ant-select-outlined ant-select-compact-item ant-select-compact-first-item ms-select-query-select css-var-root ant-select-css-var ant-select-single ant-select-show-arrow"
-                                      data-testid="ms-query-merged-select"
+                                      class="ant-select ant-select-outlined ant-select-compact-item ant-select-compact-first-item neo-select-query-select css-var-root ant-select-css-var ant-select-single ant-select-show-arrow"
+                                      data-testid="neo-query-merged-select"
                                     >
                                       <div
                                         class="ant-select-content ant-select-content-has-value"
@@ -869,14 +869,14 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions table.tsx 1`] = `
                                       </div>
                                     </div>
                                     <div
-                                      class="ant-space-compact ant-input-search css-var-root ms-select-query-search"
+                                      class="ant-space-compact ant-input-search css-var-root neo-select-query-search"
                                     >
                                       <span
                                         class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var ant-input-compact-item"
                                       >
                                         <input
                                           class="ant-input"
-                                          id="MsTableForm_name"
+                                          id="NeoTableForm_name"
                                           placeholder="请输入实例名称"
                                           type="search"
                                           value=""
@@ -1072,7 +1072,7 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions table.tsx 1`] = `
             class="ant-spin-container"
           >
             <div
-              class="ms-table-content"
+              class="neo-table-content"
             >
               <div
                 class="css-var-root ant-table-css-var ant-table-wrapper"
@@ -1162,7 +1162,7 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions table.tsx 1`] = `
                                 >
                                   操作
                                   <span
-                                    class="ms-table-column-resizable-handle"
+                                    class="neo-table-column-resizable-handle"
                                   />
                                 </th>
                               </tr>
@@ -1298,7 +1298,7 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions table.tsx 1`] = `
               </div>
             </div>
             <div
-              class="ms-table-content-footer"
+              class="neo-table-content-footer"
             >
               <div
                 class="ant-row ant-row-space-between ant-row-middle css-var-root"
@@ -1321,7 +1321,7 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions table.tsx 1`] = `
                       class="ant-space-item"
                     >
                       <div
-                        class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+                        class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
                         style="column-gap: 10px; row-gap: 10px;"
                       >
                         <div
@@ -1545,10 +1545,10 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions table.tsx 1`] = `
 </div>
 `;
 
-exports[`MsActions 组件 demo 测试 正确渲染 MsActions tooltip.tsx 1`] = `
+exports[`NeoActions 组件 demo 测试 正确渲染 NeoActions tooltip.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+    class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
   >
     <div
       class="ant-space-item"
@@ -1658,7 +1658,7 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions tooltip.tsx 1`] = `
 </div>
 `;
 
-exports[`MsActions 组件 demo 测试 正确渲染 MsActions type.tsx 1`] = `
+exports[`NeoActions 组件 demo 测试 正确渲染 NeoActions type.tsx 1`] = `
 <div>
   <div
     class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-root"
@@ -1667,7 +1667,7 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions type.tsx 1`] = `
       class="ant-space-item"
     >
       <div
-        class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+        class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
       >
         <div
           class="ant-space-item"
@@ -1757,7 +1757,7 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions type.tsx 1`] = `
       class="ant-space-item"
     >
       <div
-        class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+        class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
         style="column-gap: 10px; row-gap: 10px;"
       >
         <div
@@ -1829,7 +1829,7 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions type.tsx 1`] = `
       class="ant-space-item"
     >
       <div
-        class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+        class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
       >
         <div
           class="ant-space-item"
@@ -1915,7 +1915,7 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions type.tsx 1`] = `
       class="ant-space-item"
     >
       <div
-        class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+        class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
         style="column-gap: 10px; row-gap: 10px;"
       >
         <div
@@ -1948,10 +1948,10 @@ exports[`MsActions 组件 demo 测试 正确渲染 MsActions type.tsx 1`] = `
           class="ant-space-item"
         >
           <span
-            class="ant-dropdown-trigger ms-action-button-ellipsis"
+            class="ant-dropdown-trigger neo-action-button-ellipsis"
           >
             <button
-              class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-dropdown-trigger ms-action-button-ellipsis"
+              class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-dropdown-trigger neo-action-button-ellipsis"
               style="margin-left: -11px;"
               type="button"
             >

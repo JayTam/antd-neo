@@ -1,6 +1,6 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm all-fields.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -48,7 +48,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ant-radio-group ant-radio-group-outline ms-radio css-var-root ant-radio-css-var"
+                        class="ant-radio-group ant-radio-group-outline neo-radio css-var-root ant-radio-css-var"
                         id="mode"
                         role="radiogroup"
                         style="width: 100%;"
@@ -104,24 +104,24 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
             style="padding-inline: 16px;"
           >
             <div
-              class="ms-group"
+              class="neo-group"
               style="width: 100%;"
             >
               <div
-                class="ms-title-container"
+                class="neo-title-container"
               >
                 <div
-                  class="ms-title"
+                  class="neo-title"
                 >
                   <h3
-                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                   >
                     输入类组件
                   </h3>
                 </div>
               </div>
               <div
-                class="ms-group-content"
+                class="neo-group-content"
               >
                 <div
                   class="ant-row css-var-root"
@@ -315,12 +315,12 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
                               class="ant-form-item-control-input-content"
                             >
                               <span
-                                class="ms-digit"
+                                class="neo-digit"
                                 style="width: 100%;"
                               >
                                 <span
                                   aria-label="minus"
-                                  class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                                  class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                                   role="button"
                                   tabindex="-1"
                                 >
@@ -339,7 +339,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
                                   </svg>
                                 </span>
                                 <div
-                                  class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                                  class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                   style="width: 100%;"
                                 >
                                   <input
@@ -412,7 +412,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
                                 </div>
                                 <span
                                   aria-label="plus"
-                                  class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                                  class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                                   role="button"
                                   tabindex="-1"
                                 >
@@ -559,24 +559,24 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
             style="padding-inline: 16px;"
           >
             <div
-              class="ms-group"
+              class="neo-group"
               style="width: 100%;"
             >
               <div
-                class="ms-title-container"
+                class="neo-title-container"
               >
                 <div
-                  class="ms-title"
+                  class="neo-title"
                 >
                   <h3
-                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                   >
                     选择类组件
                   </h3>
                 </div>
               </div>
               <div
-                class="ms-group-content"
+                class="neo-group-content"
               >
                 <div
                   class="ant-row css-var-root"
@@ -918,7 +918,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
                               class="ant-form-item-control-input-content"
                             >
                               <div
-                                class="ant-radio-group ant-radio-group-outline ms-radio css-var-root ant-radio-css-var"
+                                class="ant-radio-group ant-radio-group-outline neo-radio css-var-root ant-radio-css-var"
                                 id="radio"
                                 role="radiogroup"
                                 style="width: 100%;"
@@ -1019,7 +1019,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
                               class="ant-form-item-control-input-content"
                             >
                               <div
-                                class="ant-radio-group ant-radio-group-outline ms-radio css-var-root ant-radio-css-var"
+                                class="ant-radio-group ant-radio-group-outline neo-radio css-var-root ant-radio-css-var"
                                 id="radioButton"
                                 role="radiogroup"
                                 style="width: 100%;"
@@ -1276,7 +1276,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
                               class="ant-form-item-control-input-content"
                             >
                               <span
-                                class="ant-upload-wrapper ms-picture-card css-var-root ant-upload-picture-card-wrapper"
+                                class="ant-upload-wrapper neo-picture-card css-var-root ant-upload-picture-card-wrapper"
                               >
                                 <div
                                   class="ant-upload-list ant-upload-list-picture-card"
@@ -1434,24 +1434,24 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
             style="padding-inline: 16px;"
           >
             <div
-              class="ms-group"
+              class="neo-group"
               style="width: 100%;"
             >
               <div
-                class="ms-title-container"
+                class="neo-title-container"
               >
                 <div
-                  class="ms-title"
+                  class="neo-title"
                 >
                   <h3
-                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                   >
                     时间类组件
                   </h3>
                 </div>
               </div>
               <div
-                class="ms-group-content"
+                class="neo-group-content"
               >
                 <div
                   class="ant-row css-var-root"
@@ -1696,7 +1696,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
                               class="ant-form-item-control-input-content"
                             >
                               <div
-                                class="ant-radio-group ant-radio-group-outline ms-radio css-var-root ant-radio-css-var"
+                                class="ant-radio-group ant-radio-group-outline neo-radio css-var-root ant-radio-css-var"
                                 id="dateType"
                                 role="radiogroup"
                                 style="width: 100%;"
@@ -2014,24 +2014,24 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
             style="padding-inline: 16px;"
           >
             <div
-              class="ms-group"
+              class="neo-group"
               style="width: 100%;"
             >
               <div
-                class="ms-title-container"
+                class="neo-title-container"
               >
                 <div
-                  class="ms-title"
+                  class="neo-title"
                 >
                   <h3
-                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                   >
                     列表类组件
                   </h3>
                 </div>
               </div>
               <div
-                class="ms-group-content"
+                class="neo-group-content"
               >
                 <div
                   class="ant-row css-var-root"
@@ -2069,18 +2069,18 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
                               class="ant-form-item-control-input-content"
                             >
                               <div
-                                class="ms-form-list"
+                                class="neo-form-list"
                               >
                                 <button
-                                  class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ms-form-list-add-btn"
+                                  class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link neo-form-list-add-btn"
                                   type="button"
                                 >
                                   <div
-                                    class="ms-form-list-add-btn-content"
+                                    class="neo-form-list-add-btn-content"
                                   >
                                     <span
                                       aria-label="plus"
-                                      class="anticon anticon-plus ms-form-list-add-icon"
+                                      class="anticon anticon-plus neo-form-list-add-icon"
                                       role="img"
                                     >
                                       <svg
@@ -2101,7 +2101,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
                                       </svg>
                                     </span>
                                     <span
-                                      class="ms-form-list-add-text"
+                                      class="neo-form-list-add-text"
                                     >
                                       新增
                                     </span>
@@ -2146,7 +2146,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
                               class="ant-form-item-control-input-content"
                             >
                               <div
-                                class="ms-form-table"
+                                class="neo-form-table"
                               >
                                 <div
                                   class="css-var-root ant-table-css-var ant-table-wrapper"
@@ -2297,15 +2297,15 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
                                           class="ant-table-footer"
                                         >
                                           <button
-                                            class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ms-form-list-add-btn"
+                                            class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link neo-form-list-add-btn"
                                             type="button"
                                           >
                                             <div
-                                              class="ms-form-list-add-btn-content"
+                                              class="neo-form-list-add-btn-content"
                                             >
                                               <span
                                                 aria-label="plus"
-                                                class="anticon anticon-plus ms-form-list-add-icon"
+                                                class="anticon anticon-plus neo-form-list-add-icon"
                                                 role="img"
                                               >
                                                 <svg
@@ -2326,7 +2326,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
                                                 </svg>
                                               </span>
                                               <span
-                                                class="ms-form-list-add-text"
+                                                class="neo-form-list-add-text"
                                               >
                                                 新增
                                               </span>
@@ -2391,7 +2391,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm all-fields.tsx 1`] = `
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm basic.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm basic.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -2521,12 +2521,12 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm basic.tsx 1`] = `
                         style="display: flex; align-items: center; white-space: nowrap;"
                       >
                         <span
-                          class="ms-digit"
+                          class="neo-digit"
                           style="width: 100%;"
                         >
                           <span
                             aria-label="minus"
-                            class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                            class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                             role="button"
                             tabindex="-1"
                           >
@@ -2545,7 +2545,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm basic.tsx 1`] = `
                             </svg>
                           </span>
                           <div
-                            class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                            class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                             style="width: 100%;"
                           >
                             <input
@@ -2618,7 +2618,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm basic.tsx 1`] = `
                           </div>
                           <span
                             aria-label="plus"
-                            class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                            class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                             role="button"
                             tabindex="-1"
                           >
@@ -2922,7 +2922,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm basic.tsx 1`] = `
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm column-set.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm column-set.tsx 1`] = `
 <div>
   <button
     class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
@@ -3061,12 +3061,12 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm column-set.tsx 1`] = `
                         style="display: flex; align-items: center; white-space: nowrap;"
                       >
                         <span
-                          class="ms-digit"
+                          class="neo-digit"
                           style="width: 100%;"
                         >
                           <span
                             aria-label="minus"
-                            class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                            class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                             role="button"
                             tabindex="-1"
                           >
@@ -3085,7 +3085,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm column-set.tsx 1`] = `
                             </svg>
                           </span>
                           <div
-                            class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                            class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                             style="width: 100%;"
                           >
                             <input
@@ -3158,7 +3158,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm column-set.tsx 1`] = `
                           </div>
                           <span
                             aria-label="plus"
-                            class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                            class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                             role="button"
                             tabindex="-1"
                           >
@@ -3283,24 +3283,24 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm column-set.tsx 1`] = `
             style="padding-inline: 16px;"
           >
             <div
-              class="ms-group"
+              class="neo-group"
               style="width: 100%;"
             >
               <div
-                class="ms-title-container"
+                class="neo-title-container"
               >
                 <div
-                  class="ms-title"
+                  class="neo-title"
                 >
                   <h3
-                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                   >
                     分组
                   </h3>
                 </div>
               </div>
               <div
-                class="ms-group-content"
+                class="neo-group-content"
               >
                 <div
                   class="ant-row css-var-root"
@@ -3507,18 +3507,18 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm column-set.tsx 1`] = `
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ms-form-list"
+                        class="neo-form-list"
                       >
                         <button
-                          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ms-form-list-add-btn"
+                          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link neo-form-list-add-btn"
                           type="button"
                         >
                           <div
-                            class="ms-form-list-add-btn-content"
+                            class="neo-form-list-add-btn-content"
                           >
                             <span
                               aria-label="plus"
-                              class="anticon anticon-plus ms-form-list-add-icon"
+                              class="anticon anticon-plus neo-form-list-add-icon"
                               role="img"
                             >
                               <svg
@@ -3539,7 +3539,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm column-set.tsx 1`] = `
                               </svg>
                             </span>
                             <span
-                              class="ms-form-list-add-text"
+                              class="neo-form-list-add-text"
                             >
                               新增
                             </span>
@@ -3595,7 +3595,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm column-set.tsx 1`] = `
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm custom-field.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm custom-field.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -3749,7 +3749,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm custom-field.tsx 1`] = `
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm depend-option.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm depend-option.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -4004,7 +4004,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm depend-option.tsx 1`] = `
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm depend-validate.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm depend-validate.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -4052,7 +4052,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm depend-validate.tsx 1`] =
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ant-radio-group ant-radio-group-outline ms-radio css-var-root ant-radio-css-var"
+                        class="ant-radio-group ant-radio-group-outline neo-radio css-var-root ant-radio-css-var"
                         id="type"
                         role="radiogroup"
                         style="width: 100%;"
@@ -4326,7 +4326,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm depend-validate.tsx 1`] =
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm drawer-form-call.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm drawer-form-call.tsx 1`] = `
 <div>
   <button
     class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
@@ -4339,7 +4339,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm drawer-form-call.tsx 1`] 
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm drawer-steps-form.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm drawer-steps-form.tsx 1`] = `
 <div>
   <button
     class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
@@ -4352,7 +4352,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm drawer-steps-form.tsx 1`]
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm form.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm form.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -4599,7 +4599,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form.tsx 1`] = `
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm form-list.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -4646,7 +4646,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list.tsx 1`] = `
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ant-radio-group ant-radio-group-outline ms-radio css-var-root ant-radio-css-var"
+                        class="ant-radio-group ant-radio-group-outline neo-radio css-var-root ant-radio-css-var"
                         id="type"
                         role="radiogroup"
                         style="width: 100%;"
@@ -4728,7 +4728,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list.tsx 1`] = `
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ms-form-list"
+                        class="neo-form-list"
                       >
                         <div
                           class="ant-row ant-row-no-wrap css-var-root"
@@ -5065,15 +5065,15 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list.tsx 1`] = `
                           </div>
                         </div>
                         <button
-                          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ms-form-list-add-btn"
+                          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link neo-form-list-add-btn"
                           type="button"
                         >
                           <div
-                            class="ms-form-list-add-btn-content"
+                            class="neo-form-list-add-btn-content"
                           >
                             <span
                               aria-label="plus"
-                              class="anticon anticon-plus ms-form-list-add-icon"
+                              class="anticon anticon-plus neo-form-list-add-icon"
                               role="img"
                             >
                               <svg
@@ -5094,7 +5094,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list.tsx 1`] = `
                               </svg>
                             </span>
                             <span
-                              class="ms-form-list-add-text"
+                              class="neo-form-list-add-text"
                             >
                               新增
                             </span>
@@ -5150,7 +5150,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list.tsx 1`] = `
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-actions.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm form-list-actions.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -5197,7 +5197,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-actions.tsx 1`]
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ant-radio-group ant-radio-group-outline ms-radio css-var-root ant-radio-css-var"
+                        class="ant-radio-group ant-radio-group-outline neo-radio css-var-root ant-radio-css-var"
                         id="type"
                         role="radiogroup"
                         style="width: 100%;"
@@ -5279,7 +5279,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-actions.tsx 1`]
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ms-form-list"
+                        class="neo-form-list"
                       >
                         <div
                           class="ant-row ant-row-no-wrap css-var-root"
@@ -7569,7 +7569,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-actions.tsx 1`]
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-depend.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm form-list-depend.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -7616,7 +7616,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-depend.tsx 1`] 
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ant-radio-group ant-radio-group-outline ms-radio css-var-root ant-radio-css-var"
+                        class="ant-radio-group ant-radio-group-outline neo-radio css-var-root ant-radio-css-var"
                         id="type"
                         role="radiogroup"
                         style="width: 100%;"
@@ -7698,18 +7698,18 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-depend.tsx 1`] 
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ms-form-list"
+                        class="neo-form-list"
                       >
                         <button
-                          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ms-form-list-add-btn"
+                          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link neo-form-list-add-btn"
                           type="button"
                         >
                           <div
-                            class="ms-form-list-add-btn-content"
+                            class="neo-form-list-add-btn-content"
                           >
                             <span
                               aria-label="plus"
-                              class="anticon anticon-plus ms-form-list-add-icon"
+                              class="anticon anticon-plus neo-form-list-add-icon"
                               role="img"
                             >
                               <svg
@@ -7730,7 +7730,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-depend.tsx 1`] 
                               </svg>
                             </span>
                             <span
-                              class="ms-form-list-add-text"
+                              class="neo-form-list-add-text"
                             >
                               新增
                             </span>
@@ -7786,7 +7786,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-depend.tsx 1`] 
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-depend-option.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm form-list-depend-option.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -7833,7 +7833,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-depend-option.t
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ant-radio-group ant-radio-group-outline ms-radio css-var-root ant-radio-css-var"
+                        class="ant-radio-group ant-radio-group-outline neo-radio css-var-root ant-radio-css-var"
                         id="type"
                         role="radiogroup"
                         style="width: 100%;"
@@ -7915,18 +7915,18 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-depend-option.t
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ms-form-list"
+                        class="neo-form-list"
                       >
                         <button
-                          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ms-form-list-add-btn"
+                          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link neo-form-list-add-btn"
                           type="button"
                         >
                           <div
-                            class="ms-form-list-add-btn-content"
+                            class="neo-form-list-add-btn-content"
                           >
                             <span
                               aria-label="plus"
-                              class="anticon anticon-plus ms-form-list-add-icon"
+                              class="anticon anticon-plus neo-form-list-add-icon"
                               role="img"
                             >
                               <svg
@@ -7947,7 +7947,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-depend-option.t
                               </svg>
                             </span>
                             <span
-                              class="ms-form-list-add-text"
+                              class="neo-form-list-add-text"
                             >
                               新增
                             </span>
@@ -8003,7 +8003,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-depend-option.t
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-depend-outer.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm form-list-depend-outer.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -8050,7 +8050,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-depend-outer.ts
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ant-radio-group ant-radio-group-outline ms-radio css-var-root ant-radio-css-var"
+                        class="ant-radio-group ant-radio-group-outline neo-radio css-var-root ant-radio-css-var"
                         id="type"
                         role="radiogroup"
                         style="width: 100%;"
@@ -8217,18 +8217,18 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-depend-outer.ts
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ms-form-list"
+                        class="neo-form-list"
                       >
                         <button
-                          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ms-form-list-add-btn"
+                          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link neo-form-list-add-btn"
                           type="button"
                         >
                           <div
-                            class="ms-form-list-add-btn-content"
+                            class="neo-form-list-add-btn-content"
                           >
                             <span
                               aria-label="plus"
-                              class="anticon anticon-plus ms-form-list-add-icon"
+                              class="anticon anticon-plus neo-form-list-add-icon"
                               role="img"
                             >
                               <svg
@@ -8249,7 +8249,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-depend-outer.ts
                               </svg>
                             </span>
                             <span
-                              class="ms-form-list-add-text"
+                              class="neo-form-list-add-text"
                             >
                               新增
                             </span>
@@ -8305,7 +8305,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-depend-outer.ts
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-unique.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm form-list-unique.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -8352,7 +8352,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-unique.tsx 1`] 
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ant-radio-group ant-radio-group-outline ms-radio css-var-root ant-radio-css-var"
+                        class="ant-radio-group ant-radio-group-outline neo-radio css-var-root ant-radio-css-var"
                         id="type"
                         role="radiogroup"
                         style="width: 100%;"
@@ -8434,7 +8434,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-unique.tsx 1`] 
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ms-form-list"
+                        class="neo-form-list"
                       >
                         <div
                           class="ant-row ant-row-no-wrap css-var-root"
@@ -8973,15 +8973,15 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-unique.tsx 1`] 
                           </div>
                         </div>
                         <button
-                          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ms-form-list-add-btn"
+                          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link neo-form-list-add-btn"
                           type="button"
                         >
                           <div
-                            class="ms-form-list-add-btn-content"
+                            class="neo-form-list-add-btn-content"
                           >
                             <span
                               aria-label="plus"
-                              class="anticon anticon-plus ms-form-list-add-icon"
+                              class="anticon anticon-plus neo-form-list-add-icon"
                               role="img"
                             >
                               <svg
@@ -9002,7 +9002,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-unique.tsx 1`] 
                               </svg>
                             </span>
                             <span
-                              class="ms-form-list-add-text"
+                              class="neo-form-list-add-text"
                             >
                               新增
                             </span>
@@ -9058,7 +9058,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm form-list-unique.tsx 1`] 
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm grid.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm grid.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -9529,12 +9529,12 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm grid.tsx 1`] = `
                       class="ant-form-item-control-input-content"
                     >
                       <span
-                        class="ms-digit"
+                        class="neo-digit"
                         style="width: 100%;"
                       >
                         <span
                           aria-label="minus"
-                          class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                          class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                           role="button"
                           tabindex="-1"
                         >
@@ -9553,7 +9553,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm grid.tsx 1`] = `
                           </svg>
                         </span>
                         <div
-                          class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                          class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                           style="width: 100%;"
                         >
                           <input
@@ -9626,7 +9626,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm grid.tsx 1`] = `
                         </div>
                         <span
                           aria-label="plus"
-                          class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                          class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                           role="button"
                           tabindex="-1"
                         >
@@ -10044,7 +10044,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm grid.tsx 1`] = `
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm linkage-hide.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm linkage-hide.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -10161,7 +10161,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm linkage-hide.tsx 1`] = `
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm linkage-request.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm linkage-request.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -10480,7 +10480,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm linkage-request.tsx 1`] =
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm modal-form-call.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm modal-form-call.tsx 1`] = `
 <div>
   <button
     class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
@@ -10493,7 +10493,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm modal-form-call.tsx 1`] =
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm modal-steps-form.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm modal-steps-form.tsx 1`] = `
 <div>
   <button
     class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
@@ -10506,10 +10506,10 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm modal-steps-form.tsx 1`] 
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm query-form.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm query-form.tsx 1`] = `
 <div>
   <form
-    class="ant-form ant-form-horizontal css-var-root ant-form-css-var ms-query-form"
+    class="ant-form ant-form-horizontal css-var-root ant-form-css-var neo-query-form"
   >
     <div
       class="ant-row css-var-root"
@@ -10535,11 +10535,11 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm query-form.tsx 1`] = `
                   class="ant-form-item-control-input-content"
                 >
                   <div
-                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact ms-select-query"
+                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact neo-select-query"
                   >
                     <div
-                      class="ant-select ant-select-outlined ant-select-compact-item ant-select-compact-first-item ms-select-query-select css-var-root ant-select-css-var ant-select-single ant-select-show-arrow"
-                      data-testid="ms-query-merged-select"
+                      class="ant-select ant-select-outlined ant-select-compact-item ant-select-compact-first-item neo-select-query-select css-var-root ant-select-css-var ant-select-single ant-select-show-arrow"
+                      data-testid="neo-query-merged-select"
                     >
                       <div
                         class="ant-select-content ant-select-content-has-value"
@@ -10585,7 +10585,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm query-form.tsx 1`] = `
                       </div>
                     </div>
                     <div
-                      class="ant-space-compact ant-input-search css-var-root ms-select-query-search"
+                      class="ant-space-compact ant-input-search css-var-root neo-select-query-search"
                     >
                       <span
                         class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var ant-input-compact-item"
@@ -11042,7 +11042,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm query-form.tsx 1`] = `
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm request.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm request.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -11055,10 +11055,10 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm request.tsx 1`] = `
         class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <p>
               远程请求初始值 
@@ -11268,7 +11268,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm request.tsx 1`] = `
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm search-form.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm search-form.tsx 1`] = `
 <div>
   <form
     class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
@@ -12097,7 +12097,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm search-form.tsx 1`] = `
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm should-update.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm should-update.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -12148,12 +12148,12 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm should-update.tsx 1`] = `
                         style="display: flex; align-items: center; white-space: nowrap;"
                       >
                         <span
-                          class="ms-digit"
+                          class="neo-digit"
                           style="width: 100%;"
                         >
                           <span
                             aria-label="minus"
-                            class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                            class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                             role="button"
                             tabindex="-1"
                           >
@@ -12172,7 +12172,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm should-update.tsx 1`] = `
                             </svg>
                           </span>
                           <div
-                            class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                            class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                             style="width: 100%;"
                           >
                             <input
@@ -12245,7 +12245,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm should-update.tsx 1`] = `
                           </div>
                           <span
                             aria-label="plus"
-                            class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                            class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                             role="button"
                             tabindex="-1"
                           >
@@ -12332,22 +12332,22 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm should-update.tsx 1`] = `
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm steps.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm steps.tsx 1`] = `
 <div>
   <div
-    class="ms-layout"
+    class="neo-layout"
     style="height: calc(100vh - 0px);"
   >
     <div
-      class="ms-slider"
+      class="neo-slider"
       style="width: 184px;"
     >
       <div
-        class="ms-slider-area "
+        class="neo-slider-area "
         style="width: 100%;"
       >
         <div
-          class="ms-menu"
+          class="neo-menu"
         >
           <ul
             class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-root ant-menu-css-var"
@@ -12363,7 +12363,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm steps.tsx 1`] = `
         </div>
       </div>
       <div
-        class="ms-expansion"
+        class="neo-expansion"
       >
         <span
           aria-label="menu-fold"
@@ -12388,10 +12388,10 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm steps.tsx 1`] = `
       </div>
     </div>
     <div
-      class="ms-main"
+      class="neo-main"
     >
       <div
-        class="ms-breadcrumb"
+        class="neo-breadcrumb"
       >
         <nav
           class="ant-breadcrumb css-var-root"
@@ -12431,10 +12431,10 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm steps.tsx 1`] = `
         </nav>
       </div>
       <div
-        class="ms-content-wrap"
+        class="neo-content-wrap"
       >
         <div
-          class="ms-content"
+          class="neo-content"
         >
           <div
             class="ant-card ant-card-bordered css-var-root"
@@ -12832,7 +12832,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm steps.tsx 1`] = `
                   </div>
                 </div>
                 <div
-                  class="ant-card ant-card-bordered ms-form-submitter fixed css-var-root"
+                  class="ant-card ant-card-bordered neo-form-submitter fixed css-var-root"
                   style="left: 183px;"
                 >
                   <div
@@ -12875,7 +12875,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm steps.tsx 1`] = `
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm sub-form-collapse.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -12975,7 +12975,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
             style="padding-inline: 16px;"
           >
             <div
-              class="ant-row ms-collapse css-var-root"
+              class="ant-row neo-collapse css-var-root"
               id="object1"
               style="width: 100%;"
             >
@@ -13023,13 +13023,13 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                       class="ant-collapse-title"
                     >
                       <div
-                        class="ms-title-container ms-collapse-title"
+                        class="neo-title-container neo-collapse-title"
                       >
                         <div
-                          class="ms-title"
+                          class="neo-title"
                         >
                           <h3
-                            class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                            class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                           >
                             分组 - 折叠
                           </h3>
@@ -13045,7 +13045,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                       class="ant-collapse-body"
                     >
                       <div
-                        class="ms-collapse-content"
+                        class="neo-collapse-content"
                       >
                         <div
                           class="ant-row css-var-root"
@@ -13239,12 +13239,12 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                                       class="ant-form-item-control-input-content"
                                     >
                                       <span
-                                        class="ms-digit"
+                                        class="neo-digit"
                                         style="width: 100%;"
                                       >
                                         <span
                                           aria-label="minus"
-                                          class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                                          class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                                           role="button"
                                           tabindex="-1"
                                         >
@@ -13263,7 +13263,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                                           </svg>
                                         </span>
                                         <div
-                                          class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                                          class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                           style="width: 100%;"
                                         >
                                           <input
@@ -13336,7 +13336,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                                         </div>
                                         <span
                                           aria-label="plus"
-                                          class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                                          class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                                           role="button"
                                           tabindex="-1"
                                         >
@@ -13487,7 +13487,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
             style="padding-inline: 16px;"
           >
             <div
-              class="ant-row ms-collapse css-var-root"
+              class="ant-row neo-collapse css-var-root"
               id="object2"
               style="width: 100%;"
             >
@@ -13535,13 +13535,13 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                       class="ant-collapse-title"
                     >
                       <div
-                        class="ms-title-container ms-collapse-title"
+                        class="neo-title-container neo-collapse-title"
                       >
                         <div
-                          class="ms-title"
+                          class="neo-title"
                         >
                           <h3
-                            class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                            class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                           >
                             分组 - 内容缩进
                           </h3>
@@ -13557,7 +13557,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                       class="ant-collapse-body"
                     >
                       <div
-                        class="ms-collapse-content"
+                        class="neo-collapse-content"
                       >
                         <div
                           class="ant-row css-var-root"
@@ -13771,12 +13771,12 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                                                 class="ant-form-item-control-input-content"
                                               >
                                                 <span
-                                                  class="ms-digit"
+                                                  class="neo-digit"
                                                   style="width: 100%;"
                                                 >
                                                   <span
                                                     aria-label="minus"
-                                                    class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                                                    class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                                                     role="button"
                                                     tabindex="-1"
                                                   >
@@ -13795,7 +13795,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                                                     </svg>
                                                   </span>
                                                   <div
-                                                    class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                                                    class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                                     style="width: 100%;"
                                                   >
                                                     <input
@@ -13868,7 +13868,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                                                   </div>
                                                   <span
                                                     aria-label="plus"
-                                                    class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                                                    class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                                                     role="button"
                                                     tabindex="-1"
                                                   >
@@ -14048,7 +14048,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ant-row ms-collapse css-var-root"
+                        class="ant-row neo-collapse css-var-root"
                         id="object3"
                         style="width: 100%;"
                       >
@@ -14096,13 +14096,13 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                                 class="ant-collapse-title"
                               >
                                 <div
-                                  class="ms-title-container ms-collapse-title"
+                                  class="neo-title-container neo-collapse-title"
                                 >
                                   <div
-                                    class="ms-title"
+                                    class="neo-title"
                                   >
                                     <h3
-                                      class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                                      class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                                     >
                                       分组 - 整体缩进
                                     </h3>
@@ -14118,7 +14118,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                                 class="ant-collapse-body"
                               >
                                 <div
-                                  class="ms-collapse-content"
+                                  class="neo-collapse-content"
                                 >
                                   <div
                                     class="ant-row css-var-root"
@@ -14309,12 +14309,12 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                                                 class="ant-form-item-control-input-content"
                                               >
                                                 <span
-                                                  class="ms-digit"
+                                                  class="neo-digit"
                                                   style="width: 100%;"
                                                 >
                                                   <span
                                                     aria-label="minus"
-                                                    class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                                                    class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                                                     role="button"
                                                     tabindex="-1"
                                                   >
@@ -14333,7 +14333,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                                                     </svg>
                                                   </span>
                                                   <div
-                                                    class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                                                    class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                                     style="width: 100%;"
                                                   >
                                                     <input
@@ -14406,7 +14406,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
                                                   </div>
                                                   <span
                                                     aria-label="plus"
-                                                    class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                                                    class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                                                     role="button"
                                                     tabindex="-1"
                                                   >
@@ -14599,7 +14599,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-collapse.tsx 1`]
 </div>
 `;
 
-exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-group.tsx 1`] = `
+exports[`NeoForm 组件 demo 测试 正确渲染 NeoForm sub-form-group.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -14699,24 +14699,24 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-group.tsx 1`] = 
             style="padding-inline: 16px;"
           >
             <div
-              class="ms-group"
+              class="neo-group"
               style="width: 100%;"
             >
               <div
-                class="ms-title-container"
+                class="neo-title-container"
               >
                 <div
-                  class="ms-title"
+                  class="neo-title"
                 >
                   <h3
-                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                   >
                     分组 - gradient（默认）
                   </h3>
                 </div>
               </div>
               <div
-                class="ms-group-content"
+                class="neo-group-content"
               >
                 <div
                   class="ant-row css-var-root"
@@ -14887,24 +14887,24 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-group.tsx 1`] = 
             style="padding-inline: 16px;"
           >
             <div
-              class="ms-group"
+              class="neo-group"
               style="width: 100%;"
             >
               <div
-                class="ms-title-container"
+                class="neo-title-container"
               >
                 <div
-                  class="ms-title"
+                  class="neo-title"
                 >
                   <h3
-                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle css-var-root"
+                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-middle css-var-root"
                   >
                     分组 - common
                   </h3>
                 </div>
               </div>
               <div
-                class="ms-group-content"
+                class="neo-group-content"
               >
                 <div
                   class="ant-row css-var-root"
@@ -15075,24 +15075,24 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-group.tsx 1`] = 
             style="padding-inline: 16px;"
           >
             <div
-              class="ms-group"
+              class="neo-group"
               style="width: 100%;"
             >
               <div
-                class="ms-title-container"
+                class="neo-title-container"
               >
                 <div
-                  class="ms-title"
+                  class="neo-title"
                 >
                   <h3
-                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-flag ms-title-middle css-var-root"
+                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-flag neo-title-middle css-var-root"
                   >
                     分组 - flag
                   </h3>
                 </div>
               </div>
               <div
-                class="ms-group-content"
+                class="neo-group-content"
               >
                 <div
                   class="ant-row css-var-root"
@@ -15263,17 +15263,17 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-group.tsx 1`] = 
             style="padding-inline: 16px;"
           >
             <div
-              class="ms-group"
+              class="neo-group"
               style="width: 100%;"
             >
               <div
-                class="ms-title-container"
+                class="neo-title-container"
               >
                 <div
-                  class="ms-title"
+                  class="neo-title"
                 >
                   <h3
-                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                   >
                     分组 - 缩进内容
                   </h3>
@@ -15306,7 +15306,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-group.tsx 1`] = 
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ms-group-content"
+                          class="neo-group-content"
                         >
                           <div
                             class="ant-row css-var-root"
@@ -15480,7 +15480,7 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-group.tsx 1`] = 
             style="padding-inline: 16px;"
           >
             <div
-              class="ms-group"
+              class="neo-group"
               style="width: 100%;"
             >
               <div
@@ -15510,20 +15510,20 @@ exports[`MsForm 组件 demo 测试 正确渲染 MsForm sub-form-group.tsx 1`] = 
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ms-title-container"
+                          class="neo-title-container"
                         >
                           <div
-                            class="ms-title"
+                            class="neo-title"
                           >
                             <h3
-                              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                             >
                               分组 - 整体缩进
                             </h3>
                           </div>
                         </div>
                         <div
-                          class="ms-group-content"
+                          class="neo-group-content"
                         >
                           <div
                             class="ant-row css-var-root"

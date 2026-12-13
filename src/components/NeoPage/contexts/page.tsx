@@ -1,9 +1,12 @@
 import { createContext, useContext } from 'react';
 
-import type { MsPageContextType } from '../types';
+import type { NeoPageContextType } from '../types';
 
-export const MsPageContext = createContext<MsPageContextType>({ inPage: false, refresh: () => {} });
+export const NeoPageContext = createContext<NeoPageContextType>({
+  inPage: false,
+  refresh: () => {},
+});
 
-export const useMsPage = () => {
-  return useContext(MsPageContext);
+export const useNeoPage = () => {
+  return useContext(NeoPageContext);
 };

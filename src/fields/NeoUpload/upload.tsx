@@ -13,13 +13,13 @@ import DraggerPasteUpload from './components/DraggerPaste';
 import ProfileUpload from './components/ProfileUpload';
 import { imgSuffix, imgTypes, videoSuffix, videoTypes } from './contants';
 import './index.less';
-import type { MsUploadProps, MsUploadRef, PreviewType } from './types';
+import type { NeoUploadProps, NeoUploadRef, PreviewType } from './types';
 import { formatFileList } from './utils/formatFileList';
 import useFileRequest from './hooks/useFileRequest';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 import { itemRender } from './utils/itemRender';
 
-const MsUpload = forwardRef((props: MsUploadProps, ref: MsUploadRef) => {
+const NeoUpload = forwardRef((props: NeoUploadProps, ref: NeoUploadRef) => {
   const { fieldProps } = props;
   const {
     value,
@@ -36,7 +36,7 @@ const MsUpload = forwardRef((props: MsUploadProps, ref: MsUploadRef) => {
   const [uploadFileList, setUploadFileList] = useState<UploadFile[]>();
 
   const { responseToFile } = useFileRequest(fieldProps || {});
-  const { currentLocale } = useLocale('MsUpload');
+  const { currentLocale } = useLocale('NeoUpload');
 
   // 预览图片的状态
   const [preview, setPreview] = useState<PreviewType>();
@@ -189,7 +189,7 @@ const MsUpload = forwardRef((props: MsUploadProps, ref: MsUploadRef) => {
             ref={ref}
             {...uploadConfig}
             listType="picture-card"
-            className={classNames('ms-picture-card', uploadConfig.className)}
+            className={classNames('neo-picture-card', uploadConfig.className)}
             openFileDialogOnClick={false}
           />
         );
@@ -199,7 +199,7 @@ const MsUpload = forwardRef((props: MsUploadProps, ref: MsUploadRef) => {
           <Upload
             ref={ref}
             openFileDialogOnClick={false}
-            className={classNames('ms-upload-read', uploadConfig.className)}
+            className={classNames('neo-upload-read', uploadConfig.className)}
             itemRender={(originNode: any, file: UploadFile, fileList: object[], actions: any) => {
               return itemRender({
                 file: file,
@@ -232,4 +232,4 @@ const MsUpload = forwardRef((props: MsUploadProps, ref: MsUploadRef) => {
   return useModeRender(props, editDom, readDom);
 });
 
-export default enhanceField(MsUpload);
+export default enhanceField(NeoUpload);

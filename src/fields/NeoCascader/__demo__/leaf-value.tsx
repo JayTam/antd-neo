@@ -2,9 +2,9 @@
  * title: 基本使用
  * description:
  */
-import { MsTable } from '@jaytam/antd-ms';
+import { NeoTable } from 'antd-neo';
 
-import request from '../../../components/MsTable/__demo__/utils/request';
+import request from '../../../components/NeoTable/__demo__/utils/request';
 
 const CASCADER_ENUM = [
   {
@@ -47,7 +47,7 @@ const CASCADER_ENUM = [
 
 export default () => {
   return (
-    <MsTable
+    <NeoTable
       manualRequest
       request={request}
       syncToUrl={false}

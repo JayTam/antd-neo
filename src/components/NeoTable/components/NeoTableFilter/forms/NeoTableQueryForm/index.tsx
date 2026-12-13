@@ -1,12 +1,12 @@
-import MsQueryForm from '@jaytam/antd-ms/components/MsForm/forms/MsQueryForm';
-import { needSubmitForm } from '@jaytam/antd-ms/components/MsTable/utils';
+import NeoQueryForm from 'antd-neo/components/NeoForm/forms/NeoQueryForm';
+import { needSubmitForm } from 'antd-neo/components/NeoTable/utils';
 import { useMount } from 'ahooks';
 import { Form } from 'antd';
-import { EditingActionController } from '../../../MsTableEditable';
+import { EditingActionController } from '../../../NeoTableEditable';
 import { resolveFilterColumns } from '../../utils';
-import type { MsTableQueryFormProps } from './types';
+import type { NeoTableQueryFormProps } from './types';
 
-function MsTableQueryForm<P, R, D>(props: MsTableQueryFormProps<P, R, D>) {
+function NeoTableQueryForm<P, R, D>(props: NeoTableQueryFormProps<P, R, D>) {
   const { form: formInstance, columns = [], extraProps = {}, ...formProps } = props;
   const { searchConfig, mountInitialValues } = extraProps;
 
@@ -15,7 +15,7 @@ function MsTableQueryForm<P, R, D>(props: MsTableQueryFormProps<P, R, D>) {
   const { searchFormColumns, hiddenFormColumns } = resolveFilterColumns(columns);
 
   /**
-   * 针对MsQueryForm中的选择类组件值改变就触发表单提交
+   * 针对NeoQueryForm中的选择类组件值改变就触发表单提交
    * 注意大坑：antd中一个form绑定多个Form，只有最有一个Form才能触发onValuesChange
    */
   const handleValuesChange = (changedValues: any, values: any) => {
@@ -33,7 +33,7 @@ function MsTableQueryForm<P, R, D>(props: MsTableQueryFormProps<P, R, D>) {
 
   return (
     <EditingActionController>
-      <MsQueryForm
+      <NeoQueryForm
         {...formProps}
         form={form}
         columns={searchFormColumns}
@@ -49,4 +49,4 @@ function MsTableQueryForm<P, R, D>(props: MsTableQueryFormProps<P, R, D>) {
   );
 }
 
-export default MsTableQueryForm;
+export default NeoTableQueryForm;

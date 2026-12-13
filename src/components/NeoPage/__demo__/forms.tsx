@@ -4,7 +4,7 @@
  * background: "#f0f3f4"
  */
 
-import { MsForm, MsPage } from '@jaytam/antd-ms';
+import { NeoForm, NeoPage } from 'antd-neo';
 
 const sleep = (time = 1000) => new Promise((resolve) => setTimeout(() => resolve(''), time));
 
@@ -26,10 +26,10 @@ const request = async () => {
 export default () => {
   return (
     <>
-      <MsPage title="主标题">
-        <MsPage.SubPage title="子表单（子页面请求）" request={request} divider>
+      <NeoPage title="主标题">
+        <NeoPage.SubPage title="子表单（子页面请求）" request={request} divider>
           {(data) => (
-            <MsForm
+            <NeoForm
               noCard
               initialValues={data}
               columns={[
@@ -64,8 +64,8 @@ export default () => {
               ]}
             />
           )}
-        </MsPage.SubPage>
-        <MsForm
+        </NeoPage.SubPage>
+        <NeoForm
           noCard
           title="子表单（组件请求）"
           request={request}
@@ -100,7 +100,7 @@ export default () => {
             },
           ]}
         />
-      </MsPage>
+      </NeoPage>
     </>
   );
 };

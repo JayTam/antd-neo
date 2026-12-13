@@ -1,7 +1,7 @@
 import type { TagProps, TooltipProps } from 'antd';
 import type { ReactNode } from 'react';
 
-export type MsStatusProps = TagProps & {
+export type NeoStatusProps = TagProps & {
   children?: ReactNode;
   tooltip?: ReactNode;
   tooltipProps?: TooltipProps;

@@ -2,11 +2,11 @@
  * title: 折叠-Collapse
  * description:
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsForm } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { NeoForm } from 'antd-neo';
 
 export default () => {
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '分组之外',
       dataIndex: 'text',
@@ -101,5 +101,5 @@ export default () => {
     },
   ];
 
-  return <MsForm columns={columns} />;
+  return <NeoForm columns={columns} />;
 };

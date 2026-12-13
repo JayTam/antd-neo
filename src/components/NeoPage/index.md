@@ -1,5 +1,5 @@
 ---
-title: MsPage
+title: NeoPage
 subtitle: 页面容器
 description: 统一页面规范，一个页面主要由主容器 + 多个子容器组合而成。
 toc: content
@@ -11,7 +11,7 @@ group:
 
 ## 何时使用
 
-所有的详情页面，都应该使用 MsPage 作为主容器。
+所有的详情页面，都应该使用 NeoPage 作为主容器。
 
 ## 代码演示
 
@@ -43,14 +43,14 @@ group:
 | --- | --- | --- | --- | --- |
 | title | 页面标题，若标题 request 动态获取则用函数获取 pageData | `ReactNode` \| `(pageData?: DataType) => React.ReactNode` | - |
 | titleStatus | 页面标题状态，若标题状态 request 动态获取则用函数获取 pageData | `ReactNode` \| `(pageData?: DataType) => React.ReactNode` | - |
-| titleStatusColumn | 页面标题配置，只能在设置 request 前提下使用 | [MsFormColumnType](/components/ms-form#column) | - |
+| titleStatusColumn | 页面标题配置，只能在设置 request 前提下使用 | [NeoFormColumnType](/components/neo-form#column) | - |
 | backButton | 返回按钮 | `boolean` | - |
 | onBack | 点击返回按钮事件 | `() => void` | - |
-| extra | 标题右侧的操作区 | `React.ReactNode` \| [MsActionsProps](/components/ms-actions#msactions) \| <br> `(pageData?: DataType) => React.ReactNode \| MsActionsProps` | - |
+| extra | 标题右侧的操作区 | `React.ReactNode` \| [NeoActionsProps](/components/neo-actions#neoactions) \| <br> `(pageData?: DataType) => React.ReactNode \| NeoActionsProps` | - |
 | noCard | 关闭 Card 组件包裹, 页面容器默认为 false,子容器默认为 true | `boolean` | - |
 | loading | 可自行传入 loading，也可通过 request 远程获取数据时组件内置 loading 效果 | `boolean` | - |
-| tabs | 显示 tab 页签的配置 | [MsPageTabItemType[]](#tabitem) \| `(pageData) => MsPageTabItemType[]` | - |
-| tabsProps | 选项卡的配置 | [MsPageTabsProps](/components/ms-page#tab) |  |
+| tabs | 显示 tab 页签的配置 | [NeoPageTabItemType[]](#tabitem) \| `(pageData) => NeoPageTabItemType[]` | - |
+| tabsProps | 选项卡的配置 | [NeoPageTabsProps](/components/neo-page#tab) |  |
 | refreshButton | 显示/隐藏刷新按钮, 传入 request 时生效 | `boolean` | true |
 | request | 远程获取数据 | `(params?: object) => Promise<any>` | - |
 | skipRequest | 控制是否跳过触发 `request` | `(params: object) => boolean` | - | 2.22.9 |
@@ -58,10 +58,10 @@ group:
 | postRes | 对 request 获取的数据格式进行处理，若后端返回的数据结构跟默认值不匹配，可在 ConfigProvider 重设默认值 | `(res: any) => object` | - |
 | manualRequest | 是否手动调用 request，如果设置为 true 则需要调用 actionRef.current.reload() 发送请求 | `boolean` | false |
 | debounceTime | 防抖时间，单位 ms | `number` | 0 |
-| actionRef | MsPage action 的引用，便于自定义触发 | `React.Ref<MsPageActionType>` | - |
+| actionRef | NeoPage action 的引用，便于自定义触发 | `React.Ref<NeoPageActionType>` | - |
 | empty | 是否显示空状态 | `boolean` \| `ReactNode` | - |
 
-### SubPage <Badge>[继承 MsPage](/components/ms-page#mspage)</Badge>
+### SubPage <Badge>[继承 NeoPage](/components/neo-page#neopage)</Badge>
 
 | 参数 | 说明 | 类型 | 默认值 |
 | --- | --- | --- | --- |

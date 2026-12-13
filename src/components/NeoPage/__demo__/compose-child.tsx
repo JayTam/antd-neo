@@ -4,7 +4,7 @@
  * background: "#f0f3f4"
  */
 
-import { MsActions, MsDescriptions, MsForm, MsPage, MsTable } from '@jaytam/antd-ms';
+import { NeoActions, NeoDescriptions, NeoForm, NeoPage, NeoTable } from 'antd-neo';
 
 const sleep = (time = 1000) => new Promise((resolve) => setTimeout(() => resolve(''), time));
 
@@ -60,14 +60,14 @@ const request = async () => {
 export default () => {
   return (
     <>
-      <MsPage title="主页面 - 子页面请求">
-        <MsPage.SubPage title="子页面" request={request} divider>
+      <NeoPage title="主页面 - 子页面请求">
+        <NeoPage.SubPage title="子页面" request={request} divider>
           {(data) => JSON.stringify(data)}
-        </MsPage.SubPage>
+        </NeoPage.SubPage>
 
-        <MsPage.SubPage title="子表单" request={request} divider>
+        <NeoPage.SubPage title="子表单" request={request} divider>
           {(data) => (
-            <MsForm
+            <NeoForm
               noCard
               initialValues={data}
               columns={[
@@ -102,9 +102,9 @@ export default () => {
               ]}
             />
           )}
-        </MsPage.SubPage>
+        </NeoPage.SubPage>
 
-        <MsDescriptions
+        <NeoDescriptions
           title="子详情"
           request={request}
           columns={[
@@ -140,7 +140,7 @@ export default () => {
           ]}
           divider
         />
-        <MsTable
+        <NeoTable
           noCard
           title="子表格"
           syncToUrl={false}
@@ -188,11 +188,11 @@ export default () => {
             {
               title: '操作',
               fixed: false,
-              render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+              render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
             },
           ]}
         />
-      </MsPage>
+      </NeoPage>
     </>
   );
 };

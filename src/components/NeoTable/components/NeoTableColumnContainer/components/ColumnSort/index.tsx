@@ -9,7 +9,7 @@ import { groupColumnStateByFixed } from '../../utils/group';
 import { columnStateToColumnsWithKey, sortColumnStateByFixed } from '../../utils/state';
 import cls from 'classnames';
 import './index.less';
-import { replaceMessage, useLocale } from '@jaytam/antd-ms/locale';
+import { replaceMessage, useLocale } from 'antd-neo/locale';
 
 const { Text } = Typography;
 
@@ -21,7 +21,7 @@ const { Text } = Typography;
 function ColumnSort(props: ColumnSortProps) {
   const { columns, columnState, setColumnState, columnFixed = true } = props;
 
-  const { currentLocale, fullLocale } = useLocale('MsTable');
+  const { currentLocale, fullLocale } = useLocale('NeoTable');
 
   /** 已选字段 */
   const selectedColumns = useMemo(

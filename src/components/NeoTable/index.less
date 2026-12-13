@@ -4,11 +4,11 @@
 @ant-prefix: ant;
 // L4 pierce: depends on antd DOM (v5/v6); prefer L1–L3; Phase E cleanup
 
-.ms-table-column-tooltip {
+.neo-table-column-tooltip {
   display: flex;
 }
 
-.@{ant-prefix}-table-cell-ellipsis .ms-table-column-title-tooltip {
+.@{ant-prefix}-table-cell-ellipsis .neo-table-column-title-tooltip {
   overflow: hidden;
   text-overflow: ellipsis;
   word-break: keep-all;
@@ -39,7 +39,7 @@
 }
 
 /** 开启 borderedHead 之后，去掉 td 之间的边框 */
-.ms-table-bordered-thead {
+.neo-table-bordered-thead {
   // .@{ant-prefix}-table.@{ant-prefix}-table-bordered > .@{ant-prefix}-table-container > .@{ant-prefix}-table-content > table > thead > tr > th,
   // .@{ant-prefix}-table.@{ant-prefix}-table-bordered > .@{ant-prefix}-table-container > .@{ant-prefix}-table-header > table > thead > tr > th,
   // .@{ant-prefix}-table.@{ant-prefix}-table-bordered > .@{ant-prefix}-table-container > .@{ant-prefix}-table-body > table > thead > tr > th,

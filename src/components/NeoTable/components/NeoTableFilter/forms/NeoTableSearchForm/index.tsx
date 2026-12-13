@@ -1,11 +1,11 @@
-import MsSearchForm from '@jaytam/antd-ms/components/MsForm/forms/MsSearchForm';
+import NeoSearchForm from 'antd-neo/components/NeoForm/forms/NeoSearchForm';
 import { useMount } from 'ahooks';
 import { Form } from 'antd';
-import { EditingActionController } from '../../../MsTableEditable';
+import { EditingActionController } from '../../../NeoTableEditable';
 import { resolveFilterColumns } from '../../utils';
-import type { MsTableSearchFormProps } from './types';
+import type { NeoTableSearchFormProps } from './types';
 
-const MsTableSearchForm = <P, R, D>(props: MsTableSearchFormProps<P, R, D>) => {
+const NeoTableSearchForm = <P, R, D>(props: NeoTableSearchFormProps<P, R, D>) => {
   const { form: formInstance, columns, extraProps = {}, ...formProps } = props;
   const { searchConfig, mountInitialValues } = extraProps;
   const [form] = Form.useForm(formInstance);
@@ -20,7 +20,7 @@ const MsTableSearchForm = <P, R, D>(props: MsTableSearchFormProps<P, R, D>) => {
 
   return (
     <EditingActionController fullWidth>
-      <MsSearchForm
+      <NeoSearchForm
         {...formProps}
         form={form}
         columns={searchFormColumns}
@@ -36,4 +36,4 @@ const MsTableSearchForm = <P, R, D>(props: MsTableSearchFormProps<P, R, D>) => {
   );
 };
 
-export default MsTableSearchForm;
+export default NeoTableSearchForm;

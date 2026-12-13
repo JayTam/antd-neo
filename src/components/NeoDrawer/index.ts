@@ -1,11 +1,11 @@
 import NiceModal, { antdDrawerV5, useModal } from '../NiceModal';
 import DrawerHolder from './components/DrawerHolder';
-import InternalMsModal from './drawer';
+import InternalNeoModal from './drawer';
 
 import type { ComponentType } from 'react';
-import type { MsDrawerProps, MsDrawerHandlerType } from './types';
+import type { NeoDrawerProps, NeoDrawerHandlerType } from './types';
 
-type MsDrawerHandler<Props = Record<string, unknown>> = {
+type NeoDrawerHandler<Props = Record<string, unknown>> = {
   props: {
     open: boolean;
     onCancel: () => Promise<any>;
@@ -19,11 +19,11 @@ type MsDrawerHandler<Props = Record<string, unknown>> = {
   reject: (args?: unknown) => void;
 };
 
-declare function UseDrawerFC(): MsDrawerHandler;
+declare function UseDrawerFC(): NeoDrawerHandler;
 
-export type { MsDrawerHandlerType, MsDrawerProps };
+export type { NeoDrawerHandlerType, NeoDrawerProps };
 
-type MsDrawerComponent = ComponentType<MsDrawerProps> & {
+type NeoDrawerComponent = ComponentType<NeoDrawerProps> & {
   useDrawer: typeof UseDrawerFC;
   create: typeof NiceModal.create;
   open: typeof NiceModal.show;
@@ -32,9 +32,9 @@ type MsDrawerComponent = ComponentType<MsDrawerProps> & {
   DrawerHolder: typeof DrawerHolder;
 };
 
-const MsDrawer = InternalMsModal as unknown as MsDrawerComponent;
+const NeoDrawer = InternalNeoModal as unknown as NeoDrawerComponent;
 
-MsDrawer.useDrawer = ((...props: any) => {
+NeoDrawer.useDrawer = ((...props: any) => {
   const drawer = (useModal as any).apply(props);
   drawer.props = antdDrawerV5(drawer);
   drawer.open = drawer.show;
@@ -43,10 +43,10 @@ MsDrawer.useDrawer = ((...props: any) => {
   return drawer;
 }) as any;
 
-MsDrawer.create = NiceModal.create;
-MsDrawer.open = NiceModal.show;
-MsDrawer.close = NiceModal.hide;
-MsDrawer.destroy = NiceModal.remove;
-MsDrawer.DrawerHolder = DrawerHolder;
+NeoDrawer.create = NiceModal.create;
+NeoDrawer.open = NiceModal.show;
+NeoDrawer.close = NiceModal.hide;
+NeoDrawer.destroy = NiceModal.remove;
+NeoDrawer.DrawerHolder = DrawerHolder;
 
-export default MsDrawer;
+export default NeoDrawer;

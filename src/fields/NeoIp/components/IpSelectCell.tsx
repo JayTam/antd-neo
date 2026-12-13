@@ -4,7 +4,7 @@ import { isNil, isUndefined } from 'lodash-es';
 import type { Ref } from 'react';
 import { forwardRef, useEffect, useMemo } from 'react';
 import { findClosest } from '../utils';
-import { useFieldPopupContainer } from '@jaytam/antd-ms/hooks';
+import { useFieldPopupContainer } from 'antd-neo/hooks';
 
 export type IpCellProps = Omit<SelectProps, 'onChange'> & {
   dot?: boolean;

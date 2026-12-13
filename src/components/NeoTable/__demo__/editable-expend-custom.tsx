@@ -4,12 +4,12 @@
  * background: "#f0f3f4"
  */
 import type {
-  MsFormColumns,
-  MsTableActionType,
-  MsTableColumns,
-  MsTableEditableActionType,
-} from '@jaytam/antd-ms';
-import { MsActions, MsForm, MsTable } from '@jaytam/antd-ms';
+  NeoFormColumns,
+  NeoTableActionType,
+  NeoTableColumns,
+  NeoTableEditableActionType,
+} from 'antd-neo';
+import { NeoActions, NeoForm, NeoTable } from 'antd-neo';
 import { Button, Form, Space } from 'antd';
 import { useRef } from 'react';
 
@@ -113,10 +113,10 @@ const STATUS_ENUM = {
 };
 
 function App() {
-  const actionRef = useRef<MsTableActionType>(null);
-  const editableActionRef = useRef<MsTableEditableActionType>(null);
+  const actionRef = useRef<NeoTableActionType>(null);
+  const editableActionRef = useRef<NeoTableEditableActionType>(null);
 
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -157,11 +157,11 @@ function App() {
       valueType: 'action',
       render: (value, record, index, operation) => {
         if (operation?.editing) {
-          return <MsActions items={[...operation?.editingActions]} />;
+          return <NeoActions items={[...operation?.editingActions]} />;
         }
 
         return (
-          <MsActions
+          <NeoActions
             items={[
               {
                 label: '编辑',
@@ -177,7 +177,7 @@ function App() {
 
   return (
     <>
-      <MsTable
+      <NeoTable
         actionRef={actionRef}
         borderedHead
         request={request}
@@ -217,10 +217,10 @@ function App() {
  */
 function ExpandTable(props: any) {
   const { record } = props;
-  const editRowContext = MsTable.useEditableRow(record.id);
+  const editRowContext = NeoTable.useEditableRow(record.id);
   const [form] = Form.useForm();
 
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       formItemProps: { noStyle: true },
       dataIndex: 'list',
@@ -239,7 +239,7 @@ function ExpandTable(props: any) {
   ];
 
   return (
-    <MsForm
+    <NeoForm
       noCard
       form={form}
       initialValues={record}

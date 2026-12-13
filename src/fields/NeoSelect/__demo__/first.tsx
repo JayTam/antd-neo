@@ -2,7 +2,7 @@
  * title: 默认选第一项
  * description: 仅可选项第一次变更选中第一项，后续可选项变更根据 autoSelect=value 的自动选择逻辑处理
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 import { useState } from 'react';
 
 let key = 1;
@@ -24,7 +24,7 @@ export default () => {
   const [value, onChange] = useState<number>();
 
   return (
-    <MsField
+    <NeoField
       valueType="select"
       request={enumRequest}
       fieldProps={{

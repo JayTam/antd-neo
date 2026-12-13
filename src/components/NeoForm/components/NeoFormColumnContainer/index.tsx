@@ -1,16 +1,16 @@
-import MsModal from '@jaytam/antd-ms/components/MsModal';
+import NeoModal from 'antd-neo/components/NeoModal';
 import { useMemo, useState } from 'react';
 import ColumnSetModal from './ColumnSetModal';
-import { MsFormColumnContext } from '../../contexts/column';
+import { NeoFormColumnContext } from '../../contexts/column';
 import {
   columnStateToColumns,
   isEqualColumnState,
   mergeColumnState,
-} from '@jaytam/antd-ms/components/MsTable/components/MsTableColumnContainer/utils/state';
-import type { MsFormColumnContainerProps } from './types';
-import { addKeyInColumns } from '@jaytam/antd-ms/components/MsTable/components/MsTableColumnContainer/utils/column';
-import { generateStoreName } from '@jaytam/antd-ms/components/MsTable/utils/storeName';
-import useColumnSetState from '@jaytam/antd-ms/components/MsTable/components/MsTableColumnContainer/hooks/useColumnSetState';
+} from 'antd-neo/components/NeoTable/components/NeoTableColumnContainer/utils/state';
+import type { NeoFormColumnContainerProps } from './types';
+import { addKeyInColumns } from 'antd-neo/components/NeoTable/components/NeoTableColumnContainer/utils/column';
+import { generateStoreName } from 'antd-neo/components/NeoTable/utils/storeName';
+import useColumnSetState from 'antd-neo/components/NeoTable/components/NeoTableColumnContainer/hooks/useColumnSetState';
 import { useAsyncEffect } from 'ahooks';
 import { isNil } from 'lodash-es';
 
@@ -18,7 +18,7 @@ import { isNil } from 'lodash-es';
  * 列设置，列数据导出容器，集中处理相关逻辑
  * @param props
  */
-function MsFormColumnContainer<P, R, D>(props: MsFormColumnContainerProps<P, R, D>) {
+function NeoFormColumnContainer<P, R, D>(props: NeoFormColumnContainerProps<P, R, D>) {
   const { columns = [], columnSet, children } = props;
 
   const [settingInitialLoading, setSettingInitialLoading] = useState(true);
@@ -43,7 +43,7 @@ function MsFormColumnContainer<P, R, D>(props: MsFormColumnContainerProps<P, R, 
    * 打开列设置的弹窗
    */
   function handleOpenColumnSetModal() {
-    return MsModal.open(ColumnSetModal, {
+    return NeoModal.open(ColumnSetModal, {
       columns: settingColumns,
       defaultState: setting.state,
       resetState: columnSetProps?.defaultValue,
@@ -80,10 +80,10 @@ function MsFormColumnContainer<P, R, D>(props: MsFormColumnContainerProps<P, R, 
   if (settingInitialLoading) return null;
 
   return (
-    <MsFormColumnContext.Provider value={{ openColumnSet: handleOpenColumnSetModal }}>
+    <NeoFormColumnContext.Provider value={{ openColumnSet: handleOpenColumnSetModal }}>
       {children(formColumns as any)}
-    </MsFormColumnContext.Provider>
+    </NeoFormColumnContext.Provider>
   );
 }
 
-export default MsFormColumnContainer;
+export default NeoFormColumnContainer;

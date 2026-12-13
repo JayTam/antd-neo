@@ -1,8 +1,8 @@
-import type { MsTitleProps } from '@jaytam/antd-ms/components/MsTitle/types';
+import type { NeoTitleProps } from 'antd-neo/components/NeoTitle/types';
 import type { CSSProperties, ReactNode, Ref } from 'react';
-import type { MsFieldBasePropsWithGroup } from '../../components/MsField/types';
+import type { NeoFieldBasePropsWithGroup } from '../../components/NeoField/types';
 
-type CollapseProps = MsTitleProps & {
+type CollapseProps = NeoTitleProps & {
   id?: string;
   /** 容器背景类型 */
   containerType?: 'background' | 'line';
@@ -23,6 +23,6 @@ type CollapseProps = MsTitleProps & {
   contentStyle?: CSSProperties;
 };
 
-export type MsCollapseProps = MsFieldBasePropsWithGroup<CollapseProps>;
+export type NeoCollapseProps = NeoFieldBasePropsWithGroup<CollapseProps>;
 
-export type MsCollapseRef = Ref<HTMLDivElement>;
+export type NeoCollapseRef = Ref<HTMLDivElement>;

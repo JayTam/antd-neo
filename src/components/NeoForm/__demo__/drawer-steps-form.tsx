@@ -2,7 +2,7 @@
  * title: 抽屉分步表单-DrawerStepsForm
  * description:
  */
-import { MsDrawer, MsForm } from '@jaytam/antd-ms';
+import { NeoDrawer, NeoForm } from 'antd-neo';
 import { Button } from 'antd';
 
 const sleep = (time = 2000) => new Promise((resolve) => setTimeout(() => resolve(null), time));
@@ -18,10 +18,10 @@ const request = async () => {
   };
 };
 
-const NetworkDrawer = MsDrawer.create((props: { name: string }) => {
+const NetworkDrawer = NeoDrawer.create((props: { name: string }) => {
   const { name } = props;
 
-  const drawer = MsDrawer.useDrawer();
+  const drawer = NeoDrawer.useDrawer();
 
   const onFinish = async (values: any) => {
     await sleep();
@@ -29,7 +29,7 @@ const NetworkDrawer = MsDrawer.create((props: { name: string }) => {
   };
 
   return (
-    <MsForm
+    <NeoForm
       title={name}
       request={request}
       formType="DrawerStepsForm"
@@ -84,7 +84,7 @@ const NetworkDrawer = MsDrawer.create((props: { name: string }) => {
 
 export default () => {
   const openDrawer = () => {
-    MsDrawer.open(NetworkDrawer, { name: 'ECS-0001' }).then(console.log);
+    NeoDrawer.open(NetworkDrawer, { name: 'ECS-0001' }).then(console.log);
   };
 
   return <Button onClick={openDrawer}>打开抽屉</Button>;

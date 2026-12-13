@@ -1,11 +1,11 @@
 import NiceModal, { antdDrawerV5, useModal } from '../NiceModal';
 
 import type { ComponentType } from 'react';
-import InternalMsConfirm from './confirm';
-import type { MsConfirmProps, MsConfirmHandlerType } from './types';
+import InternalNeoConfirm from './confirm';
+import type { NeoConfirmProps, NeoConfirmHandlerType } from './types';
 import ConfirmHolder from './components/ModalHolder';
 
-type MsConfirmHandler<Props = Record<string, unknown>> = {
+type NeoConfirmHandler<Props = Record<string, unknown>> = {
   props: {
     open: boolean;
     onCancel: () => Promise<any>;
@@ -19,13 +19,13 @@ type MsConfirmHandler<Props = Record<string, unknown>> = {
   reject: (args?: unknown) => void;
 };
 
-declare function UseConfirmFC(): MsConfirmHandler;
+declare function UseConfirmFC(): NeoConfirmHandler;
 // eslint-disable-next-line @typescript-eslint/unified-signatures
-declare function UseConfirmFC(modal: string, args?: any): MsConfirmHandler;
+declare function UseConfirmFC(modal: string, args?: any): NeoConfirmHandler;
 
-export type { MsConfirmProps, MsConfirmHandlerType };
+export type { NeoConfirmProps, NeoConfirmHandlerType };
 
-type MsDrawerComponent = ComponentType<MsConfirmProps> & {
+type NeoDrawerComponent = ComponentType<NeoConfirmProps> & {
   useConfirm: typeof UseConfirmFC;
   create: typeof NiceModal.create;
   open: typeof NiceModal.show;
@@ -34,9 +34,9 @@ type MsDrawerComponent = ComponentType<MsConfirmProps> & {
   ConfirmHolder: typeof ConfirmHolder;
 };
 
-const MsConfirm = InternalMsConfirm as unknown as MsDrawerComponent;
+const NeoConfirm = InternalNeoConfirm as unknown as NeoDrawerComponent;
 
-MsConfirm.useConfirm = ((...props: any) => {
+NeoConfirm.useConfirm = ((...props: any) => {
   const drawer = (useModal as any).apply(props);
   drawer.props = antdDrawerV5(drawer);
   drawer.open = drawer.show;
@@ -45,10 +45,10 @@ MsConfirm.useConfirm = ((...props: any) => {
   return drawer;
 }) as any;
 
-MsConfirm.create = NiceModal.create;
-MsConfirm.open = NiceModal.show;
-MsConfirm.close = NiceModal.hide;
-MsConfirm.destroy = NiceModal.remove;
-MsConfirm.ConfirmHolder = ConfirmHolder;
+NeoConfirm.create = NiceModal.create;
+NeoConfirm.open = NiceModal.show;
+NeoConfirm.close = NiceModal.hide;
+NeoConfirm.destroy = NiceModal.remove;
+NeoConfirm.ConfirmHolder = ConfirmHolder;
 
-export default MsConfirm;
+export default NeoConfirm;

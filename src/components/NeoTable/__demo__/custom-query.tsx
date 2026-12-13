@@ -3,17 +3,17 @@
  * description:
  * background: "#f0f3f4"
  */
-import type { MsTableActionType, MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableActionType, NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button } from 'antd';
 import { useRef } from 'react';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
 import request from './utils/request';
 
 function App() {
-  const actionRef = useRef<MsTableActionType>(null);
+  const actionRef = useRef<NeoTableActionType>(null);
 
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称(keyword)',
       dataIndex: 'keyword',
@@ -57,12 +57,12 @@ function App() {
     {
       title: '操作',
       fixed: false,
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
   return (
-    <MsTable
+    <NeoTable
       title="自定义查询样式"
       actionRef={actionRef}
       request={request}

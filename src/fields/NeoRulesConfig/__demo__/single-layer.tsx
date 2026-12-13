@@ -1,14 +1,14 @@
 /**
  * title: 单层配置
  */
-import { MsField } from '@jaytam/antd-ms';
-import type { MsRulesConfigProps } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
+import type { NeoRulesConfigProps } from 'antd-neo';
 import { Button, Form, Space } from 'antd';
 
 export default () => {
   const [form] = Form.useForm();
 
-  const fieldProps: MsRulesConfigProps = {
+  const fieldProps: NeoRulesConfigProps = {
     valueType: 'rulesConfig',
     columns: [
       {
@@ -66,7 +66,7 @@ export default () => {
   return (
     <Form colon={false} requiredMark={false} form={form}>
       <Form.Item name={'demoList'} label={'单层测试'}>
-        <MsField {...fieldProps} />
+        <NeoField {...fieldProps} />
       </Form.Item>
       <Space size={8} style={{ marginTop: 32 }}>
         <Button

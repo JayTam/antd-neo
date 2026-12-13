@@ -108,7 +108,6 @@ export default defineConfig({
     const path = require('path');
     memo.resolve.alias
       .set('antd-neo', path.resolve(__dirname, 'src'))
-      .set('@jaytam/antd-ms', path.resolve(__dirname, 'src'))
       .set('@antd-neo/schema-render', path.resolve(__dirname, 'packages/schema-render/src'));
 
     // Phase C：库与 dumi-theme-antd 统一 antd@6，无需再按 issuer 拆 antd5 alias。

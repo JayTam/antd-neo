@@ -3,18 +3,18 @@
  * description:
  */
 import { useMemo } from 'react';
-import { MsForm, type MsFormColumnType, type rulesConfigFormColumns } from '@jaytam/antd-ms';
+import { NeoForm, type NeoFormColumnType, type rulesConfigFormColumns } from 'antd-neo';
 import { Form } from 'antd';
 import { useRequest } from 'ahooks';
 
-type MsColumns = MsFormColumnType | rulesConfigFormColumns;
+type NeoColumns = NeoFormColumnType | rulesConfigFormColumns;
 
 const sleep = (time = 1000) => new Promise((resolve) => setTimeout(() => resolve(''), time));
 
 export default () => {
   const [form] = Form.useForm();
   const mode = Form.useWatch('mode', form);
-  const columns = useMemo<MsColumns[]>(
+  const columns = useMemo<NeoColumns[]>(
     () => [
       {
         title: '模式',
@@ -196,7 +196,7 @@ export default () => {
   });
 
   return (
-    <MsForm
+    <NeoForm
       form={form}
       mode={mode}
       noCard

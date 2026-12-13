@@ -2,8 +2,8 @@
  * title: 联动查询
  * description:
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsForm } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { NeoForm } from 'antd-neo';
 import React from 'react';
 
 const provinceRequest = (params: any) => {
@@ -75,7 +75,7 @@ export default () => {
     console.log('submit', values);
   };
 
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '省',
       dataIndex: 'province',
@@ -110,5 +110,5 @@ export default () => {
     },
   ];
 
-  return <MsForm onFinish={onFinish} columns={columns} />;
+  return <NeoForm onFinish={onFinish} columns={columns} />;
 };

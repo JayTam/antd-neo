@@ -1,10 +1,10 @@
-import MsSearch from './search';
+import NeoSearch from './search';
 
-export default MsSearch;
+export default NeoSearch;
 
 export type {
-  MsSearchActionType,
-  MsSearchColumns,
-  MsSearchColumnType,
-  MsSearchProps,
+  NeoSearchActionType,
+  NeoSearchColumns,
+  NeoSearchColumnType,
+  NeoSearchProps,
 } from './types';

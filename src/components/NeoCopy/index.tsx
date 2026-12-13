@@ -6,11 +6,11 @@ import './index.less';
 
 import { CheckOutlined, CopyOutlined } from '@ant-design/icons';
 import { useMemo, useState } from 'react';
-import type { MsCopyProps } from './types';
+import type { NeoCopyProps } from './types';
 import cls from 'classnames';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
-const MsCopy = (props: MsCopyProps) => {
+const NeoCopy = (props: NeoCopyProps) => {
   const { globalLocale } = useLocale();
   const {
     text,
@@ -78,8 +78,8 @@ const MsCopy = (props: MsCopyProps) => {
     return (
       <CopyToClipboard text={copyText} onCopy={onCopy}>
         <div
-          className={cls('ms-copy', {
-            'ms-copy-ellipsis': ellipsis,
+          className={cls('neo-copy', {
+            'neo-copy-ellipsis': ellipsis,
           })}
         >
           {childrenNode}
@@ -91,13 +91,13 @@ const MsCopy = (props: MsCopyProps) => {
   // 自带复制按钮
   return (
     <span
-      className={cls('ms-copy-copyable', {
-        'ms-copy-ellipsis': ellipsis,
+      className={cls('neo-copy-copyable', {
+        'neo-copy-ellipsis': ellipsis,
       })}
     >
       {childrenNode}
       <Button
-        className={`ms-copy-action ${copyHoverShow ? 'ms-copy-hover-action' : ''}`}
+        className={`neo-copy-action ${copyHoverShow ? 'neo-copy-hover-action' : ''}`}
         size="small"
         type="link"
         icon={isCopying ? <CheckOutlined style={copyStyle} /> : <CopyOutlined style={copyStyle} />}
@@ -107,4 +107,4 @@ const MsCopy = (props: MsCopyProps) => {
   );
 };
 
-export default MsCopy;
+export default NeoCopy;

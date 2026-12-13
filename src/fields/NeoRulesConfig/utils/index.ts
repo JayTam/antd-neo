@@ -1,4 +1,4 @@
-import { getUuid } from '@jaytam/antd-ms/utils/base';
+import { getUuid } from 'antd-neo/utils/base';
 import { INIT_PK } from '../components/RulesConfig/constant';
 
 import type { RcBasicItem, RcRulesConfig, BaseRule } from '../components/RulesConfig';

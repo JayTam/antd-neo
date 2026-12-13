@@ -1,5 +1,5 @@
 import { getAntIcon } from '../../../tests/utils';
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 import { act, fireEvent, render, waitFor, waitForElementToBeRemoved } from '@testing-library/react';
 import { isString } from 'lodash-es';
 import { useState } from 'react';
@@ -26,7 +26,7 @@ const setup = (fieldProps: any = {}) => {
     return (
       <>
         <div>{Array.isArray(value) ? '数组' : isString(value) ? '字符串' : '空值'}</div>
-        <MsField
+        <NeoField
           value={value}
           onChange={onChange}
           valueType="select"
@@ -46,7 +46,7 @@ const setup = (fieldProps: any = {}) => {
   return AutoSelectFirst;
 };
 
-describe('MsSelect autoSelect', () => {
+describe('NeoSelect autoSelect', () => {
   test('初始化选中第一项', async () => {
     const Test = setup();
     const { findByTitle, findByRole } = render(<Test />);

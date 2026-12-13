@@ -1,13 +1,13 @@
-import type { MsFormColumns, MsTableColumns } from '@jaytam/antd-ms';
+import type { NeoFormColumns, NeoTableColumns } from 'antd-neo';
 import { isNil } from 'lodash-es';
-import type { MsTableColumnsNoGroup } from '../types';
+import type { NeoTableColumnsNoGroup } from '../types';
 
 /**
  * 从表格columns中解析出表单columns
  * @param columns
  * @returns
  */
-export function resolveFormColumns(columns?: MsTableColumns): MsFormColumns {
+export function resolveFormColumns(columns?: NeoTableColumns): NeoFormColumns {
   const flatColumns = flatTableColumns(columns);
   const formColumns = filterFormColumns(flatColumns);
   return formColumns as any;
@@ -18,10 +18,10 @@ export function resolveFormColumns(columns?: MsTableColumns): MsFormColumns {
  * 表头分组的场景下，column可以配置 children，这种情况找到到叶子节点的column，然后合并成一维数组
  * @param columns
  */
-export function flatTableColumns(columns?: MsTableColumns): MsTableColumnsNoGroup {
+export function flatTableColumns(columns?: NeoTableColumns): NeoTableColumnsNoGroup {
   if (isNil(columns)) return [];
   if (columns.length === 0) return [];
-  let flatColumns: MsTableColumnsNoGroup = [];
+  let flatColumns: NeoTableColumnsNoGroup = [];
 
   columns.forEach((column) => {
     if ('children' in column) {
@@ -38,9 +38,9 @@ export function flatTableColumns(columns?: MsTableColumns): MsTableColumnsNoGrou
 }
 
 /**
- * 从MsTable的columns中过滤出表格项
+ * 从NeoTable的columns中过滤出表格项
  */
-export function filterFormColumns(columns?: MsTableColumns) {
+export function filterFormColumns(columns?: NeoTableColumns) {
   if (isNil(columns)) return [];
   if (columns.length === 0) return [];
 

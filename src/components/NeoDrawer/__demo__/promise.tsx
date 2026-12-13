@@ -2,7 +2,7 @@
  * title: Promise用法
  * description:
  */
-import { MsDrawer } from '@jaytam/antd-ms';
+import { NeoDrawer } from 'antd-neo';
 import { Button, Space } from 'antd';
 
 const sleep = (time = 1000) =>
@@ -10,9 +10,9 @@ const sleep = (time = 1000) =>
     setTimeout(() => resolve(''), time);
   });
 
-const PromiseResolveDrawer = MsDrawer.create((props: { title: string }) => {
+const PromiseResolveDrawer = NeoDrawer.create((props: { title: string }) => {
   const { title } = props;
-  const Drawer = MsDrawer.useDrawer();
+  const Drawer = NeoDrawer.useDrawer();
 
   const handleOk = async () => {
     await sleep(1000);
@@ -21,15 +21,15 @@ const PromiseResolveDrawer = MsDrawer.create((props: { title: string }) => {
   };
 
   return (
-    <MsDrawer {...Drawer.props} title={title} onOk={handleOk}>
+    <NeoDrawer {...Drawer.props} title={title} onOk={handleOk}>
       <p>点击确认按钮等待1S之后，查看提示信息。</p>
-    </MsDrawer>
+    </NeoDrawer>
   );
 });
 
-const PromiseRejectDrawer = MsDrawer.create((props: { title: string }) => {
+const PromiseRejectDrawer = NeoDrawer.create((props: { title: string }) => {
   const { title } = props;
-  const Drawer = MsDrawer.useDrawer();
+  const Drawer = NeoDrawer.useDrawer();
 
   const handleOk = async () => {
     await sleep(1000);
@@ -38,9 +38,9 @@ const PromiseRejectDrawer = MsDrawer.create((props: { title: string }) => {
   };
 
   return (
-    <MsDrawer {...Drawer.props} title={title} onOk={handleOk}>
+    <NeoDrawer {...Drawer.props} title={title} onOk={handleOk}>
       <p>点击确认按钮等待1S之后，查看提示信息。</p>
-    </MsDrawer>
+    </NeoDrawer>
   );
 });
 
@@ -48,12 +48,12 @@ export default () => {
   return (
     <Space>
       <Button
-        onClick={() => MsDrawer.open(PromiseResolveDrawer, { title: 'Resolve成功' }).then(alert)}
+        onClick={() => NeoDrawer.open(PromiseResolveDrawer, { title: 'Resolve成功' }).then(alert)}
       >
         Promise成功
       </Button>
       <Button
-        onClick={() => MsDrawer.open(PromiseRejectDrawer, { title: 'Reject失败' }).catch(alert)}
+        onClick={() => NeoDrawer.open(PromiseRejectDrawer, { title: 'Reject失败' }).catch(alert)}
       >
         Promise失败
       </Button>

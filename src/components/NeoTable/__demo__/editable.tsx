@@ -3,8 +3,8 @@
  * description:
  * background: "#f0f3f4"
  */
-import type { MsTableActionType, MsTableColumns, MsTableEditableActionType } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableActionType, NeoTableColumns, NeoTableEditableActionType } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button, Space } from 'antd';
 import { useRef } from 'react';
 
@@ -72,10 +72,10 @@ const STATUS_ENUM = {
 };
 
 function App() {
-  const actionRef = useRef<MsTableActionType>(null);
-  const editableActionRef = useRef<MsTableEditableActionType>(null);
+  const actionRef = useRef<NeoTableActionType>(null);
+  const editableActionRef = useRef<NeoTableEditableActionType>(null);
 
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -106,11 +106,11 @@ function App() {
       valueType: 'action',
       render: (value, record, index, operation) => {
         if (operation?.editing) {
-          return <MsActions items={[...operation?.editingActions]} />;
+          return <NeoActions items={[...operation?.editingActions]} />;
         }
 
         return (
-          <MsActions
+          <NeoActions
             items={[
               {
                 label: '编辑',
@@ -126,7 +126,7 @@ function App() {
 
   return (
     <>
-      <MsTable
+      <NeoTable
         actionRef={actionRef}
         borderedHead
         request={request}

@@ -1,21 +1,27 @@
 import BreadCrumb from './components/Breadcrumb';
 import Menu from './components/Menu';
-import { useMsLayout } from './context';
-import MsLayoutIndex from './layout';
-import type { MenuItem, MsLayoutRoutes, MsLayoutRouteType, MsMenuProps, RoutesItem } from './types';
+import { useNeoLayout } from './context';
+import NeoLayoutIndex from './layout';
+import type {
+  MenuItem,
+  NeoLayoutRoutes,
+  NeoLayoutRouteType,
+  NeoMenuProps,
+  RoutesItem,
+} from './types';
 
-type MsLayoutType = typeof MsLayoutIndex;
+type NeoLayoutType = typeof NeoLayoutIndex;
 
-type CompoundedComponent = MsLayoutType & {
+type CompoundedComponent = NeoLayoutType & {
   Menu: typeof Menu;
   BreadCrumb: typeof BreadCrumb;
-  useMsLayout: typeof useMsLayout;
+  useNeoLayout: typeof useNeoLayout;
 };
 
-const MsLayout = MsLayoutIndex as CompoundedComponent;
-MsLayout.Menu = Menu;
-MsLayout.BreadCrumb = BreadCrumb;
-MsLayout.useMsLayout = useMsLayout;
+const NeoLayout = NeoLayoutIndex as CompoundedComponent;
+NeoLayout.Menu = Menu;
+NeoLayout.BreadCrumb = BreadCrumb;
+NeoLayout.useNeoLayout = useNeoLayout;
 
-export default MsLayout;
-export type { MsLayoutRoutes, MsMenuProps, MsLayoutRouteType, MenuItem, RoutesItem };
+export default NeoLayout;
+export type { NeoLayoutRoutes, NeoMenuProps, NeoLayoutRouteType, MenuItem, RoutesItem };

@@ -4,12 +4,12 @@
  * debug: true
  */
 
-import { MsModal } from '@jaytam/antd-ms';
+import { NeoModal } from 'antd-neo';
 import { Button } from 'antd';
 
-const MyModal = MsModal.create((props: { title: string }) => {
+const MyModal = NeoModal.create((props: { title: string }) => {
   const { title } = props;
-  const modal = MsModal.useModal();
+  const modal = NeoModal.useModal();
 
   const handleOk = () => {
     return new Promise((resolve) => {
@@ -21,12 +21,12 @@ const MyModal = MsModal.create((props: { title: string }) => {
     });
   };
 
-  return <MsModal {...modal.props} onOk={handleOk} title={title} destroyOnClose={false} />;
+  return <NeoModal {...modal.props} onOk={handleOk} title={title} destroyOnClose={false} />;
 });
 
 export default () => {
   const handleOpen = () => {
-    MsModal.open(MyModal, { title: '你好你好' }).then(console.log);
+    NeoModal.open(MyModal, { title: '你好你好' }).then(console.log);
   };
 
   return (

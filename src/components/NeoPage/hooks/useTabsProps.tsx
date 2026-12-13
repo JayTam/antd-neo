@@ -2,10 +2,10 @@ import type { TabsProps } from 'antd';
 import { isFunction, mapValues } from 'lodash-es';
 import type { ReactNode } from 'react';
 import React, { useMemo } from 'react';
-import useSyncUrlState from '../../MsTable/hooks/useSyncUrlState';
-import type { MsBasePageProps, MsPageTabItemsProps } from '../types';
+import useSyncUrlState from '../../NeoTable/hooks/useSyncUrlState';
+import type { NeoBasePageProps, NeoPageTabItemsProps } from '../types';
 
-function useTabsProps<P, R, D>(props: MsBasePageProps<P, R, D>, dataSource: any) {
+function useTabsProps<P, R, D>(props: NeoBasePageProps<P, R, D>, dataSource: any) {
   const { tabs = [], tabsProps = {} } = props;
   const {
     defaultActiveKey,
@@ -35,7 +35,7 @@ function useTabsProps<P, R, D>(props: MsBasePageProps<P, R, D>, dataSource: any)
       }
       const children = isFunction(item?.children) ? item?.children(dataSource) : item?.children;
       return { ...item, label: labelNode, children };
-    }) as MsPageTabItemsProps;
+    }) as NeoPageTabItemsProps;
   }, [tabs, dataSource]);
 
   const onChange = (value: string) => {

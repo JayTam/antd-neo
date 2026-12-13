@@ -15,21 +15,20 @@ group:
 
 传统中后台开发中，同一个业务实体（如「订单」「客户」或「项目资源」）的字段定义往往要在表格列、搜索栏、新建表单、详情页里重复写 3–4 遍。Antd Neo 将这些重复劳动收敛为两层抽象：
 
-1. **一份 `columns` 字段契约 → 三端同源渲染**
-   只需通过 `valueType` 声明字段的业务语义（如 `'select'`、`'dateRange'`、`'ip'`、`'rulesConfig'`），组件会根据上下文自动切换渲染形态：
-   - 在 [`NeoTable`](/components/ms-table) 中自动生成顶部的查询筛选表单与表格只读单元格；
-   - 在 [`NeoForm`](/components/ms-form) 中自动渲染对应的编辑控件、校验规则与联动逻辑；
-   - 在 [`NeoDescriptions`](/components/ms-descriptions) 中自动以规范化只读详情呈现。
+1. **一份 `columns` 字段契约 → 三端同源渲染** 只需通过 `valueType` 声明字段的业务语义（如 `'select'`、`'dateRange'`、`'ip'`、`'rulesConfig'`），组件会根据上下文自动切换渲染形态：
 
-2. **页面级高阶容器 → 声明式拼装中台页面**
-   每个核心容器对应一种标准中台页面角色，内置请求状态托管（`loading` / 分页 / URL 同步 / 轮询）、操作区收敛与默认布局规范：
+   - 在 [`NeoTable`](/components/neo-table) 中自动生成顶部的查询筛选表单与表格只读单元格；
+   - 在 [`NeoForm`](/components/neo-form) 中自动渲染对应的编辑控件、校验规则与联动逻辑；
+   - 在 [`NeoDescriptions`](/components/neo-descriptions) 中自动以规范化只读详情呈现。
+
+2. **页面级高阶容器 → 声明式拼装中台页面** 每个核心容器对应一种标准中台页面角色，内置请求状态托管（`loading` / 分页 / URL 同步 / 轮询）、操作区收敛与默认布局规范：
 
 | 页面类型 | 推荐组合 | 核心能力 |
 | --- | --- | --- |
-| 应用壳层 | [`NeoLayout`](/components/ms-layout) + [`NeoPage`](/components/ms-page) | 顶部导航 + 左侧菜单 + 面包屑 + 页头主操作区 |
-| 标准列表页 | [`NeoPage`](/components/ms-page) + [`NeoTable`](/components/ms-table) + [`NeoActions`](/components/ms-actions) | 顶部筛选栏、数据请求托管、列设置/导出、表格末列操作收敛 |
-| 新建 / 编辑页 | [`NeoPage`](/components/ms-page) + [`NeoForm`](/components/ms-form) | 分组表单、分步表单、弹窗/抽屉表单、字段级联与动态列表 |
-| 业务详情页 | [`NeoPage`](/components/ms-page) + [`NeoDescriptions`](/components/ms-descriptions) + [`NeoStatus`](/components/ms-status) | 复用 `columns`、分组只读展示、支持行内快捷编辑 |
+| 应用壳层 | [`NeoLayout`](/components/neo-layout) + [`NeoPage`](/components/neo-page) | 顶部导航 + 左侧菜单 + 面包屑 + 页头主操作区 |
+| 标准列表页 | [`NeoPage`](/components/neo-page) + [`NeoTable`](/components/neo-table) + [`NeoActions`](/components/neo-actions) | 顶部筛选栏、数据请求托管、列设置/导出、表格末列操作收敛 |
+| 新建 / 编辑页 | [`NeoPage`](/components/neo-page) + [`NeoForm`](/components/neo-form) | 分组表单、分步表单、弹窗/抽屉表单、字段级联与动态列表 |
+| 业务详情页 | [`NeoPage`](/components/neo-page) + [`NeoDescriptions`](/components/neo-descriptions) + [`NeoStatus`](/components/neo-status) | 复用 `columns`、分组只读展示、支持行内快捷编辑 |
 
 ## 选型建议：Antd Neo 还是 Ant Design？
 

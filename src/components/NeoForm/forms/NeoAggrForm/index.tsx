@@ -1,16 +1,16 @@
 import { SearchOutlined } from '@ant-design/icons';
-import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
+import { cloneDeepWithReactNode } from 'antd-neo/utils';
 import { Button, Input } from 'antd';
 import { isNil, isUndefined } from 'lodash-es';
 import { useMemo, useRef, useState } from 'react';
 import AggrSelect from './AggrSelect';
 
 import './index.less';
-import MsAggrField from './MsAggrField';
-import type { MsAggrFieldActionType } from './MsAggrField/types';
+import NeoAggrField from './NeoAggrField';
+import type { NeoAggrFieldActionType } from './NeoAggrField/types';
 
 import { useUpdateEffect } from 'ahooks';
-import type { MsAggrFormProps } from './types';
+import type { NeoAggrFormProps } from './types';
 import { LEGAL_VALUE_TYPES } from './utils';
 
 /**
@@ -18,7 +18,7 @@ import { LEGAL_VALUE_TYPES } from './utils';
  * @param props
  * @returns
  */
-function MsAggrForm<P, R, D>(props: MsAggrFormProps<P, R, D>) {
+function NeoAggrForm<P, R, D>(props: NeoAggrFormProps<P, R, D>) {
   const { columns = [], form, isShowValueInField = false } = props;
 
   const options = useMemo(() => {
@@ -47,7 +47,7 @@ function MsAggrForm<P, R, D>(props: MsAggrFormProps<P, R, D>) {
   }, [columns]);
 
   const [selectKey, setSelectKey] = useState<string | undefined>(options?.[0]?.key);
-  const fieldActionRef = useRef<MsAggrFieldActionType>(null);
+  const fieldActionRef = useRef<NeoAggrFieldActionType>(null);
 
   useUpdateEffect(() => {
     const isIn = options.some((item) => item.key === selectKey);
@@ -68,12 +68,12 @@ function MsAggrForm<P, R, D>(props: MsAggrFormProps<P, R, D>) {
   }
 
   return (
-    <div className="ms-aggr-form">
+    <div className="neo-aggr-form">
       <Input.Group compact>
-        <div className="ms-aggr-form-select-query">
+        <div className="neo-aggr-form-select-query">
           <AggrSelect value={selectKey} onChange={setSelectKey} options={options} />
           {currentColumn && (
-            <MsAggrField
+            <NeoAggrField
               key={selectKey}
               {...currentColumn}
               id={selectKey}
@@ -84,7 +84,7 @@ function MsAggrForm<P, R, D>(props: MsAggrFormProps<P, R, D>) {
           )}
         </div>
         <Button
-          icon={<SearchOutlined className="ms-aggr-search-icon" />}
+          icon={<SearchOutlined className="neo-aggr-search-icon" />}
           onClick={() => {
             fieldActionRef.current?.search();
           }}
@@ -94,4 +94,4 @@ function MsAggrForm<P, R, D>(props: MsAggrFormProps<P, R, D>) {
   );
 }
 
-export default MsAggrForm;
+export default NeoAggrForm;

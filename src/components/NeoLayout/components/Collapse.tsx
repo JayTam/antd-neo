@@ -1,16 +1,16 @@
 import { MenuFoldOutlined, MenuUnfoldOutlined } from '@ant-design/icons';
-import { useMsLayout } from '../context';
-import type { MsMenuProps } from '../types';
+import { useNeoLayout } from '../context';
+import type { NeoMenuProps } from '../types';
 
 /* 折叠按钮 */
-const Collapse = (props: Omit<MsMenuProps, 'routes'>) => {
+const Collapse = (props: Omit<NeoMenuProps, 'routes'>) => {
   const { collapsible } = props;
-  const { collapsed, toggleCollapsed } = useMsLayout();
+  const { collapsed, toggleCollapsed } = useNeoLayout();
 
   if (!collapsible) return;
 
   return (
-    <div className="ms-expansion" onClick={toggleCollapsed}>
+    <div className="neo-expansion" onClick={toggleCollapsed}>
       {collapsed ? (
         <MenuUnfoldOutlined style={{ fontSize: 16 }} />
       ) : (

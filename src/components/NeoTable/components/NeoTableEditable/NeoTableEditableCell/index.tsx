@@ -1,7 +1,7 @@
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { SELECT_VALUE_TYPES } from '@jaytam/antd-ms/components/MsForm/constants';
-import { transformColumnsToSchema } from '@jaytam/antd-ms/components/MsForm/utils/schema';
-import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
+import type { NeoFormColumns } from 'antd-neo';
+import { SELECT_VALUE_TYPES } from 'antd-neo/components/NeoForm/constants';
+import { transformColumnsToSchema } from 'antd-neo/components/NeoForm/utils/schema';
+import { cloneDeepWithReactNode } from 'antd-neo/utils';
 import { SchemaRender } from '@antd-neo/schema-render';
 import { ConfigProvider, Form, Popconfirm } from 'antd';
 import cs from 'classnames';
@@ -11,9 +11,9 @@ import React from 'react';
 import { useTableEditableContext } from '../../../contexts/editable';
 import { useEditableRowContext } from '../../../contexts/editableRow';
 import EditingActionController from '../EditingActionController';
-import { cancelNewRowEditSymbol, isNewRowSymbol } from '../MsTableEditableContainer';
+import { cancelNewRowEditSymbol, isNewRowSymbol } from '../NeoTableEditableContainer';
 import './index.less';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 /**
  * 重写表格Cell组件，用于支持编辑行功能
@@ -26,7 +26,7 @@ function EditableCell(props: any) {
   const { editable: globalEditable, globalEditing, tableAreaRef } = useTableEditableContext();
   const { editing: rowEditing, setEditing: setRowEditing, loading } = useEditableRowContext();
   const { getPrefixCls } = React.useContext(ConfigProvider.ConfigContext);
-  const { currentLocale, globalLocale, fullLocale } = useLocale('MsTable');
+  const { currentLocale, globalLocale, fullLocale } = useLocale('NeoTable');
   // 是否可编辑
   const rowEditable = isNil(column) ? false : column?.editable ?? globalEditable;
   // 是否操作列
@@ -84,7 +84,7 @@ function EditableCell(props: any) {
   // 操作列
   if (isActionColumn) {
     return (
-      <td {...restProps} className={cs('ms-table-edit-cell', restProps.className)}>
+      <td {...restProps} className={cs('neo-table-edit-cell', restProps.className)}>
         {column.render(undefined, record, index, actionOperation)}
       </td>
     );
@@ -92,7 +92,7 @@ function EditableCell(props: any) {
 
   // 普通列，正在编辑状态
   if (rowEditing) {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       merge(cloneDeepWithReactNode(column), {
         _colProps: (colProps: any) => {
           return { component: React.Fragment, key: colProps.key };
@@ -129,7 +129,7 @@ function EditableCell(props: any) {
     const className = restProps.className.replace(prefixCls + '-cell-ellipsis', '');
 
     return (
-      <td {...restProps} className={cs('ms-table-edit-cell', className)}>
+      <td {...restProps} className={cs('neo-table-edit-cell', className)}>
         <SchemaRender schema={schema} />
       </td>
     );

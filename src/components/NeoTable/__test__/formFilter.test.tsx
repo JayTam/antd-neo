@@ -1,6 +1,6 @@
-import type { MsTableProps } from '@jaytam/antd-ms';
-import { MsTable } from '@jaytam/antd-ms';
-import { fireClickAntSelectOption, asyncRenderPreset } from '@jaytam/antd-ms/tests/utils';
+import type { NeoTableProps } from 'antd-neo';
+import { NeoTable } from 'antd-neo';
+import { fireClickAntSelectOption, asyncRenderPreset } from 'antd-neo/tests/utils';
 import {
   findByText,
   fireEvent,
@@ -48,9 +48,9 @@ const globalRequest = jest.fn().mockReturnValue({
   },
 });
 
-const setup = (props?: MsTableProps) => {
+const setup = (props?: NeoTableProps) => {
   return asyncRenderPreset(
-    <MsTable
+    <NeoTable
       request={globalRequest}
       columns={[
         {
@@ -112,7 +112,7 @@ const setup = (props?: MsTableProps) => {
   );
 };
 
-describe('MsTable query 筛选器类型', () => {
+describe('NeoTable query 筛选器类型', () => {
   beforeEach(() => {
     globalRequest.mockClear();
   });
@@ -152,7 +152,7 @@ describe('MsTable query 筛选器类型', () => {
   test('当设置多个 text 类型的筛选时，应该合并在一起', async () => {
     await setup();
 
-    // await fireClickAntSelectOption('ms-query-merged-select', 'IP地址'); 因为挂载到 body，不是挂载到父元素，换成下面写法
+    // await fireClickAntSelectOption('neo-query-merged-select', 'IP地址'); 因为挂载到 body，不是挂载到父元素，换成下面写法
     await act(async () => {
       const selectDropdownTrigger =
         document.body.querySelector('.ant-select-selector') ||
@@ -165,11 +165,13 @@ describe('MsTable query 筛选器类型', () => {
 
     await act(async () => {
       const selectDropdownTrigger = document.querySelector('.rc-virtual-list') as HTMLElement;
-      const option = document.querySelector('.ant-select-item-option[title="IP地址"]') || getByTitle(selectDropdownTrigger, 'IP地址');
+      const option =
+        document.querySelector('.ant-select-item-option[title="IP地址"]') ||
+        getByTitle(selectDropdownTrigger, 'IP地址');
       fireEvent.click(option);
     });
     expect(screen.queryByPlaceholderText('请输入IP地址')).not.toBeNull();
-    // await fireClickAntSelectOption('ms-query-merged-select', '实例名称'); 因为挂载到 body，不是挂载到父元素，换成下面写法
+    // await fireClickAntSelectOption('neo-query-merged-select', '实例名称'); 因为挂载到 body，不是挂载到父元素，换成下面写法
     await act(async () => {
       // 因为挂载到 body，不是挂载到父元素
       const selectDropdownTrigger =
@@ -183,14 +185,16 @@ describe('MsTable query 筛选器类型', () => {
 
     await act(async () => {
       const selectDropdownTrigger = document.querySelector('.rc-virtual-list') as HTMLElement;
-      const option = document.querySelector('.ant-select-item-option[title="实例名称"]') || getByTitle(selectDropdownTrigger, '实例名称');
+      const option =
+        document.querySelector('.ant-select-item-option[title="实例名称"]') ||
+        getByTitle(selectDropdownTrigger, '实例名称');
       fireEvent.click(option);
     });
     expect(screen.queryByPlaceholderText('请输入实例名称')).not.toBeNull();
   });
 });
 
-describe('MsTable filter 筛选器类型', () => {
+describe('NeoTable filter 筛选器类型', () => {
   beforeEach(() => {
     globalRequest.mockClear();
   });
@@ -199,7 +203,7 @@ describe('MsTable filter 筛选器类型', () => {
     await setup({ search: { filterType: 'filter' } });
     expect(globalRequest).toHaveBeenCalledTimes(1);
 
-    const queryForm = document.querySelector('.ms-query-form') as HTMLElement;
+    const queryForm = document.querySelector('.neo-query-form') as HTMLElement;
     expect(queryForm).not.toBeNull();
 
     /**
@@ -244,7 +248,7 @@ describe('MsTable filter 筛选器类型', () => {
 
   test('配置 column.search 和 column.showInQueryWhenFilter 才会出现在 query 区域', async () => {
     await setup({ search: { filterType: 'filter' } });
-    const queryForm = document.querySelector('.ms-query-form') as HTMLElement;
+    const queryForm = document.querySelector('.neo-query-form') as HTMLElement;
     expect(queryForm).not.toBeNull();
     expect(queryByPlaceholderText(queryForm, '请输入no-search')).toBeNull();
     expect(queryByPlaceholderText(queryForm, '请输入no-showInQuery')).toBeNull();
@@ -253,7 +257,7 @@ describe('MsTable filter 筛选器类型', () => {
 
   test('query 和 filter 两个区域的表单项状态是同步的', async () => {
     await setup({ search: { filterType: 'filter' } });
-    const queryForm = document.querySelector('.ms-query-form') as HTMLElement;
+    const queryForm = document.querySelector('.neo-query-form') as HTMLElement;
     expect(queryForm).not.toBeNull();
     const input = getByPlaceholderText(queryForm, '请输入实例名称');
     await act(async () => {
@@ -276,7 +280,7 @@ describe('MsTable filter 筛选器类型', () => {
         },
       ],
     });
-    const queryForm = document.querySelector('.ms-query-form') as HTMLElement;
+    const queryForm = document.querySelector('.neo-query-form') as HTMLElement;
     expect(queryForm).not.toBeNull();
     expect(getByPlaceholderText(queryForm, '请输入实例名称')).toHaveDisplayValue('初始值');
     // 随便搜索一次
@@ -297,7 +301,7 @@ describe('MsTable filter 筛选器类型', () => {
     expect(getByPlaceholderText(queryForm, '请输入实例名称')).toHaveDisplayValue('初始值');
   });
 });
-describe('MsTable search 筛选器类型', () => {
+describe('NeoTable search 筛选器类型', () => {
   beforeEach(() => {
     globalRequest.mockClear();
   });
@@ -367,14 +371,14 @@ describe('MsTable search 筛选器类型', () => {
   });
 });
 
-describe('MsTable query-filter 筛选器类型', () => {
+describe('NeoTable query-filter 筛选器类型', () => {
   beforeEach(() => {
     globalRequest.mockClear();
   });
 
   test('正常执行一遍基础筛选功能', async () => {
     await setup({ search: { filterType: 'query-filter' } });
-    const queryForm = document.querySelector('.ms-query-form') as HTMLElement;
+    const queryForm = document.querySelector('.neo-query-form') as HTMLElement;
     expect(queryForm).not.toBeNull();
     /**
      * 验证输入框搜索
@@ -408,7 +412,7 @@ describe('MsTable query-filter 筛选器类型', () => {
 
   test('筛选项不会同时出现在 query 和 popover 区域', async () => {
     await setup({ search: { filterType: 'query-filter' } });
-    const queryForm = document.querySelector('.ms-query-form') as HTMLElement;
+    const queryForm = document.querySelector('.neo-query-form') as HTMLElement;
     expect(queryForm).not.toBeNull();
     const popoverForm = screen.getByRole('tooltip');
     expect(popoverForm).not.toBeNull();
@@ -418,7 +422,7 @@ describe('MsTable query-filter 筛选器类型', () => {
 
   test('只有一个筛选项，也会出现标签筛选', async () => {
     await setup({ search: { filterType: 'query-filter' } });
-    const queryForm = document.querySelector('.ms-query-form') as HTMLElement;
+    const queryForm = document.querySelector('.neo-query-form') as HTMLElement;
     expect(queryForm).not.toBeNull();
     const input = getByPlaceholderText(queryForm, '请输入实例名称');
     await act(async () => {
@@ -426,7 +430,7 @@ describe('MsTable query-filter 筛选器类型', () => {
       const els = getAllByRole(queryForm, 'img', { name: 'search' });
       fireEvent.click(els[0]);
     });
-    const tagsForm = document.querySelector('.ms-tags-form') as HTMLElement;
+    const tagsForm = document.querySelector('.neo-tags-form') as HTMLElement;
     expect(tagsForm).not.toBeNull();
     expect(getByText(tagsForm, '实例名称')).toBeInTheDocument();
     expect(getByText(tagsForm, '测试搜索内容')).toBeInTheDocument();
@@ -434,7 +438,7 @@ describe('MsTable query-filter 筛选器类型', () => {
 
   test('showNumberInQueryFilter 可调整显示在 query 区域的数量', async () => {
     await setup({ search: { filterType: 'query-filter', showNumberInQueryFilter: 1 } });
-    const queryForm = document.querySelector('.ms-query-form') as HTMLElement;
+    const queryForm = document.querySelector('.neo-query-form') as HTMLElement;
     expect(queryForm).not.toBeNull();
 
     expect(queryByPlaceholderText(queryForm, '请输入实例名称')).toBeInTheDocument();
@@ -476,7 +480,7 @@ describe('MsTable query-filter 筛选器类型', () => {
         },
       ],
     });
-    const queryForm = document.querySelector('.ms-query-form') as HTMLElement;
+    const queryForm = document.querySelector('.neo-query-form') as HTMLElement;
     expect(queryForm).not.toBeNull();
     const els = getAllByPlaceholderText(queryForm, /^请输入文本\d+$/);
     expect(els.map((el) => el.getAttribute('placeholder'))).toEqual([
@@ -489,14 +493,14 @@ describe('MsTable query-filter 筛选器类型', () => {
   });
 });
 
-describe('MsTable aggr 筛选器类型', () => {
+describe('NeoTable aggr 筛选器类型', () => {
   beforeEach(() => {
     globalRequest.mockClear();
   });
 
   test('正常执行一遍基础筛选功能', async () => {
     await setup({ search: { filterType: 'aggr' } });
-    const aggrForm = document.querySelector('.ms-aggr-form') as HTMLElement;
+    const aggrForm = document.querySelector('.neo-aggr-form') as HTMLElement;
     expect(aggrForm).toBeInTheDocument();
 
     /**
@@ -522,7 +526,7 @@ describe('MsTable aggr 筛选器类型', () => {
     const aggrSelect = aggrForm.querySelector('.aggr-select') as HTMLElement;
     expect(aggrSelect).toBeInTheDocument();
 
-    const aggrSelector = screen.getByTestId('ms-aggr-select-selector');
+    const aggrSelector = screen.getByTestId('neo-aggr-select-selector');
     await act(async () => {
       fireEvent.mouseOver(aggrSelector);
     });

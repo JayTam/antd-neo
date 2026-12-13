@@ -1,29 +1,33 @@
-import { deepMerge, isNamePathEqual } from '@jaytam/antd-ms/utils';
+import { deepMerge, isNamePathEqual } from 'antd-neo/utils';
 import { Form } from 'antd';
 import classnames from 'classnames';
 import { isNil, isObject, merge, omit } from 'lodash-es';
 import { useImperativeHandle, useMemo } from 'react';
 
-import MsDrawer from '../MsDrawer';
-import MsBaseForm from '../MsForm/components/MsBaseForm';
+import NeoDrawer from '../NeoDrawer';
+import NeoBaseForm from '../NeoForm/components/NeoBaseForm';
 
-import type { EditConfig } from '../MsForm/types';
-import MsModal from '../MsModal';
-import { MsPageContext } from '../MsPage/contexts/page';
+import type { EditConfig } from '../NeoForm/types';
+import NeoModal from '../NeoModal';
+import { NeoPageContext } from '../NeoPage/contexts/page';
 import DescriptionsCardContainer from './components/DescriptionsCardContainer';
 import DescriptionsEditDrawer from './components/DescriptionsEditDrawer';
 import DescriptionsEditModal from './components/DescriptionsEditModal';
-import { MsDescriptionsEditContext } from './contexts/edit';
+import { NeoDescriptionsEditContext } from './contexts/edit';
 import useDescriptionsRequest from './hooks/useDescriptionsRequest';
 
 import './index.less';
 
 import type { DefaultPostRes } from '../types';
 import DescriptionTitle from './components/DescriptionTitle';
-import type { MsDescriptionsColumns, MsDescriptionsColumnType, MsDescriptionsProps } from './types';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import type {
+  NeoDescriptionsColumns,
+  NeoDescriptionsColumnType,
+  NeoDescriptionsProps,
+} from './types';
+import { useLocale } from 'antd-neo/locale';
 
-const MsDescriptions = <P, R, D = DefaultPostRes<R>>(props: MsDescriptionsProps<P, R, D>) => {
+const NeoDescriptions = <P, R, D = DefaultPostRes<R>>(props: NeoDescriptionsProps<P, R, D>) => {
   const {
     title,
     titleType,
@@ -79,7 +83,7 @@ const MsDescriptions = <P, R, D = DefaultPostRes<R>>(props: MsDescriptionsProps<
    * @param editableConfig 编辑配置
    */
   const openColumnsEditor = <D,>(
-    columns: MsDescriptionsColumns<D>,
+    columns: NeoDescriptionsColumns<D>,
     editableConfig?: EditConfig<D>,
   ) => {
     const initialValues = form.getFieldsValue();
@@ -108,7 +112,7 @@ const MsDescriptions = <P, R, D = DefaultPostRes<R>>(props: MsDescriptionsProps<
 
     if (type === 'modal') {
       onClick?.();
-      MsModal.open(DescriptionsEditModal, commonProps).then((values) => {
+      NeoModal.open(DescriptionsEditModal, commonProps).then((values) => {
         form.setFieldsValue(values);
         refresh();
         onFinishSuccess?.();
@@ -117,7 +121,7 @@ const MsDescriptions = <P, R, D = DefaultPostRes<R>>(props: MsDescriptionsProps<
 
     if (type === 'drawer') {
       onClick?.();
-      MsDrawer.open(DescriptionsEditDrawer, commonProps).then((values) => {
+      NeoDrawer.open(DescriptionsEditDrawer, commonProps).then((values) => {
         form.setFieldsValue(values);
         refresh();
         onFinishSuccess?.();
@@ -129,7 +133,7 @@ const MsDescriptions = <P, R, D = DefaultPostRes<R>>(props: MsDescriptionsProps<
    * 打开单项描述column的编辑弹窗
    * @param column 描述配置
    */
-  const openSingleColumnEditor = (column: MsDescriptionsColumnType<D>) => {
+  const openSingleColumnEditor = (column: NeoDescriptionsColumnType<D>) => {
     const editableConfig = isObject(column.editable) ? column.editable : {};
     const { openFields = [], openSelfField = true } = editableConfig;
     if (openSelfField) openFields.push(column.dataIndex);
@@ -159,12 +163,12 @@ const MsDescriptions = <P, R, D = DefaultPostRes<R>>(props: MsDescriptionsProps<
   }));
 
   return (
-    <MsPageContext.Provider value={{ inPage, refresh }}>
+    <NeoPageContext.Provider value={{ inPage, refresh }}>
       {/* 从单项字段上的编辑按钮打开 */}
-      <MsDescriptionsEditContext.Provider value={{ openEditor: openSingleColumnEditor }}>
+      <NeoDescriptionsEditContext.Provider value={{ openEditor: openSingleColumnEditor }}>
         <DescriptionsCardContainer {...props}>
-          <div className={classnames('ms-descriptions', className)}>
-            <MsBaseForm
+          <div className={classnames('neo-descriptions', className)}>
+            <NeoBaseForm
               actionRef={formActionRef}
               form={form}
               titleRender={(initialValues) => (
@@ -191,13 +195,13 @@ const MsDescriptions = <P, R, D = DefaultPostRes<R>>(props: MsDescriptionsProps<
               setLoading={setLoading}
               request={request}
               requiredMark={false}
-              contentClassName="ms-descriptions-content"
+              contentClassName="neo-descriptions-content"
             />
           </div>
         </DescriptionsCardContainer>
-      </MsDescriptionsEditContext.Provider>
-    </MsPageContext.Provider>
+      </NeoDescriptionsEditContext.Provider>
+    </NeoPageContext.Provider>
   );
 };
 
-export default MsDescriptions;
+export default NeoDescriptions;

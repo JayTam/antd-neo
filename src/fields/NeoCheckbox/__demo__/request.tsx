@@ -2,7 +2,7 @@
  * title: 请求可选项
  * description:
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 import { useState } from 'react';
 
 const enumRequest = () => {
@@ -23,7 +23,7 @@ export default () => {
   const [value, onChange] = useState<string[]>([]);
 
   return (
-    <MsField
+    <NeoField
       valueType="checkbox"
       request={enumRequest}
       fieldProps={{ style: { width: 400 }, value, onChange }}

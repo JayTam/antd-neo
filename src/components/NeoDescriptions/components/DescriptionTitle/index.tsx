@@ -1,17 +1,17 @@
-import { MsTitle } from '@jaytam/antd-ms';
+import { NeoTitle } from 'antd-neo';
 import { Form } from 'antd';
 import { isFunction, isNil } from 'lodash-es';
 
-import MsField from '../../../MsField';
+import NeoField from '../../../NeoField';
 
-import { useMsPage } from '@jaytam/antd-ms/components/MsPage/contexts/page';
-import type { MsDescriptionsProps } from '../../types';
+import { useNeoPage } from 'antd-neo/components/NeoPage/contexts/page';
+import type { NeoDescriptionsProps } from '../../types';
 import ActionsTitle from './components/ActionsTitle';
 import CopyableTitle from './components/CopyableTitle';
 import DescriptionsExtra from './components/DescriptionsExtra';
 import EditableTitle from './components/EditableTitle';
 
-type DescriptionTitleProps<P, R, D> = MsDescriptionsProps<P, R, D> & {
+type DescriptionTitleProps<P, R, D> = NeoDescriptionsProps<P, R, D> & {
   loading?: boolean;
   refreshLoading?: boolean;
   onRefresh?: () => void;
@@ -21,7 +21,7 @@ function DescriptionTitle<P, R, D>(props: DescriptionTitleProps<P, R, D>) {
   const { noCard: _noCard, title, titleType, titleColumn, initialValues, loading, extra } = props;
   const form = Form.useFormInstance();
 
-  const { inPage } = useMsPage();
+  const { inPage } = useNeoPage();
   const noCard = inPage ? true : _noCard;
 
   const hideTitle = isNil(title) && isNil(titleColumn);
@@ -43,7 +43,7 @@ function DescriptionTitle<P, R, D>(props: DescriptionTitleProps<P, R, D>) {
       : titleColumn.fieldReadRender;
 
     return (
-      <MsTitle
+      <NeoTitle
         loading={loading}
         titleType={type}
         titleSize={titleSize}
@@ -58,15 +58,15 @@ function DescriptionTitle<P, R, D>(props: DescriptionTitleProps<P, R, D>) {
         ignoreTitleReset
       >
         <Form.Item name={titleColumn?.dataIndex as any} noStyle {...titleColumn.formItemProps}>
-          {fieldReadRender ? fieldReadRender : <MsField valueType="text" ellipsis={false} />}
+          {fieldReadRender ? fieldReadRender : <NeoField valueType="text" ellipsis={false} />}
         </Form.Item>
-      </MsTitle>
+      </NeoTitle>
     );
   }
 
   // title 模式
   return (
-    <MsTitle
+    <NeoTitle
       titleType={type}
       titleSize={titleSize}
       loading={loading}
@@ -74,7 +74,7 @@ function DescriptionTitle<P, R, D>(props: DescriptionTitleProps<P, R, D>) {
       ignoreTitleReset
     >
       {titleDom}
-    </MsTitle>
+    </NeoTitle>
   );
 }
 

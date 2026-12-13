@@ -2,11 +2,11 @@
  * title: 基础使用
  * description:
  */
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoForm } from 'antd-neo';
 
 export default () => {
   return (
-    <MsForm
+    <NeoForm
       noCard
       submitter={{ render: () => null }}
       columns={[

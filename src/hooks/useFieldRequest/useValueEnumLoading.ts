@@ -1,4 +1,4 @@
-import { ValueEnumContext } from '@jaytam/antd-ms/components/MsForm/contexts/enum';
+import { ValueEnumContext } from 'antd-neo/components/NeoForm/contexts/enum';
 import { useContext, useState } from 'react';
 
 type UseLoadingType = (
@@ -7,7 +7,7 @@ type UseLoadingType = (
 ) => [boolean, (loading: boolean) => void];
 
 /**
- * 将字段中的 loading 状态提升到 MsTable 维度，为了让多个表单共享同一个状态
+ * 将字段中的 loading 状态提升到 NeoTable 维度，为了让多个表单共享同一个状态
  * @param cacheKey 缓存key
  * @param defaultValue 默认 loading
  * @returns
@@ -32,7 +32,7 @@ export const useValueEnumLoading: UseLoadingType = (cacheKey, defaultValue) => {
 };
 
 /**
- * 将字段中的 loading 状态提升到 MsTable 维度，为了让多个表单共享同一个状态
+ * 将字段中的 loading 状态提升到 NeoTable 维度，为了让多个表单共享同一个状态
  * @param cacheKey 缓存key
  * @param defaultValue 默认 loading
  * @returns

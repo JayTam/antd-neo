@@ -3,12 +3,12 @@
  * description: 只有在更多里面的按钮，才可以嵌套
  */
 
-import { MsActions } from '@jaytam/antd-ms';
+import { NeoActions } from 'antd-neo';
 
 export default () => {
   return (
     <>
-      <MsActions
+      <NeoActions
         limit={2}
         items={[
           { label: '按钮1' },

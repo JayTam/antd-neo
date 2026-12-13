@@ -2,8 +2,8 @@ import { DisconnectOutlined } from '@ant-design/icons';
 import { ConfigProvider, Menu } from 'antd';
 import React, { useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
-import MsIconFont from '../../MsIconFont';
-import { useMsLayout } from '../context';
+import NeoIconFont from '../../NeoIconFont';
+import { useNeoLayout } from '../context';
 import useLayoutPath from '../hooks/useLayoutPath';
 import {
   breadcrumbs,
@@ -17,11 +17,11 @@ import Collapse from './Collapse';
 
 import { forOwn, isEmpty } from 'lodash-es';
 import { pathToRegexp } from 'path-to-regexp';
-import type { MenuItem, MsLayoutRouteType, MsMenuProps } from '../types';
+import type { MenuItem, NeoLayoutRouteType, NeoMenuProps } from '../types';
 import './menu.less';
 
 const renderTitle = (
-  item: MsLayoutRouteType,
+  item: NeoLayoutRouteType,
   isCollapsible: boolean,
   routesParams?: Record<string, string>,
 ) => {
@@ -55,18 +55,18 @@ const renderTitle = (
 
 // 渲染icon
 const Icon = (icon: any, style = {}) => {
-  return typeof icon == 'string' ? <MsIconFont type={icon} style={style} /> : icon;
+  return typeof icon == 'string' ? <NeoIconFont type={icon} style={style} /> : icon;
 };
 
 // 转换路由函数
 const menuDataTransform = (
-  list: MsLayoutRouteType[],
+  list: NeoLayoutRouteType[],
   maxLevel = Infinity,
   isCollapsible: boolean,
   roles: string[] | undefined,
   routesParams?: Record<string, string>,
 ) => {
-  function transform(_list: MsLayoutRouteType[], level: number) {
+  function transform(_list: NeoLayoutRouteType[], level: number) {
     const newList: MenuItem[] = [];
     if (level > maxLevel) return undefined;
     _list.forEach((item) => {
@@ -110,7 +110,7 @@ const menuDataTransform = (
   return transform(list, 1) as MenuItem[];
 };
 
-const MsMenu: React.FC<MsMenuProps> = ({
+const NeoMenu: React.FC<NeoMenuProps> = ({
   routes = [],
   width = 184,
   title,
@@ -126,7 +126,7 @@ const MsMenu: React.FC<MsMenuProps> = ({
   inlineIndent = 12,
 }) => {
   const { pathname } = useLocation();
-  const { collapsed, haveChildRouters, childrenRoutes } = useMsLayout();
+  const { collapsed, haveChildRouters, childrenRoutes } = useNeoLayout();
   const [hoverCollapsed, setHoverCollapsed] = useState(false);
   const [openKeys, setOpenKeys] = useState<any>([]);
   const activeKey = useRef<any>();
@@ -190,7 +190,7 @@ const MsMenu: React.FC<MsMenuProps> = ({
 
     setTimeout(() => {
       const menuSubElem = document.querySelectorAll(
-        `.ms-slider .${prefixCls}-menu-submenu .${prefixCls}-menu-sub`,
+        `.neo-slider .${prefixCls}-menu-submenu .${prefixCls}-menu-sub`,
       ) as NodeListOf<HTMLElement>; // 强制转换为 HTMLElement[]
       Array.from(menuSubElem).forEach((item) => {
         item.style.paddingLeft = `${inlineIndent}px`;
@@ -252,19 +252,19 @@ const MsMenu: React.FC<MsMenuProps> = ({
 
   return (
     <div
-      className={'ms-slider'}
+      className={'neo-slider'}
       style={{ width: `${collapsed && !isChildShow ? 56 : width}px`, ...style }}
     >
       <div
-        className={`ms-slider-area ${noOpen() ? 'ms-slider-active' : ''}`}
+        className={`neo-slider-area ${noOpen() ? 'neo-slider-active' : ''}`}
         style={{ width: sliderAreaWidth, ...styleObj }}
         onMouseOver={onMouseOver}
         onMouseLeave={onMouseLeave}
       >
         {title && (
-          <h2 className="ms-main-title" style={{ paddingLeft: 10 + inlineIndent }}>
+          <h2 className="neo-main-title" style={{ paddingLeft: 10 + inlineIndent }}>
             {noOpen() ? (
-              <span className="ms-main-title-collapsed">
+              <span className="neo-main-title-collapsed">
                 {icon
                   ? Icon(icon, { fontSize: 24, left: -4, top: 2, position: 'relative' })
                   : title.charAt(0)}
@@ -274,7 +274,7 @@ const MsMenu: React.FC<MsMenuProps> = ({
             )}
           </h2>
         )}
-        <div className="ms-menu">
+        <div className="neo-menu">
           <Menu
             selectedKeys={selectedKeys}
             openKeys={closeOpenkey ? undefined : openKeys}
@@ -293,4 +293,4 @@ const MsMenu: React.FC<MsMenuProps> = ({
   );
 };
 
-export default MsMenu;
+export default NeoMenu;

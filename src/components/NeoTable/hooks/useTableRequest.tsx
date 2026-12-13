@@ -1,4 +1,4 @@
-import { omitEmptyDeep, omitNilDeep, omitPrivateDeep, trimValuesDeep } from '@jaytam/antd-ms/utils';
+import { omitEmptyDeep, omitNilDeep, omitPrivateDeep, trimValuesDeep } from 'antd-neo/utils';
 import { useRequest, useUpdateEffect } from 'ahooks';
 
 import { cloneDeep, isFunction, isNil, isObject, merge, omit } from 'lodash-es';
@@ -13,7 +13,7 @@ import {
   PAGE_SIZE_KEY,
   SEARCHING_KEY,
 } from '../constants';
-import type { MsTableProps, QueryType } from '../types';
+import type { NeoTableProps, QueryType } from '../types';
 import { transformPrimitiveType } from '../utils';
 import { parseSorter } from '../utils/sorter';
 
@@ -39,7 +39,7 @@ const DEFAULT_POLLING_PARAMS = {
  * 3层：frontPaginationRequest 处理前端分页
  * @param props
  */
-function useTableRequest<P, R, D>(props: MsTableProps<P, R, D>, extraProps: ExtraProps) {
+function useTableRequest<P, R, D>(props: NeoTableProps<P, R, D>, extraProps: ExtraProps) {
   const {
     request,
     skipRequest,

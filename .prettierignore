@@ -30,16 +30,16 @@ src/docs/standard/*.md
 src/docs/wiki/standard-development/*.md
 
 # components
-src/components/MsDescriptions/index.md
-src/components/MsForm/index.$tab-example.md
-src/components/MsDrawer/index.md
-src/components/MsModal/index.md
-src/components/MsActions/index.md
-src/components/MsTitle/index.md
-src/components/MsCopy/index.md
+src/components/NeoDescriptions/index.md
+src/components/NeoForm/index.$tab-example.md
+src/components/NeoDrawer/index.md
+src/components/NeoModal/index.md
+src/components/NeoActions/index.md
+src/components/NeoTitle/index.md
+src/components/NeoCopy/index.md
 
 # fields
-src/fields/MsDate/index.md
-src/fields/MsDateRange/index.md
-src/fields/MsGroup/index.md
-src/fields/MsCollapse/index.md
+src/fields/NeoDate/index.md
+src/fields/NeoDateRange/index.md
+src/fields/NeoGroup/index.md
+src/fields/NeoCollapse/index.md

@@ -1,8 +1,8 @@
 import { useMemo } from 'react';
 import { ModeContext } from '../../../contexts/mode';
-import type { MsBaseFormProps } from '../types';
+import type { NeoBaseFormProps } from '../types';
 
-function MsFormModeProvider<D, P, R>(props: MsBaseFormProps<D, P, R>) {
+function NeoFormModeProvider<D, P, R>(props: NeoBaseFormProps<D, P, R>) {
   const { enumLoadingType = 'default', emptyText = '-', children, mode = 'edit' } = props;
 
   const value = useMemo(
@@ -13,4 +13,4 @@ function MsFormModeProvider<D, P, R>(props: MsBaseFormProps<D, P, R>) {
   return <ModeContext.Provider value={value}>{children}</ModeContext.Provider>;
 }
 
-export default MsFormModeProvider;
+export default NeoFormModeProvider;

@@ -1,12 +1,12 @@
 import { createContext, useContext } from 'react';
 
-type MsTableContextType = {
+type NeoTableContextType = {
   inContext?: boolean;
   popupMountRef?: React.RefObject<HTMLDivElement>;
 };
 
-export const MsTableContext = createContext<MsTableContextType>({});
+export const NeoTableContext = createContext<NeoTableContextType>({});
 
-export function useMsTableContext() {
-  return useContext(MsTableContext);
+export function useNeoTableContext() {
+  return useContext(NeoTableContext);
 }

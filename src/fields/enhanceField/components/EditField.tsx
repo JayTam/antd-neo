@@ -1,13 +1,13 @@
-import type { MsDescriptionsColumnType } from '@jaytam/antd-ms';
-import { MsDescriptionsEditContext } from '@jaytam/antd-ms/components/MsDescriptions/contexts/edit';
-import type { EditConfig } from '@jaytam/antd-ms/components/MsForm/types';
-import { useLocale } from '@jaytam/antd-ms/locale';
-import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
+import type { NeoDescriptionsColumnType } from 'antd-neo';
+import { NeoDescriptionsEditContext } from 'antd-neo/components/NeoDescriptions/contexts/edit';
+import type { EditConfig } from 'antd-neo/components/NeoForm/types';
+import { useLocale } from 'antd-neo/locale';
+import { cloneDeepWithReactNode } from 'antd-neo/utils';
 import { Button, Tooltip } from 'antd';
 import { isObject } from 'lodash-es';
 import { useContext } from 'react';
 
-type EditFieldProps<D> = { column: MsDescriptionsColumnType<D> };
+type EditFieldProps<D> = { column: NeoDescriptionsColumnType<D> };
 
 /**
  * 编辑按钮组件
@@ -16,7 +16,7 @@ type EditFieldProps<D> = { column: MsDescriptionsColumnType<D> };
  */
 function EditField<D>(props: EditFieldProps<D>) {
   const { column } = props;
-  const { openEditor } = useContext(MsDescriptionsEditContext);
+  const { openEditor } = useContext(NeoDescriptionsEditContext);
 
   const { globalLocale } = useLocale();
 

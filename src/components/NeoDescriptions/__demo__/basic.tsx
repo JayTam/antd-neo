@@ -3,8 +3,8 @@
  * description:
  * background: "#f0f3f4"
  */
-import type { MsDescriptionsColumns } from '@jaytam/antd-ms';
-import { MsDescriptions } from '@jaytam/antd-ms';
+import type { NeoDescriptionsColumns } from 'antd-neo';
+import { NeoDescriptions } from 'antd-neo';
 
 const enumRequest = (params: any) => {
   console.log('enum request', params);
@@ -23,7 +23,7 @@ const enumRequest = (params: any) => {
 };
 
 export default () => {
-  const columns: MsDescriptionsColumns = [
+  const columns: NeoDescriptionsColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -67,7 +67,7 @@ export default () => {
   ];
 
   return (
-    <MsDescriptions
+    <NeoDescriptions
       title="ECS实例详情"
       initialValues={{
         name: 'ECS-instance-1667722950291	',

@@ -1,4 +1,4 @@
-import type { FieldValueEnumType } from '@jaytam/antd-ms/utils';
+import type { FieldValueEnumType } from 'antd-neo/utils';
 import type {
   ButtonProps,
   ColProps,
@@ -14,16 +14,16 @@ import type { EllipsisConfig } from 'antd/es/typography/Base';
 import type { NamePath, ValidateErrorEntity } from 'rc-field-form/lib/interface';
 import type React from 'react';
 import type { ReactNode } from 'react';
-import type { MsFiledRequestColumnType } from '../../hooks/useFieldRequest/types';
-import type { MsDrawerProps } from '../MsDrawer';
-import type { ComponentsMap, InnerComponentMap, LazyComponentMap } from '../MsField/config';
-import type { MsModalProps } from '../MsModal';
-import type { MsTitleProps } from '../MsTitle/types';
+import type { NeoFiledRequestColumnType } from '../../hooks/useFieldRequest/types';
+import type { NeoDrawerProps } from '../NeoDrawer';
+import type { ComponentsMap, InnerComponentMap, LazyComponentMap } from '../NeoField/config';
+import type { NeoModalProps } from '../NeoModal';
+import type { NeoTitleProps } from '../NeoTitle/types';
 import type { ComponentRequestProps, DefaultPostRes } from '../types';
-import type { MsTableColumnStateType } from '@jaytam/antd-ms';
+import type { NeoTableColumnStateType } from 'antd-neo';
 
 /** 缓存枚举 Context 类型 */
-export type MsFormCacheValueEnumContextType = {
+export type NeoFormCacheValueEnumContextType = {
   /**
    * 获取缓存枚举的Promise
    * @param id 缓存id
@@ -55,7 +55,7 @@ export type MsFormCacheValueEnumContextType = {
 };
 
 /** 表单Context类型 */
-export type MsFormContextContextType = {
+export type NeoFormContextContextType = {
   // /** 获取折叠状态 */
   // getCollapse: (key: string) => boolean;
   // /** 设置折叠状态 */
@@ -79,7 +79,7 @@ export type MsFormContextContextType = {
 };
 
 /** 只读/编辑模式Context类型 */
-export type MsFormModeContextType = {
+export type NeoFormModeContextType = {
   mode: ModeType;
   /** 枚举请求样式，tags 适用于筛选标签样式，default 默认样式 */
   enumLoadingType?: 'tags' | 'default';
@@ -87,17 +87,17 @@ export type MsFormModeContextType = {
   emptyText?: ReactNode;
 };
 
-export type MsFormInstance = FormInstance;
+export type NeoFormInstance = FormInstance;
 
 /** 表单组件类型 */
-export type MsFormProps<P = object, R = object, D = DefaultPostRes<R>> = Omit<
+export type NeoFormProps<P = object, R = object, D = DefaultPostRes<R>> = Omit<
   FormProps<D>,
   'title' | 'onFinish'
 > &
   ComponentRequestProps<P, R, D> &
-  MsTitleProps & {
+  NeoTitleProps & {
     /** 表单配置项 */
-    columns?: MsFormColumnType<D>[];
+    columns?: NeoFormColumnType<D>[];
     /** 表单提交配置项 */
     submitter?: SubmitterType;
     /** 编辑模式 */
@@ -135,27 +135,27 @@ export type MsFormProps<P = object, R = object, D = DefaultPostRes<R>> = Omit<
     successNotify?: boolean;
     successNotifyProps?: ArgsProps;
     /** 透传弹窗属性 */
-    modalProps?: Omit<MsModalProps, 'onCancel'> & { onCancel?: () => void };
+    modalProps?: Omit<NeoModalProps, 'onCancel'> & { onCancel?: () => void };
     /** 透传抽屉属性 */
-    drawerProps?: Omit<MsDrawerProps, 'onCancel'> & { onCancel?: () => void };
+    drawerProps?: Omit<NeoDrawerProps, 'onCancel'> & { onCancel?: () => void };
     /** 分步表单配置 */
-    steps?: MsFormStepItemType<D>[];
+    steps?: NeoFormStepItemType<D>[];
     /** 透传分步属性 */
     stepsProps?: StepsProps & {
       validateNextStep?: (
         stepValues: D,
         next: number,
-        steps: MsFormStepItemType<D>[],
+        steps: NeoFormStepItemType<D>[],
       ) => Promise<boolean>;
-      afterChange?: (current: number, steps: MsFormStepItemType<D>[]) => void;
+      afterChange?: (current: number, steps: NeoFormStepItemType<D>[]) => void;
       defaultCurrent?: number;
       /** 关闭分步校验 */
       disabledValidateStep?: boolean;
     };
-    actionRef?: React.Ref<MsFormActionType>;
+    actionRef?: React.Ref<NeoFormActionType>;
     /** 子容器之间分割线 */
     divider?: boolean | 'line';
-    /** 直传数据源，给 MsDescriptions 用的，MsForm用不到 */
+    /** 直传数据源，给 NeoDescriptions 用的，NeoForm用不到 */
     dataSource?: D;
     /** 关闭枚举缓存，组件内部使用 */
     disabledFieldCache?: boolean;
@@ -168,7 +168,7 @@ export type MsFormProps<P = object, R = object, D = DefaultPostRes<R>> = Omit<
     rowProps?: RowProps;
     /** 值模式，默认是要将 initialValues 转换成字符串，开启之后不做额外处理 */
     valuesNormal?: boolean;
-    columnSet?: MsTableColumnStateType & { enable?: boolean };
+    columnSet?: NeoTableColumnStateType & { enable?: boolean };
     /** 根据分组生成锚点 */
     anchorGroup?: boolean;
     anchorStepsProps?: Omit<StepsProps, 'current' | 'onChange' | 'items'>;
@@ -177,9 +177,9 @@ export type MsFormProps<P = object, R = object, D = DefaultPostRes<R>> = Omit<
   };
 
 /** 分步表单项类型 */
-export type MsFormStepItemType<D> = {
+export type NeoFormStepItemType<D> = {
   title: React.ReactNode;
-  columns: MsFormColumns<D>;
+  columns: NeoFormColumns<D>;
 } & NonNullable<StepsProps['items']>[number];
 
 /** 表单提交栏的配置 */
@@ -219,7 +219,7 @@ export type SubmitterType = {
 };
 
 /** ref 方法 */
-export type MsFormActionType = {
+export type NeoFormActionType = {
   openColumnSet: () => void;
   reload: (loading?: boolean) => Promise<void>;
   openAllCollapse: () => void;
@@ -227,15 +227,15 @@ export type MsFormActionType = {
 };
 
 /** 表单 Columns 类型 */
-export type MsFormColumns<D = any> = MsFormColumnType<D>[];
+export type NeoFormColumns<D = any> = NeoFormColumnType<D>[];
 
 /** 单个表单项类型 */
-export type MsFormColumnType<D = any> = MsBaseFormColumnType<D> &
-  MsFormColumnActionType<D> & {
+export type NeoFormColumnType<D = any> = NeoBaseFormColumnType<D> &
+  NeoFormColumnActionType<D> & {
     /** 子表单项 */
     columns?:
-      | MsFormColumnType<D>[]
-      | ((baseNamePath: NamePath, index: number) => MsFormColumnType<D>[]);
+      | NeoFormColumnType<D>[]
+      | ((baseNamePath: NamePath, index: number) => NeoFormColumnType<D>[]);
     // 内置属性
     _colProps?: (colProps: ColProps) => ColProps;
     _formItemProps?: (formItemProps: FormItemProps<D>) => FormItemProps<D>;
@@ -243,7 +243,7 @@ export type MsFormColumnType<D = any> = MsBaseFormColumnType<D> &
   };
 
 /** 表单项操作相关配置 */
-export type MsFormColumnActionType<D> = {
+export type NeoFormColumnActionType<D> = {
   /** 可复制 */
   copyable?: boolean | CopyConfig;
   /** 可编辑 */
@@ -269,15 +269,15 @@ export type EditConfig<D> = {
   /** 编辑表单是否本字段 */
   openSelfField?: boolean;
   /** 弹窗属性 */
-  modalProps?: MsModalProps;
+  modalProps?: NeoModalProps;
   /** 抽屉属性 */
-  drawerProps?: MsDrawerProps;
+  drawerProps?: NeoDrawerProps;
   /** 提交按钮 */
   submitter?: Omit<SubmitterType, 'type'>;
   /** formItemProps 可能是函数，函数不能进行属性合并，所以 formItemProps 是全量覆盖 column.formItemProps */
-  formItemProps?: MsFormColumnType<D>['formItemProps'];
+  formItemProps?: NeoFormColumnType<D>['formItemProps'];
   /** fieldProps 可能是函数，函数不能进行属性合并，所以 fieldProps 是全量覆盖 column.fieldProps */
-  fieldProps?: MsFormColumnType<D>['fieldProps'];
+  fieldProps?: NeoFormColumnType<D>['fieldProps'];
   /** 打开弹窗事件，主要用于埋点事件上报 */
   onClick?: () => void;
   /** 弹窗提交事件，主要用于埋点事件上报 */
@@ -293,12 +293,12 @@ export type CopyConfig = {
 export type ModeType = 'edit' | 'read' | 'clickEdit';
 
 /** name 会影响类型推导 */
-type MsFormItemProps<D> = Omit<FormItemProps<D>, 'name'> & { name?: NamePath };
+type NeoFormItemProps<D> = Omit<FormItemProps<D>, 'name'> & { name?: NamePath };
 
 type ValueType = keyof Omit<ComponentsMap & LazyComponentMap, keyof InnerComponentMap>;
 
 /** 通用表单 Column 类型 */
-export type MsBaseFormColumnType<D = any> = MsFiledRequestColumnType & {
+export type NeoBaseFormColumnType<D = any> = NeoFiledRequestColumnType & {
   key?: React.Key;
   /**  与实体映射的 key，数组会被转化 [a,b] => Entity.a.b */
   dataIndex?: ColumnType<D>['dataIndex'];
@@ -313,13 +313,13 @@ export type MsBaseFormColumnType<D = any> = MsFiledRequestColumnType & {
   /** 会在 title 旁边展示一个 icon，鼠标浮动之后展示 */
   tooltip?: ReactNode;
   /** 表单初始值 */
-  initialValue?: MsFormItemProps<D>['initialValue'];
+  initialValue?: NeoFormItemProps<D>['initialValue'];
   /** 声明依赖项NamePath */
-  dependencies?: MsFormItemProps<D>['dependencies'];
+  dependencies?: NeoFormItemProps<D>['dependencies'];
   /** dependencies的增强，可自由控制重新运行 */
-  shouldUpdate?: MsFormItemProps<D>['shouldUpdate'];
+  shouldUpdate?: NeoFormItemProps<D>['shouldUpdate'];
   /** Form.List 依赖项 */
-  dependenciesList?: MsFormItemProps<D>['dependencies'];
+  dependenciesList?: NeoFormItemProps<D>['dependencies'];
   /** Form.List 的列自我依赖 */
   dependenciesListSelf?: boolean;
   /** 透传给 Col 组件的参数 */
@@ -327,7 +327,7 @@ export type MsBaseFormColumnType<D = any> = MsFiledRequestColumnType & {
   /** 透传给渲染的组件的 props，自定义的时候也会传递 */
   fieldProps?: Record<string, any> | ((form: FormInstance<D>) => Record<string, any>);
   /** 透传给 Form.Item 的配置 */
-  formItemProps?: ((form: FormInstance<D>) => MsFormItemProps<D>) | MsFormItemProps<D>;
+  formItemProps?: ((form: FormInstance<D>) => NeoFormItemProps<D>) | NeoFormItemProps<D>;
   /** 编辑渲染 */
   fieldRender?: React.ReactNode | ((form: FormInstance<D>) => React.ReactNode);
   /** 只读渲染 */
@@ -357,6 +357,6 @@ export type MsBaseFormColumnType<D = any> = MsFiledRequestColumnType & {
   };
 };
 
-export type MsFormColumnContextType = {
+export type NeoFormColumnContextType = {
   openColumnSet: () => void;
 };

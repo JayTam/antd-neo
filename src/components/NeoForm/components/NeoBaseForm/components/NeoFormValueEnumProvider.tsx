@@ -1,8 +1,8 @@
-import type { FieldValueEnumType } from '@jaytam/antd-ms';
+import type { FieldValueEnumType } from 'antd-neo';
 import { useMemo, useRef } from 'react';
 
 import { ValueEnumContext } from '../../../contexts/enum';
-import type { MsFormCacheValueEnumContextType, MsFormProps } from '../../../types';
+import type { NeoFormCacheValueEnumContextType, NeoFormProps } from '../../../types';
 import { omitListIndexInValueEnumCacheId } from '../../../utils/cacheEnum';
 
 /**
@@ -10,12 +10,12 @@ import { omitListIndexInValueEnumCacheId } from '../../../utils/cacheEnum';
  * @param props
  * @returns
  */
-function MsFormValueEnumProvider<D, P, R>(props: MsFormProps<D, P, R>) {
+function NeoFormValueEnumProvider<D, P, R>(props: NeoFormProps<D, P, R>) {
   const { disabledFieldCache, children } = props;
   // 全局缓存 ValueEnum
   const cacheValueEnumMapRef = useRef<Record<string, Promise<FieldValueEnumType>>>({});
 
-  const value: MsFormCacheValueEnumContextType = useMemo(
+  const value: NeoFormCacheValueEnumContextType = useMemo(
     () => ({
       setValueEnumPromise(id, valueEnum) {
         const key = omitListIndexInValueEnumCacheId(id);
@@ -34,4 +34,4 @@ function MsFormValueEnumProvider<D, P, R>(props: MsFormProps<D, P, R>) {
   return <ValueEnumContext.Provider value={value}>{children}</ValueEnumContext.Provider>;
 }
 
-export default MsFormValueEnumProvider;
+export default NeoFormValueEnumProvider;

@@ -1,13 +1,13 @@
 import { isNil } from 'lodash-es';
 
-import type { MsTableColumnType } from '../../../types';
+import type { NeoTableColumnType } from '../../../types';
 import type {
   ColumnGroupList,
   ColumnStateGroupType,
   ColumnStateListType,
-  MsTableColumnsWithKey,
+  NeoTableColumnsWithKey,
 } from '../types';
-import type { LocaleType } from '@jaytam/antd-ms/locale';
+import type { LocaleType } from 'antd-neo/locale';
 
 /**
  * 对 column 分组，根据 column.columnSet.groupName 分组
@@ -16,7 +16,7 @@ import type { LocaleType } from '@jaytam/antd-ms/locale';
  * @returns
  */
 export function groupColumns(
-  columns: MsTableColumnsWithKey,
+  columns: NeoTableColumnsWithKey,
   defaultGroupName = '基础字段',
 ): ColumnGroupList {
   const list: ColumnGroupList = [];
@@ -83,7 +83,7 @@ export function groupColumnStateByFixed(columnStateList: ColumnStateListType, lo
  * 标准化 column.fixed 属性
  * @param fixed
  */
-export function normalFixed(fixed: MsTableColumnType['fixed']) {
+export function normalFixed(fixed: NeoTableColumnType['fixed']) {
   switch (fixed) {
     case 'left':
     case 'start':
@@ -105,13 +105,13 @@ export function normalFixed(fixed: MsTableColumnType['fixed']) {
  * @param fieldNames
  * @returns
  */
-export function mapFixedName(fixed: MsTableColumnType['fixed'], locale: LocaleType) {
+export function mapFixedName(fixed: NeoTableColumnType['fixed'], locale: LocaleType) {
   const fieldNames = {
-    left: locale.MsTable.fixLeft,
-    right: locale.MsTable.fixRight,
+    left: locale.NeoTable.fixLeft,
+    right: locale.NeoTable.fixRight,
   };
   const type = normalFixed(fixed);
 
-  if (isNil(type)) return locale.MsTable.noFix;
+  if (isNil(type)) return locale.NeoTable.noFix;
   return fieldNames[type];
 }

@@ -1,16 +1,16 @@
-import { MsTable } from '@jaytam/antd-ms';
+import { NeoTable } from 'antd-neo';
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { useState } from 'react';
 import { MemoryRouter } from 'react-router';
 
-import type { MsTableProps } from '../types';
+import type { NeoTableProps } from '../types';
 
 type DataSourceType = { status?: string }[];
 
 /** 轮询时间 */
 const POLLING_TIME = 5000;
 
-function PollingTable(props: MsTableProps) {
+function PollingTable(props: NeoTableProps) {
   const [params, setPrams] = useState(props.params);
   const [pollingTime, setPollingTime] = useState(POLLING_TIME);
 
@@ -21,7 +21,7 @@ function PollingTable(props: MsTableProps) {
       <button onClick={() => setPrams({ status: 'fail' })}>fail-button</button>
       <button onClick={() => setPollingTime(0)}>关闭轮询</button>
       <button onClick={() => setPollingTime(1000)}>修改轮询时间</button>
-      <MsTable
+      <NeoTable
         columns={[
           {
             title: '运行状态',
@@ -38,7 +38,7 @@ function PollingTable(props: MsTableProps) {
   );
 }
 
-const setup = async (props?: MsTableProps) => {
+const setup = async (props?: NeoTableProps) => {
   const request = jest.fn().mockImplementation((params: any = {}) => {
     const res = {
       data: {
@@ -56,7 +56,7 @@ const setup = async (props?: MsTableProps) => {
   return { request };
 };
 
-describe('MsTable 轮询', () => {
+describe('NeoTable 轮询', () => {
   beforeEach(() => {
     jest.useFakeTimers();
   });

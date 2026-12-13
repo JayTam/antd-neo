@@ -3,7 +3,7 @@
  * description:
  */
 
-import { MsEmpty } from '@jaytam/antd-ms';
+import { NeoEmpty } from 'antd-neo';
 export default () => {
   return (
     <div
@@ -14,11 +14,11 @@ export default () => {
         flexWrap: 'wrap',
       }}
     >
-      <MsEmpty image="add" description="创建" />
-      <MsEmpty image="auth" description="暂无权限" />
-      <MsEmpty image="empty" description="暂无内容" />
-      <MsEmpty image="select" description="选择" />
-      <MsEmpty image="search" description="搜索为空" />
+      <NeoEmpty image="add" description="创建" />
+      <NeoEmpty image="auth" description="暂无权限" />
+      <NeoEmpty image="empty" description="暂无内容" />
+      <NeoEmpty image="select" description="选择" />
+      <NeoEmpty image="search" description="搜索为空" />
     </div>
   );
 };

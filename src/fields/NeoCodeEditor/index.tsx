@@ -1,10 +1,10 @@
 import { Skeleton } from 'antd';
 import { forwardRef, lazy, Suspense } from 'react';
-import type { MsCodeProps, MsCodeRef } from './types';
+import type { NeoCodeProps, NeoCodeRef } from './types';
 
 const CodeEditor = lazy(() => import('./code'));
 
-const MsCodeEditorLazy = forwardRef((props: MsCodeProps, ref: MsCodeRef) => {
+const NeoCodeEditorLazy = forwardRef((props: NeoCodeProps, ref: NeoCodeRef) => {
   return (
     <Suspense fallback={<Skeleton.Input style={{ height: 250 }} active block />}>
       <CodeEditor {...props} ref={ref} />
@@ -12,6 +12,6 @@ const MsCodeEditorLazy = forwardRef((props: MsCodeProps, ref: MsCodeRef) => {
   );
 });
 
-export default MsCodeEditorLazy;
+export default NeoCodeEditorLazy;
 
-export type { MsCodeProps, MsCodeRef } from './types';
+export type { NeoCodeProps, NeoCodeRef } from './types';

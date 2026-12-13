@@ -2,11 +2,11 @@ import { Button, Drawer } from 'antd';
 import classNames from 'classnames';
 import { isUndefined } from 'lodash-es';
 import { useState } from 'react';
-import { InModalDrawerContext } from '../MsModal/contexts/inModal';
+import { InModalDrawerContext } from '../NeoModal/contexts/inModal';
 
-import type { MsDrawerProps } from './types';
-import MsDrawerContainer from './components/MsDrawerContainer';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import type { NeoDrawerProps } from './types';
+import NeoDrawerContainer from './components/NeoDrawerContainer';
+import { useLocale } from 'antd-neo/locale';
 
 const SIZE_WIDTH_MAP = {
   small: 500,
@@ -14,7 +14,7 @@ const SIZE_WIDTH_MAP = {
   large: 900,
 };
 
-const MsDrawer = (props: MsDrawerProps) => {
+const NeoDrawer = (props: NeoDrawerProps) => {
   const {
     destroyOnClose = true,
     maskClosable = false,
@@ -100,13 +100,13 @@ const MsDrawer = (props: MsDrawerProps) => {
         footer={isUndefined(footer) ? defaultFooterRender() : footer}
         onClose={handleClose}
         {...restProps}
-        rootClassName={classNames(className, isDualColumn ? 'ms-drawer-no-padding' : undefined)}
+        rootClassName={classNames(className, isDualColumn ? 'neo-drawer-no-padding' : undefined)}
       >
         {extraContentRender}
-        <MsDrawerContainer {...props} />
+        <NeoDrawerContainer {...props} />
       </Drawer>
     </InModalDrawerContext.Provider>
   );
 };
 
-export default MsDrawer;
+export default NeoDrawer;

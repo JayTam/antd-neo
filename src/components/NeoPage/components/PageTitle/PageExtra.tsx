@@ -1,15 +1,15 @@
 import { SyncOutlined } from '@ant-design/icons';
 
-import type { MsActionsProps } from '@jaytam/antd-ms/components/MsActions';
-import MsActions from '@jaytam/antd-ms/components/MsActions';
-import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
+import type { NeoActionsProps } from 'antd-neo/components/NeoActions';
+import NeoActions from 'antd-neo/components/NeoActions';
+import { cloneDeepWithReactNode } from 'antd-neo/utils';
 import { Skeleton } from 'antd';
 import { isArray, isFunction, isNil, isObject } from 'lodash-es';
 import React from 'react';
-import type { MsPageProps } from '../../types';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import type { NeoPageProps } from '../../types';
+import { useLocale } from 'antd-neo/locale';
 
-type PageExtraProps<P, R, D> = MsPageProps<P, R, D> & {
+type PageExtraProps<P, R, D> = NeoPageProps<P, R, D> & {
   loading?: boolean;
   refreshLoading?: boolean;
   onRefresh?: () => void;
@@ -47,15 +47,15 @@ const PageExtra = <P, R, D>(props: PageExtraProps<P, R, D>) => {
   const extraNoFunc = isFunction(extra) ? extra(dataSource) : extra;
   // ReactNode
   if (React.isValidElement(extraNoFunc)) return extraNoFunc;
-  // MsActionProps
+  // NeoActionProps
   if (isObject(extraNoFunc)) {
-    const actions = cloneDeepWithReactNode(extraNoFunc) as MsActionsProps;
+    const actions = cloneDeepWithReactNode(extraNoFunc) as NeoActionsProps;
     actions.limit = actions.limit ?? 3;
     // 头部添加刷新按钮
     if (isArray(actions.items) && refreshButton) {
       actions.items?.unshift(refreshAction);
     }
-    return <MsActions {...actions} />;
+    return <NeoActions {...actions} />;
   }
 
   return null;

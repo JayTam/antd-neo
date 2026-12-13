@@ -1,8 +1,8 @@
-import type { MsModalProps } from '../MsModal';
+import type { NeoModalProps } from '../NeoModal';
 
-export type MsConfirmProps = MsModalProps;
+export type NeoConfirmProps = NeoModalProps;
 
-export type MsConfirmHandlerType = {
+export type NeoConfirmHandlerType = {
   open?: (args?: any) => void;
   close?: () => void;
 };

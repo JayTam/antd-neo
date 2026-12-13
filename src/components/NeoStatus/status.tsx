@@ -4,14 +4,14 @@ import cs from 'classnames';
 import { has, omit } from 'lodash-es';
 import React, { useState } from 'react';
 import { COLOR_CONFIG, SIZE_TYPE } from './constants';
-import type { MsStatusProps } from './types';
+import type { NeoStatusProps } from './types';
 import { adjustColorTransparency } from './utils/tagColor';
 
 import './index.less';
 
 const { CheckableTag } = Tag;
 
-const MsStatus: React.FC<MsStatusProps> = (props) => {
+const NeoStatus: React.FC<NeoStatusProps> = (props) => {
   const {
     color = 'default',
     className,
@@ -37,7 +37,7 @@ const MsStatus: React.FC<MsStatusProps> = (props) => {
   const inBackgroundColor = has(COLOR_CONFIG, color);
 
   // 标签尺寸
-  const sizeType = size ? `ms-status-tag-${SIZE_TYPE[size]}` : '';
+  const sizeType = size ? `neo-status-tag-${SIZE_TYPE[size]}` : '';
 
   // 传给标签的props
   const tagProps = omit(props, [
@@ -63,11 +63,11 @@ const MsStatus: React.FC<MsStatusProps> = (props) => {
   const titleRender = () => {
     const _tooltip = tooltip && (
       <Tooltip title={tooltip} {...tooltipProps}>
-        <QuestionCircleOutlined className="ms-status-tooltip" />
+        <QuestionCircleOutlined className="neo-status-tooltip" />
       </Tooltip>
     );
     return (
-      <span className="ms-status-text">
+      <span className="neo-status-text">
         {children}
         {_tooltip}
       </span>
@@ -78,7 +78,7 @@ const MsStatus: React.FC<MsStatusProps> = (props) => {
   if (checkable) {
     return (
       <CheckableTag
-        className={cs({ 'ms-status-ellipsis': ellipsis }, sizeType, className)}
+        className={cs({ 'neo-status-ellipsis': ellipsis }, sizeType, className)}
         checked={checked}
         onChange={checkedChange}
         style={{ background: checked ? '#006eff' : '', ...style }}
@@ -93,7 +93,7 @@ const MsStatus: React.FC<MsStatusProps> = (props) => {
     return (
       <Tag
         {...tagProps}
-        className={cs('ms-status-tag', { 'ms-status-ellipsis': ellipsis }, sizeType, className)}
+        className={cs('neo-status-tag', { 'neo-status-ellipsis': ellipsis }, sizeType, className)}
         style={{
           color: colors?.tagColor || colors?.color,
           background: colors?.tagBgColor || adjustColorTransparency(colors?.color),
@@ -110,7 +110,7 @@ const MsStatus: React.FC<MsStatusProps> = (props) => {
     return (
       <Tag
         {...tagProps}
-        className={cs('ms-status-tag', { 'ms-status-ellipsis': ellipsis }, sizeType, className)}
+        className={cs('neo-status-tag', { 'neo-status-ellipsis': ellipsis }, sizeType, className)}
         style={{
           color: colors?.lightTagColor || '#fff',
           backgroundColor: colors?.lightTagBgColor || color,
@@ -126,15 +126,15 @@ const MsStatus: React.FC<MsStatusProps> = (props) => {
   return (
     <div
       {...tagProps}
-      className={cs('ms-status', { 'ms-status-close': close }, className)}
+      className={cs('neo-status', { 'neo-status-close': close }, className)}
       style={style}
     >
       <span
         className={
           icon
             ? undefined
-            : cs('ms-status-round', {
-                'ms-status-processing': isProcessing, // 中间状态的样式
+            : cs('neo-status-round', {
+                'neo-status-processing': isProcessing, // 中间状态的样式
               })
         }
         style={{ backgroundColor: colors?.color || color }}
@@ -153,10 +153,10 @@ const MsStatus: React.FC<MsStatusProps> = (props) => {
       )}
       {titleRender()}
       {closable && (
-        <CloseOutlined className="ms-status-close-icon" onClick={onClose ?? handleClickClose} />
+        <CloseOutlined className="neo-status-close-icon" onClick={onClose ?? handleClickClose} />
       )}
     </div>
   );
 };
 
-export default MsStatus;
+export default NeoStatus;

@@ -1,12 +1,12 @@
 import { HomeOutlined, LeftOutlined, RightOutlined } from '@ant-design/icons';
 import { Button, Select, Space } from 'antd';
 import { get, isNil } from 'lodash-es';
-import type { MsTableCursorPaginationProps } from './types';
+import type { NeoTableCursorPaginationProps } from './types';
 
 import './index.less';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
-function MsTableCursorPagination<D>(props: MsTableCursorPaginationProps<D>) {
+function NeoTableCursorPagination<D>(props: NeoTableCursorPaginationProps<D>) {
   const {
     pageType,
     pageSize,
@@ -18,7 +18,7 @@ function MsTableCursorPagination<D>(props: MsTableCursorPaginationProps<D>) {
     hasPrev,
   } = props;
 
-  const { currentLocale } = useLocale('MsTable');
+  const { currentLocale } = useLocale('NeoTable');
 
   const options = pageSizeOptions.map((item) => ({
     label: item + currentLocale.itemPage,
@@ -52,7 +52,7 @@ function MsTableCursorPagination<D>(props: MsTableCursorPaginationProps<D>) {
   return (
     <Space>
       <Button
-        className="ms-table-cursor-pagination-button"
+        className="neo-table-cursor-pagination-button"
         icon={<HomeOutlined />}
         size="small"
         type="text"
@@ -62,7 +62,7 @@ function MsTableCursorPagination<D>(props: MsTableCursorPaginationProps<D>) {
       </Button>
 
       <Button
-        className="ms-table-cursor-pagination-button"
+        className="neo-table-cursor-pagination-button"
         style={{ marginLeft: 10 }}
         title={currentLocale.prevPage}
         size="small"
@@ -73,7 +73,7 @@ function MsTableCursorPagination<D>(props: MsTableCursorPaginationProps<D>) {
       />
 
       <Button
-        className="ms-table-cursor-pagination-button"
+        className="neo-table-cursor-pagination-button"
         style={{ marginRight: 10 }}
         title={currentLocale.nextPage}
         type="text"
@@ -94,4 +94,4 @@ function MsTableCursorPagination<D>(props: MsTableCursorPaginationProps<D>) {
   );
 }
 
-export default MsTableCursorPagination;
+export default NeoTableCursorPagination;

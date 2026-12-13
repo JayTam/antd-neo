@@ -1,7 +1,7 @@
 import type { TooltipProps } from 'antd';
 import type { CSSProperties } from 'react';
 
-export interface MsCopyProps {
+export interface NeoCopyProps {
   type?: 'default' | 'copyable';
   /**
    * 需要复制的文字 如果children是纯文字 也可以不传 text

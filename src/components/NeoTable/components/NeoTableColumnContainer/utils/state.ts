@@ -1,6 +1,6 @@
-import type { MsTableColumns } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
 import { isEqual, isNil, omit } from 'lodash-es';
-import type { ColumnStateListType, MsTableColumnsWithKey, MsTableColumnWithKey } from '../types';
+import type { ColumnStateListType, NeoTableColumnsWithKey, NeoTableColumnWithKey } from '../types';
 import { COLUMN_KEY, getColumnKey } from './column';
 import { normalFixed } from './group';
 
@@ -13,7 +13,7 @@ import { normalFixed } from './group';
 export async function initialColumnState(
   store: LocalForage,
   storeName?: string,
-  columns?: MsTableColumnsWithKey,
+  columns?: NeoTableColumnsWithKey,
 ) {
   if (isNil(columns)) return [];
 
@@ -75,8 +75,8 @@ export function mergeColumnState(
  */
 export function columnStateToColumnsWithKey(
   columnState: ColumnStateListType = [],
-  columns: MsTableColumnsWithKey,
-): MsTableColumnsWithKey {
+  columns: NeoTableColumnsWithKey,
+): NeoTableColumnsWithKey {
   return columnState
     .map((state) => {
       const column: any = columns.find((column) => column[COLUMN_KEY] === state.id);
@@ -99,7 +99,7 @@ export function columnStateToColumnsWithKey(
  */
 export function columnStateToColumns(
   columnState: ColumnStateListType,
-  columns: MsTableColumnsWithKey,
+  columns: NeoTableColumnsWithKey,
 ) {
   return columnStateToColumnsWithKey(columnState, columns).map((column) =>
     omit(column, COLUMN_KEY),
@@ -109,7 +109,7 @@ export function columnStateToColumns(
 /**
  * 将表格columns转换成columnState状态
  */
-export function columnsToColumnState(columns: MsTableColumnsWithKey): ColumnStateListType {
+export function columnsToColumnState(columns: NeoTableColumnsWithKey): ColumnStateListType {
   return columns.map((column) => ({
     id: column.dataIndex?.toString() ?? column.title?.toString() ?? '',
     fixed: normalFixed(column.fixed),
@@ -133,9 +133,9 @@ export function columnStateToKeys(status: ColumnStateListType) {
  * @param columns
  * @returns
  */
-export function columnsToKeys(columns: MsTableColumnsWithKey | MsTableColumns): string[] {
+export function columnsToKeys(columns: NeoTableColumnsWithKey | NeoTableColumns): string[] {
   return columns.map(
-    (column) => (column as MsTableColumnWithKey)?.[COLUMN_KEY] ?? getColumnKey(column),
+    (column) => (column as NeoTableColumnWithKey)?.[COLUMN_KEY] ?? getColumnKey(column),
   );
 }
 

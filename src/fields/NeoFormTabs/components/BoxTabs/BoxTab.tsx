@@ -5,7 +5,7 @@ import { Popconfirm, Typography } from 'antd';
 import cls from 'classnames';
 import type { ReactNode } from 'react';
 import type { FormTabsProps } from '../../types';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 type ArrayElementType<ArrayType> = ArrayType extends (infer ElementType)[] ? ElementType : never;
 
@@ -31,7 +31,7 @@ function BoxTab(props: BoxTabProps) {
     listProps = {},
   } = props;
 
-  const { currentLocale, globalLocale } = useLocale('MsFormTabs');
+  const { currentLocale, globalLocale } = useLocale('NeoFormTabs');
 
   const { min = 0 } = listProps;
 

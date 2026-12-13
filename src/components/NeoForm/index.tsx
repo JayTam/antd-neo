@@ -1,21 +1,27 @@
-import Form from './forms/MsForm';
+import Form from './forms/NeoForm';
 import type {
-  MsFormColumns,
-  MsFormColumnType,
-  MsFormInstance,
-  MsFormProps,
-  MsFormStepItemType,
+  NeoFormColumns,
+  NeoFormColumnType,
+  NeoFormInstance,
+  NeoFormProps,
+  NeoFormStepItemType,
 } from './types';
 import { transformColumnsToSchema } from './utils/schema';
 
-type MsFormComponent = typeof Form & { VALUE_ENUM_SYNC_BASE_PATH: '_valueEnum' };
+type NeoFormComponent = typeof Form & { VALUE_ENUM_SYNC_BASE_PATH: '_valueEnum' };
 
-const MsForm = Form as MsFormComponent;
+const NeoForm = Form as NeoFormComponent;
 
-MsForm.VALUE_ENUM_SYNC_BASE_PATH = '_valueEnum';
+NeoForm.VALUE_ENUM_SYNC_BASE_PATH = '_valueEnum';
 
-export default MsForm;
+export default NeoForm;
 
-export type { MsFormColumns, MsFormColumnType, MsFormInstance, MsFormProps, MsFormStepItemType };
+export type {
+  NeoFormColumns,
+  NeoFormColumnType,
+  NeoFormInstance,
+  NeoFormProps,
+  NeoFormStepItemType,
+};
 
 export { transformColumnsToSchema };

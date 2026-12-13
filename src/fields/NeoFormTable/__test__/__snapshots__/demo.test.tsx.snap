@@ -1,6 +1,6 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs basic.tsx 1`] = `
+exports[`NeoFieldNeoFormTabs 组件 demo 测试 正确渲染 NeoFieldNeoFormTabs basic.tsx 1`] = `
 <div>
   <div
     class=""
@@ -44,7 +44,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs bas
                     class="ant-form-item-control-input-content"
                   >
                     <div
-                      class="ms-form-tabs"
+                      class="neo-form-tabs"
                       id="list"
                     >
                       <div
@@ -141,7 +141,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs bas
 </div>
 `;
 
-exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs delete-confirm.tsx 1`] = `
+exports[`NeoFieldNeoFormTabs 组件 demo 测试 正确渲染 NeoFieldNeoFormTabs delete-confirm.tsx 1`] = `
 <div>
   <div
     class=""
@@ -185,7 +185,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
                     class="ant-form-item-control-input-content"
                   >
                     <div
-                      class="ms-form-tabs"
+                      class="neo-form-tabs"
                       id="list"
                     >
                       <div
@@ -492,7 +492,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
 </div>
 `;
 
-exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs depend-hidden.tsx 1`] = `
+exports[`NeoFieldNeoFormTabs 组件 demo 测试 正确渲染 NeoFieldNeoFormTabs depend-hidden.tsx 1`] = `
 <div>
   <div
     class=""
@@ -536,7 +536,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs dep
                     class="ant-form-item-control-input-content"
                   >
                     <div
-                      class="ant-radio-group ant-radio-group-outline ms-radio css-var-root ant-radio-css-var"
+                      class="ant-radio-group ant-radio-group-outline neo-radio css-var-root ant-radio-css-var"
                       id="depended"
                       role="radiogroup"
                       style="width: 100%;"
@@ -619,7 +619,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs dep
                     class="ant-form-item-control-input-content"
                   >
                     <div
-                      class="ms-form-tabs"
+                      class="neo-form-tabs"
                       id="list"
                     >
                       <div
@@ -716,7 +716,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs dep
 </div>
 `;
 
-exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs description.tsx 1`] = `
+exports[`NeoFieldNeoFormTabs 组件 demo 测试 正确渲染 NeoFieldNeoFormTabs description.tsx 1`] = `
 <div>
   <div
     class=""
@@ -760,7 +760,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs des
                     class="ant-form-item-control-input-content"
                   >
                     <div
-                      class="ms-form-tabs"
+                      class="neo-form-tabs"
                       id="tabs"
                     >
                       <div
@@ -857,7 +857,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs des
 </div>
 `;
 
-exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs limit.tsx 1`] = `
+exports[`NeoFieldNeoFormTabs 组件 demo 测试 正确渲染 NeoFieldNeoFormTabs limit.tsx 1`] = `
 <div>
   <div
     class=""
@@ -901,7 +901,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
                     class="ant-form-item-control-input-content"
                   >
                     <div
-                      class="ms-form-tabs"
+                      class="neo-form-tabs"
                       id="list"
                     >
                       <div
@@ -1195,7 +1195,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
 </div>
 `;
 
-exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs nest.tsx 1`] = `
+exports[`NeoFieldNeoFormTabs 组件 demo 测试 正确渲染 NeoFieldNeoFormTabs nest.tsx 1`] = `
 <div>
   <div
     class=""
@@ -1239,7 +1239,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs nes
                     class="ant-form-item-control-input-content"
                   >
                     <div
-                      class="ms-form-tabs"
+                      class="neo-form-tabs"
                       id="list"
                     >
                       <div

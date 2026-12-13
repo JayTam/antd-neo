@@ -1,19 +1,19 @@
-import type { MsTableProps } from '@jaytam/antd-ms';
-import { MsConfigProvider, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableProps } from 'antd-neo';
+import { NeoConfigProvider, NeoTable } from 'antd-neo';
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { useState } from 'react';
 import { MemoryRouter } from 'react-router';
 
-describe('MsTable 业务功能点', () => {
-  test('resetDepsParmaKeys 当依赖项值变更之后，重置MsTable组件，默认值=["region", "regionCode"]，主要用于当地域切换时可用区也要清空', async () => {
-    const TestResetDepsParmaKeys = (props: MsTableProps) => {
+describe('NeoTable 业务功能点', () => {
+  test('resetDepsParmaKeys 当依赖项值变更之后，重置NeoTable组件，默认值=["region", "regionCode"]，主要用于当地域切换时可用区也要清空', async () => {
+    const TestResetDepsParmaKeys = (props: NeoTableProps) => {
       const { request } = props;
       const [region, setRegion] = useState(1);
       return (
         <MemoryRouter>
-          <MsConfigProvider>
+          <NeoConfigProvider>
             <button onClick={() => setRegion((prev) => prev + 1)}>地域</button>
-            <MsTable
+            <NeoTable
               request={request}
               params={{ region }}
               columns={[
@@ -23,7 +23,7 @@ describe('MsTable 业务功能点', () => {
                 },
               ]}
             />
-          </MsConfigProvider>
+          </NeoConfigProvider>
         </MemoryRouter>
       );
     };

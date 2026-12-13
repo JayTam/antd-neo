@@ -1,10 +1,10 @@
 import React from 'react';
 
-import type { MsTableEditableType } from '../types';
+import type { NeoTableEditableType } from '../types';
 
-export type MsTableEditableContextType = {
+export type NeoTableEditableContextType = {
   tableAreaRef?: React.RefObject<HTMLDivElement>;
-  editable?: MsTableEditableType;
+  editable?: NeoTableEditableType;
   globalEditing: boolean;
   rowEditing: Record<string, boolean>;
   setRowEditing: React.Dispatch<React.SetStateAction<Record<string, boolean>>>;
@@ -14,7 +14,7 @@ export type MsTableEditableContextType = {
   rowKey: React.Key;
 };
 
-export const EditableContext = React.createContext<MsTableEditableContextType>({
+export const EditableContext = React.createContext<NeoTableEditableContextType>({
   editable: {},
   reload: () => new Promise(() => {}),
   addRow: () => {},

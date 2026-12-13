@@ -1,10 +1,10 @@
 import { QuestionCircleOutlined } from '@ant-design/icons';
-import type { MsFormColumnType } from '@jaytam/antd-ms';
+import type { NeoFormColumnType } from 'antd-neo';
 import { Form, Tooltip } from 'antd';
 import { isFunction } from 'lodash-es';
 
 type TableTitleProps = {
-  column: MsFormColumnType;
+  column: NeoFormColumnType;
 };
 
 function TableTitle(props: TableTitleProps) {

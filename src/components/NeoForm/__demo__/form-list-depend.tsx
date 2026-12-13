@@ -2,7 +2,7 @@
  * title: 列之间依赖
  * description:
  */
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoForm } from 'antd-neo';
 import { Form } from 'antd';
 
 const provinceRequest = (params: any) => {
@@ -79,7 +79,7 @@ export default () => {
 
   return (
     <>
-      <MsForm
+      <NeoForm
         form={form}
         onFinish={onFinish}
         labelCol={{ span: 4 }}

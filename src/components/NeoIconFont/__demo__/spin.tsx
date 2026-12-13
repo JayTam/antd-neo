@@ -2,10 +2,10 @@
  * title: 旋转图标
  * description:
  */
-import { MsIconFont } from '@jaytam/antd-ms';
+import { NeoIconFont } from 'antd-neo';
 
 const Page = () => {
-  return <MsIconFont type="icon-ziwang1" spin />;
+  return <NeoIconFont type="icon-ziwang1" spin />;
 };
 
 export default Page;

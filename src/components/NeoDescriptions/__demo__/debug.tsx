@@ -1,5 +1,5 @@
-import type { MsDescriptionsActionType } from '@jaytam/antd-ms';
-import { MsDescriptions } from '@jaytam/antd-ms';
+import type { NeoDescriptionsActionType } from 'antd-neo';
+import { NeoDescriptions } from 'antd-neo';
 import { useRef } from 'react';
 
 /**
@@ -9,9 +9,9 @@ import { useRef } from 'react';
  * background: "#f0f3f4"
  */
 export default function Test() {
-  const actionRef = useRef<MsDescriptionsActionType>(null);
+  const actionRef = useRef<NeoDescriptionsActionType>(null);
   return (
-    <MsDescriptions
+    <NeoDescriptions
       actionRef={actionRef}
       columns={[
         {

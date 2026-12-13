@@ -1,6 +1,6 @@
-import type { MsFormProps } from '../../types';
+import type { NeoFormProps } from '../../types';
 
-export type MsBaseFormProps<P, R, D> = MsFormProps<P, R, D> & {
+export type NeoBaseFormProps<P, R, D> = NeoFormProps<P, R, D> & {
   titleRender?: React.ReactNode | ((initialValues: any) => React.ReactNode);
   formRender?: React.ReactNode;
   footerRender?: React.ReactNode;

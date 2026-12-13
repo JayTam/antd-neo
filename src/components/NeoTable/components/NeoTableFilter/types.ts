@@ -1,20 +1,20 @@
-import type { MsFormProps } from '@jaytam/antd-ms';
-import type { MsTableProps, MsTableSearchType } from '../../types';
+import type { NeoFormProps } from 'antd-neo';
+import type { NeoTableProps, NeoTableSearchType } from '../../types';
 
-export type MsTableFilterProps<P, R, D> = MsFormProps<P, R, D> & {
-  tableProps: MsTableProps<P, R, D>;
-  formExtraProps?: Omit<MsTableFormExtraProps<P, R, D>, 'searchConfig'> & {
-    searchConfig?: MsTableProps<P, R, D>['search'];
+export type NeoTableFilterProps<P, R, D> = NeoFormProps<P, R, D> & {
+  tableProps: NeoTableProps<P, R, D>;
+  formExtraProps?: Omit<NeoTableFormExtraProps<P, R, D>, 'searchConfig'> & {
+    searchConfig?: NeoTableProps<P, R, D>['search'];
   };
-  onClear?: MsTableProps<P, R, D>['onClear'];
+  onClear?: NeoTableProps<P, R, D>['onClear'];
 };
 
 /** 表格筛选表单额外属性 */
-export type MsTableFormExtraProps<P, R, D> = {
+export type NeoTableFormExtraProps<P, R, D> = {
   /** 初始化挂载的时候，表单初始值 */
-  mountInitialValues?: MsFormProps<P, R, D>['initialValues'];
+  mountInitialValues?: NeoFormProps<P, R, D>['initialValues'];
   /** 筛选表单的配置 */
-  searchConfig?: MsTableSearchType<P, R, D>;
+  searchConfig?: NeoTableSearchType<P, R, D>;
   /** 正在筛选的数量 */
   // filterNum?: number;
   /** 筛选查询参数 */

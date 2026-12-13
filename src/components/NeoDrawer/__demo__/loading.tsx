@@ -2,7 +2,7 @@
  * title: 内置loading
  * description:
  */
-import { MsDrawer } from '@jaytam/antd-ms';
+import { NeoDrawer } from 'antd-neo';
 import { Button } from 'antd';
 
 const sleep = (time = 1000) =>
@@ -10,8 +10,8 @@ const sleep = (time = 1000) =>
     setTimeout(() => resolve(''), time);
   });
 
-const MyModal = MsDrawer.create(() => {
-  const modal = MsDrawer.useDrawer();
+const MyModal = NeoDrawer.create(() => {
+  const modal = NeoDrawer.useDrawer();
 
   const handleOk = async () => {
     await sleep();
@@ -22,14 +22,14 @@ const MyModal = MsDrawer.create(() => {
   };
 
   return (
-    <MsDrawer {...modal.props} title={'弹窗标题'} onOk={handleOk} onCancel={handleCancel}>
+    <NeoDrawer {...modal.props} title={'弹窗标题'} onOk={handleOk} onCancel={handleCancel}>
       <p>一些描述...</p>
       <p>一些描述...</p>
       <p>一些描述...</p>
-    </MsDrawer>
+    </NeoDrawer>
   );
 });
 
 export default () => {
-  return <Button onClick={() => MsDrawer.open(MyModal)}>打开</Button>;
+  return <Button onClick={() => NeoDrawer.open(MyModal)}>打开</Button>;
 };

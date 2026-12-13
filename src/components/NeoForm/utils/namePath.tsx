@@ -1,9 +1,9 @@
-import type { MsFormColumns, MsTableColumns } from '@jaytam/antd-ms';
+import type { NeoFormColumns, NeoTableColumns } from 'antd-neo';
 import type { NamePath } from 'rc-field-form/lib/interface';
 import { flatMapDeep, get, isArray, isFunction, isNil, isString } from 'lodash-es';
 import { DATE_VALUE_TYPES, LIST_VALUE_TYPES, OBJECT_VALUE_TYPES } from '../constants';
 
-type ColumnsType<D> = MsFormColumns<D> | MsTableColumns<D>;
+type ColumnsType<D> = NeoFormColumns<D> | NeoTableColumns<D>;
 
 /**
  * 合并访问路径
@@ -46,7 +46,7 @@ export function mergeNamePath(...namePathList: NamePath): NamePath {
  */
 export function findTimeNamePathList<D>(
   values: Record<string, any> = {},
-  columns: MsFormColumns = [],
+  columns: NeoFormColumns = [],
 ): NamePath[] {
   const timeNamePathList: NamePath[] = [];
 
@@ -54,7 +54,7 @@ export function findTimeNamePathList<D>(
    * 递归遍历
    * @param columns 表单配置
    */
-  const recursiveTraversal = (columns: MsFormColumns = []) => {
+  const recursiveTraversal = (columns: NeoFormColumns = []) => {
     columns?.forEach((column) => {
       const component = column.valueType ?? 'text';
       const namePath = column.dataIndex;

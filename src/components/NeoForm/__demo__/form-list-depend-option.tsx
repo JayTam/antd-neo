@@ -2,7 +2,7 @@
  * title: 列之间依赖option
  * description:
  */
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoForm } from 'antd-neo';
 import { Form } from 'antd';
 
 const provinceRequest = (params: any) => {
@@ -79,7 +79,7 @@ export default () => {
 
   return (
     <>
-      <MsForm
+      <NeoForm
         form={form}
         onFinish={onFinish}
         labelCol={{ span: 4 }}
@@ -126,7 +126,7 @@ export default () => {
                     extra:
                       '省：' +
                       form.getFieldValue([
-                        MsForm.VALUE_ENUM_SYNC_BASE_PATH,
+                        NeoForm.VALUE_ENUM_SYNC_BASE_PATH,
                         ...baseNamePath,
                         'province',
                       ])?.label,
@@ -153,7 +153,7 @@ export default () => {
                     extra:
                       '市：' +
                       form.getFieldValue([
-                        MsForm.VALUE_ENUM_SYNC_BASE_PATH,
+                        NeoForm.VALUE_ENUM_SYNC_BASE_PATH,
                         ...baseNamePath,
                         'city',
                       ])?.label,

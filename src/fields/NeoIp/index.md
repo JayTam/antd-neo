@@ -58,7 +58,7 @@ version: 2.20.0
 
 <embed src="../../docs/fields/common/field-props.md"></embed>
 
-### MsIpRef<Badge>Ref</Badge>
+### NeoIpRef<Badge>Ref</Badge>
 
 | 名称 | 说明 | 类型 |
 | --- | --- | --- |

@@ -3,12 +3,12 @@
  * description:
  */
 
-import { MsTitle } from '@jaytam/antd-ms';
+import { NeoTitle } from 'antd-neo';
 
 export default () => {
   return (
     <>
-      <MsTitle title="这个标题很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长" />
+      <NeoTitle title="这个标题很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长很长" />
     </>
   );
 };

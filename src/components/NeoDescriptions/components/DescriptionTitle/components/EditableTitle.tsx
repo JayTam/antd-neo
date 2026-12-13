@@ -1,19 +1,19 @@
 import { EditOutlined } from '@ant-design/icons';
-import type { EditConfig } from '@jaytam/antd-ms/components/MsForm/types';
-import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
+import type { EditConfig } from 'antd-neo/components/NeoForm/types';
+import { cloneDeepWithReactNode } from 'antd-neo/utils';
 import { Button, Tooltip } from 'antd';
 import { isObject } from 'lodash-es';
 import { useContext } from 'react';
-import { MsDescriptionsEditContext } from '../../../contexts/edit';
-import type { MsDescriptionsColumnType } from '../../../types';
+import { NeoDescriptionsEditContext } from '../../../contexts/edit';
+import type { NeoDescriptionsColumnType } from '../../../types';
 
 type EditableTitleProps<D> = {
-  titleColumn?: MsDescriptionsColumnType<D>;
+  titleColumn?: NeoDescriptionsColumnType<D>;
 };
 
 function EditableTitle<D>(props: EditableTitleProps<D>) {
   const { titleColumn } = props;
-  const { openEditor } = useContext(MsDescriptionsEditContext);
+  const { openEditor } = useContext(NeoDescriptionsEditContext);
 
   const editable = titleColumn?.editable as EditConfig<D>;
 

@@ -1,5 +1,5 @@
 import { getAntIcon } from '../../../tests/utils';
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 import { act, fireEvent, render, waitFor } from '@testing-library/react';
 import { useState } from 'react';
 
@@ -24,7 +24,7 @@ const setUp = () => {
 
     return (
       <>
-        <MsField
+        <NeoField
           value={value}
           onChange={onChange}
           valueType="select"
@@ -39,7 +39,7 @@ const setUp = () => {
   return AutoSelectFirst;
 };
 
-describe('MsField-select，autoSelect=first', () => {
+describe('NeoField-select，autoSelect=first', () => {
   test('初始化选中第一项', async () => {
     const Test = setUp();
     const { findByTitle, findByRole } = render(<Test />);

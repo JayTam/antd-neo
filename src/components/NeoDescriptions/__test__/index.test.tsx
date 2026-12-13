@@ -1,10 +1,10 @@
-import type { MsDescriptionsActionType } from '@jaytam/antd-ms';
-import { MsDescriptions } from '@jaytam/antd-ms';
-import { asyncRenderPreset, sleepTest } from '@jaytam/antd-ms/tests/utils';
+import type { NeoDescriptionsActionType } from 'antd-neo';
+import { NeoDescriptions } from 'antd-neo';
+import { asyncRenderPreset, sleepTest } from 'antd-neo/tests/utils';
 import { act, fireEvent, getByText, queryByText, screen, waitFor } from '@testing-library/react';
 import { useRef } from 'react';
 
-describe('MsDescriptions', () => {
+describe('NeoDescriptions', () => {
   test('request 远程请求初始值正常', async () => {
     const request = jest.fn().mockResolvedValue({
       data: {
@@ -14,9 +14,9 @@ describe('MsDescriptions', () => {
     });
 
     function Test() {
-      const actionRef = useRef<MsDescriptionsActionType>(null);
+      const actionRef = useRef<NeoDescriptionsActionType>(null);
       return (
-        <MsDescriptions
+        <NeoDescriptions
           actionRef={actionRef}
           request={request}
           columns={[
@@ -39,7 +39,7 @@ describe('MsDescriptions', () => {
         />
       );
     }
-    await asyncRenderPreset(<Test />, { wrapperMsConfigProvider: true });
+    await asyncRenderPreset(<Test />, { wrapperNeoConfigProvider: true });
 
     expect(request).toHaveBeenCalledTimes(1);
     await sleepTest(100);
@@ -61,7 +61,7 @@ describe('MsDescriptions', () => {
 
     function Test() {
       return (
-        <MsDescriptions
+        <NeoDescriptions
           title="标题"
           request={request}
           columns={[
@@ -84,7 +84,7 @@ describe('MsDescriptions', () => {
         />
       );
     }
-    await asyncRenderPreset(<Test />, { wrapperMsConfigProvider: true });
+    await asyncRenderPreset(<Test />, { wrapperNeoConfigProvider: true });
 
     await waitFor(() => expect(request).toHaveBeenCalledTimes(1));
     await sleepTest(100);
@@ -108,9 +108,9 @@ describe('MsDescriptions', () => {
     });
 
     function Test() {
-      const actionRef = useRef<MsDescriptionsActionType>(null);
+      const actionRef = useRef<NeoDescriptionsActionType>(null);
       return (
-        <MsDescriptions
+        <NeoDescriptions
           actionRef={actionRef}
           request={request}
           columns={[
@@ -145,7 +145,7 @@ describe('MsDescriptions', () => {
         />
       );
     }
-    await asyncRenderPreset(<Test />, { wrapperMsConfigProvider: true });
+    await asyncRenderPreset(<Test />, { wrapperNeoConfigProvider: true });
     await act(async () => {
       const el = screen.getByText('打开抽屉');
       fireEvent.click(el);
@@ -168,9 +168,9 @@ describe('MsDescriptions', () => {
     });
 
     function Test() {
-      const actionRef = useRef<MsDescriptionsActionType>(null);
+      const actionRef = useRef<NeoDescriptionsActionType>(null);
       return (
-        <MsDescriptions
+        <NeoDescriptions
           actionRef={actionRef}
           request={request}
           columns={[
@@ -205,7 +205,7 @@ describe('MsDescriptions', () => {
         />
       );
     }
-    await asyncRenderPreset(<Test />, { wrapperMsConfigProvider: true });
+    await asyncRenderPreset(<Test />, { wrapperNeoConfigProvider: true });
     expect(request).toHaveBeenCalledTimes(1);
     await act(async () => {
       const el = screen.getByText('打开弹窗');
@@ -230,9 +230,9 @@ describe('MsDescriptions', () => {
     });
 
     function Test() {
-      const actionRef = useRef<MsDescriptionsActionType>(null);
+      const actionRef = useRef<NeoDescriptionsActionType>(null);
       return (
-        <MsDescriptions
+        <NeoDescriptions
           title="详情"
           actionRef={actionRef}
           request={request}
@@ -264,12 +264,13 @@ describe('MsDescriptions', () => {
         />
       );
     }
-    await asyncRenderPreset(<Test />, { wrapperMsConfigProvider: true });
+    await asyncRenderPreset(<Test />, { wrapperNeoConfigProvider: true });
     await act(async () => {
       const el = screen.getByText('打开弹窗');
       fireEvent.click(el);
     });
-    const content: any = document.querySelector('.ant-modal-content') || document.querySelector('.ant-modal');
+    const content: any =
+      document.querySelector('.ant-modal-content') || document.querySelector('.ant-modal');
     expect(content).toBeInTheDocument();
     expect(getByText(content, '文本')).toBeInTheDocument();
     expect(queryByText(content, '选择器')).toBeNull();
@@ -283,9 +284,9 @@ describe('MsDescriptions', () => {
     });
 
     function Test() {
-      const actionRef = useRef<MsDescriptionsActionType>(null);
+      const actionRef = useRef<NeoDescriptionsActionType>(null);
       return (
-        <MsDescriptions
+        <NeoDescriptions
           actionRef={actionRef}
           request={request}
           titleColumn={{
@@ -301,7 +302,7 @@ describe('MsDescriptions', () => {
         />
       );
     }
-    const { container } = await asyncRenderPreset(<Test />, { wrapperMsConfigProvider: true });
+    const { container } = await asyncRenderPreset(<Test />, { wrapperNeoConfigProvider: true });
 
     screen.debug(container, 1000000000000);
 

@@ -9,14 +9,14 @@ import {
 import { Button, Dropdown, Space, Tooltip } from 'antd';
 import type { ReactNode } from 'react';
 import { useState } from 'react';
-import { useMsTableToolsContext } from '../../../contexts/tools';
-import type { MsTableProps } from '../../../types';
+import { useNeoTableToolsContext } from '../../../contexts/tools';
+import type { NeoTableProps } from '../../../types';
 import { isNil, isObject } from 'lodash-es';
-import { useMsTableToolsExtraContext } from '../../../contexts/toolsExtra';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useNeoTableToolsExtraContext } from '../../../contexts/toolsExtra';
+import { useLocale } from 'antd-neo/locale';
 
-function MsTableTools<P, R, D>(
-  props: Omit<MsTableProps<P, R, D>, 'toolbarRender'> & { toolbarRender?: ReactNode },
+function NeoTableTools<P, R, D>(
+  props: Omit<NeoTableProps<P, R, D>, 'toolbarRender'> & { toolbarRender?: ReactNode },
 ) {
   const { request, toolbarRender, toolbar = {} } = props;
   const {
@@ -27,10 +27,10 @@ function MsTableTools<P, R, D>(
     exporting = false,
   } = toolbar;
 
-  const toolsContext = useMsTableToolsContext();
-  const toolsExtraContexnt = useMsTableToolsExtraContext();
+  const toolsContext = useNeoTableToolsContext();
+  const toolsExtraContexnt = useNeoTableToolsExtraContext();
   const [hoverFullScreen, setHoverFullScreen] = useState(false);
-  const { currentLocale, globalLocale } = useLocale('MsTable');
+  const { currentLocale, globalLocale } = useLocale('NeoTable');
 
   if (!reload && !size && !setting && !fullScreen && isNil(toolbarRender)) {
     return null;
@@ -128,4 +128,4 @@ function MsTableTools<P, R, D>(
   );
 }
 
-export default MsTableTools;
+export default NeoTableTools;

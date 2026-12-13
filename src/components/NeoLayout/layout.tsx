@@ -1,4 +1,4 @@
-import { useElementOffsetTop } from '@jaytam/antd-ms/hooks';
+import { useElementOffsetTop } from 'antd-neo/hooks';
 import classNames from 'classnames';
 import React, { useEffect, useRef, useState } from 'react';
 import { ErrorBoundary } from '@sentry/react';
@@ -7,14 +7,14 @@ import { useLocation } from 'react-router-dom';
 import Breadcrumb from './components/Breadcrumb';
 import LayoutFallback from './components/LayoutFallback';
 import Menu from './components/Menu';
-import { MsLayoutContext } from './context';
+import { NeoLayoutContext } from './context';
 
 import './index.less';
 
-import type { BreadcrumbsProps, MsLayoutProps, MsMenuProps, RoutesItem } from './types';
+import type { BreadcrumbsProps, NeoLayoutProps, NeoMenuProps, RoutesItem } from './types';
 import { breadcrumbs, filterBreadcrumbs, getMenuWidth, isChildShow, isPage } from './utils/index';
 
-const MsLayout: React.FC<MsLayoutProps & MsMenuProps & BreadcrumbsProps> = ({
+const NeoLayout: React.FC<NeoLayoutProps & NeoMenuProps & BreadcrumbsProps> = ({
   menu,
   breadcrumb,
   children,
@@ -85,7 +85,7 @@ const MsLayout: React.FC<MsLayoutProps & MsMenuProps & BreadcrumbsProps> = ({
   };
 
   return (
-    <MsLayoutContext.Provider
+    <NeoLayoutContext.Provider
       value={{
         collapsed: collapsed ?? false,
         childCollapsed: childrenRoutes.length > 0,
@@ -100,14 +100,14 @@ const MsLayout: React.FC<MsLayoutProps & MsMenuProps & BreadcrumbsProps> = ({
       }}
     >
       <div
-        className={classNames('ms-layout', className)}
+        className={classNames('neo-layout', className)}
         ref={ref}
         style={{ height: `calc(100vh - ${offsetTop}px)`, ...style }}
       >
         {mainMenu()}
-        <div className="ms-main">
+        <div className="neo-main">
           {breadcrumbRender()}
-          <div className="ms-content-wrap">
+          <div className="neo-content-wrap">
             {/* 二级导航 */}
             {childrenRoutes.length > 0 && (
               <Menu
@@ -120,15 +120,15 @@ const MsLayout: React.FC<MsLayoutProps & MsMenuProps & BreadcrumbsProps> = ({
                 isChildShow
               />
             )}
-            <div className="ms-content" ref={pageRef}>
+            <div className="neo-content" ref={pageRef}>
               {/* @ts-ignore */}
               <ErrorBoundary fallback={<LayoutFallback />}>{children}</ErrorBoundary>
             </div>
           </div>
         </div>
       </div>
-    </MsLayoutContext.Provider>
+    </NeoLayoutContext.Provider>
   );
 };
 
-export default MsLayout;
+export default NeoLayout;

@@ -2,9 +2,9 @@ import { act, fireEvent, render, screen } from '@testing-library/react';
 import { Button } from 'antd';
 import { useState } from 'react';
 
-import MsForm from '../index';
+import NeoForm from '../index';
 
-import type { MsFormColumns } from '../types';
+import type { NeoFormColumns } from '../types';
 
 const SELECT_ENUM = [
   { label: '选项一', value: 1 },
@@ -20,7 +20,7 @@ const requestSelectEnum = jest.fn().mockResolvedValue({
   ],
 });
 
-describe('MsForm 选择类组件，defaultSelectFirst', () => {
+describe('NeoForm 选择类组件，defaultSelectFirst', () => {
   test('valueEnum 动态变化，defaultSelectFirst 不生效', async () => {
     function Test() {
       const [selectEnum, setSelectEnum] = useState(SELECT_ENUM);
@@ -37,7 +37,7 @@ describe('MsForm 选择类组件，defaultSelectFirst', () => {
           >
             变更
           </Button>
-          <MsForm
+          <NeoForm
             columns={[
               {
                 title: '选择器',
@@ -66,7 +66,7 @@ describe('MsForm 选择类组件，defaultSelectFirst', () => {
   });
 
   test('代码设置valueEnum', async () => {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -77,13 +77,13 @@ describe('MsForm 选择类组件，defaultSelectFirst', () => {
         },
       },
     ];
-    const { findByTitle } = render(<MsForm columns={columns} />);
+    const { findByTitle } = render(<NeoForm columns={columns} />);
     const el = await findByTitle('选项一');
     expect(el).toBeInTheDocument();
   });
 
   test('远程通过request获取valueEnum', async () => {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -94,13 +94,13 @@ describe('MsForm 选择类组件，defaultSelectFirst', () => {
         },
       },
     ];
-    const { findByTitle } = render(<MsForm columns={columns} />);
+    const { findByTitle } = render(<NeoForm columns={columns} />);
     const el = await findByTitle('选项一');
     expect(el).toBeInTheDocument();
   });
 
   test('当存在初始值，defaultSelectFirst 不应该生效', async () => {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -112,13 +112,13 @@ describe('MsForm 选择类组件，defaultSelectFirst', () => {
         },
       },
     ];
-    const { findByTitle } = render(<MsForm columns={columns} />);
+    const { findByTitle } = render(<NeoForm columns={columns} />);
     const el = await findByTitle('选项三');
     expect(el).toBeInTheDocument();
   });
 
   test('defaultSelectFirst 优先级比 autoSelect 高', async () => {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -130,13 +130,13 @@ describe('MsForm 选择类组件，defaultSelectFirst', () => {
         },
       },
     ];
-    const { findByTitle } = render(<MsForm columns={columns} />);
+    const { findByTitle } = render(<NeoForm columns={columns} />);
     const el = await findByTitle('选项一');
     expect(el).toBeInTheDocument();
   });
 });
 
-describe('MsForm 选择类组件，在代码设置valueEnum情况下，autoSelect', () => {
+describe('NeoForm 选择类组件，在代码设置valueEnum情况下，autoSelect', () => {
   test('valueEnum 动态变化，autoSelect 要生效', async () => {
     function Test() {
       const [selectEnum, setSelectEnum] = useState(SELECT_ENUM);
@@ -153,7 +153,7 @@ describe('MsForm 选择类组件，在代码设置valueEnum情况下，autoSelec
           >
             变更
           </Button>
-          <MsForm
+          <NeoForm
             columns={[
               {
                 title: '选择器',
@@ -184,7 +184,7 @@ describe('MsForm 选择类组件，在代码设置valueEnum情况下，autoSelec
   });
 
   test('autoSelect=false 关闭自动选择', async () => {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -195,13 +195,13 @@ describe('MsForm 选择类组件，在代码设置valueEnum情况下，autoSelec
         },
       },
     ];
-    const { findByText } = render(<MsForm columns={columns} />);
+    const { findByText } = render(<NeoForm columns={columns} />);
     const el = await findByText('请选择选择器');
     expect(el).toBeInTheDocument();
   });
 
   test('autoSelect="null" 置空', async () => {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -211,13 +211,13 @@ describe('MsForm 选择类组件，在代码设置valueEnum情况下，autoSelec
         fieldProps: { autoSelect: 'null' },
       },
     ];
-    const { findByText } = render(<MsForm columns={columns} />);
+    const { findByText } = render(<NeoForm columns={columns} />);
     const el = await findByText('选项一');
     expect(el).toBeInTheDocument();
   });
 
   test('autoSelect="first" options 第一项存在就选中它，不存在则置空', async () => {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -228,13 +228,13 @@ describe('MsForm 选择类组件，在代码设置valueEnum情况下，autoSelec
         },
       },
     ];
-    const { findByTitle } = render(<MsForm columns={columns} />);
+    const { findByTitle } = render(<NeoForm columns={columns} />);
     const el = await findByTitle('选项一');
     expect(el).toBeInTheDocument();
   });
 
   test('autoSelect="value" 当前选中项的 value 在 options 中存在就不重新选择', async () => {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -246,7 +246,7 @@ describe('MsForm 选择类组件，在代码设置valueEnum情况下，autoSelec
         },
       },
     ];
-    const { findByTitle } = render(<MsForm columns={columns} />);
+    const { findByTitle } = render(<NeoForm columns={columns} />);
     const el = await findByTitle('选项二');
     expect(el).toBeInTheDocument();
   });
@@ -254,7 +254,7 @@ describe('MsForm 选择类组件，在代码设置valueEnum情况下，autoSelec
   test('autoSelect="value" 当前选中项的 value 在 options 中不存在则置空', async () => {
     await act(async () => {
       render(
-        <MsForm
+        <NeoForm
           columns={[
             {
               title: '选择器',
@@ -273,7 +273,7 @@ describe('MsForm 选择类组件，在代码设置valueEnum情况下，autoSelec
   });
 });
 
-describe('MsForm 选择类组件，在远程request请求valueEnum情况下，autoSelect', () => {
+describe('NeoForm 选择类组件，在远程request请求valueEnum情况下，autoSelect', () => {
   test('request 远程请求的valueEnum变更，autoSelect 要生效', async () => {
     function Test() {
       const [params, setParams] = useState({});
@@ -298,7 +298,7 @@ describe('MsForm 选择类组件，在远程request请求valueEnum情况下，au
       return (
         <>
           <Button onClick={() => setParams({ id: 0 })}>变更</Button>
-          <MsForm
+          <NeoForm
             columns={[
               {
                 title: '选择器',
@@ -328,7 +328,7 @@ describe('MsForm 选择类组件，在远程request请求valueEnum情况下，au
   });
 
   test('autoSelect=false 关闭自动选择', async () => {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -339,7 +339,7 @@ describe('MsForm 选择类组件，在远程request请求valueEnum情况下，au
         },
       },
     ];
-    const { findByText } = render(<MsForm columns={columns} />);
+    const { findByText } = render(<NeoForm columns={columns} />);
     const el = await findByText('请选择选择器');
     expect(el).toBeInTheDocument();
   });
@@ -347,7 +347,7 @@ describe('MsForm 选择类组件，在远程request请求valueEnum情况下，au
   test('autoSelect="null" 异步请求并存在初始值，初次不置空', async () => {
     await act(async () => {
       render(
-        <MsForm
+        <NeoForm
           columns={[
             {
               title: '选择器',
@@ -367,7 +367,7 @@ describe('MsForm 选择类组件，在远程request请求valueEnum情况下，au
   });
 
   test('autoSelect="first" options 第一项存在就选中它，不存在则置空', async () => {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -376,13 +376,13 @@ describe('MsForm 选择类组件，在远程request请求valueEnum情况下，au
         fieldProps: { autoSelect: 'first' },
       },
     ];
-    const { findByTitle } = render(<MsForm columns={columns} />);
+    const { findByTitle } = render(<NeoForm columns={columns} />);
     const el = await findByTitle('选项一');
     expect(el).toBeInTheDocument();
   });
 
   test('autoSelect="value" 当前选中项的 value 在 options 中存在就不重新选择', async () => {
-    const columns: MsFormColumns = [
+    const columns: NeoFormColumns = [
       {
         title: '选择器',
         dataIndex: 'select',
@@ -392,7 +392,7 @@ describe('MsForm 选择类组件，在远程request请求valueEnum情况下，au
         fieldProps: { autoSelect: 'value' },
       },
     ];
-    const { findByTitle } = render(<MsForm columns={columns} />);
+    const { findByTitle } = render(<NeoForm columns={columns} />);
     const el = await findByTitle('选项二');
     expect(el).toBeInTheDocument();
   });
@@ -400,7 +400,7 @@ describe('MsForm 选择类组件，在远程request请求valueEnum情况下，au
   test('autoSelect="value" 当前选中项的 value 在 options 中不存在则置空', async () => {
     await act(async () => {
       render(
-        <MsForm
+        <NeoForm
           columns={[
             {
               title: '选择器',

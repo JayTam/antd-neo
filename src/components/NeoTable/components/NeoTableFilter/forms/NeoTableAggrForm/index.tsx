@@ -1,25 +1,25 @@
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import MsAdvanceForm from '@jaytam/antd-ms/components/MsForm/forms/MsAdvanceForm';
-import MsAggrForm from '@jaytam/antd-ms/components/MsForm/forms/MsAggrForm';
-import MsTagsForm from '@jaytam/antd-ms/components/MsForm/forms/MsTagsForm';
-import MsQueryForm from '@jaytam/antd-ms/components/MsForm/forms/MsQueryForm';
-import { needSubmitForm } from '@jaytam/antd-ms/components/MsTable/utils';
+import type { NeoFormColumns } from 'antd-neo';
+import NeoAdvanceForm from 'antd-neo/components/NeoForm/forms/NeoAdvanceForm';
+import NeoAggrForm from 'antd-neo/components/NeoForm/forms/NeoAggrForm';
+import NeoTagsForm from 'antd-neo/components/NeoForm/forms/NeoTagsForm';
+import NeoQueryForm from 'antd-neo/components/NeoForm/forms/NeoQueryForm';
+import { needSubmitForm } from 'antd-neo/components/NeoTable/utils';
 import { Button, Col, Form, Row, Tooltip } from 'antd';
 import classNames from 'classnames';
 import { useState } from 'react';
-import { EditingActionController } from '../../../MsTableEditable';
+import { EditingActionController } from '../../../NeoTableEditable';
 import { resolveFilterColumns } from '../../utils';
 import './index.less';
-import type { MsTableAggrFormProps } from './types';
-import { TABLE_SPACE } from '@jaytam/antd-ms/components/MsTable/constants';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import type { NeoTableAggrFormProps } from './types';
+import { TABLE_SPACE } from 'antd-neo/components/NeoTable/constants';
+import { useLocale } from 'antd-neo/locale';
 
-function MsTableAggrForm<P, R, D>(props: MsTableAggrFormProps<P, R, D>) {
+function NeoTableAggrForm<P, R, D>(props: NeoTableAggrFormProps<P, R, D>) {
   const { form: formInstance, columns = [], extraProps = {}, initialValues, ...formProps } = props;
   const { searchConfig, mountInitialValues, creatorRender, toolRender, query } = extraProps;
   const [openAdvanceForm, setOpenAdvanceForm] = useState(false);
   const [form] = Form.useForm(formInstance);
-  const { currentLocale } = useLocale('MsTable');
+  const { currentLocale } = useLocale('NeoTable');
   const { searchColumns, searchFormColumns, onlyFilterFormColumns, hiddenFormColumns } =
     resolveFilterColumns(columns, {
       ignoreMergeInputIncludeQuerySort: true,
@@ -36,16 +36,16 @@ function MsTableAggrForm<P, R, D>(props: MsTableAggrFormProps<P, R, D>) {
         return false;
       }
       return true;
-    }) as MsFormColumns;
+    }) as NeoFormColumns;
 
   /** 高级筛选器 */
-  const advanceColumns = searchColumns as MsFormColumns;
+  const advanceColumns = searchColumns as NeoFormColumns;
 
   /** 展示在query区域的筛选器 */
   const queryColumns = searchColumns
     // 设置 showInQuery 才可显示
     .filter(({ showInQuery }) => showInQuery)
-    .filter(({ mergeInputIncludeQuery }) => mergeInputIncludeQuery === false) as MsFormColumns;
+    .filter(({ mergeInputIncludeQuery }) => mergeInputIncludeQuery === false) as NeoFormColumns;
 
   const handleValuesChange = (changedValues: any, values: any) => {
     if (needSubmitForm(queryColumns, changedValues, values)) {
@@ -69,7 +69,7 @@ function MsTableAggrForm<P, R, D>(props: MsTableAggrFormProps<P, R, D>) {
               <Row gutter={[TABLE_SPACE / 2, TABLE_SPACE / 2]}>
                 <Col>
                   <EditingActionController>
-                    <MsAggrForm
+                    <NeoAggrForm
                       {...formProps}
                       form={form}
                       columns={aggrColumns}
@@ -81,7 +81,7 @@ function MsTableAggrForm<P, R, D>(props: MsTableAggrFormProps<P, R, D>) {
                 </Col>
                 <Col>
                   <EditingActionController>
-                    <MsQueryForm
+                    <NeoQueryForm
                       {...formProps}
                       form={form}
                       columns={queryColumns}
@@ -117,7 +117,7 @@ function MsTableAggrForm<P, R, D>(props: MsTableAggrFormProps<P, R, D>) {
       <Row style={{ flexDirection: 'column-reverse' }}>
         {/* 筛选标签，hideFilterTags 可控制显隐 */}
         {extraProps?.searchConfig?.hideFilterTags ? null : (
-          <MsTagsForm
+          <NeoTagsForm
             form={form}
             query={query}
             columns={[...searchFormColumns, ...onlyFilterFormColumns]}
@@ -128,10 +128,10 @@ function MsTableAggrForm<P, R, D>(props: MsTableAggrFormProps<P, R, D>) {
           />
         )}
         <div
-          className={classNames('ms-advance-form-container', openAdvanceForm ? 'open' : undefined)}
+          className={classNames('neo-advance-form-container', openAdvanceForm ? 'open' : undefined)}
         >
           <EditingActionController fullWidth>
-            <MsAdvanceForm
+            <NeoAdvanceForm
               {...formProps}
               form={form}
               columns={advanceColumns}
@@ -151,4 +151,4 @@ function MsTableAggrForm<P, R, D>(props: MsTableAggrFormProps<P, R, D>) {
   );
 }
 
-export default MsTableAggrForm;
+export default NeoTableAggrForm;

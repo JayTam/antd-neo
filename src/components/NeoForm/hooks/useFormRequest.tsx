@@ -1,6 +1,6 @@
 import { useDeepCompareEffect, useRequest } from 'ahooks';
 import { cloneDeep, isFunction, isNil, merge } from 'lodash-es';
-import type { MsBaseFormProps } from '../components/MsBaseForm';
+import type { NeoBaseFormProps } from '../components/NeoBaseForm';
 import { parseFormValues } from '../utils/formValues';
 
 /**
@@ -8,7 +8,7 @@ import { parseFormValues } from '../utils/formValues';
  * @param props
  * @returns
  */
-function useFormRequest<P, R, D>(props: MsBaseFormProps<P, R, D>) {
+function useFormRequest<P, R, D>(props: NeoBaseFormProps<P, R, D>) {
   const {
     initialValues: originInitialValues,
     dataSource,
@@ -35,7 +35,7 @@ function useFormRequest<P, R, D>(props: MsBaseFormProps<P, R, D>) {
       const res = await request?.(params as P);
       const data = res ? postRes(res) : {};
       const remoteInitialValues = valuesNormal ? data : parseFormValues(data, columns);
-      // 合并 MsForm.initialValues 和 request 远程获取初始值
+      // 合并 NeoForm.initialValues 和 request 远程获取初始值
       return merge(cloneDeep(propsInitialValues), remoteInitialValues);
     },
     {
@@ -70,7 +70,7 @@ function useFormRequest<P, R, D>(props: MsBaseFormProps<P, R, D>) {
     }
   }, [params]);
 
-  // MsDescriptions dataSource 状态更新同步表单状态
+  // NeoDescriptions dataSource 状态更新同步表单状态
   useDeepCompareEffect(() => {
     if (isNil(dataSource)) return;
     if (valuesNormal) {

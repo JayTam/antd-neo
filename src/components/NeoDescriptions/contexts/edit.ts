@@ -1,6 +1,6 @@
 import React from 'react';
-import type { MsDescriptionsEditContextType } from '../types';
+import type { NeoDescriptionsEditContextType } from '../types';
 
-export const MsDescriptionsEditContext = React.createContext<MsDescriptionsEditContextType>({
+export const NeoDescriptionsEditContext = React.createContext<NeoDescriptionsEditContextType>({
   openEditor: () => {},
 });

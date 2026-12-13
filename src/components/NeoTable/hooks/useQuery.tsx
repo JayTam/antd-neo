@@ -7,16 +7,16 @@ import {
   parseFormValues,
   stringifyFormValues,
   undefinedFormValues,
-} from '../../MsForm/utils/formValues';
-import { useInModalDrawer } from '../../MsModal/contexts/inModal';
+} from '../../NeoForm/utils/formValues';
+import { useInModalDrawer } from '../../NeoModal/contexts/inModal';
 import { TABLE_INTERNAL_KEYS } from '../constants';
 
-import type { MsTableProps, QueryType } from '../types';
+import type { NeoTableProps, QueryType } from '../types';
 import { mergeColumnsInitialValues } from '../utils/initialValues';
 import { getDefaultSortOrder } from '../utils/sorter';
 import useSyncUrlState from './useSyncUrlState';
 
-function useQuery<P, R, D>(props: MsTableProps<P, R, D>) {
+function useQuery<P, R, D>(props: NeoTableProps<P, R, D>) {
   const { columns = [], paginationType, pagination = {}, syncToUrl: _syncToUrl = true } = props;
 
   // 是否在 modal/drawer 上下文中
@@ -54,7 +54,7 @@ function useQuery<P, R, D>(props: MsTableProps<P, R, D>) {
     pageStart: undefined,
   };
 
-  // MsTable 的初始值，这是代码写死的初始值，重置时需要还原到这个
+  // NeoTable 的初始值，这是代码写死的初始值，重置时需要还原到这个
   const formInitialValues = stringifyFormValues(columnInitialValues, columns);
 
   const queryFormUrl = getQueryFormUrl();
@@ -74,7 +74,7 @@ function useQuery<P, R, D>(props: MsTableProps<P, R, D>) {
     [columns, state],
   );
 
-  // MsForm初始值，会根据 url query参数动态变化，仅用于初次渲染
+  // NeoForm初始值，会根据 url query参数动态变化，仅用于初次渲染
   const mountInitialValues = omit(query, TABLE_INTERNAL_KEYS);
 
   /**

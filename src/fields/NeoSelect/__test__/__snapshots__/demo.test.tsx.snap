@@ -1,6 +1,6 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-false.tsx 1`] = `
+exports[`NeoFieldNeoSelect 组件 demo 测试 正确渲染 NeoFieldNeoSelect auto-false.tsx 1`] = `
 <div>
   <div
     style="display: flex; align-items: center; width: 300px;"
@@ -84,7 +84,7 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-fa
 </div>
 `;
 
-exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-first.tsx 1`] = `
+exports[`NeoFieldNeoSelect 组件 demo 测试 正确渲染 NeoFieldNeoSelect auto-first.tsx 1`] = `
 <div>
   <div
     style="display: flex; align-items: center; width: 300px;"
@@ -168,7 +168,7 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-fi
 </div>
 `;
 
-exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-null.tsx 1`] = `
+exports[`NeoFieldNeoSelect 组件 demo 测试 正确渲染 NeoFieldNeoSelect auto-null.tsx 1`] = `
 <div>
   <div
     style="display: flex; align-items: center; width: 300px;"
@@ -252,7 +252,7 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-nu
 </div>
 `;
 
-exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-value.tsx 1`] = `
+exports[`NeoFieldNeoSelect 组件 demo 测试 正确渲染 NeoFieldNeoSelect auto-value.tsx 1`] = `
 <div>
   <div
     style="display: flex; align-items: center; width: 300px;"
@@ -336,7 +336,7 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-va
 </div>
 `;
 
-exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect basic.tsx 1`] = `
+exports[`NeoFieldNeoSelect 组件 demo 测试 正确渲染 NeoFieldNeoSelect basic.tsx 1`] = `
 <div>
   <div
     class="ant-select ant-select-outlined css-var-root ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
@@ -388,7 +388,7 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect basic.t
 </div>
 `;
 
-exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect checked.tsx 1`] = `
+exports[`NeoFieldNeoSelect 组件 demo 测试 正确渲染 NeoFieldNeoSelect checked.tsx 1`] = `
 <div>
   <div
     class="ant-select ant-select-outlined css-var-root ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
@@ -451,7 +451,7 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect checked
 </div>
 `;
 
-exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect first.tsx 1`] = `
+exports[`NeoFieldNeoSelect 组件 demo 测试 正确渲染 NeoFieldNeoSelect first.tsx 1`] = `
 <div>
   <div
     style="display: flex; align-items: center; width: 300px;"
@@ -535,7 +535,7 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect first.t
 </div>
 `;
 
-exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect label-in-value.tsx 1`] = `
+exports[`NeoFieldNeoSelect 组件 demo 测试 正确渲染 NeoFieldNeoSelect label-in-value.tsx 1`] = `
 <div>
   <div
     class="ant-row css-var-root"
@@ -670,7 +670,7 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect label-i
 </div>
 `;
 
-exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect request.tsx 1`] = `
+exports[`NeoFieldNeoSelect 组件 demo 测试 正确渲染 NeoFieldNeoSelect request.tsx 1`] = `
 <div>
   <div
     style="display: flex; align-items: center; width: 200px;"
@@ -754,7 +754,7 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect request
 </div>
 `;
 
-exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect search.tsx 1`] = `
+exports[`NeoFieldNeoSelect 组件 demo 测试 正确渲染 NeoFieldNeoSelect search.tsx 1`] = `
 <div>
   <div
     style="display: flex; align-items: center; width: 200px;"

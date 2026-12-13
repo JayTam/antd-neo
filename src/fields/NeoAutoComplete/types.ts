@@ -1,9 +1,9 @@
-import type { MsFieldBasePropsWithRequest } from '@jaytam/antd-ms/components/MsField/types';
+import type { NeoFieldBasePropsWithRequest } from 'antd-neo/components/NeoField/types';
 import type { AutoCompleteProps as AntAutoCompleteProps } from 'antd';
 import type { Ref } from 'react';
 
 type AutoCompleteProps = AntAutoCompleteProps & { loading?: boolean };
 
-export type MsAutoCompleteProps = MsFieldBasePropsWithRequest<AutoCompleteProps>;
+export type NeoAutoCompleteProps = NeoFieldBasePropsWithRequest<AutoCompleteProps>;
 
-export type MsAutoCompleteRef = Ref<HTMLDivElement>;
+export type NeoAutoCompleteRef = Ref<HTMLDivElement>;

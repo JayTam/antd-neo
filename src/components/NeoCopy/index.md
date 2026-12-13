@@ -1,10 +1,10 @@
 ---
-title: MsCopy
+title: NeoCopy
 subtitle: 复制
 toc: content
 group:
   title: 操作
-cover: /images/mscopy.png
+cover: /images/neocopy.png
 demo:
   cols: 2
 ---

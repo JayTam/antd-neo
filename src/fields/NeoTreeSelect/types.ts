@@ -1,13 +1,13 @@
-import type { MsFiledRequestFieldPropsType } from '@jaytam/antd-ms/hooks/useFieldRequest/types';
+import type { NeoFiledRequestFieldPropsType } from 'antd-neo/hooks/useFieldRequest/types';
 import type { TreeSelectProps as AntTreeSelectProps, RefSelectProps } from 'antd';
 import type { Ref } from 'react';
-import type { MsFieldBasePropsWithRequest } from '../../components/MsField/types';
+import type { NeoFieldBasePropsWithRequest } from '../../components/NeoField/types';
 
 export type TreeSelectProps = AntTreeSelectProps &
-  MsFiledRequestFieldPropsType & {
+  NeoFiledRequestFieldPropsType & {
     initialLoading?: boolean;
   };
 
-export type MsTreeSelectProps = MsFieldBasePropsWithRequest<TreeSelectProps>;
+export type NeoTreeSelectProps = NeoFieldBasePropsWithRequest<TreeSelectProps>;
 
-export type MsTreeSelectRef = Ref<RefSelectProps>;
+export type NeoTreeSelectRef = Ref<RefSelectProps>;

@@ -3,9 +3,9 @@ import { forwardRef, type ReactNode } from 'react';
 import useModeRender from '../../hooks/useModeRender';
 import ClickEditWrap from '../components/ClickEditWrap';
 import enhanceField from '../enhanceField';
-import type { MsTextProps, MsTextRef } from './types';
+import type { NeoTextProps, NeoTextRef } from './types';
 
-const MsText = forwardRef((props: MsTextProps, ref: MsTextRef) => {
+const NeoText = forwardRef((props: NeoTextProps, ref: NeoTextRef) => {
   const { fieldProps } = props;
 
   const editDom = <Input ref={ref} allowClear {...fieldProps} />;
@@ -21,4 +21,4 @@ const MsText = forwardRef((props: MsTextProps, ref: MsTextRef) => {
   return useModeRender(props, editDom, readDom, clickEditDom);
 });
 
-export default enhanceField(MsText);
+export default enhanceField(NeoText);

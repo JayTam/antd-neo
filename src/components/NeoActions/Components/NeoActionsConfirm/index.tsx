@@ -1,15 +1,15 @@
-import MsConfirm from '../../../MsConfirm';
+import NeoConfirm from '../../../NeoConfirm';
 import { isFunction } from 'lodash-es';
-import type { MsActionsItemConfirmType } from '../../types';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import type { NeoActionsItemConfirmType } from '../../types';
+import { useLocale } from 'antd-neo/locale';
 
-const MsActionsConfirm = MsConfirm.create((props: MsActionsItemConfirmType) => {
-  const { currentLocale } = useLocale('MsActions');
-  const confirm = MsConfirm.useConfirm();
+const NeoActionsConfirm = NeoConfirm.create((props: NeoActionsItemConfirmType) => {
+  const { currentLocale } = useLocale('NeoActions');
+  const confirm = NeoConfirm.useConfirm();
   const { title, showCancel = true, onConfirm, confirmTitle, ...resetProps } = props;
 
   return (
-    <MsConfirm
+    <NeoConfirm
       {...resetProps}
       {...confirm.props}
       title={confirmTitle ?? currentLocale.confirm}
@@ -17,8 +17,8 @@ const MsActionsConfirm = MsConfirm.create((props: MsActionsItemConfirmType) => {
       onOk={async () => onConfirm?.()}
     >
       {isFunction(props.title) ? <props.title /> : props.title}
-    </MsConfirm>
+    </NeoConfirm>
   );
 });
 
-export default MsActionsConfirm;
+export default NeoActionsConfirm;

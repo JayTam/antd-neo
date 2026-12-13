@@ -1,7 +1,7 @@
-import { transformToStringDeep } from '@jaytam/antd-ms/utils';
+import { transformToStringDeep } from 'antd-neo/utils';
 import { get, isArray, isFunction, isNil, set } from 'lodash-es';
 import { DATE_VALUE_TYPES, LIST_VALUE_TYPES } from '../../constants';
-import type { MsFormColumnType } from '../../types';
+import type { NeoFormColumnType } from '../../types';
 import { parseTime } from '../formValues';
 import { mergeNamePath } from '../namePath';
 
@@ -15,7 +15,7 @@ import { mergeNamePath } from '../namePath';
  */
 export function parseInitialValue<D>(
   value: any,
-  column: MsFormColumnType<D>,
+  column: NeoFormColumnType<D>,
   valuesNormal = false,
 ) {
   if (isNil(value)) return value;

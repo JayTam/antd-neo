@@ -1,12 +1,12 @@
 import type { ButtonProps } from 'antd';
 import { Button, Popconfirm, Tooltip } from 'antd';
-import type { MsActionButtonProps } from './types';
+import type { NeoActionButtonProps } from './types';
 import { useActionContext } from '../../contexts/action';
-import { MsConfirm } from '@jaytam/antd-ms';
-import MsActionsConfirm from '../MsActionsConfirm';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { NeoConfirm } from 'antd-neo';
+import NeoActionsConfirm from '../NeoActionsConfirm';
+import { useLocale } from 'antd-neo/locale';
 
-const MsActionButton = (props: MsActionButtonProps) => {
+const NeoActionButton = (props: NeoActionButtonProps) => {
   const {
     children,
     content,
@@ -23,7 +23,7 @@ const MsActionButton = (props: MsActionButtonProps) => {
   } = props;
 
   const { inMenu } = useActionContext();
-  const { currentLocale } = useLocale('MsActions');
+  const { currentLocale } = useLocale('NeoActions');
 
   /** 禁用 tooltip，兼容以前的 content */
   const disableTitle = disabledTooltip ?? disableToolTip ?? content;
@@ -37,7 +37,7 @@ const MsActionButton = (props: MsActionButtonProps) => {
   const handleClick: ButtonProps['onClick'] = (event) => {
     onClick?.(event);
     if (inMenu && confirmProps) {
-      MsConfirm.open(MsActionsConfirm, confirmProps);
+      NeoConfirm.open(NeoActionsConfirm, confirmProps);
     }
   };
 
@@ -123,4 +123,4 @@ const MsActionButton = (props: MsActionButtonProps) => {
   return renderButtonWithConfirm();
 };
 
-export default MsActionButton;
+export default NeoActionButton;

@@ -65,7 +65,7 @@ export function demoTestField(field: string) {
     console.log = _log;
   });
 
-  describe(`MsField${field} 组件 demo 测试`, () => {
+  describe(`NeoField${field} 组件 demo 测试`, () => {
     const files = globSync(`**/fields/${field}/__demo__/*.tsx`, {
       ignore: 'node_modules/**',
     });
@@ -74,7 +74,7 @@ export function demoTestField(field: string) {
       const fileName = basename(file);
       if (fileName?.includes('debug')) return;
 
-      test(`正确渲染 MsField${field} ${fileName}`, async () => {
+      test(`正确渲染 NeoField${field} ${fileName}`, async () => {
         const Dom = require(file).default;
 
         // 模拟时间前进

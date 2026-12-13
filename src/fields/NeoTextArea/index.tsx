@@ -6,9 +6,9 @@ import ClickEditWrap from '../components/ClickEditWrap';
 import enhanceField from '../enhanceField';
 import TextArea from './textArea';
 
-import type { MsTextAreaProps, MsTextAreaRef } from './types';
+import type { NeoTextAreaProps, NeoTextAreaRef } from './types';
 
-const MsTextArea = forwardRef((props: MsTextAreaProps, ref: MsTextAreaRef) => {
+const NeoTextArea = forwardRef((props: NeoTextAreaProps, ref: NeoTextAreaRef) => {
   const { fieldProps } = props;
 
   const editDom = <TextArea ref={ref} {...fieldProps} />;
@@ -24,4 +24,4 @@ const MsTextArea = forwardRef((props: MsTextAreaProps, ref: MsTextAreaRef) => {
   return useModeRender(props, editDom, readDom, clickEditDom);
 });
 
-export default enhanceField(MsTextArea);
+export default enhanceField(NeoTextArea);

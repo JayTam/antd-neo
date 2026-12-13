@@ -1,17 +1,17 @@
 import { forwardRef } from 'react';
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
-import MsDiff from './Diff/diff';
+import NeoDiff from './Diff/diff';
 
-import type { MsDiffEditorProps, MsDiffEditorRef } from './types';
+import type { NeoDiffEditorProps, NeoDiffEditorRef } from './types';
 
-const MsDiffEditor = forwardRef((props: MsDiffEditorProps, ref: MsDiffEditorRef) => {
+const NeoDiffEditor = forwardRef((props: NeoDiffEditorProps, ref: NeoDiffEditorRef) => {
   const { fieldProps } = props;
-  const editDom = <MsDiff ref={ref} {...fieldProps} />;
+  const editDom = <NeoDiff ref={ref} {...fieldProps} />;
 
-  const readDom = <MsDiff ref={ref} {...fieldProps} />;
+  const readDom = <NeoDiff ref={ref} {...fieldProps} />;
 
   return useModeRender(props, editDom, readDom);
 });
 
-export default enhanceField(MsDiffEditor);
+export default enhanceField(NeoDiffEditor);

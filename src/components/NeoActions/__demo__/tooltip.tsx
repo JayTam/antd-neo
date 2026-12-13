@@ -2,11 +2,11 @@
  * title: 提示
  */
 
-import { MsActions } from '@jaytam/antd-ms';
+import { NeoActions } from 'antd-neo';
 
 export default () => {
   return (
-    <MsActions
+    <NeoActions
       limit={3}
       items={[
         { label: 'hover 按钮1', tooltip: '提示按钮1' },

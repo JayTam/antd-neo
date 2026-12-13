@@ -40,7 +40,7 @@ const options = [
   },
 ];
 
-describe('MsField Utils', () => {
+describe('NeoField Utils', () => {
   test('deepFind', () => {
     expect(
       deepFind(1, [

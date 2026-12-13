@@ -1,9 +1,9 @@
-import add from '@jaytam/antd-ms/assets/images/add.svg';
-import auth from '@jaytam/antd-ms/assets/images/auth.svg';
-import _default from '@jaytam/antd-ms/assets/images/default.svg';
-import empty from '@jaytam/antd-ms/assets/images/empty.svg';
-import search from '@jaytam/antd-ms/assets/images/search.svg';
-import select from '@jaytam/antd-ms/assets/images/select.svg';
+import add from 'antd-neo/assets/images/add.svg';
+import auth from 'antd-neo/assets/images/auth.svg';
+import _default from 'antd-neo/assets/images/default.svg';
+import empty from 'antd-neo/assets/images/empty.svg';
+import search from 'antd-neo/assets/images/search.svg';
+import select from 'antd-neo/assets/images/select.svg';
 import type { ImagesListType } from './types';
 
 const imgSize = {

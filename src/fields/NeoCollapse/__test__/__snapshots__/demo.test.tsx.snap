@@ -1,6 +1,6 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse basic.tsx 1`] = `
+exports[`NeoFieldNeoCollapse 组件 demo 测试 正确渲染 NeoFieldNeoCollapse basic.tsx 1`] = `
 <div>
   <div
     class=""
@@ -17,7 +17,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
           style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse css-var-root"
+            class="ant-row neo-collapse css-var-root"
             id="10"
             style="width: 100%;"
           >
@@ -65,13 +65,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                     class="ant-collapse-title"
                   >
                     <div
-                      class="ms-title-container ms-collapse-title"
+                      class="neo-title-container neo-collapse-title"
                     >
                       <div
-                        class="ms-title"
+                        class="neo-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                         >
                           折叠分组
                         </h3>
@@ -87,7 +87,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                     class="ant-collapse-body"
                   >
                     <div
-                      class="ms-collapse-content"
+                      class="neo-collapse-content"
                     >
                       <div
                         class="ant-row css-var-root"
@@ -204,12 +204,12 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ms-digit"
+                                      class="neo-digit"
                                       style="width: 100%;"
                                     >
                                       <span
                                         aria-label="minus"
-                                        class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                                        class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                                         role="button"
                                         tabindex="-1"
                                       >
@@ -228,7 +228,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                                         </svg>
                                       </span>
                                       <div
-                                        class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                                        class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                         style="width: 100%;"
                                       >
                                         <input
@@ -301,7 +301,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                                       </div>
                                       <span
                                         aria-label="plus"
-                                        class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                                        class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                                         role="button"
                                         tabindex="-1"
                                       >
@@ -346,7 +346,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
 </div>
 `;
 
-exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse container.tsx 1`] = `
+exports[`NeoFieldNeoCollapse 组件 demo 测试 正确渲染 NeoFieldNeoCollapse container.tsx 1`] = `
 <div>
   <div
     class=""
@@ -363,7 +363,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
           style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse ms-collapse-background css-var-root"
+            class="ant-row neo-collapse neo-collapse-background css-var-root"
             id="object2"
             style="width: 100%;"
           >
@@ -411,13 +411,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                     class="ant-collapse-title"
                   >
                     <div
-                      class="ms-title-container ms-collapse-title"
+                      class="neo-title-container neo-collapse-title"
                     >
                       <div
-                        class="ms-title"
+                        class="neo-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle css-var-root"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-middle css-var-root"
                         >
                           背景 - background
                         </h3>
@@ -433,7 +433,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                     class="ant-collapse-body"
                   >
                     <div
-                      class="ms-collapse-content"
+                      class="neo-collapse-content"
                     >
                       <div
                         class="ant-row css-var-root"
@@ -550,12 +550,12 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ms-digit"
+                                      class="neo-digit"
                                       style="width: 100%;"
                                     >
                                       <span
                                         aria-label="minus"
-                                        class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                                        class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                                         role="button"
                                         tabindex="-1"
                                       >
@@ -574,7 +574,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                         </svg>
                                       </span>
                                       <div
-                                        class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                                        class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                         style="width: 100%;"
                                       >
                                         <input
@@ -647,7 +647,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                       </div>
                                       <span
                                         aria-label="plus"
-                                        class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                                        class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                                         role="button"
                                         tabindex="-1"
                                       >
@@ -688,7 +688,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
           style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse ms-collapse-line css-var-root"
+            class="ant-row neo-collapse neo-collapse-line css-var-root"
             id="object3"
             style="width: 100%;"
           >
@@ -736,13 +736,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                     class="ant-collapse-title"
                   >
                     <div
-                      class="ms-title-container ms-collapse-title"
+                      class="neo-title-container neo-collapse-title"
                     >
                       <div
-                        class="ms-title"
+                        class="neo-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle css-var-root"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-middle css-var-root"
                         >
                           线框 - line
                         </h3>
@@ -758,7 +758,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                     class="ant-collapse-body"
                   >
                     <div
-                      class="ms-collapse-content"
+                      class="neo-collapse-content"
                     >
                       <div
                         class="ant-row css-var-root"
@@ -875,12 +875,12 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ms-digit"
+                                      class="neo-digit"
                                       style="width: 100%;"
                                     >
                                       <span
                                         aria-label="minus"
-                                        class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                                        class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                                         role="button"
                                         tabindex="-1"
                                       >
@@ -899,7 +899,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                         </svg>
                                       </span>
                                       <div
-                                        class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                                        class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                         style="width: 100%;"
                                       >
                                         <input
@@ -972,7 +972,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                       </div>
                                       <span
                                         aria-label="plus"
-                                        class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                                        class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                                         role="button"
                                         tabindex="-1"
                                       >
@@ -1017,7 +1017,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
 </div>
 `;
 
-exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse depend-hidden.tsx 1`] = `
+exports[`NeoFieldNeoCollapse 组件 demo 测试 正确渲染 NeoFieldNeoCollapse depend-hidden.tsx 1`] = `
 <div>
   <div
     class=""
@@ -1061,7 +1061,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                     class="ant-form-item-control-input-content"
                   >
                     <div
-                      class="ant-radio-group ant-radio-group-outline ms-radio css-var-root ant-radio-css-var"
+                      class="ant-radio-group ant-radio-group-outline neo-radio css-var-root ant-radio-css-var"
                       id="depended"
                       role="radiogroup"
                       style="width: 100%;"
@@ -1117,7 +1117,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
           style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse css-var-root"
+            class="ant-row neo-collapse css-var-root"
             id="9"
             style="width: 100%;"
           >
@@ -1165,13 +1165,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                     class="ant-collapse-title"
                   >
                     <div
-                      class="ms-title-container ms-collapse-title"
+                      class="neo-title-container neo-collapse-title"
                     >
                       <div
-                        class="ms-title"
+                        class="neo-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                         >
                           分组
                         </h3>
@@ -1187,7 +1187,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                     class="ant-collapse-body"
                   >
                     <div
-                      class="ms-collapse-content"
+                      class="neo-collapse-content"
                     >
                       <div
                         class="ant-row css-var-root"
@@ -1368,7 +1368,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
 </div>
 `;
 
-exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse indent.tsx 1`] = `
+exports[`NeoFieldNeoCollapse 组件 demo 测试 正确渲染 NeoFieldNeoCollapse indent.tsx 1`] = `
 <div>
   <div
     class=""
@@ -1385,7 +1385,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
           style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse css-var-root"
+            class="ant-row neo-collapse css-var-root"
             id="7"
             style="width: 100%;"
           >
@@ -1433,13 +1433,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                     class="ant-collapse-title"
                   >
                     <div
-                      class="ms-title-container ms-collapse-title"
+                      class="neo-title-container neo-collapse-title"
                     >
                       <div
-                        class="ms-title"
+                        class="neo-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                         >
                           内容缩进 - indent
                         </h3>
@@ -1455,7 +1455,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                     class="ant-collapse-body"
                   >
                     <div
-                      class="ms-collapse-content"
+                      class="neo-collapse-content"
                     >
                       <div
                         class="ant-row css-var-root"
@@ -1685,7 +1685,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                     class="ant-form-item-control-input-content"
                   >
                     <div
-                      class="ant-row ms-collapse css-var-root"
+                      class="ant-row neo-collapse css-var-root"
                       id="8"
                       style="width: 100%;"
                     >
@@ -1733,13 +1733,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                               class="ant-collapse-title"
                             >
                               <div
-                                class="ms-title-container ms-collapse-title"
+                                class="neo-title-container neo-collapse-title"
                               >
                                 <div
-                                  class="ms-title"
+                                  class="neo-title"
                                 >
                                   <h3
-                                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                                   >
                                     整体缩进 - indentAll
                                   </h3>
@@ -1755,7 +1755,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                               class="ant-collapse-body"
                             >
                               <div
-                                class="ms-collapse-content"
+                                class="neo-collapse-content"
                               >
                                 <div
                                   class="ant-row css-var-root"
@@ -1939,7 +1939,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
 </div>
 `;
 
-exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse name.tsx 1`] = `
+exports[`NeoFieldNeoCollapse 组件 demo 测试 正确渲染 NeoFieldNeoCollapse name.tsx 1`] = `
 <div>
   <div
     class=""
@@ -1956,7 +1956,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
           style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse css-var-root"
+            class="ant-row neo-collapse css-var-root"
             id="6"
             style="width: 100%;"
           >
@@ -2004,13 +2004,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                     class="ant-collapse-title"
                   >
                     <div
-                      class="ms-title-container ms-collapse-title"
+                      class="neo-title-container neo-collapse-title"
                     >
                       <div
-                        class="ms-title"
+                        class="neo-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                         >
                           未声明 dataIndex
                         </h3>
@@ -2026,7 +2026,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                     class="ant-collapse-body"
                   >
                     <div
-                      class="ms-collapse-content"
+                      class="neo-collapse-content"
                     >
                       <div
                         class="ant-row css-var-root"
@@ -2143,12 +2143,12 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ms-digit"
+                                      class="neo-digit"
                                       style="width: 100%;"
                                     >
                                       <span
                                         aria-label="minus"
-                                        class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                                        class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                                         role="button"
                                         tabindex="-1"
                                       >
@@ -2167,7 +2167,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                         </svg>
                                       </span>
                                       <div
-                                        class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                                        class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                         style="width: 100%;"
                                       >
                                         <input
@@ -2240,7 +2240,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                       </div>
                                       <span
                                         aria-label="plus"
-                                        class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                                        class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                                         role="button"
                                         tabindex="-1"
                                       >
@@ -2281,7 +2281,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
           style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse css-var-root"
+            class="ant-row neo-collapse css-var-root"
             id="user"
             style="width: 100%;"
           >
@@ -2329,13 +2329,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                     class="ant-collapse-title"
                   >
                     <div
-                      class="ms-title-container ms-collapse-title"
+                      class="neo-title-container neo-collapse-title"
                     >
                       <div
-                        class="ms-title"
+                        class="neo-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                         >
                           声明 dataIndex=user
                         </h3>
@@ -2351,7 +2351,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                     class="ant-collapse-body"
                   >
                     <div
-                      class="ms-collapse-content"
+                      class="neo-collapse-content"
                     >
                       <div
                         class="ant-row css-var-root"
@@ -2468,12 +2468,12 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ms-digit"
+                                      class="neo-digit"
                                       style="width: 100%;"
                                     >
                                       <span
                                         aria-label="minus"
-                                        class="anticon anticon-minus ms-digit-btn ms-digit-minus-btn"
+                                        class="anticon anticon-minus neo-digit-btn neo-digit-minus-btn"
                                         role="button"
                                         tabindex="-1"
                                       >
@@ -2492,7 +2492,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                         </svg>
                                       </span>
                                       <div
-                                        class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
+                                        class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var neo-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                         style="width: 100%;"
                                       >
                                         <input
@@ -2565,7 +2565,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                       </div>
                                       <span
                                         aria-label="plus"
-                                        class="anticon anticon-plus ms-digit-btn ms-digit-plus-btn"
+                                        class="anticon anticon-plus neo-digit-btn neo-digit-plus-btn"
                                         role="button"
                                         tabindex="-1"
                                       >
@@ -2652,7 +2652,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
 </div>
 `;
 
-exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse title.tsx 1`] = `
+exports[`NeoFieldNeoCollapse 组件 demo 测试 正确渲染 NeoFieldNeoCollapse title.tsx 1`] = `
 <div>
   <div
     class=""
@@ -2669,7 +2669,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
           style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse css-var-root"
+            class="ant-row neo-collapse css-var-root"
             id="2"
             style="width: 100%;"
           >
@@ -2717,13 +2717,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                     class="ant-collapse-title"
                   >
                     <div
-                      class="ms-title-container ms-collapse-title"
+                      class="neo-title-container neo-collapse-title"
                     >
                       <div
-                        class="ms-title"
+                        class="neo-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle css-var-root"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-middle css-var-root"
                         >
                           标题 - common
                         </h3>
@@ -2739,7 +2739,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                     class="ant-collapse-body"
                   >
                     <div
-                      class="ms-collapse-content"
+                      class="neo-collapse-content"
                     >
                       <div
                         class="ant-row css-var-root"
@@ -2837,7 +2837,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
           style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse css-var-root"
+            class="ant-row neo-collapse css-var-root"
             id="3"
             style="width: 100%;"
           >
@@ -2885,13 +2885,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                     class="ant-collapse-title"
                   >
                     <div
-                      class="ms-title-container ms-collapse-title"
+                      class="neo-title-container neo-collapse-title"
                     >
                       <div
-                        class="ms-title"
+                        class="neo-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                         >
                           标题 - gradient
                         </h3>
@@ -2907,7 +2907,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                     class="ant-collapse-body"
                   >
                     <div
-                      class="ms-collapse-content"
+                      class="neo-collapse-content"
                     >
                       <div
                         class="ant-row css-var-root"
@@ -3005,7 +3005,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
           style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse css-var-root"
+            class="ant-row neo-collapse css-var-root"
             id="4"
             style="width: 100%;"
           >
@@ -3053,13 +3053,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                     class="ant-collapse-title"
                   >
                     <div
-                      class="ms-title-container ms-collapse-title"
+                      class="neo-title-container neo-collapse-title"
                     >
                       <div
-                        class="ms-title"
+                        class="neo-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-flag ms-title-middle css-var-root"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-flag neo-title-middle css-var-root"
                         >
                           标题 - flag
                         </h3>
@@ -3075,7 +3075,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                     class="ant-collapse-body"
                   >
                     <div
-                      class="ms-collapse-content"
+                      class="neo-collapse-content"
                     >
                       <div
                         class="ant-row css-var-root"
@@ -3173,7 +3173,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
           style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse css-var-root"
+            class="ant-row neo-collapse css-var-root"
             id="5"
             style="width: 100%;"
           >
@@ -3221,13 +3221,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                     class="ant-collapse-title"
                   >
                     <div
-                      class="ms-title-container ms-title-block ms-collapse-title"
+                      class="neo-title-container neo-title-block neo-collapse-title"
                     >
                       <div
-                        class="ms-title"
+                        class="neo-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle css-var-root"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-middle css-var-root"
                         >
                           标题 - block
                         </h3>
@@ -3243,7 +3243,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                     class="ant-collapse-body"
                   >
                     <div
-                      class="ms-collapse-content"
+                      class="neo-collapse-content"
                     >
                       <div
                         class="ant-row css-var-root"
@@ -3345,7 +3345,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
 </div>
 `;
 
-exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tool.tsx 1`] = `
+exports[`NeoFieldNeoCollapse 组件 demo 测试 正确渲染 NeoFieldNeoCollapse tool.tsx 1`] = `
 <div>
   <div
     class=""
@@ -3362,7 +3362,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
           style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse css-var-root"
+            class="ant-row neo-collapse css-var-root"
             id="1"
             style="width: 100%;"
           >
@@ -3410,18 +3410,18 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                     class="ant-collapse-title"
                   >
                     <div
-                      class="ms-title-container ms-collapse-title"
+                      class="neo-title-container neo-collapse-title"
                     >
                       <div
-                        class="ms-title"
+                        class="neo-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                         >
                           标题功能
                         </h3>
                         <div
-                          class="ms-title-suffix"
+                          class="neo-title-suffix"
                         >
                           <span
                             aria-label="question-circle"
@@ -3449,10 +3449,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                         </div>
                       </div>
                       <div
-                        class="ms-title-extra"
+                        class="neo-title-extra"
                       >
                         <div
-                          class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+                          class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
                         >
                           <div
                             class="ant-space-item"
@@ -3503,7 +3503,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                     class="ant-collapse-body"
                   >
                     <div
-                      class="ms-collapse-content"
+                      class="neo-collapse-content"
                     >
                       <div
                         class="ant-row css-var-root"

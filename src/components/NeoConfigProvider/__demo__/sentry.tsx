@@ -2,11 +2,11 @@
  * title: sentry 接入
  * description:
  */
-import { MsConfigProvider } from '@jaytam/antd-ms';
+import { NeoConfigProvider } from 'antd-neo';
 
 const App = () => {
   return (
-    <MsConfigProvider
+    <NeoConfigProvider
       sentryInfo={{
         dsns: {
           'online-sentry-dsn': '',
@@ -16,7 +16,7 @@ const App = () => {
       }}
     >
       <></>
-    </MsConfigProvider>
+    </NeoConfigProvider>
   );
 };
 

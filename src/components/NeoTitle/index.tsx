@@ -3,24 +3,24 @@ import cls from 'classnames';
 import { isNil, isObject } from 'lodash-es';
 import React, { useMemo } from 'react';
 
-import MsActions from '../MsActions';
+import NeoActions from '../NeoActions';
 
 import './index.less';
 
-import type { MsTitleProps } from './types';
+import type { NeoTitleProps } from './types';
 
 const TITLE_TYPE = {
   common: '',
-  gradient: 'ms-title-gradient',
-  flag: 'ms-title-flag',
-  block: 'ms-title-block',
+  gradient: 'neo-title-gradient',
+  flag: 'neo-title-flag',
+  block: 'neo-title-block',
 };
 
 const TITLE_SIZE = {
-  small: 'ms-title-small',
-  middle: 'ms-title-middle',
-  large: 'ms-title-large',
-  XLarge: 'ms-title-x-large',
+  small: 'neo-title-small',
+  middle: 'neo-title-middle',
+  large: 'neo-title-large',
+  XLarge: 'neo-title-x-large',
 };
 
 const SKELETON_HEIGHT = {
@@ -32,7 +32,7 @@ const SKELETON_HEIGHT = {
 
 const Title = Typography.Title;
 
-function MsTitle(props: MsTitleProps) {
+function NeoTitle(props: NeoTitleProps) {
   const {
     title,
     titleType = 'common',
@@ -66,12 +66,12 @@ function MsTitle(props: MsTitleProps) {
     }
 
     if (React.isValidElement(extra)) {
-      return <div className="ms-title-extra">{extra}</div>;
+      return <div className="neo-title-extra">{extra}</div>;
     }
     if (isObject(extra)) {
       return (
-        <div className="ms-title-extra">
-          <MsActions {...(extra as any)} />
+        <div className="neo-title-extra">
+          <NeoActions {...(extra as any)} />
         </div>
       );
     }
@@ -87,7 +87,7 @@ function MsTitle(props: MsTitleProps) {
     return (
       <Title
         level={3}
-        className={cls(['ms-title-text', titleClassName, sizeClassName])}
+        className={cls(['neo-title-text', titleClassName, sizeClassName])}
         ellipsis={{ tooltip: titleDom }}
       >
         {titleDom ?? children}
@@ -99,18 +99,18 @@ function MsTitle(props: MsTitleProps) {
 
   return (
     <>
-      <div className={cls(['ms-title-container', containerClassName, className])} style={style}>
-        <div className="ms-title">
+      <div className={cls(['neo-title-container', containerClassName, className])} style={style}>
+        <div className="neo-title">
           {/* display=flex 解决 titleType=block 未垂直居中问题 */}
           {loading ? (
             <Skeleton.Input active style={{ height: SKELETON_HEIGHT[size], display: 'flex' }} />
           ) : (
             <>
-              {titlePrefix && <div className="ms-title-prefix">{titlePrefix}</div>}
+              {titlePrefix && <div className="neo-title-prefix">{titlePrefix}</div>}
 
               {titleRender()}
 
-              {titleSuffix && <div className="ms-title-suffix">{titleSuffix}</div>}
+              {titleSuffix && <div className="neo-title-suffix">{titleSuffix}</div>}
             </>
           )}
         </div>
@@ -120,4 +120,4 @@ function MsTitle(props: MsTitleProps) {
   );
 }
 
-export default MsTitle;
+export default NeoTitle;

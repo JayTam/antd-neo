@@ -1,16 +1,16 @@
-import { useFieldModeContext } from '@jaytam/antd-ms/components/MsForm/contexts/mode';
+import { useFieldModeContext } from 'antd-neo/components/NeoForm/contexts/mode';
 import { Checkbox, Skeleton, Space } from 'antd';
 import { forwardRef } from 'react';
 import useFieldRequest from '../../hooks/useFieldRequest';
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
-import { TagsReadSkeleton, DefaultReadSkeleton } from '../MsSelect/skeletons';
-import type { MsCheckboxProps, MsCheckboxRef } from './types';
+import { TagsReadSkeleton, DefaultReadSkeleton } from '../NeoSelect/skeletons';
+import type { NeoCheckboxProps, NeoCheckboxRef } from './types';
 
 /**
  * Checkbox多选
  */
-const MsCheckbox = forwardRef((props: MsCheckboxProps, ref: MsCheckboxRef) => {
+const NeoCheckbox = forwardRef((props: NeoCheckboxProps, ref: NeoCheckboxRef) => {
   const { loading, options, label, fieldProps } = useFieldRequest(props);
   const { mode, enumLoadingType } = useFieldModeContext(props);
 
@@ -54,4 +54,4 @@ const MsCheckbox = forwardRef((props: MsCheckboxProps, ref: MsCheckboxRef) => {
   return dom;
 });
 
-export default enhanceField(MsCheckbox);
+export default enhanceField(NeoCheckbox);

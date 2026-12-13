@@ -1,9 +1,9 @@
-import type { MsFormProps, MsTableProps } from '@jaytam/antd-ms';
-import type { MsTableFormExtraProps } from '../../types';
+import type { NeoFormProps, NeoTableProps } from 'antd-neo';
+import type { NeoTableFormExtraProps } from '../../types';
 
-export type MsTableFilterFormProps<P, R, D> = Omit<MsFormProps<P, R, D>, 'columns'> & {
-  columns?: MsTableProps<P, R, D>['columns'];
-  extraProps?: MsTableFormExtraProps<P, R, D>;
+export type NeoTableFilterFormProps<P, R, D> = Omit<NeoFormProps<P, R, D>, 'columns'> & {
+  columns?: NeoTableProps<P, R, D>['columns'];
+  extraProps?: NeoTableFormExtraProps<P, R, D>;
   /** 默认是否合并输入框 */
   defaultMergeInput?: boolean;
 };

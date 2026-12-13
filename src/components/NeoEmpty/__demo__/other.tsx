@@ -4,13 +4,13 @@
  * background: "#f0f3f4"
  */
 
-import { MsEmpty, MsPage } from '@jaytam/antd-ms';
+import { NeoEmpty, NeoPage } from 'antd-neo';
 
 export default () => {
   return (
     <>
-      <MsPage title="标题">
-        <MsEmpty
+      <NeoPage title="标题">
+        <NeoEmpty
           image="empty"
           title="描述性标题"
           description={
@@ -20,7 +20,7 @@ export default () => {
             </>
           }
         />
-      </MsPage>
+      </NeoPage>
     </>
   );
 };

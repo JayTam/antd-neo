@@ -1,10 +1,10 @@
-import type { MsActionsProps, MsFormColumnType } from '@jaytam/antd-ms';
+import type { NeoActionsProps, NeoFormColumnType } from 'antd-neo';
 import type { TabPaneProps, TabsProps } from 'antd';
 import type { CSSProperties, ReactNode } from 'react';
-import type { MsTableToolbarType } from '../MsTable/types';
+import type { NeoTableToolbarType } from '../NeoTable/types';
 import type { ComponentRequestProps } from '../types';
 
-export type MsPageTabItemType = Omit<TabPaneProps, 'tab' | 'children'> & {
+export type NeoPageTabItemType = Omit<TabPaneProps, 'tab' | 'children'> & {
   key: string;
   label: React.ReactNode;
   /** 链接跳转 */
@@ -14,29 +14,33 @@ export type MsPageTabItemType = Omit<TabPaneProps, 'tab' | 'children'> & {
   children?: React.ReactNode | ((pageData?: Record<string, any>) => React.ReactNode);
 };
 
-export type MsPageTabItemsProps = MsPageTabItemType[];
+export type NeoPageTabItemsProps = NeoPageTabItemType[];
 
-export type MsPageActionType = {
+export type NeoPageActionType = {
   reload: (params?: Record<string, any>) => void;
 };
 
-export type ExtraType = React.ReactNode | MsActionsProps;
+export type ExtraType = React.ReactNode | NeoActionsProps;
 
-export type ExtraActionsProps = Omit<MsActionsProps, 'children'>;
+export type ExtraActionsProps = Omit<NeoActionsProps, 'children'>;
 
-export type MsPageTabsProps = Omit<TabsProps, 'items'> & {
+export type NeoPageTabsProps = Omit<TabsProps, 'items'> & {
   tabKeyName?: string;
   syncTabKeyToUrl?: boolean;
   syncKeysOnChange?: string[];
 };
 
 /**
- * MsPage 和 MsSubPage 公用的 props
+ * NeoPage 和 NeoSubPage 公用的 props
  * @param D pageData的数据类型
  * @param P params请求参数的类型
  * @param R request 请求返回的数据类型
  */
-export type MsBasePageProps<P = object, R = object, D = object> = ComponentRequestProps<P, R, D> & {
+export type NeoBasePageProps<P = object, R = object, D = object> = ComponentRequestProps<
+  P,
+  R,
+  D
+> & {
   /** 无Card组件包裹 */
   noCard?: boolean;
   /** page 类型 */
@@ -50,20 +54,20 @@ export type MsBasePageProps<P = object, R = object, D = object> = ComponentReque
   /** 标题状态，自定义渲染的方式 */
   titleStatus?: React.ReactNode | ((pageData?: D) => React.ReactNode);
   /** 标题状态，column 方式配置 */
-  titleStatusColumn?: MsFormColumnType<D>;
-  /** 标题右侧自定义区域，可通过 MsActions 方式配置 */
+  titleStatusColumn?: NeoFormColumnType<D>;
+  /** 标题右侧自定义区域，可通过 NeoActions 方式配置 */
   extra?: ExtraType | ((pageData?: D) => ExtraType);
   /** 数据源 */
   dataSource?: D;
   /** 动态选项卡 */
-  tabs?: MsPageTabItemsProps | ((data?: D) => MsPageTabItemsProps);
+  tabs?: NeoPageTabItemsProps | ((data?: D) => NeoPageTabItemsProps);
   /** 动态选项配置 */
-  tabsProps?: MsPageTabsProps;
+  tabsProps?: NeoPageTabsProps;
   /** 自定义子节点内容 */
   children?: ((data: D) => React.ReactNode) | React.ReactNode;
   /** 返回按钮 */
   backButton?: boolean;
-  backTooltipProps?: MsTableToolbarType;
+  backTooltipProps?: NeoTableToolbarType;
   headStyle?: CSSProperties;
   /** 头部className */
   headClassName?: string;
@@ -73,19 +77,19 @@ export type MsBasePageProps<P = object, R = object, D = object> = ComponentReque
   refreshButton?: boolean;
   /** 分割线 */
   divider?: boolean | 'line';
-  actionRef?: React.Ref<MsPageActionType>;
+  actionRef?: React.Ref<NeoPageActionType>;
   /** 显示空状态 */
   empty?: boolean | ReactNode;
 };
 
-export type MsPageProps<D = object, P = object, R = object> = Omit<
-  MsBasePageProps<D, P, R>,
+export type NeoPageProps<D = object, P = object, R = object> = Omit<
+  NeoBasePageProps<D, P, R>,
   'pageType'
 >;
 
-export type MsPageRequestContextType = { refresh: () => void };
+export type NeoPageRequestContextType = { refresh: () => void };
 
-export type MsPageContextType = {
+export type NeoPageContextType = {
   inPage: boolean;
   refresh: () => void;
 };

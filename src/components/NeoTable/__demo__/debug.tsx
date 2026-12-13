@@ -4,13 +4,13 @@
  * background: "#f0f3f4"
  * debug: true
  */
-import { MsTable } from '@jaytam/antd-ms';
+import { NeoTable } from 'antd-neo';
 
 import request from './utils/request';
 
 function App() {
   return (
-    <MsTable
+    <NeoTable
       request={request}
       columns={[
         {

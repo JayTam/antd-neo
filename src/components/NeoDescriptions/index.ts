@@ -1,16 +1,16 @@
-import MsDescriptions from './descriptions';
+import NeoDescriptions from './descriptions';
 import type {
-  MsDescriptionsActionType,
-  MsDescriptionsColumns,
-  MsDescriptionsColumnType,
-  MsDescriptionsProps,
+  NeoDescriptionsActionType,
+  NeoDescriptionsColumns,
+  NeoDescriptionsColumnType,
+  NeoDescriptionsProps,
 } from './types';
 
 export type {
-  MsDescriptionsProps,
-  MsDescriptionsActionType,
-  MsDescriptionsColumnType,
-  MsDescriptionsColumns,
+  NeoDescriptionsProps,
+  NeoDescriptionsActionType,
+  NeoDescriptionsColumnType,
+  NeoDescriptionsColumns,
 };
 
-export default MsDescriptions;
+export default NeoDescriptions;

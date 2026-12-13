@@ -9,7 +9,7 @@ version: 2.23.0
 
 ## 何时使用
 
-formTabs 不能直接使用 MsField，只能通过 MsForm 组件使用。
+formTabs 不能直接使用 NeoField，只能通过 NeoForm 组件使用。
 
 ## 代码演示
 

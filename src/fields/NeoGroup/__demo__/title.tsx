@@ -2,11 +2,11 @@
  * title: 标题类型
  * description: 由于设计规范是 gradient，所以默认是 gradient，Devops设计规范是 block。
  */
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoForm } from 'antd-neo';
 
 export default () => {
   return (
-    <MsForm
+    <NeoForm
       noCard
       submitter={{ render: () => null }}
       columns={[

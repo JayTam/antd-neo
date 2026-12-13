@@ -3,8 +3,8 @@
  * description:
  * background: "#f0f3f4"
  */
-import type { MsTableActionType, MsTableColumns } from '@jaytam/antd-ms';
-import { MsTable } from '@jaytam/antd-ms';
+import type { NeoTableActionType, NeoTableColumns } from 'antd-neo';
+import { NeoTable } from 'antd-neo';
 import { Button } from 'antd';
 import { useRef } from 'react';
 
@@ -61,9 +61,9 @@ const request = () => {
 };
 
 function App() {
-  const actionRef = useRef<MsTableActionType>(null);
+  const actionRef = useRef<NeoTableActionType>(null);
 
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: 'date',
       dataIndex: 'date',
@@ -125,7 +125,7 @@ function App() {
   ];
 
   return (
-    <MsTable
+    <NeoTable
       title="时间筛选器"
       actionRef={actionRef}
       request={request}

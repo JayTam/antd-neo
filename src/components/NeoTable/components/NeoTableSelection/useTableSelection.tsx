@@ -2,11 +2,11 @@ import { useControllableValue, useUpdateEffect } from 'ahooks';
 import type { TableProps } from 'antd';
 import { isArray, isFunction, isObject, omit } from 'lodash-es';
 import { useMemo, useRef, useState } from 'react';
-import type { MsTableProps } from '../../types';
+import type { NeoTableProps } from '../../types';
 
 type TableRowSelection<T> = NonNullable<TableProps<T>['rowSelection']>;
 
-type ExtraProps<P, R, D> = { res: any; dataSource: MsTableProps<P, R, D>['dataSource'] };
+type ExtraProps<P, R, D> = { res: any; dataSource: NeoTableProps<P, R, D>['dataSource'] };
 
 /**
  * 表格选择器
@@ -15,7 +15,10 @@ type ExtraProps<P, R, D> = { res: any; dataSource: MsTableProps<P, R, D>['dataSo
  * @param props
  * @returns
  */
-function useTableSelection<P, R, D>(props: MsTableProps<P, R, D>, tableProps: ExtraProps<P, R, D>) {
+function useTableSelection<P, R, D>(
+  props: NeoTableProps<P, R, D>,
+  tableProps: ExtraProps<P, R, D>,
+) {
   const { rowSelection: originRowSelection = false, rowKey = 'id' } = props;
   const { res, dataSource } = tableProps;
   // 是否首次更新默认值

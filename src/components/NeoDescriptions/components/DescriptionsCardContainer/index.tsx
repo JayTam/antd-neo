@@ -1,14 +1,14 @@
 import { Card } from 'antd';
 import classNames from 'classnames';
 import { isObject } from 'lodash-es';
-import { useMsPage } from '../../../MsPage/contexts/page';
-import type { MsDescriptionsProps } from '../../types';
+import { useNeoPage } from '../../../NeoPage/contexts/page';
+import type { NeoDescriptionsProps } from '../../types';
 import './index.less';
 
-function DescriptionsCardContainer<P, R, D>(props: MsDescriptionsProps<P, R, D>) {
+function DescriptionsCardContainer<P, R, D>(props: NeoDescriptionsProps<P, R, D>) {
   const { noCard: _noCard, children, submitter, divider } = props;
 
-  const { inPage } = useMsPage();
+  const { inPage } = useNeoPage();
   const noCard = inPage ? true : _noCard;
 
   const style =
@@ -18,8 +18,8 @@ function DescriptionsCardContainer<P, R, D>(props: MsDescriptionsProps<P, R, D>)
     return (
       <div
         className={classNames(
-          divider ? 'ms-descriptions-divider' : undefined,
-          divider === 'line' ? 'ms-descriptions-divider-line' : undefined,
+          divider ? 'neo-descriptions-divider' : undefined,
+          divider === 'line' ? 'neo-descriptions-divider-line' : undefined,
         )}
       >
         {children}

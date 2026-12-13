@@ -1,7 +1,7 @@
 import type { IButtonMenu, IDomEditor } from '@wangeditor/editor';
 import type { RichTextProps } from '../types';
 import { showToolbarMenu } from './showMenuByEditor';
-import type { LocaleType } from '@jaytam/antd-ms/locale';
+import type { LocaleType } from 'antd-neo/locale';
 
 const editMenu: (props?: RichTextProps & { locale: LocaleType }) => IButtonMenu = (
   props?: RichTextProps & { locale: LocaleType },
@@ -30,8 +30,8 @@ const editMenu: (props?: RichTextProps & { locale: LocaleType }) => IButtonMenu 
     exec(editor: IDomEditor) {
       if (editor == null) return;
       editor.enable();
-      showToolbarMenu(editor, 'ms-edit', false);
-      showToolbarMenu(editor, 'ms-cancel', true);
+      showToolbarMenu(editor, 'neo-edit', false);
+      showToolbarMenu(editor, 'neo-cancel', true);
     },
   };
 };
@@ -64,8 +64,8 @@ const cancelMenu: (props?: RichTextProps & { locale: LocaleType }) => IButtonMen
       if (editor == null) return;
       editor.disable();
       onCancel?.(editor.getHtml());
-      showToolbarMenu(editor, 'ms-edit', true);
-      showToolbarMenu(editor, 'ms-cancel', false);
+      showToolbarMenu(editor, 'neo-edit', true);
+      showToolbarMenu(editor, 'neo-cancel', false);
     },
   };
 };

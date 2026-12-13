@@ -29,7 +29,7 @@ function AggrSelect(props: AggrSelectProps) {
         menu={{ items: options, onClick: handleMenuClick }}
         getPopupContainer={(triggerNode) => triggerNode?.parentElement ?? document.body}
       >
-        <div className="aggr-select-selector" data-testid={'ms-aggr-select-selector'}>
+        <div className="aggr-select-selector" data-testid={'neo-aggr-select-selector'}>
           <span className="aggr-select-value">{currentLabel}</span>
           <DownOutlined
             className={cs(

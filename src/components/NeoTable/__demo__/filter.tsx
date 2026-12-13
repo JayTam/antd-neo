@@ -3,14 +3,14 @@
  * description: filter 筛选器是对 query 的补充，适应于筛选项较多的场景。当设置 filter 时，所有筛选项都会收纳到气泡弹窗中，手动设置 column.showInQueryWhenFilter 让气泡弹窗中的筛选项同时出现在筛选栏。
  * background: "#f0f3f4"
  */
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button } from 'antd';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
 import request from './utils/request';
 
 function App() {
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -70,12 +70,12 @@ function App() {
     {
       title: '操作',
       fixed: false,
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
   return (
-    <MsTable
+    <NeoTable
       title="filter"
       request={request}
       columns={columns}

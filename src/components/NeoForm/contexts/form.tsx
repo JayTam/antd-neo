@@ -1,14 +1,14 @@
 import React from 'react';
 
-import type { MsFormContextContextType } from '../types';
+import type { NeoFormContextContextType } from '../types';
 
 /** 表单的全局状态 */
-export const MsFormContext = React.createContext<MsFormContextContextType>({
+export const NeoFormContext = React.createContext<NeoFormContextContextType>({
   openAllCollapse() {},
   closeAllCollapse() {},
   registCollapse() {},
 });
 
-export function useMsFormContext() {
-  return React.useContext(MsFormContext);
+export function useNeoFormContext() {
+  return React.useContext(NeoFormContext);
 }

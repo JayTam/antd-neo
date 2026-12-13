@@ -1,7 +1,7 @@
 import { fireEvent, getByTestId, getByText, render, screen } from '@testing-library/react';
 import { act, type ReactNode } from 'react';
 import { MemoryRouter } from 'react-router';
-import { MsConfigProvider } from '../components';
+import { NeoConfigProvider } from '../components';
 import type { RenderResult } from '@testing-library/react';
 
 type AsyncRenderResult<T extends (...args: any) => any> = ReturnType<T> extends Promise<any>
@@ -26,7 +26,7 @@ export const asyncRender: AsyncRenderResult<typeof render> = async (ui, options)
 
 type SetupWrapperConfig = {
   wrapperReactRouter?: boolean;
-  wrapperMsConfigProvider?: boolean;
+  wrapperNeoConfigProvider?: boolean;
 };
 
 /**
@@ -39,8 +39,8 @@ export const asyncRenderPreset = async (
   ui: ReactNode,
   config: SetupWrapperConfig = {},
 ): Promise<RenderResult> => {
-  const { wrapperMsConfigProvider, wrapperReactRouter = true } = config;
-  const renderNode = wrapperMsConfigProvider ? <MsConfigProvider>{ui}</MsConfigProvider> : ui;
+  const { wrapperNeoConfigProvider, wrapperReactRouter = true } = config;
+  const renderNode = wrapperNeoConfigProvider ? <NeoConfigProvider>{ui}</NeoConfigProvider> : ui;
   const result = await asyncRender(<>{renderNode}</>, {
     wrapper: wrapperReactRouter ? MemoryRouter : undefined,
   });

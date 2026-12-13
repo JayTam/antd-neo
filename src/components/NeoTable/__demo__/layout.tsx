@@ -3,8 +3,8 @@
  * description:
  * background: "#f0f3f4"
  */
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button, Card, Form, Radio, Switch } from 'antd';
 import { useState } from 'react';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
@@ -22,7 +22,7 @@ function App() {
   const [selectionButtons, setSelectionButtons] = useState(true);
   const [filteredView, setFilteredView] = useState(true);
 
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -51,7 +51,7 @@ function App() {
     {
       title: '操作',
       width: 120,
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
@@ -92,7 +92,7 @@ function App() {
         </Form>
       </Card>
 
-      <MsTable
+      <NeoTable
         noCard={card ? undefined : true}
         title={title ? '表格布局' : undefined}
         menuRender={

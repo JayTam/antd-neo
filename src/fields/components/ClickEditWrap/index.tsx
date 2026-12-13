@@ -50,12 +50,12 @@ const ClickEditWrap = ({
 
   if (isSelect) {
     return inEdit ? (
-      <div className={cls('ms-click-edit-select-wrap', className)}>{newChildren}</div>
+      <div className={cls('neo-click-edit-select-wrap', className)}>{newChildren}</div>
     ) : (
       <TooltipWrap showTooltip={showTooltip} title={readDom}>
-        <div onClick={handleClick} className={cls('ms-click-edit-wrap', className)}>
-          <div className={'ms-click-edit-select'}>
-            <span className={cls({ 'ms-select-text-ellipsis': ellipsis })}>{readDom || '--'}</span>
+        <div onClick={handleClick} className={cls('neo-click-edit-wrap', className)}>
+          <div className={'neo-click-edit-select'}>
+            <span className={cls({ 'neo-select-text-ellipsis': ellipsis })}>{readDom || '--'}</span>
             {!readOnly && (
               <span className="select-icon">
                 <CaretDownOutlined />
@@ -70,15 +70,15 @@ const ClickEditWrap = ({
   return (
     <div
       onClick={handleClick}
-      className={cls('ms-click-edit-wrap', className, {
-        ['ms-click-in-edit-wrap']: inEdit,
+      className={cls('neo-click-edit-wrap', className, {
+        ['neo-click-in-edit-wrap']: inEdit,
       })}
     >
       {inEdit ? (
         newChildren
       ) : (
         <TooltipWrap showTooltip={showTooltip} title={readDom}>
-          <div className={'ms-click-edit-text'}>{readDom || '--'}</div>
+          <div className={'neo-click-edit-text'}>{readDom || '--'}</div>
         </TooltipWrap>
       )}
     </div>

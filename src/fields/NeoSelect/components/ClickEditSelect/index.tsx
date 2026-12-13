@@ -2,11 +2,11 @@ import type { ReactNode } from 'react';
 import { forwardRef } from 'react';
 import BaseSelect from '../EditSelect/BaseSelect';
 import { CaretDownOutlined } from '@ant-design/icons';
-import ClickEditWrap from '@jaytam/antd-ms/fields/components/ClickEditWrap';
-import type { MsSelectRef, SelectProps } from '../../types';
+import ClickEditWrap from 'antd-neo/fields/components/ClickEditWrap';
+import type { NeoSelectRef, SelectProps } from '../../types';
 
 const ClickEditSelect = forwardRef(
-  (props: SelectProps & { readDom?: ReactNode }, ref: MsSelectRef) => {
+  (props: SelectProps & { readDom?: ReactNode }, ref: NeoSelectRef) => {
     const { readDom, readOnly, ...restProps } = props;
 
     return (

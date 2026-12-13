@@ -3,7 +3,7 @@
  * description:
  */
 
-import { MsStatus } from '@jaytam/antd-ms';
+import { NeoStatus } from 'antd-neo';
 import { Divider, Space } from 'antd';
 
 export default () => {
@@ -11,29 +11,29 @@ export default () => {
     <>
       <div>
         <Space wrap>
-          <MsStatus color="success">success</MsStatus>
-          <MsStatus color="processing">processing</MsStatus>
-          <MsStatus color="error">error</MsStatus>
-          <MsStatus color="warning">warning</MsStatus>
-          <MsStatus color="default">default</MsStatus>
+          <NeoStatus color="success">success</NeoStatus>
+          <NeoStatus color="processing">processing</NeoStatus>
+          <NeoStatus color="error">error</NeoStatus>
+          <NeoStatus color="warning">warning</NeoStatus>
+          <NeoStatus color="default">default</NeoStatus>
         </Space>
       </div>
       <Divider />
       <div>
         <Space wrap>
-          <MsStatus color="red">red</MsStatus>
-          <MsStatus color="coral">coral</MsStatus>
-          <MsStatus color="darkKhaki">darkKhaki</MsStatus>
-          <MsStatus color="green">green</MsStatus>
-          <MsStatus color="royalBlue">royalBlue</MsStatus>
-          <MsStatus color="cadetBlue">cadetBlue</MsStatus>
-          <MsStatus color="darkGrey">darkGrey</MsStatus>
-          <MsStatus color="steelBlue">steelBlue</MsStatus>
-          <MsStatus color="blueViolet">blueViolet</MsStatus>
-          <MsStatus color="mediumVioletRed">mediumVioletRed</MsStatus>
-          <MsStatus color="mediumVioletRed">mediumVioletRed</MsStatus>
-          <MsStatus color="yellowGreen">yellowGreen</MsStatus>
-          <MsStatus color="darkBlue">darkBlue</MsStatus>
+          <NeoStatus color="red">red</NeoStatus>
+          <NeoStatus color="coral">coral</NeoStatus>
+          <NeoStatus color="darkKhaki">darkKhaki</NeoStatus>
+          <NeoStatus color="green">green</NeoStatus>
+          <NeoStatus color="royalBlue">royalBlue</NeoStatus>
+          <NeoStatus color="cadetBlue">cadetBlue</NeoStatus>
+          <NeoStatus color="darkGrey">darkGrey</NeoStatus>
+          <NeoStatus color="steelBlue">steelBlue</NeoStatus>
+          <NeoStatus color="blueViolet">blueViolet</NeoStatus>
+          <NeoStatus color="mediumVioletRed">mediumVioletRed</NeoStatus>
+          <NeoStatus color="mediumVioletRed">mediumVioletRed</NeoStatus>
+          <NeoStatus color="yellowGreen">yellowGreen</NeoStatus>
+          <NeoStatus color="darkBlue">darkBlue</NeoStatus>
         </Space>
       </div>
     </>

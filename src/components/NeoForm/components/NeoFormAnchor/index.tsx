@@ -1,5 +1,5 @@
 import { isFunction, omit } from 'lodash-es';
-import type { MsFormColumns, MsFormProps } from '../../types';
+import type { NeoFormColumns, NeoFormProps } from '../../types';
 import { Form, Steps, type FormInstance } from 'antd';
 import { useState } from 'react';
 import './index.less';
@@ -8,7 +8,7 @@ import './index.less';
  * 解析 columns 中的分组
  * @param columns
  */
-function parseGroups(columns: MsFormColumns, form: FormInstance) {
+function parseGroups(columns: NeoFormColumns, form: FormInstance) {
   return columns
     .filter(({ valueType = 'text' }) => ['group', 'collapse'].includes(valueType))
     .map(({ title, fieldProps, dataIndex }) => {
@@ -17,7 +17,7 @@ function parseGroups(columns: MsFormColumns, form: FormInstance) {
     });
 }
 
-function MsFormAnchor<P, R, D>(props: MsFormProps<P, R, D>) {
+function NeoFormAnchor<P, R, D>(props: NeoFormProps<P, R, D>) {
   const { anchorGroup, form: formInstance, columns = [], anchorStepsProps } = props;
 
   const [form] = Form.useForm(formInstance);
@@ -28,7 +28,7 @@ function MsFormAnchor<P, R, D>(props: MsFormProps<P, R, D>) {
   if (!anchorGroup) return null;
 
   return (
-    <div className="ms-steps-anchor">
+    <div className="neo-steps-anchor">
       <Steps
         {...anchorStepsProps}
         current={current}
@@ -44,4 +44,4 @@ function MsFormAnchor<P, R, D>(props: MsFormProps<P, R, D>) {
   );
 }
 
-export default MsFormAnchor;
+export default NeoFormAnchor;

@@ -2,8 +2,8 @@
  * title: 自定义字段
  * description:
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsForm } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { NeoForm } from 'antd-neo';
 import { Input } from 'antd';
 
 /** 编辑组件 */
@@ -30,7 +30,7 @@ export default () => {
     console.log('submit', values);
   };
 
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '编辑组件',
       dataIndex: 'edit',
@@ -47,5 +47,5 @@ export default () => {
     },
   ];
 
-  return <MsForm onFinish={onFinish} columns={columns} />;
+  return <NeoForm onFinish={onFinish} columns={columns} />;
 };

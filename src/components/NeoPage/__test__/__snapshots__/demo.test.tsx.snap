@@ -1,6 +1,6 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`MsPage 组件 demo 测试 正确渲染 MsPage basic.tsx 1`] = `
+exports[`NeoPage 组件 demo 测试 正确渲染 NeoPage basic.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -10,19 +10,19 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage basic.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-page"
+        class="neo-page"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <div
-              class="ms-title-prefix"
+              class="neo-title-prefix"
             >
               <a
-                class="ms-page-back-btn"
+                class="neo-page-back-btn"
               >
                 <span
                   aria-label="left"
@@ -47,16 +47,16 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage basic.tsx 1`] = `
               </a>
             </div>
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-x-large css-var-root"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-x-large css-var-root"
             >
               标题
             </h3>
           </div>
           <div
-            class="ms-title-extra"
+            class="neo-title-extra"
           >
             <div
-              class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+              class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
             >
               <div
                 class="ant-space-item"
@@ -174,7 +174,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage basic.tsx 1`] = `
 </div>
 `;
 
-exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
+exports[`NeoPage 组件 demo 测试 正确渲染 NeoPage compose-child.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -184,19 +184,19 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-page"
+        class="neo-page"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <div
-              class="ms-title-prefix"
+              class="neo-title-prefix"
             >
               <a
-                class="ms-page-back-btn"
+                class="neo-page-back-btn"
               >
                 <span
                   aria-label="left"
@@ -221,30 +221,30 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
               </a>
             </div>
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-x-large css-var-root"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-x-large css-var-root"
             >
               主页面 - 子页面请求
             </h3>
           </div>
           <div
-            class="ms-title-extra"
+            class="neo-title-extra"
           >
             <div
-              class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+              class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
             />
           </div>
         </div>
         <div
-          class="ms-sub-page-divider"
+          class="neo-sub-page-divider"
         >
           <div
-            class="ms-sub-page"
+            class="neo-sub-page"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <div
                   class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
@@ -288,16 +288,16 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ms-sub-page-divider"
+          class="neo-sub-page-divider"
         >
           <div
-            class="ms-sub-page"
+            class="neo-sub-page"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <div
                   class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
@@ -341,19 +341,19 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ms-descriptions-divider"
+          class="neo-descriptions-divider"
         >
           <div
-            class="ms-descriptions"
+            class="neo-descriptions"
           >
             <form
               class="ant-form ant-form-horizontal ant-form-hide-required-mark css-var-root ant-form-css-var"
             >
               <div
-                class="ms-title-container"
+                class="neo-title-container"
               >
                 <div
-                  class="ms-title"
+                  class="neo-title"
                 >
                   <div
                     class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
@@ -374,7 +374,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
                 </div>
               </div>
               <div
-                class="ant-row ms-descriptions-content css-var-root"
+                class="ant-row neo-descriptions-content css-var-root"
                 style="margin-inline: -16px;"
               >
                 <div
@@ -635,23 +635,23 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ms-table"
+          class="neo-table"
         >
           <div
-            class="ms-title-container"
+            class="neo-title-container"
           >
             <div
-              class="ms-title"
+              class="neo-title"
             >
               <h3
-                class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
               >
                 子表格
               </h3>
             </div>
           </div>
           <div
-            class="ms-table-filter"
+            class="neo-table-filter"
           >
             <div
               class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top css-var-root"
@@ -670,8 +670,8 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
                     style="padding-inline: 4px;"
                   >
                     <form
-                      class="ant-form ant-form-horizontal css-var-root ant-form-css-var ms-query-form"
-                      id="MsTableForm"
+                      class="ant-form ant-form-horizontal css-var-root ant-form-css-var neo-query-form"
+                      id="NeoTableForm"
                     >
                       <div
                         class="ant-row css-var-root"
@@ -697,11 +697,11 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
                                     class="ant-form-item-control-input-content"
                                   >
                                     <div
-                                      class="ant-space-compact ant-input-group css-var-root ant-input-group-compact ms-select-query"
+                                      class="ant-space-compact ant-input-group css-var-root ant-input-group-compact neo-select-query"
                                     >
                                       <div
-                                        class="ant-select ant-select-outlined ant-select-compact-item ant-select-compact-first-item ms-select-query-select css-var-root ant-select-css-var ant-select-single ant-select-show-arrow"
-                                        data-testid="ms-query-merged-select"
+                                        class="ant-select ant-select-outlined ant-select-compact-item ant-select-compact-first-item neo-select-query-select css-var-root ant-select-css-var ant-select-single ant-select-show-arrow"
+                                        data-testid="neo-query-merged-select"
                                       >
                                         <div
                                           class="ant-select-content ant-select-content-has-value"
@@ -747,14 +747,14 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
                                         </div>
                                       </div>
                                       <div
-                                        class="ant-space-compact ant-input-search css-var-root ms-select-query-search"
+                                        class="ant-space-compact ant-input-search css-var-root neo-select-query-search"
                                       >
                                         <span
                                           class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var ant-input-compact-item"
                                         >
                                           <input
                                             class="ant-input"
-                                            id="MsTableForm_name"
+                                            id="NeoTableForm_name"
                                             placeholder="请输入实例名称"
                                             type="search"
                                             value=""
@@ -863,7 +863,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
                                           aria-haspopup="listbox"
                                           autocomplete="new-password"
                                           class="ant-select-input"
-                                          id="MsTableForm_networkType"
+                                          id="NeoTableForm_networkType"
                                           role="combobox"
                                           type="text"
                                           value=""
@@ -1024,7 +1024,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
               class="ant-spin-container"
             >
               <div
-                class="ms-table-content"
+                class="neo-table-content"
               >
                 <div
                   class="css-var-root ant-table-css-var ant-table-wrapper"
@@ -1078,7 +1078,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
                                   >
                                     实例名称
                                     <span
-                                      class="ms-table-column-resizable-handle"
+                                      class="neo-table-column-resizable-handle"
                                     />
                                   </th>
                                   <th
@@ -1088,7 +1088,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
                                   >
                                     IP地址
                                     <span
-                                      class="ms-table-column-resizable-handle"
+                                      class="neo-table-column-resizable-handle"
                                     />
                                   </th>
                                   <th
@@ -1098,7 +1098,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
                                   >
                                     网络类型
                                     <span
-                                      class="ms-table-column-resizable-handle"
+                                      class="neo-table-column-resizable-handle"
                                     />
                                   </th>
                                   <th
@@ -1108,7 +1108,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
                                   >
                                     运行状态
                                     <span
-                                      class="ms-table-column-resizable-handle"
+                                      class="neo-table-column-resizable-handle"
                                     />
                                   </th>
                                   <th
@@ -1118,7 +1118,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
                                   >
                                     操作
                                     <span
-                                      class="ms-table-column-resizable-handle"
+                                      class="neo-table-column-resizable-handle"
                                     />
                                   </th>
                                 </tr>
@@ -1245,7 +1245,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
                 </div>
               </div>
               <div
-                class="ms-table-content-footer"
+                class="neo-table-content-footer"
               >
                 <div
                   class="ant-row ant-row-space-between ant-row-middle css-var-root"
@@ -1408,7 +1408,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-child.tsx 1`] = `
 </div>
 `;
 
-exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-main.tsx 1`] = `
+exports[`NeoPage 组件 demo 测试 正确渲染 NeoPage compose-main.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -1418,13 +1418,13 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-main.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-page"
+        class="neo-page"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <div
               class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
@@ -1471,7 +1471,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage compose-main.tsx 1`] = `
 </div>
 `;
 
-exports[`MsPage 组件 demo 测试 正确渲染 MsPage descriptions.tsx 1`] = `
+exports[`NeoPage 组件 demo 测试 正确渲染 NeoPage descriptions.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -1481,19 +1481,19 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage descriptions.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-page"
+        class="neo-page"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <div
-              class="ms-title-prefix"
+              class="neo-title-prefix"
             >
               <a
-                class="ms-page-back-btn"
+                class="neo-page-back-btn"
               >
                 <span
                   aria-label="left"
@@ -1518,30 +1518,30 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage descriptions.tsx 1`] = `
               </a>
             </div>
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-x-large css-var-root"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-x-large css-var-root"
             >
               主标题
             </h3>
           </div>
           <div
-            class="ms-title-extra"
+            class="neo-title-extra"
           >
             <div
-              class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+              class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
             />
           </div>
         </div>
         <div
-          class="ms-sub-page-divider"
+          class="neo-sub-page-divider"
         >
           <div
-            class="ms-sub-page"
+            class="neo-sub-page"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <div
                   class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
@@ -1588,16 +1588,16 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage descriptions.tsx 1`] = `
           class=""
         >
           <div
-            class="ms-descriptions"
+            class="neo-descriptions"
           >
             <form
               class="ant-form ant-form-horizontal ant-form-hide-required-mark css-var-root ant-form-css-var"
             >
               <div
-                class="ms-title-container"
+                class="neo-title-container"
               >
                 <div
-                  class="ms-title"
+                  class="neo-title"
                 >
                   <div
                     class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
@@ -1618,7 +1618,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage descriptions.tsx 1`] = `
                 </div>
               </div>
               <div
-                class="ant-row ms-descriptions-content css-var-root"
+                class="ant-row neo-descriptions-content css-var-root"
                 style="margin-inline: -16px;"
               >
                 <div
@@ -1884,7 +1884,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage descriptions.tsx 1`] = `
 </div>
 `;
 
-exports[`MsPage 组件 demo 测试 正确渲染 MsPage forms.tsx 1`] = `
+exports[`NeoPage 组件 demo 测试 正确渲染 NeoPage forms.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -1894,19 +1894,19 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage forms.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-page"
+        class="neo-page"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <div
-              class="ms-title-prefix"
+              class="neo-title-prefix"
             >
               <a
-                class="ms-page-back-btn"
+                class="neo-page-back-btn"
               >
                 <span
                   aria-label="left"
@@ -1931,30 +1931,30 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage forms.tsx 1`] = `
               </a>
             </div>
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-x-large css-var-root"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-x-large css-var-root"
             >
               主标题
             </h3>
           </div>
           <div
-            class="ms-title-extra"
+            class="neo-title-extra"
           >
             <div
-              class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+              class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
             />
           </div>
         </div>
         <div
-          class="ms-sub-page-divider"
+          class="neo-sub-page-divider"
         >
           <div
-            class="ms-sub-page"
+            class="neo-sub-page"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <div
                   class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
@@ -2004,13 +2004,13 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage forms.tsx 1`] = `
             class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
                 >
                   子表单（组件请求）
                 </h3>
@@ -2313,7 +2313,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage forms.tsx 1`] = `
 </div>
 `;
 
-exports[`MsPage 组件 demo 测试 正确渲染 MsPage pages.tsx 1`] = `
+exports[`NeoPage 组件 demo 测试 正确渲染 NeoPage pages.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -2323,19 +2323,19 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage pages.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-page"
+        class="neo-page"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <div
-              class="ms-title-prefix"
+              class="neo-title-prefix"
             >
               <a
-                class="ms-page-back-btn"
+                class="neo-page-back-btn"
               >
                 <span
                   aria-label="left"
@@ -2360,30 +2360,30 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage pages.tsx 1`] = `
               </a>
             </div>
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-x-large css-var-root"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-x-large css-var-root"
             >
               主标题
             </h3>
           </div>
           <div
-            class="ms-title-extra"
+            class="neo-title-extra"
           >
             <div
-              class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+              class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
             />
           </div>
         </div>
         <div
-          class="ms-sub-page-divider"
+          class="neo-sub-page-divider"
         >
           <div
-            class="ms-sub-page"
+            class="neo-sub-page"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <div
                   class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
@@ -2427,16 +2427,16 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage pages.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ms-sub-page-divider"
+          class="neo-sub-page-divider"
         >
           <div
-            class="ms-sub-page"
+            class="neo-sub-page"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <div
                   class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
@@ -2480,16 +2480,16 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage pages.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ms-sub-page-divider"
+          class="neo-sub-page-divider"
         >
           <div
-            class="ms-sub-page"
+            class="neo-sub-page"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <div
                   class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
@@ -2536,13 +2536,13 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage pages.tsx 1`] = `
           class=""
         >
           <div
-            class="ms-sub-page"
+            class="neo-sub-page"
           >
             <div
-              class="ms-title-container ms-title-block"
+              class="neo-title-container neo-title-block"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <div
                   class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
@@ -2591,7 +2591,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage pages.tsx 1`] = `
 </div>
 `;
 
-exports[`MsPage 组件 demo 测试 正确渲染 MsPage request.tsx 1`] = `
+exports[`NeoPage 组件 demo 测试 正确渲染 NeoPage request.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -2601,13 +2601,13 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage request.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-page"
+        class="neo-page"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <div
               class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
@@ -2654,7 +2654,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage request.tsx 1`] = `
 </div>
 `;
 
-exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
+exports[`NeoPage 组件 demo 测试 正确渲染 NeoPage tables.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -2664,19 +2664,19 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-page"
+        class="neo-page"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <div
-              class="ms-title-prefix"
+              class="neo-title-prefix"
             >
               <a
-                class="ms-page-back-btn"
+                class="neo-page-back-btn"
               >
                 <span
                   aria-label="left"
@@ -2701,16 +2701,16 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
               </a>
             </div>
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-x-large css-var-root"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-x-large css-var-root"
             >
               主标题
             </h3>
           </div>
           <div
-            class="ms-title-extra"
+            class="neo-title-extra"
           >
             <div
-              class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+              class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
             />
           </div>
         </div>
@@ -2718,13 +2718,13 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
           class=""
         >
           <div
-            class="ms-sub-page"
+            class="neo-sub-page"
           >
             <div
-              class="ms-title-container"
+              class="neo-title-container"
             >
               <div
-                class="ms-title"
+                class="neo-title"
               >
                 <div
                   class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
@@ -2768,23 +2768,23 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ms-table"
+          class="neo-table"
         >
           <div
-            class="ms-title-container"
+            class="neo-title-container"
           >
             <div
-              class="ms-title"
+              class="neo-title"
             >
               <h3
-                class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
+                class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-gradient neo-title-middle css-var-root"
               >
                 子表格（组件请求）
               </h3>
             </div>
           </div>
           <div
-            class="ms-table-filter"
+            class="neo-table-filter"
           >
             <div
               class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top css-var-root"
@@ -2803,8 +2803,8 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
                     style="padding-inline: 4px;"
                   >
                     <form
-                      class="ant-form ant-form-horizontal css-var-root ant-form-css-var ms-query-form"
-                      id="MsTableForm"
+                      class="ant-form ant-form-horizontal css-var-root ant-form-css-var neo-query-form"
+                      id="NeoTableForm"
                     >
                       <div
                         class="ant-row css-var-root"
@@ -2830,11 +2830,11 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
                                     class="ant-form-item-control-input-content"
                                   >
                                     <div
-                                      class="ant-space-compact ant-input-group css-var-root ant-input-group-compact ms-select-query"
+                                      class="ant-space-compact ant-input-group css-var-root ant-input-group-compact neo-select-query"
                                     >
                                       <div
-                                        class="ant-select ant-select-outlined ant-select-compact-item ant-select-compact-first-item ms-select-query-select css-var-root ant-select-css-var ant-select-single ant-select-show-arrow"
-                                        data-testid="ms-query-merged-select"
+                                        class="ant-select ant-select-outlined ant-select-compact-item ant-select-compact-first-item neo-select-query-select css-var-root ant-select-css-var ant-select-single ant-select-show-arrow"
+                                        data-testid="neo-query-merged-select"
                                       >
                                         <div
                                           class="ant-select-content ant-select-content-has-value"
@@ -2880,14 +2880,14 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
                                         </div>
                                       </div>
                                       <div
-                                        class="ant-space-compact ant-input-search css-var-root ms-select-query-search"
+                                        class="ant-space-compact ant-input-search css-var-root neo-select-query-search"
                                       >
                                         <span
                                           class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var ant-input-compact-item"
                                         >
                                           <input
                                             class="ant-input"
-                                            id="MsTableForm_name"
+                                            id="NeoTableForm_name"
                                             placeholder="请输入实例名称"
                                             type="search"
                                             value=""
@@ -2996,7 +2996,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
                                           aria-haspopup="listbox"
                                           autocomplete="new-password"
                                           class="ant-select-input"
-                                          id="MsTableForm_networkType"
+                                          id="NeoTableForm_networkType"
                                           role="combobox"
                                           type="text"
                                           value=""
@@ -3157,7 +3157,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
               class="ant-spin-container"
             >
               <div
-                class="ms-table-content"
+                class="neo-table-content"
               >
                 <div
                   class="css-var-root ant-table-css-var ant-table-wrapper"
@@ -3211,7 +3211,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
                                   >
                                     实例名称
                                     <span
-                                      class="ms-table-column-resizable-handle"
+                                      class="neo-table-column-resizable-handle"
                                     />
                                   </th>
                                   <th
@@ -3221,7 +3221,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
                                   >
                                     IP地址
                                     <span
-                                      class="ms-table-column-resizable-handle"
+                                      class="neo-table-column-resizable-handle"
                                     />
                                   </th>
                                   <th
@@ -3231,7 +3231,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
                                   >
                                     网络类型
                                     <span
-                                      class="ms-table-column-resizable-handle"
+                                      class="neo-table-column-resizable-handle"
                                     />
                                   </th>
                                   <th
@@ -3241,7 +3241,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
                                   >
                                     运行状态
                                     <span
-                                      class="ms-table-column-resizable-handle"
+                                      class="neo-table-column-resizable-handle"
                                     />
                                   </th>
                                   <th
@@ -3251,7 +3251,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
                                   >
                                     操作
                                     <span
-                                      class="ms-table-column-resizable-handle"
+                                      class="neo-table-column-resizable-handle"
                                     />
                                   </th>
                                 </tr>
@@ -3378,7 +3378,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
                 </div>
               </div>
               <div
-                class="ms-table-content-footer"
+                class="neo-table-content-footer"
               >
                 <div
                   class="ant-row ant-row-space-between ant-row-middle css-var-root"
@@ -3541,7 +3541,7 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tables.tsx 1`] = `
 </div>
 `;
 
-exports[`MsPage 组件 demo 测试 正确渲染 MsPage tabs.tsx 1`] = `
+exports[`NeoPage 组件 demo 测试 正确渲染 NeoPage tabs.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -3551,13 +3551,13 @@ exports[`MsPage 组件 demo 测试 正确渲染 MsPage tabs.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-page"
+        class="neo-page"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <div
               class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"

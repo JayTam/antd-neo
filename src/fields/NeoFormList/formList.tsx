@@ -14,7 +14,7 @@ const FormList = React.forwardRef<HTMLDivElement, FormListProps>((props, ref) =>
     <FormListWrapper {...props}>
       {(fields, operation, { errors }, action) => {
         return (
-          <div className="ms-form-list" ref={ref}>
+          <div className="neo-form-list" ref={ref}>
             {addButtonPosition === 'top' && (
               <FormListAddButton
                 fields={fields}

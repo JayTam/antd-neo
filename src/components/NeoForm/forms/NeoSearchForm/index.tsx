@@ -5,21 +5,21 @@ import { Button, Form, Row, Skeleton, Space } from 'antd';
 import { max } from 'lodash-es';
 import { useState } from 'react';
 
-import MsBaseForm from '../../components/MsBaseForm';
-import MsSubmitterContainer from '../../components/MsFormSubmitterContainer';
+import NeoBaseForm from '../../components/NeoBaseForm';
+import NeoSubmitterContainer from '../../components/NeoFormSubmitterContainer';
 import { transformColumnsToSchema } from '../../utils/schema';
 
-import type { MsSearchFormProps } from './types';
+import type { NeoSearchFormProps } from './types';
 import useResponsiveSize from './useResponsiveSize';
 import useFormInitLoading from '../../hooks/useFormLoading';
 import useFormSubmit from '../../hooks/useFormSubmit';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 /**
  * 搜索表单
  * @param props
  */
-function MsSearchForm<P, R, D>(props: MsSearchFormProps<P, R, D>) {
+function NeoSearchForm<P, R, D>(props: NeoSearchFormProps<P, R, D>) {
   const {
     form: formInstance,
     mountInitialValues,
@@ -68,7 +68,7 @@ function MsSearchForm<P, R, D>(props: MsSearchFormProps<P, R, D>) {
       key: 'submit',
       colProps: { flex: 'auto' },
       fieldRender: (
-        <MsSubmitterContainer {...props} form={form}>
+        <NeoSubmitterContainer {...props} form={form}>
           <Row justify="end">
             <Space>
               {loading ? (
@@ -109,7 +109,7 @@ function MsSearchForm<P, R, D>(props: MsSearchFormProps<P, R, D>) {
               )}
             </Space>
           </Row>
-        </MsSubmitterContainer>
+        </NeoSubmitterContainer>
       ),
     },
   ];
@@ -123,7 +123,7 @@ function MsSearchForm<P, R, D>(props: MsSearchFormProps<P, R, D>) {
   if (columns.length === 0) return null;
 
   return (
-    <MsBaseForm
+    <NeoBaseForm
       {...props}
       onFinish={handleFinish}
       columns={formColumns}
@@ -157,4 +157,4 @@ function MsSearchForm<P, R, D>(props: MsSearchFormProps<P, R, D>) {
   );
 }
 
-export default MsSearchForm;
+export default NeoSearchForm;

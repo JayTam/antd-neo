@@ -3,13 +3,13 @@
  * description: 不需要默认确定取消按钮时，你可以把 footer 设为 null。
  */
 
-import { MsModal } from '@jaytam/antd-ms';
+import { NeoModal } from 'antd-neo';
 import { Button } from 'antd';
 
-const MyModal = MsModal.create(() => {
-  const modal = MsModal.useModal();
+const MyModal = NeoModal.create(() => {
+  const modal = NeoModal.useModal();
   return (
-    <MsModal
+    <NeoModal
       {...modal.props}
       title={'确认删除实例'}
       footer={
@@ -25,14 +25,14 @@ const MyModal = MsModal.create(() => {
       <p>一些描述...</p>
       <p>一些描述...</p>
       <p>一些描述...</p>
-    </MsModal>
+    </NeoModal>
   );
 });
 
 export default () => {
   return (
     <>
-      <Button onClick={() => MsModal.open(MyModal)}>重写footer</Button>
+      <Button onClick={() => NeoModal.open(MyModal)}>重写footer</Button>
     </>
   );
 };

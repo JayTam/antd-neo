@@ -1,7 +1,7 @@
-import type { ColumnStateListType, MsTableColumnsWithKey } from '../../types';
+import type { ColumnStateListType, NeoTableColumnsWithKey } from '../../types';
 
 export type ColumnSelectProps = {
-  columns?: MsTableColumnsWithKey;
+  columns?: NeoTableColumnsWithKey;
   columnState: ColumnStateListType;
   setColumnState: React.Dispatch<React.SetStateAction<ColumnStateListType>>;
 };

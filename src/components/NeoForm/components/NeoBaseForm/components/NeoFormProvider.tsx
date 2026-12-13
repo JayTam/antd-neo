@@ -1,6 +1,6 @@
 import { useRef } from 'react';
-import type { MsFormProps } from '../../../types';
-import { MsFormContext } from '../../../contexts/form';
+import type { NeoFormProps } from '../../../types';
+import { NeoFormContext } from '../../../contexts/form';
 import { forOwn } from 'lodash-es';
 
 type CollapseRegisterType = Record<
@@ -8,13 +8,13 @@ type CollapseRegisterType = Record<
   { collapse: boolean; setCollapse: React.Dispatch<React.SetStateAction<boolean>> }
 >;
 
-function MsFormProvider<D, P, R>(props: MsFormProps<D, P, R>) {
+function NeoFormProvider<D, P, R>(props: NeoFormProps<D, P, R>) {
   const { rowProps = { gutter: 32 }, valuesNormal, children, getPopupContainer } = props;
 
   const collapseRegisterRef = useRef<CollapseRegisterType>({});
 
   return (
-    <MsFormContext.Provider
+    <NeoFormContext.Provider
       value={{
         openAllCollapse() {
           if (collapseRegisterRef.current) {
@@ -41,8 +41,8 @@ function MsFormProvider<D, P, R>(props: MsFormProps<D, P, R>) {
       }}
     >
       {children}
-    </MsFormContext.Provider>
+    </NeoFormContext.Provider>
   );
 }
 
-export default MsFormProvider;
+export default NeoFormProvider;

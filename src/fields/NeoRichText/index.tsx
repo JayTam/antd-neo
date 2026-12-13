@@ -1,11 +1,11 @@
 import { Skeleton } from 'antd';
 import { forwardRef, lazy, Suspense } from 'react';
-import type { MsRichTextProps, MsRichTextRef } from './types';
+import type { NeoRichTextProps, NeoRichTextRef } from './types';
 
 // 不能放在组件内部，会导致输入时闪现
 const RichText = lazy(() => import('./richText'));
 
-const MsRichTextLazy = forwardRef((props: MsRichTextProps, ref: MsRichTextRef) => {
+const NeoRichTextLazy = forwardRef((props: NeoRichTextProps, ref: NeoRichTextRef) => {
   return (
     <Suspense fallback={<Skeleton.Input style={{ height: 250 }} active block />}>
       <RichText {...props} ref={ref} />
@@ -13,6 +13,6 @@ const MsRichTextLazy = forwardRef((props: MsRichTextProps, ref: MsRichTextRef) =
   );
 });
 
-export default MsRichTextLazy;
+export default NeoRichTextLazy;
 
-export type { MsRichTextProps, MsRichTextRef } from './types';
+export type { NeoRichTextProps, NeoRichTextRef } from './types';

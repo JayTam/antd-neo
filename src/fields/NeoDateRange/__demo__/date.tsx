@@ -2,8 +2,8 @@
  * title: 日
  * description:
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 
 export default () => {
-  return <MsField valueType="dateRange" fieldProps={{ picker: 'date' }} />;
+  return <NeoField valueType="dateRange" fieldProps={{ picker: 'date' }} />;
 };

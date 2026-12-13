@@ -1,5 +1,5 @@
 import { cloneDeep, get, isNil, set } from 'lodash-es';
-import type { MsFormColumns } from '../types';
+import type { NeoFormColumns } from '../types';
 
 /**
  * 转换为原始数据类型
@@ -7,7 +7,7 @@ import type { MsFormColumns } from '../types';
  */
 export const transformPrimitiveType = <D>(
   values: Record<string, any>,
-  columns: MsFormColumns<D>,
+  columns: NeoFormColumns<D>,
 ) => {
   // 需要转换值的 columns
   const _columns = columns
@@ -16,7 +16,7 @@ export const transformPrimitiveType = <D>(
       dataIndex: column.formItemProps?.name ?? column.dataIndex,
       valuePrimitiveType: column.valuePrimitiveType,
       fieldProps: column.fieldProps,
-    })) as MsFormColumns<any>;
+    })) as NeoFormColumns<any>;
 
   const newValues = cloneDeep(values);
 

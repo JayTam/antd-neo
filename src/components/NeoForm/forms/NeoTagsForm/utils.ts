@@ -1,13 +1,13 @@
-import type { MsFormColumns, MsTableColumnType } from '@jaytam/antd-ms';
-import { flatColumnsDeep } from '@jaytam/antd-ms/utils';
+import type { NeoFormColumns, NeoTableColumnType } from 'antd-neo';
+import { flatColumnsDeep } from 'antd-neo/utils';
 import type { FormInstance } from 'antd';
 import type { NamePath } from 'rc-field-form/lib/interface';
 
-export function findDependenciesList(namePath: NamePath, columns: MsFormColumns) {
+export function findDependenciesList(namePath: NamePath, columns: NeoFormColumns) {
   const temp: NamePath[] = [namePath];
   const result: NamePath[] = [namePath];
 
-  const flatColumns = flatColumnsDeep(columns) as MsTableColumnType[];
+  const flatColumns = flatColumnsDeep(columns) as NeoTableColumnType[];
 
   while (temp.length) {
     const np = temp.shift();
@@ -23,7 +23,7 @@ export function findDependenciesList(namePath: NamePath, columns: MsFormColumns)
 
 export function clearValues(
   namePath: NamePath,
-  columns: MsFormColumns,
+  columns: NeoFormColumns,
   form: FormInstance,
   changeConditionsNotSubmitted: boolean = true, // 变更条件不触发请求
 ) {

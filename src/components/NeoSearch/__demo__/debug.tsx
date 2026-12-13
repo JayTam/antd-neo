@@ -4,9 +4,9 @@
  * background: "#f0f3f4"
  * debug: true
  */
-import { MsStatus } from '@jaytam/antd-ms';
+import { NeoStatus } from 'antd-neo';
 import { Col, Row } from 'antd';
-import MsSearch from '../search';
+import NeoSearch from '../search';
 
 type RecordType = { id: number; name: string; network: number; status: string };
 
@@ -20,7 +20,7 @@ type ResType = {
 };
 
 const request = (params: any): Promise<ResType> => {
-  console.log('[MsTable] request params', params);
+  console.log('[NeoTable] request params', params);
   return new Promise((resolve) => {
     setTimeout(() => {
       resolve({
@@ -81,7 +81,7 @@ function InstanceCard(props: { instance: RecordType }) {
         <p>网络类型：{NETWORK_ENUM.get(instance?.network)}</p>
         <Row justify="space-between">
           <div />
-          <MsStatus color={statusEnum.status}>{statusEnum.text}</MsStatus>
+          <NeoStatus color={statusEnum.status}>{statusEnum.text}</NeoStatus>
         </Row>
       </div>
     </Col>
@@ -90,7 +90,7 @@ function InstanceCard(props: { instance: RecordType }) {
 
 export default function App() {
   return (
-    <MsSearch
+    <NeoSearch
       title="搜索"
       request={request}
       columns={[
@@ -119,6 +119,6 @@ export default function App() {
           ))}
         </Row>
       )}
-    </MsSearch>
+    </NeoSearch>
   );
 }

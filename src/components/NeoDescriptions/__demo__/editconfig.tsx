@@ -3,8 +3,8 @@
  * description: 编辑提交之后，使用的乐观UI，先同步编辑值到UI，再重新发起 request （无Loading效果）获取到后端返回值再同步到UI
  * background: "#f0f3f4"
  */
-import type { MsDescriptionsActionType, MsDescriptionsColumns } from '@jaytam/antd-ms';
-import { MsDescriptions } from '@jaytam/antd-ms';
+import type { NeoDescriptionsActionType, NeoDescriptionsColumns } from 'antd-neo';
+import { NeoDescriptions } from 'antd-neo';
 import { useRef } from 'react';
 
 const request = () => {
@@ -41,9 +41,9 @@ const enumRequest = (params: any) => {
 };
 
 export default () => {
-  const actionRef = useRef<MsDescriptionsActionType>(null);
+  const actionRef = useRef<NeoDescriptionsActionType>(null);
 
-  const columns: MsDescriptionsColumns = [
+  const columns: NeoDescriptionsColumns = [
     {
       title: '存储空间',
       dataIndex: 'storage',
@@ -75,7 +75,7 @@ export default () => {
   ];
 
   return (
-    <MsDescriptions
+    <NeoDescriptions
       actionRef={actionRef}
       titleColumn={{ title: '实例名称', dataIndex: 'name', editable: true }}
       request={request}

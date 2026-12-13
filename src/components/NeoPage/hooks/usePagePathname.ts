@@ -1,16 +1,16 @@
-import { getSessionItem, setSessionItem } from '@jaytam/antd-ms/utils';
+import { getSessionItem, setSessionItem } from 'antd-neo/utils';
 import { useDeepCompareEffect } from 'ahooks';
 import { findIndex, flatMapDeep, nth, take } from 'lodash-es';
 import { pathToRegexp } from 'path-to-regexp';
 import { useEffect, useRef, useState } from 'react';
 import * as tmp from 'react-router';
-import MsConfigProvider from '../../MsConfigProvider';
-import MsLayout from '../../MsLayout';
-import type { MsBasePageProps } from '../types';
+import NeoConfigProvider from '../../NeoConfigProvider';
+import NeoLayout from '../../NeoLayout';
+import type { NeoBasePageProps } from '../types';
 
 const rc = tmp as any;
 
-function usePagePathname(props: MsBasePageProps) {
+function usePagePathname(props: NeoBasePageProps) {
   const { pageType } = props ?? {};
 
   // react-router v5
@@ -18,7 +18,7 @@ function usePagePathname(props: MsBasePageProps) {
   // react-router v6
   const navigate = rc.useNavigate?.();
 
-  const { pageAutoBack } = MsConfigProvider.useConfig();
+  const { pageAutoBack } = NeoConfigProvider.useConfig();
 
   // 是否点击了返回按钮
   const isBack = useRef(false);
@@ -30,7 +30,7 @@ function usePagePathname(props: MsBasePageProps) {
 
   const location = rc.useLocation?.();
 
-  const { breadcrumbList, childrenRoutes } = MsLayout.useMsLayout();
+  const { breadcrumbList, childrenRoutes } = NeoLayout.useNeoLayout();
 
   // 当前页面的上级路由
   const parentPathname = nth(breadcrumbList, -2)?.path;
@@ -43,16 +43,16 @@ function usePagePathname(props: MsBasePageProps) {
   useEffect(() => {
     return () => {
       if (pageType === 'page' && pageAutoBack) {
-        const msPageUrlParams = getSessionItem('msPageUrlParams') ?? [];
+        const neoPageUrlParams = getSessionItem('neoPageUrlParams') ?? [];
         const nextPathname = removeFirstSegment(window.location?.pathname);
 
-        const i = findIndex(msPageUrlParams, ['path', nextPathname]);
+        const i = findIndex(neoPageUrlParams, ['path', nextPathname]);
 
         if (i < 0) {
-          sessionStorage.removeItem('msPageUrlParams');
+          sessionStorage.removeItem('neoPageUrlParams');
         } else {
-          const newMsPageParams = take(msPageUrlParams, i);
-          setSessionItem('msPageUrlParams', newMsPageParams);
+          const newNeoPageParams = take(neoPageUrlParams, i);
+          setSessionItem('neoPageUrlParams', newNeoPageParams);
         }
       }
     };
@@ -102,9 +102,9 @@ function usePagePathname(props: MsBasePageProps) {
 
   const back = () => {
     isBack.current = true;
-    const msPageUrlParams = getSessionItem('msPageUrlParams');
+    const neoPageUrlParams = getSessionItem('neoPageUrlParams');
     // 返回到父级页面
-    const parentPage = msPageUrlParams?.find(
+    const parentPage = neoPageUrlParams?.find(
       (item: Record<string, any>) => item?.path === parentPathname,
     );
     routerBack(parentPathname + (parentPage?.params ?? ''));

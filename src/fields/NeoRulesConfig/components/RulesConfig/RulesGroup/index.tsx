@@ -10,7 +10,7 @@ import { type ThandleRules, useHandleRules } from '../../hooks/useHandleRules';
 import type { RcBasicItem } from '..';
 
 import './index.less';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 export type combinatorType = 'and' | 'or';
 
@@ -43,7 +43,7 @@ const RulesGroup: React.FC<
 }) => {
   const [data] = update; //原始数据
   const [combinator, setCombinator] = useState<combinatorType>('and');
-  const { currentLocale, globalLocale } = useLocale('MsRulesConfig');
+  const { currentLocale, globalLocale } = useLocale('NeoRulesConfig');
 
   const { addCondition, setConditionGroup, updateState, items } = useHandleRules({
     initObj,
@@ -88,47 +88,47 @@ const RulesGroup: React.FC<
     if (hideActionsButton || combinatorDisabled) {
       return rule?.rules?.length === 1 || rule?.rules?.length === 0
         ? ''
-        : 'ms-rules-config-selectd-disabled';
+        : 'neo-rules-config-selectd-disabled';
     }
     if (!hideActionsButton && combinator === 'and' && !combinatorDisabled) {
-      return 'ms-rules-config-selectd-and';
+      return 'neo-rules-config-selectd-and';
     }
     if (!hideActionsButton && combinator === 'or' && !combinatorDisabled) {
-      return 'ms-rules-config-selectd-or';
+      return 'neo-rules-config-selectd-or';
     }
     return '';
   }, [hideActionsButton, combinatorDisabled, combinator, rule?.rules?.length]);
 
   const lineBgClass = useMemo(() => {
     if (!hideActionsButton && rule?.rules?.length > 1 && !combinatorDisabled) {
-      if (combinator === 'and') return 'ms-rules-config-lineBg-and';
-      if (combinator === 'or') return 'ms-rules-config-lineBg-or';
+      if (combinator === 'and') return 'neo-rules-config-lineBg-and';
+      if (combinator === 'or') return 'neo-rules-config-lineBg-or';
     }
     if (!hideActionsButton && (rule?.rules?.length === 1 || rule?.rules?.length === 0)) {
-      return 'ms-rules-config-lineBg-transparent';
+      return 'neo-rules-config-lineBg-transparent';
     }
     if (combinatorDisabled && rule?.rules?.length !== 1) {
-      return 'ms-rules-config-lineBg-disabled';
+      return 'neo-rules-config-lineBg-disabled';
     }
     return rule?.rules?.length === 1 || rule?.rules?.length === 0
-      ? 'ms-rules-config-lineBg-transparent'
-      : 'ms-rules-config-lineBg-disabled';
+      ? 'neo-rules-config-lineBg-transparent'
+      : 'neo-rules-config-lineBg-disabled';
   }, [combinator, combinatorDisabled, hideActionsButton, rule?.rules?.length]);
 
   const boxBorderClass = useMemo(() => {
     if (!hideActionsButton && rule?.rules?.length > 1 && !combinatorDisabled) {
-      if (combinator === 'and') return 'ms-rules-config-selectd-border-and';
-      if (combinator === 'or') return 'ms-rules-config-selectd-border-or';
+      if (combinator === 'and') return 'neo-rules-config-selectd-border-and';
+      if (combinator === 'or') return 'neo-rules-config-selectd-border-or';
     }
     if (!hideActionsButton && (rule?.rules?.length === 1 || rule?.rules?.length === 0)) {
-      return 'ms-rules-config-selectd-border-transparent';
+      return 'neo-rules-config-selectd-border-transparent';
     }
     if (combinatorDisabled && rule?.rules?.length !== 1) {
-      return 'ms-rules-config-selectd-border-disabled';
+      return 'neo-rules-config-selectd-border-disabled';
     }
     return rule?.rules?.length === 1 || rule?.rules?.length === 0
-      ? 'ms-rules-config-selectd-border-transparent'
-      : 'ms-rules-config-selectd-border-disabled';
+      ? 'neo-rules-config-selectd-border-transparent'
+      : 'neo-rules-config-selectd-border-disabled';
   }, [combinator, combinatorDisabled, hideActionsButton, rule?.rules?.length]);
 
   const onClick: MenuProps['onClick'] = ({ key }) => {
@@ -141,8 +141,8 @@ const RulesGroup: React.FC<
   };
 
   return (
-    <div className={classNames('ms-rules-config', boxBorderClass)}>
-      <div className="ms-rules-config-group">
+    <div className={classNames('neo-rules-config', boxBorderClass)}>
+      <div className="neo-rules-config-group">
         {((multiple && rulesLength === 0 && groupLength > 0) ||
           (multiple && rulesLength === 0 && groupLength === 0)) &&
           !hideActionsButton && (
@@ -156,11 +156,11 @@ const RulesGroup: React.FC<
             >
               <Dropdown menu={{ items, onClick }}>
                 {conditionRender ? (
-                  <div className="ms-rules-config-custom-node">{conditionRender}</div>
+                  <div className="neo-rules-config-custom-node">{conditionRender}</div>
                 ) : (
                   <Button
                     type="text"
-                    className="ms-rules-config-nr-btn"
+                    className="neo-rules-config-nr-btn"
                     icon={<PlusCircleOutlined />}
                   />
                 )}
@@ -178,7 +178,7 @@ const RulesGroup: React.FC<
                   ) : (
                     <Button
                       type="text"
-                      className="ms-rules-config-del-btn"
+                      className="neo-rules-config-del-btn"
                       icon={<MinusCircleOutlined />}
                     />
                   )}
@@ -189,13 +189,13 @@ const RulesGroup: React.FC<
         {!multiple && rulesLength === 0 && !hideActionsButton && (
           <>
             {conditionRender ? (
-              <div className="ms-rules-config-custom-node" onClick={addCondition}>
+              <div className="neo-rules-config-custom-node" onClick={addCondition}>
                 {conditionRender}
               </div>
             ) : (
               <Button
                 type="text"
-                className="ms-rules-config-nr-btn"
+                className="neo-rules-config-nr-btn"
                 icon={<PlusCircleOutlined />}
                 onClick={addCondition}
               />
@@ -204,10 +204,10 @@ const RulesGroup: React.FC<
         )}
         {children}
       </div>
-      <div className={classNames('ms-rules-config-top-line', lineBgClass)} />
+      <div className={classNames('neo-rules-config-top-line', lineBgClass)} />
       {rule?.rules?.length > 1 && (
         <div
-          className={classNames('ms-rules-config-selectd', boxClassName)}
+          className={classNames('neo-rules-config-selectd', boxClassName)}
           onClick={() => {
             const newCombinator = combinator === 'and' ? 'or' : 'and';
             if (!hideActionsButton && !combinatorDisabled) {
@@ -219,7 +219,7 @@ const RulesGroup: React.FC<
           {combinator === 'and' ? currentLocale.and : currentLocale.or}
         </div>
       )}
-      <div className={classNames('ms-rules-config-bottom-line', lineBgClass)} />
+      <div className={classNames('neo-rules-config-bottom-line', lineBgClass)} />
     </div>
   );
 };

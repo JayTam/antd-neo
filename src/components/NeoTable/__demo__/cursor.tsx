@@ -3,8 +3,8 @@
  * description: paginationType=cursor开启游标分页，配置游标 pagination.pageStartKey 指定游标值字段，上一页（pageType=prev）取当前页第一条作为游标，下一页（pageType=next）取当前页最后一条作为游标
  * background: "#f0f3f4"
  */
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoTable } from 'antd-neo';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
 
 const list = Array(100)
@@ -64,7 +64,7 @@ const request = (params: any) => {
 };
 
 function App() {
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -94,7 +94,7 @@ function App() {
 
   return (
     <>
-      <MsTable
+      <NeoTable
         title="游标分页"
         request={request}
         columns={columns}

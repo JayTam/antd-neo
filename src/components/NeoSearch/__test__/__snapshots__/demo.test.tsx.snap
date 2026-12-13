@@ -1,6 +1,6 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
+exports[`NeoSearch 组件 demo 测试 正确渲染 NeoSearch action.tsx 1`] = `
 <div>
   <div
     class="ant-card css-var-root"
@@ -71,23 +71,23 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-table"
+        class="neo-table"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large css-var-root"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-large css-var-root"
             >
               基础使用
             </h3>
           </div>
         </div>
         <div
-          class="ms-table-filter"
+          class="neo-table-filter"
         >
           <div
             class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top css-var-root"
@@ -106,8 +106,8 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
                   style="padding-inline: 4px;"
                 >
                   <form
-                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var ms-query-form"
-                    id="MsTableForm"
+                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var neo-query-form"
+                    id="NeoTableForm"
                   >
                     <div
                       class="ant-row css-var-root"
@@ -133,17 +133,17 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact ms-select-query"
+                                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact neo-select-query"
                                   >
                                     <div
-                                      class="ant-space-compact ant-input-search css-var-root ms-select-query-search"
+                                      class="ant-space-compact ant-input-search css-var-root neo-select-query-search"
                                     >
                                       <span
                                         class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var ant-input-compact-item ant-input-compact-first-item"
                                       >
                                         <input
                                           class="ant-input"
-                                          id="MsTableForm_name"
+                                          id="NeoTableForm_name"
                                           placeholder="请输入实例名称"
                                           type="search"
                                           value=""
@@ -252,7 +252,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
                                         aria-haspopup="listbox"
                                         autocomplete="new-password"
                                         class="ant-select-input"
-                                        id="MsTableForm_network"
+                                        id="NeoTableForm_network"
                                         role="combobox"
                                         type="text"
                                         value=""
@@ -326,7 +326,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
                                         aria-haspopup="listbox"
                                         autocomplete="new-password"
                                         class="ant-select-input"
-                                        id="MsTableForm_status"
+                                        id="NeoTableForm_status"
                                         role="combobox"
                                         type="text"
                                         value=""
@@ -427,7 +427,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
               style="margin-inline: -6px; row-gap: 12px;"
             />
             <div
-              class="ms-table-content-footer"
+              class="neo-table-content-footer"
             >
               <div
                 class="ant-row ant-row-space-between ant-row-middle css-var-root"
@@ -589,7 +589,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
 </div>
 `;
 
-exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
+exports[`NeoSearch 组件 demo 测试 正确渲染 NeoSearch basic.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -599,23 +599,23 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-table"
+        class="neo-table"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large css-var-root"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-large css-var-root"
             >
               基础使用
             </h3>
           </div>
         </div>
         <div
-          class="ms-table-filter"
+          class="neo-table-filter"
         >
           <div
             class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top css-var-root"
@@ -634,8 +634,8 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
                   style="padding-inline: 4px;"
                 >
                   <form
-                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var ms-query-form"
-                    id="MsTableForm"
+                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var neo-query-form"
+                    id="NeoTableForm"
                   >
                     <div
                       class="ant-row css-var-root"
@@ -661,17 +661,17 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact ms-select-query"
+                                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact neo-select-query"
                                   >
                                     <div
-                                      class="ant-space-compact ant-input-search css-var-root ms-select-query-search"
+                                      class="ant-space-compact ant-input-search css-var-root neo-select-query-search"
                                     >
                                       <span
                                         class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var ant-input-compact-item ant-input-compact-first-item"
                                       >
                                         <input
                                           class="ant-input"
-                                          id="MsTableForm_name"
+                                          id="NeoTableForm_name"
                                           placeholder="请输入实例名称"
                                           type="search"
                                           value=""
@@ -780,7 +780,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
                                         aria-haspopup="listbox"
                                         autocomplete="new-password"
                                         class="ant-select-input"
-                                        id="MsTableForm_network"
+                                        id="NeoTableForm_network"
                                         role="combobox"
                                         type="text"
                                         value=""
@@ -854,7 +854,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
                                         aria-haspopup="listbox"
                                         autocomplete="new-password"
                                         class="ant-select-input"
-                                        id="MsTableForm_status"
+                                        id="NeoTableForm_status"
                                         role="combobox"
                                         type="text"
                                         value=""
@@ -955,7 +955,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
               style="margin-inline: -6px; row-gap: 12px;"
             />
             <div
-              class="ms-table-content-footer"
+              class="neo-table-content-footer"
             >
               <div
                 class="ant-row ant-row-space-between ant-row-middle css-var-root"
@@ -1117,7 +1117,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
 </div>
 `;
 
-exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
+exports[`NeoSearch 组件 demo 测试 正确渲染 NeoSearch layout.tsx 1`] = `
 <div>
   <div
     class="ant-card css-var-root"
@@ -1540,16 +1540,16 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-table"
+        class="neo-table"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large css-var-root"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-large css-var-root"
             >
               搜索布局
             </h3>
@@ -1622,7 +1622,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ms-table-filter"
+          class="neo-table-filter"
         >
           <div
             class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top css-var-root"
@@ -1654,8 +1654,8 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                   style="padding-inline: 4px;"
                 >
                   <form
-                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var ms-query-form"
-                    id="MsTableForm"
+                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var neo-query-form"
+                    id="NeoTableForm"
                   >
                     <div
                       class="ant-row css-var-root"
@@ -1681,17 +1681,17 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact ms-select-query"
+                                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact neo-select-query"
                                   >
                                     <div
-                                      class="ant-space-compact ant-input-search css-var-root ms-select-query-search"
+                                      class="ant-space-compact ant-input-search css-var-root neo-select-query-search"
                                     >
                                       <span
                                         class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var ant-input-compact-item ant-input-compact-first-item"
                                       >
                                         <input
                                           class="ant-input"
-                                          id="MsTableForm_name"
+                                          id="NeoTableForm_name"
                                           placeholder="请输入实例名称"
                                           type="search"
                                           value=""
@@ -1800,7 +1800,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                                         aria-haspopup="listbox"
                                         autocomplete="new-password"
                                         class="ant-select-input"
-                                        id="MsTableForm_network"
+                                        id="NeoTableForm_network"
                                         role="combobox"
                                         type="text"
                                         value=""
@@ -1874,7 +1874,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                                         aria-haspopup="listbox"
                                         autocomplete="new-password"
                                         class="ant-select-input"
-                                        id="MsTableForm_status"
+                                        id="NeoTableForm_status"
                                         role="combobox"
                                         type="text"
                                         value=""
@@ -2031,7 +2031,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
               style="margin-inline: -6px; row-gap: 12px;"
             />
             <div
-              class="ms-table-content-footer"
+              class="neo-table-content-footer"
             >
               <div
                 class="ant-row ant-row-space-between ant-row-middle css-var-root"
@@ -2193,7 +2193,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
 </div>
 `;
 
-exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
+exports[`NeoSearch 组件 demo 测试 正确渲染 NeoSearch loading.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -2203,23 +2203,23 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-table"
+        class="neo-table"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large css-var-root"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-large css-var-root"
             >
               骨架加载
             </h3>
           </div>
         </div>
         <div
-          class="ms-table-filter"
+          class="neo-table-filter"
         >
           <div
             class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top css-var-root"
@@ -2238,8 +2238,8 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
                   style="padding-inline: 4px;"
                 >
                   <form
-                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var ms-query-form"
-                    id="MsTableForm"
+                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var neo-query-form"
+                    id="NeoTableForm"
                   >
                     <div
                       class="ant-row css-var-root"
@@ -2265,17 +2265,17 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact ms-select-query"
+                                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact neo-select-query"
                                   >
                                     <div
-                                      class="ant-space-compact ant-input-search css-var-root ms-select-query-search"
+                                      class="ant-space-compact ant-input-search css-var-root neo-select-query-search"
                                     >
                                       <span
                                         class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var ant-input-compact-item ant-input-compact-first-item"
                                       >
                                         <input
                                           class="ant-input"
-                                          id="MsTableForm_name"
+                                          id="NeoTableForm_name"
                                           placeholder="请输入实例名称"
                                           type="search"
                                           value=""
@@ -2384,7 +2384,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
                                         aria-haspopup="listbox"
                                         autocomplete="new-password"
                                         class="ant-select-input"
-                                        id="MsTableForm_network"
+                                        id="NeoTableForm_network"
                                         role="combobox"
                                         type="text"
                                         value=""
@@ -2458,7 +2458,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
                                         aria-haspopup="listbox"
                                         autocomplete="new-password"
                                         class="ant-select-input"
-                                        id="MsTableForm_status"
+                                        id="NeoTableForm_status"
                                         role="combobox"
                                         type="text"
                                         value=""
@@ -2708,7 +2708,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ms-table-content-footer"
+          class="neo-table-content-footer"
         >
           <div
             class="ant-row ant-row-space-between ant-row-middle css-var-root"
@@ -2868,7 +2868,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
 </div>
 `;
 
-exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
+exports[`NeoSearch 组件 demo 测试 正确渲染 NeoSearch polling.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -2878,23 +2878,23 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-table"
+        class="neo-table"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large css-var-root"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-large css-var-root"
             >
               轮询请求
             </h3>
           </div>
         </div>
         <div
-          class="ms-table-filter"
+          class="neo-table-filter"
         >
           <div
             class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top css-var-root"
@@ -2913,8 +2913,8 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
                   style="padding-inline: 4px;"
                 >
                   <form
-                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var ms-query-form"
-                    id="MsTableForm"
+                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var neo-query-form"
+                    id="NeoTableForm"
                   >
                     <div
                       class="ant-row css-var-root"
@@ -2940,17 +2940,17 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact ms-select-query"
+                                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact neo-select-query"
                                   >
                                     <div
-                                      class="ant-space-compact ant-input-search css-var-root ms-select-query-search"
+                                      class="ant-space-compact ant-input-search css-var-root neo-select-query-search"
                                     >
                                       <span
                                         class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var ant-input-compact-item ant-input-compact-first-item"
                                       >
                                         <input
                                           class="ant-input"
-                                          id="MsTableForm_name"
+                                          id="NeoTableForm_name"
                                           placeholder="请输入实例名称"
                                           type="search"
                                           value=""
@@ -3059,7 +3059,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
                                         aria-haspopup="listbox"
                                         autocomplete="new-password"
                                         class="ant-select-input"
-                                        id="MsTableForm_network"
+                                        id="NeoTableForm_network"
                                         role="combobox"
                                         type="text"
                                         value=""
@@ -3133,7 +3133,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
                                         aria-haspopup="listbox"
                                         autocomplete="new-password"
                                         class="ant-select-input"
-                                        id="MsTableForm_status"
+                                        id="NeoTableForm_status"
                                         role="combobox"
                                         type="text"
                                         value=""
@@ -3234,7 +3234,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
               style="margin-inline: -6px; row-gap: 12px;"
             />
             <div
-              class="ms-table-content-footer"
+              class="neo-table-content-footer"
             >
               <div
                 class="ant-row ant-row-space-between ant-row-middle css-var-root"
@@ -3396,7 +3396,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
 </div>
 `;
 
-exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
+exports[`NeoSearch 组件 demo 测试 正确渲染 NeoSearch type.tsx 1`] = `
 <div>
   <div
     class="ant-card css-var-root"
@@ -3520,23 +3520,23 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-table"
+        class="neo-table"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large css-var-root"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-large css-var-root"
             >
               搜索类型
             </h3>
           </div>
         </div>
         <div
-          class="ms-table-filter"
+          class="neo-table-filter"
         >
           <div
             class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top css-var-root"
@@ -3555,8 +3555,8 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                   style="padding-inline: 4px;"
                 >
                   <form
-                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var ms-query-form"
-                    id="MsTableForm"
+                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var neo-query-form"
+                    id="NeoTableForm"
                   >
                     <div
                       class="ant-row css-var-root"
@@ -3582,11 +3582,11 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact ms-select-query"
+                                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact neo-select-query"
                                   >
                                     <div
-                                      class="ant-select ant-select-outlined ant-select-compact-item ant-select-compact-first-item ms-select-query-select css-var-root ant-select-css-var ant-select-single ant-select-show-arrow"
-                                      data-testid="ms-query-merged-select"
+                                      class="ant-select ant-select-outlined ant-select-compact-item ant-select-compact-first-item neo-select-query-select css-var-root ant-select-css-var ant-select-single ant-select-show-arrow"
+                                      data-testid="neo-query-merged-select"
                                     >
                                       <div
                                         class="ant-select-content ant-select-content-has-value"
@@ -3632,14 +3632,14 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                                       </div>
                                     </div>
                                     <div
-                                      class="ant-space-compact ant-input-search css-var-root ms-select-query-search"
+                                      class="ant-space-compact ant-input-search css-var-root neo-select-query-search"
                                     >
                                       <span
                                         class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var ant-input-compact-item"
                                       >
                                         <input
                                           class="ant-input"
-                                          id="MsTableForm_name"
+                                          id="NeoTableForm_name"
                                           placeholder="请输入实例名称"
                                           type="search"
                                           value=""
@@ -3748,7 +3748,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                                         aria-haspopup="listbox"
                                         autocomplete="new-password"
                                         class="ant-select-input"
-                                        id="MsTableForm_network"
+                                        id="NeoTableForm_network"
                                         role="combobox"
                                         type="text"
                                         value=""
@@ -3822,7 +3822,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                                         aria-haspopup="listbox"
                                         autocomplete="new-password"
                                         class="ant-select-input"
-                                        id="MsTableForm_status"
+                                        id="NeoTableForm_status"
                                         role="combobox"
                                         type="text"
                                         value=""
@@ -3923,7 +3923,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
               style="margin-inline: -6px; row-gap: 12px;"
             />
             <div
-              class="ms-table-content-footer"
+              class="neo-table-content-footer"
             >
               <div
                 class="ant-row ant-row-space-between ant-row-middle css-var-root"

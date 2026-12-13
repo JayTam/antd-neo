@@ -1,15 +1,15 @@
 import { Cascader, Row, Spin } from 'antd';
 import type { DefaultOptionType } from 'antd/es/cascader';
-import type { CascaderProps, MsCascaderRef } from '../types';
-import { useFieldPopupContainer } from '@jaytam/antd-ms/hooks';
+import type { CascaderProps, NeoCascaderRef } from '../types';
+import { useFieldPopupContainer } from 'antd-neo/hooks';
 import { forwardRef } from 'react';
 import cls from 'classnames';
-import useMutipleClearBlur from '../../MsSelect/hooks/useMutipleClearBlur';
+import useMutipleClearBlur from '../../NeoSelect/hooks/useMutipleClearBlur';
 
 const EditCascader = forwardRef(
   (
     props: CascaderProps<DefaultOptionType> & { onRefreshOptions?: () => void },
-    ref: MsCascaderRef,
+    ref: NeoCascaderRef,
   ) => {
     const {
       className,

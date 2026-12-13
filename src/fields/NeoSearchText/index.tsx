@@ -3,16 +3,18 @@ import { forwardRef, type ReactNode } from 'react';
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
 import './index.less';
-import type { MsInputSearchProps, MsInputSearchRef } from './types';
+import type { NeoInputSearchProps, NeoInputSearchRef } from './types';
 
-const MsInputSearch = forwardRef((props: MsInputSearchProps, ref: MsInputSearchRef) => {
+const NeoInputSearch = forwardRef((props: NeoInputSearchProps, ref: NeoInputSearchRef) => {
   const { fieldProps } = props;
 
-  const editDom = <Input.Search ref={ref} allowClear {...fieldProps} className="ms-field-search" />;
+  const editDom = (
+    <Input.Search ref={ref} allowClear {...fieldProps} className="neo-field-search" />
+  );
 
   const readDom = fieldProps?.value as ReactNode;
 
   return useModeRender(props, editDom, readDom);
 });
 
-export default enhanceField(MsInputSearch);
+export default enhanceField(NeoInputSearch);

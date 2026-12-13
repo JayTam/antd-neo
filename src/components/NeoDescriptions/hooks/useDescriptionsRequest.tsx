@@ -2,13 +2,13 @@ import { useControllableValue } from 'ahooks';
 import { isFunction } from 'lodash-es';
 import { useRef, useState } from 'react';
 
-import type { MsFormActionType } from '../../MsForm/types';
-import { useMsPage } from '../../MsPage/contexts/page';
-import type { MsDescriptionsProps } from '../types';
+import type { NeoFormActionType } from '../../NeoForm/types';
+import { useNeoPage } from '../../NeoPage/contexts/page';
+import type { NeoDescriptionsProps } from '../types';
 
-function useDescriptionsRequest<P, R, D>(props: MsDescriptionsProps<P, R, D>) {
+function useDescriptionsRequest<P, R, D>(props: NeoDescriptionsProps<P, R, D>) {
   const { request, params, skipRequest } = props;
-  const formActionRef = useRef<MsFormActionType>(null);
+  const formActionRef = useRef<NeoFormActionType>(null);
 
   const [loading, setLoading] = useControllableValue(props, {
     valuePropName: 'loading',
@@ -16,7 +16,7 @@ function useDescriptionsRequest<P, R, D>(props: MsDescriptionsProps<P, R, D>) {
     defaultValue: isFunction(request),
   });
   const [refreshLoading, setRefreshLoading] = useState(false);
-  const pageContext = useMsPage();
+  const pageContext = useNeoPage();
 
   /**
    * 刷新方法
@@ -32,7 +32,7 @@ function useDescriptionsRequest<P, R, D>(props: MsDescriptionsProps<P, R, D>) {
         setRefreshLoading(false);
       });
     } else {
-      // 当前组件没有request，往上层MsPage，MsSubPage寻找request
+      // 当前组件没有request，往上层NeoPage，NeoSubPage寻找request
       if (pageContext.inPage) {
         pageContext.refresh();
       }

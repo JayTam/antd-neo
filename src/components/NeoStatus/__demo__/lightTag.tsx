@@ -3,67 +3,67 @@
  * description:
  */
 
-import { MsStatus } from '@jaytam/antd-ms';
+import { NeoStatus } from 'antd-neo';
 import { Divider, Space } from 'antd';
 
 export default () => {
   return (
     <>
       <Space wrap>
-        <MsStatus type="lightTag" color="success">
+        <NeoStatus type="lightTag" color="success">
           success
-        </MsStatus>
-        <MsStatus type="lightTag" color="processing">
+        </NeoStatus>
+        <NeoStatus type="lightTag" color="processing">
           processing
-        </MsStatus>
-        <MsStatus type="lightTag" color="error">
+        </NeoStatus>
+        <NeoStatus type="lightTag" color="error">
           error
-        </MsStatus>
-        <MsStatus type="lightTag" color="warning">
+        </NeoStatus>
+        <NeoStatus type="lightTag" color="warning">
           warning
-        </MsStatus>
-        <MsStatus type="lightTag" color="default">
+        </NeoStatus>
+        <NeoStatus type="lightTag" color="default">
           default
-        </MsStatus>
+        </NeoStatus>
       </Space>
       <Divider />
       <Space wrap>
-        <MsStatus type="lightTag" color="red">
+        <NeoStatus type="lightTag" color="red">
           red
-        </MsStatus>
-        <MsStatus type="lightTag" color="coral">
+        </NeoStatus>
+        <NeoStatus type="lightTag" color="coral">
           coral
-        </MsStatus>
-        <MsStatus type="lightTag" color="darkKhaki">
+        </NeoStatus>
+        <NeoStatus type="lightTag" color="darkKhaki">
           darkKhaki
-        </MsStatus>
-        <MsStatus type="lightTag" color="green">
+        </NeoStatus>
+        <NeoStatus type="lightTag" color="green">
           green
-        </MsStatus>
-        <MsStatus type="lightTag" color="royalBlue">
+        </NeoStatus>
+        <NeoStatus type="lightTag" color="royalBlue">
           royalBlue
-        </MsStatus>
-        <MsStatus type="lightTag" color="cadetBlue">
+        </NeoStatus>
+        <NeoStatus type="lightTag" color="cadetBlue">
           cadetBlue
-        </MsStatus>
-        <MsStatus type="lightTag" color="darkGrey">
+        </NeoStatus>
+        <NeoStatus type="lightTag" color="darkGrey">
           darkGrey
-        </MsStatus>
-        <MsStatus type="lightTag" color="steelBlue">
+        </NeoStatus>
+        <NeoStatus type="lightTag" color="steelBlue">
           steelBlue
-        </MsStatus>
-        <MsStatus type="lightTag" color="blueViolet">
+        </NeoStatus>
+        <NeoStatus type="lightTag" color="blueViolet">
           blueViolet
-        </MsStatus>
-        <MsStatus type="lightTag" color="mediumVioletRed">
+        </NeoStatus>
+        <NeoStatus type="lightTag" color="mediumVioletRed">
           mediumVioletRed
-        </MsStatus>
-        <MsStatus type="lightTag" color="yellowGreen">
+        </NeoStatus>
+        <NeoStatus type="lightTag" color="yellowGreen">
           yellowGreen
-        </MsStatus>
-        <MsStatus type="lightTag" color="darkBlue">
+        </NeoStatus>
+        <NeoStatus type="lightTag" color="darkBlue">
           darkBlue
-        </MsStatus>
+        </NeoStatus>
       </Space>
     </>
   );

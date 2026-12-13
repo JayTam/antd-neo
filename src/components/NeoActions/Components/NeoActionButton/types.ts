@@ -1,7 +1,7 @@
 import type { ButtonProps, PopconfirmProps, PopoverProps, TooltipProps } from 'antd';
 import type React from 'react';
 
-export type MsActionButtonProps = {
+export type NeoActionButtonProps = {
   children?: React.ReactNode;
   /** 常规的 tooltip 提示 */
   tooltip?: TooltipProps['title'];

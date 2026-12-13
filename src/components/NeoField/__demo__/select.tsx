@@ -2,7 +2,7 @@
  * title: 选择组件
  * description:
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 import { useState } from 'react';
 
 const enumRequest = (params: any) => {
@@ -25,7 +25,7 @@ export default () => {
   const [state, setState] = useState<string>();
 
   return (
-    <MsField
+    <NeoField
       valueType="select"
       request={enumRequest}
       fieldProps={{

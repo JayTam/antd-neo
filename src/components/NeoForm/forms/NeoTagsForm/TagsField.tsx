@@ -1,22 +1,22 @@
 import { CloseOutlined } from '@ant-design/icons';
 
-import type { MsFormColumns, MsFormColumnType, MsTableColumnType } from '@jaytam/antd-ms';
+import type { NeoFormColumns, NeoFormColumnType, NeoTableColumnType } from 'antd-neo';
 import type { FormInstance } from 'antd';
 import { Col, Tooltip } from 'antd';
 import { get, isFunction, isNil, omit } from 'lodash-es';
 
-import MsField from '../../../MsField';
+import NeoField from '../../../NeoField';
 import { clearValues } from './utils';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
-type TagsFieldProps = Omit<MsFormColumnType, 'columns' | 'valueType'> &
-  Pick<MsTableColumnType, 'splitFilterTags'> & {
+type TagsFieldProps = Omit<NeoFormColumnType, 'columns' | 'valueType'> &
+  Pick<NeoTableColumnType, 'splitFilterTags'> & {
     valueType?: any;
     value?: any;
     onChange?: any;
     query?: Record<string, any>;
     form: FormInstance;
-    columns: MsFormColumns;
+    columns: NeoFormColumns;
     hideCloseIcon?: boolean;
     // 视图组件需要,勿删
     onDelete?: () => void;
@@ -69,9 +69,9 @@ function CommonTagsField(props: TagsFieldProps) {
     onDelete,
   } = props;
 
-  const msFieldProps = isFunction(fieldProps) ? fieldProps(form) : fieldProps;
+  const neoFieldProps = isFunction(fieldProps) ? fieldProps(form) : fieldProps;
 
-  const { currentLocale } = useLocale('MsForm');
+  const { currentLocale } = useLocale('NeoForm');
 
   /** 当前字段值 */
   const value = get(query, dataIndex ?? []);
@@ -89,21 +89,21 @@ function CommonTagsField(props: TagsFieldProps) {
 
     return list?.map((item: any, index: number) => (
       <Col key={index}>
-        <div className="ms-tags-form-item">
-          <span className="ms-tags-form-item-label">{title}</span>
-          <div className="ms-tags-form-item-value">
-            <MsField
+        <div className="neo-tags-form-item">
+          <span className="neo-tags-form-item-label">{title}</span>
+          <div className="neo-tags-form-item-value">
+            <NeoField
               {...omit(props, OMIT_KEYS)}
               value={item}
               // @ts-ignore
               params={isFunction(params) ? params(form) : params}
-              fieldProps={msFieldProps}
+              fieldProps={neoFieldProps}
               _disableStatus={true}
             />
           </div>
           {hideCloseIcon ? (
             <Tooltip title={currentLocale.requireNoDel}>
-              <CloseOutlined disabled className="ms-tags-form-item-icon disabled" />
+              <CloseOutlined disabled className="neo-tags-form-item-icon disabled" />
             </Tooltip>
           ) : (
             <CloseOutlined
@@ -111,7 +111,7 @@ function CommonTagsField(props: TagsFieldProps) {
                 handleClearItem(index);
                 onDelete?.();
               }}
-              className="ms-tags-form-item-icon"
+              className="neo-tags-form-item-icon"
             />
           )}
         </div>
@@ -120,15 +120,15 @@ function CommonTagsField(props: TagsFieldProps) {
   }
 
   return (
-    <div className="ms-tags-form-item">
-      <span className="ms-tags-form-item-label">{title}</span>
-      <div className="ms-tags-form-item-value">
-        <MsField
+    <div className="neo-tags-form-item">
+      <span className="neo-tags-form-item-label">{title}</span>
+      <div className="neo-tags-form-item-value">
+        <NeoField
           {...omit(props, OMIT_KEYS)}
           value={value}
           // @ts-ignore
           params={isFunction(params) ? params(form) : params}
-          fieldProps={msFieldProps}
+          fieldProps={neoFieldProps}
           _disableStatus={true}
         />
       </div>
@@ -138,7 +138,7 @@ function CommonTagsField(props: TagsFieldProps) {
             clearValues(dataIndex, columns, form);
             onDelete?.();
           }}
-          className="ms-tags-form-item-icon"
+          className="neo-tags-form-item-icon"
         />
       )}
     </div>

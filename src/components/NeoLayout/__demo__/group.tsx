@@ -3,12 +3,12 @@
  * iframe: 600
  */
 
-import type { MsLayoutRoutes } from '@jaytam/antd-ms';
-import { MsLayout } from '@jaytam/antd-ms';
+import type { NeoLayoutRoutes } from 'antd-neo';
+import { NeoLayout } from 'antd-neo';
 import { Card } from 'antd';
 
 export default () => {
-  const routes: MsLayoutRoutes = [
+  const routes: NeoLayoutRoutes = [
     {
       path: '/',
       redirect: '/~demos/mslayout-demo-roles',
@@ -80,7 +80,7 @@ export default () => {
 
   return (
     <div style={{ position: 'relative' }}>
-      <MsLayout
+      <NeoLayout
         routes={routes}
         title="专有网络VPC"
         onClick={(e) => {
@@ -91,7 +91,7 @@ export default () => {
         }}
       >
         <Card style={{ height: '500px' }}>我是内容渲染区域</Card>
-      </MsLayout>
+      </NeoLayout>
     </div>
   );
 };

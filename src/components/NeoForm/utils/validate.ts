@@ -1,16 +1,16 @@
-import type { MsFormColumns, MsFormColumnType, MsTableColumnType } from '@jaytam/antd-ms';
-import { flatColumnsDeep } from '@jaytam/antd-ms/utils';
+import type { NeoFormColumns, NeoFormColumnType, NeoTableColumnType } from 'antd-neo';
+import { flatColumnsDeep } from 'antd-neo/utils';
 import type { FormInstance, FormItemProps } from 'antd';
 import { isArray, isFunction, isNil } from 'lodash-es';
 import { SELECT_VALUE_TYPES } from '../constants';
-import type { LocaleType } from '@jaytam/antd-ms/locale';
+import type { LocaleType } from 'antd-neo/locale';
 
 /**
  * 从 schema 解析 NamePath 列表
  * @param schemas
  * @returns
  */
-export function resolveNamePathList(columns: MsFormColumns) {
+export function resolveNamePathList(columns: NeoFormColumns) {
   return flatColumnsDeep(columns)
     .filter((column) => {
       if (isNil(column.dataIndex)) {
@@ -39,7 +39,7 @@ export function resolveNamePathList(columns: MsFormColumns) {
  */
 export function resolveRules<D>(
   rules: FormItemProps['rules'],
-  column: MsFormColumnType<D>,
+  column: NeoFormColumnType<D>,
   locale: LocaleType,
 ) {
   const valueType = column.valueType ?? 'text';
@@ -51,9 +51,9 @@ export function resolveRules<D>(
     if (rule.required) {
       if (isNil(rule.message)) {
         if (SELECT_VALUE_TYPES.includes(valueType)) {
-          return { ...rule, message: locale.MsForm.pleaseSelect + column.title };
+          return { ...rule, message: locale.NeoForm.pleaseSelect + column.title };
         } else {
-          return { ...rule, message: locale.MsForm.pleaseInput + column.title };
+          return { ...rule, message: locale.NeoForm.pleaseInput + column.title };
         }
       }
     }
@@ -67,7 +67,7 @@ export function resolveRules<D>(
  * @param form
  * @returns
  */
-export function isRequired(column: MsFormColumnType | MsTableColumnType, form: FormInstance) {
+export function isRequired(column: NeoFormColumnType | NeoTableColumnType, form: FormInstance) {
   const formItemProps = isFunction(column.formItemProps)
     ? column.formItemProps?.(form)
     : column.formItemProps ?? {};

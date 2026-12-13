@@ -5,9 +5,9 @@ import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
 import Ip from './ip';
 
-import type { MsIpProps, MsIpRef } from './types';
+import type { NeoIpProps, NeoIpRef } from './types';
 
-const MsIp = forwardRef((props: MsIpProps, ref: Ref<MsIpRef>) => {
+const NeoIp = forwardRef((props: NeoIpProps, ref: Ref<NeoIpRef>) => {
   const { fieldProps } = props;
 
   const editDom = <Ip ref={ref} {...fieldProps} />;
@@ -17,6 +17,6 @@ const MsIp = forwardRef((props: MsIpProps, ref: Ref<MsIpRef>) => {
   return useModeRender(props, editDom, readDom);
 });
 
-export default enhanceField(MsIp);
+export default enhanceField(NeoIp);
 
-export type { MsIpProps, MsIpRef };
+export type { NeoIpProps, NeoIpRef };

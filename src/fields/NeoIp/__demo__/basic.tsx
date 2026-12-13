@@ -2,7 +2,7 @@
  * title: 基本使用
  * description:
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 import { useState } from 'react';
 
 export default () => {
@@ -10,7 +10,7 @@ export default () => {
 
   return (
     <>
-      <MsField
+      <NeoField
         valueType="ip"
         fieldProps={{
           value: state,

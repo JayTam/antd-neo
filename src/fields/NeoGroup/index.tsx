@@ -1,4 +1,4 @@
-import { ModeContext, useFieldModeContext } from '@jaytam/antd-ms/components/MsForm/contexts/mode';
+import { ModeContext, useFieldModeContext } from 'antd-neo/components/NeoForm/contexts/mode';
 import { Row } from 'antd';
 import cls from 'classnames';
 import { isNil } from 'lodash-es';
@@ -8,21 +8,21 @@ import enhanceField from '../enhanceField';
 import GroupContainer from './components/GroupContainer';
 import GroupTitle from './components/GroupTitle';
 import './index.less';
-import type { MsGroupProps } from './types';
-import { useMsFormContext } from '@jaytam/antd-ms/components/MsForm/contexts/form';
+import type { NeoGroupProps } from './types';
+import { useNeoFormContext } from 'antd-neo/components/NeoForm/contexts/form';
 
-const MsGroup = forwardRef((props: MsGroupProps, ref: Ref<HTMLDivElement>) => {
+const NeoGroup = forwardRef((props: NeoGroupProps, ref: Ref<HTMLDivElement>) => {
   const { title, tooltip, children, fieldProps = {} } = props;
   const { id, titleType, style, className, contentClassName, contentStyle, containerType, extra } =
     fieldProps;
 
-  const formContext = useMsFormContext();
+  const formContext = useNeoFormContext();
   const modeContext = useFieldModeContext(props);
 
   const containerClassName = useMemo(() => {
     if (isNil(containerType)) return;
-    if (containerType === 'background') return 'ms-group-background';
-    if (containerType === 'line') return 'ms-group-line';
+    if (containerType === 'background') return 'neo-group-background';
+    if (containerType === 'line') return 'neo-group-line';
   }, [containerType]);
 
   const titleNode = (
@@ -30,7 +30,7 @@ const MsGroup = forwardRef((props: MsGroupProps, ref: Ref<HTMLDivElement>) => {
   );
 
   const contentNode = (
-    <div className={cls('ms-group-content', contentClassName)} style={contentStyle}>
+    <div className={cls('neo-group-content', contentClassName)} style={contentStyle}>
       <Row {...formContext.rowProps}>{children}</Row>
     </div>
   );
@@ -40,7 +40,7 @@ const MsGroup = forwardRef((props: MsGroupProps, ref: Ref<HTMLDivElement>) => {
     <ModeContext.Provider value={modeContext}>
       <div
         id={id}
-        className={cls('ms-group', containerClassName, className)}
+        className={cls('neo-group', containerClassName, className)}
         ref={ref}
         style={style}
       >
@@ -50,4 +50,4 @@ const MsGroup = forwardRef((props: MsGroupProps, ref: Ref<HTMLDivElement>) => {
   );
 });
 
-export default enhanceField(MsGroup);
+export default enhanceField(NeoGroup);

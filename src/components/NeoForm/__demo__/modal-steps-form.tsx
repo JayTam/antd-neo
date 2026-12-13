@@ -2,7 +2,7 @@
  * title: 弹窗分步表单-ModalStepsForm
  * description:
  */
-import { MsForm, MsModal } from '@jaytam/antd-ms';
+import { NeoForm, NeoModal } from 'antd-neo';
 import { Button } from 'antd';
 
 const sleep = (time = 2000) => new Promise((resolve) => setTimeout(() => resolve(null), time));
@@ -18,10 +18,10 @@ const request = async () => {
   };
 };
 
-const NetworkModal = MsModal.create((props: { name: string }) => {
+const NetworkModal = NeoModal.create((props: { name: string }) => {
   const { name } = props;
 
-  const modal = MsModal.useModal();
+  const modal = NeoModal.useModal();
 
   const onFinish = async (values: any) => {
     await sleep();
@@ -29,7 +29,7 @@ const NetworkModal = MsModal.create((props: { name: string }) => {
   };
 
   return (
-    <MsForm
+    <NeoForm
       title={name}
       request={request}
       formType="ModalStepsForm"
@@ -84,7 +84,7 @@ const NetworkModal = MsModal.create((props: { name: string }) => {
 
 export default () => {
   const openModal = () => {
-    MsModal.open(NetworkModal, { name: 'ECS-0001' }).then(console.log);
+    NeoModal.open(NetworkModal, { name: 'ECS-0001' }).then(console.log);
   };
 
   return <Button onClick={openModal}>打开弹窗</Button>;

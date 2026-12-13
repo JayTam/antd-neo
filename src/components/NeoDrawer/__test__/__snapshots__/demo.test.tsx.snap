@@ -1,6 +1,6 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer basic.tsx 1`] = `
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer basic.tsx 1`] = `
 <div>
   <button
     class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
@@ -13,7 +13,7 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer basic.tsx 1`] = `
 </div>
 `;
 
-exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer dual.tsx 1`] = `
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer dual.tsx 1`] = `
 <div>
   <button
     class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
@@ -26,7 +26,7 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer dual.tsx 1`] = `
 </div>
 `;
 
-exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer handler.tsx 1`] = `
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer handler.tsx 1`] = `
 <div>
   <div
     class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
@@ -59,7 +59,7 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer handler.tsx 1`] = `
 </div>
 `;
 
-exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer loading.tsx 1`] = `
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer loading.tsx 1`] = `
 <div>
   <button
     class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
@@ -72,7 +72,7 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer loading.tsx 1`] = `
 </div>
 `;
 
-exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer promise.tsx 1`] = `
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer promise.tsx 1`] = `
 <div>
   <div
     class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
@@ -105,7 +105,7 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer promise.tsx 1`] = `
 </div>
 `;
 
-exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer self.tsx 1`] = `
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer self.tsx 1`] = `
 <div>
   <button
     class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
@@ -118,7 +118,7 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer self.tsx 1`] = `
 </div>
 `;
 
-exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer size.tsx 1`] = `
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer size.tsx 1`] = `
 <div>
   <div
     class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
@@ -175,7 +175,7 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer size.tsx 1`] = `
 </div>
 `;
 
-exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer switch.tsx 1`] = `
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer switch.tsx 1`] = `
 <div>
   <button
     class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
@@ -188,7 +188,7 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer switch.tsx 1`] = `
 </div>
 `;
 
-exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer three.tsx 1`] = `
+exports[`NeoDrawer 组件 demo 测试 正确渲染 NeoDrawer three.tsx 1`] = `
 <div>
   <button
     class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"

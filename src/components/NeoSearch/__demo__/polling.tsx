@@ -3,7 +3,7 @@
  * description:
  * background: "#f0f3f4"
  */
-import { MsSearch, MsStatus } from '@jaytam/antd-ms';
+import { NeoSearch, NeoStatus } from 'antd-neo';
 import { Col, Row } from 'antd';
 
 interface ResType {
@@ -16,7 +16,7 @@ interface ResType {
 }
 
 const request = (params: any): Promise<ResType> => {
-  console.log('[MsSearch] request params', params);
+  console.log('[NeoSearch] request params', params);
   const data = Array.from(Array(12))
     .fill({
       id: 1,
@@ -79,7 +79,7 @@ function InstanceCard(props: any) {
         <p>网络类型：{NETWORK_ENUM.get(instance?.network)}</p>
         <Row justify="space-between">
           <div />
-          <MsStatus color={statusEnum.status}>{statusEnum.text}</MsStatus>
+          <NeoStatus color={statusEnum.status}>{statusEnum.text}</NeoStatus>
         </Row>
       </div>
     </Col>
@@ -88,7 +88,7 @@ function InstanceCard(props: any) {
 
 export default function App() {
   return (
-    <MsSearch
+    <NeoSearch
       title="轮询请求"
       request={request}
       columns={[
@@ -118,6 +118,6 @@ export default function App() {
           ))}
         </Row>
       )}
-    </MsSearch>
+    </NeoSearch>
   );
 }

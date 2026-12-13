@@ -2,8 +2,8 @@
  * title: 表格查询使用
  * description: 当在表格查询条件中使用要输入新增选项时，可在表格上设置 debounceTime 来处理输入变化导致频繁调接口的次数
  */
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoTable } from 'antd-neo';
 
 const request = () => {
   const data = [
@@ -40,7 +40,7 @@ const request = () => {
 };
 
 function App() {
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     // 主机拥有者
     {
       title: '主机拥有者',
@@ -61,7 +61,7 @@ function App() {
   ];
 
   return (
-    <MsTable
+    <NeoTable
       noCard
       search={{ filterType: 'query-filter' }}
       request={request}

@@ -1,19 +1,19 @@
-import type { MsFormColumns, MsTableProps } from '@jaytam/antd-ms';
-import MsTagsForm from '@jaytam/antd-ms/components/MsForm/forms/MsTagsForm';
-import type { MsQueryFormProps } from '@jaytam/antd-ms/components/MsForm/forms/MsQueryForm/types';
-import { needSubmitForm } from '@jaytam/antd-ms/components/MsTable/utils';
+import type { NeoFormColumns, NeoTableProps } from 'antd-neo';
+import NeoTagsForm from 'antd-neo/components/NeoForm/forms/NeoTagsForm';
+import type { NeoQueryFormProps } from 'antd-neo/components/NeoForm/forms/NeoQueryForm/types';
+import { needSubmitForm } from 'antd-neo/components/NeoTable/utils';
 import { useMount } from 'ahooks';
 import { Form } from 'antd';
 import { useMemo } from 'react';
-import type { MsTableFormExtraProps } from '../../types';
+import type { NeoTableFormExtraProps } from '../../types';
 import { resolveFilterColumns } from '../../utils';
 
-type MsTableQueryFilterTagsFormProps<P, R, D> = Omit<MsQueryFormProps<P, R, D>, 'columns'> & {
-  columns?: MsTableProps<P, R, D>['columns'];
-  extraProps?: MsTableFormExtraProps<P, R, D>;
+type NeoTableQueryFilterTagsFormProps<P, R, D> = Omit<NeoQueryFormProps<P, R, D>, 'columns'> & {
+  columns?: NeoTableProps<P, R, D>['columns'];
+  extraProps?: NeoTableFormExtraProps<P, R, D>;
 };
 
-function MsTableQueryFilterTagsForm<P, R, D>(props: MsTableQueryFilterTagsFormProps<P, R, D>) {
+function NeoTableQueryFilterTagsForm<P, R, D>(props: NeoTableQueryFilterTagsFormProps<P, R, D>) {
   const { form: formInstance, columns = [], extraProps = {}, ...formProps } = props;
   const { searchConfig, mountInitialValues, query } = extraProps;
 
@@ -35,11 +35,11 @@ function MsTableQueryFilterTagsForm<P, R, D>(props: MsTableQueryFilterTagsFormPr
     const queryLength =
       mergeInputColumns.length === 0 ? QUERY_LIMIT : QUERY_LIMIT + mergeInputColumns.length - 1;
 
-    return searchColumns.filter((column, index) => index < queryLength) as MsFormColumns;
+    return searchColumns.filter((column, index) => index < queryLength) as NeoFormColumns;
   }, [QUERY_LIMIT, searchColumns]);
 
   /**
-   * 针对MsQueryForm中的选择类组件值改变就触发表单提交
+   * 针对NeoQueryForm中的选择类组件值改变就触发表单提交
    * 注意大坑：antd中一个form绑定多个Form，只有最有一个Form才能触发onValuesChange
    */
   const handleValuesChange = (changedValues: any, values: any) => {
@@ -56,7 +56,7 @@ function MsTableQueryFilterTagsForm<P, R, D>(props: MsTableQueryFilterTagsFormPr
   });
 
   return (
-    <MsTagsForm
+    <NeoTagsForm
       {...formProps}
       form={form}
       initialValues={undefined}
@@ -72,4 +72,4 @@ function MsTableQueryFilterTagsForm<P, R, D>(props: MsTableQueryFilterTagsFormPr
   );
 }
 
-export default MsTableQueryFilterTagsForm;
+export default NeoTableQueryFilterTagsForm;

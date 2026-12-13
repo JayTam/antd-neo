@@ -2,8 +2,8 @@
  * title: 动态校验
  * description:
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsForm } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { NeoForm } from 'antd-neo';
 
 const SELECT_ENUM = {
   v4: 'IPV4',
@@ -20,7 +20,7 @@ export default () => {
     console.log('submit', values);
   };
 
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: 'IP类型',
       dataIndex: 'type',
@@ -76,5 +76,5 @@ export default () => {
     },
   ];
 
-  return <MsForm onFinish={onFinish} columns={columns} />;
+  return <NeoForm onFinish={onFinish} columns={columns} />;
 };

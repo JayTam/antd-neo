@@ -2,7 +2,7 @@
  * title: 列唯一校验
  * description:
  */
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoForm } from 'antd-neo';
 import { Form } from 'antd';
 
 export default () => {
@@ -15,7 +15,7 @@ export default () => {
 
   return (
     <>
-      <MsForm
+      <NeoForm
         form={form}
         onFinish={onFinish}
         labelCol={{ span: 4 }}

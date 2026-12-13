@@ -19,32 +19,32 @@ NeoLayout（顶部全局导航栏 + 左侧可折叠业务菜单）
       └── 数据主体（NeoTable 表格 + 末列 NeoActions / NeoForm 表单 / NeoDescriptions 详情）
 ```
 
-- **全局壳层（[`NeoLayout`](/components/ms-layout)）**：固定顶栏 + 左侧导航形成稳定「L 形」视觉锚点，切换子页面时仅刷新右侧内容区。
-- **页面容器（[`NeoPage`](/components/ms-page)）**：统一承载返回按钮、面包屑、主标题与页头 Tab，避免各业务线自行拼接五花八门的页头间距。
-- **标题层次（[`NeoTitle`](/components/ms-title)）**：用于划分表单或详情页内部的逻辑分组，配合 `16px / 24px` 留白建立清晰阅读节奏。
+- **全局壳层（[`NeoLayout`](/components/neo-layout)）**：固定顶栏 + 左侧导航形成稳定「L 形」视觉锚点，切换子页面时仅刷新右侧内容区。
+- **页面容器（[`NeoPage`](/components/neo-page)）**：统一承载返回按钮、面包屑、主标题与页头 Tab，避免各业务线自行拼接五花八门的页头间距。
+- **标题层次（[`NeoTitle`](/components/neo-title)）**：用于划分表单或详情页内部的逻辑分组，配合 `16px / 24px` 留白建立清晰阅读节奏。
 
 ## 2. 效率原则：让高频操作零思考
 
 - **主操作位置唯一**：列表页的「新建 / 创建」主按钮固定位于工具栏左侧或页头右侧，一个视图中**只保留一个 Primary 实心蓝色按钮**，其余操作使用次级按钮或链接。
-- **表格操作列收敛（[`NeoActions`](/components/ms-actions)）**：表格最后一列的操作按钮默认最多外露 **2–3 个**高频动作（如「详情」「编辑」「删除」），超出部分由 `NeoActions` 自动折叠进「更多」下拉菜单，避免操作列撑宽挤压核心数据。
-- **一键复制与省略提示（[`NeoCopy`](/components/ms-copy)）**：实例 ID、IP 地址、密钥等高频复制字段统一启用 `copyable`，长文本列开启 `ellipsis` 悬浮提示，不破坏行高对齐。
+- **表格操作列收敛（[`NeoActions`](/components/neo-actions)）**：表格最后一列的操作按钮默认最多外露 **2–3 个**高频动作（如「详情」「编辑」「删除」），超出部分由 `NeoActions` 自动折叠进「更多」下拉菜单，避免操作列撑宽挤压核心数据。
+- **一键复制与省略提示（[`NeoCopy`](/components/neo-copy)）**：实例 ID、IP 地址、密钥等高频复制字段统一启用 `copyable`，长文本列开启 `ellipsis` 悬浮提示，不破坏行高对齐。
 
 ## 3. 一致性原则：三端同源的数据表达
 
 同一个业务概念在列表、筛选、表单与详情中必须保持相同的命名、格式与色彩语义：
 
-- **状态表达统一使用 [`NeoStatus`](/components/ms-status)**：用「色点 + 简短动词/状态词」呈现（如 `● 运行中`、`● 扩容中`、`● 启动失败`），避免有的页面写「正常」、有的页面写「在线」、有的页面用文字颜色硬编码。
+- **状态表达统一使用 [`NeoStatus`](/components/neo-status)**：用「色点 + 简短动词/状态词」呈现（如 `● 运行中`、`● 扩容中`、`● 启动失败`），避免有的页面写「正常」、有的页面写「在线」、有的页面用文字颜色硬编码。
 - **同源字段契约**：将字段定义收敛到共享的 `columns.ts`，确保同一字段在 `NeoTable`、`NeoForm` 与 `NeoDescriptions` 中共享相同的标签名、选项枚举与格式化逻辑。
-- **空状态统一使用 [`NeoEmpty`](/components/ms-empty)**：无数据、筛选无结果与无权限场景应给出明确引导文案，而非留白或只显示「暂无数据」。
+- **空状态统一使用 [`NeoEmpty`](/components/neo-empty)**：无数据、筛选无结果与无权限场景应给出明确引导文案，而非留白或只显示「暂无数据」。
 
 ## 4. 反馈原则：过程可见、结果明确
 
-- **异步过程反馈**：点击提交、刷新或删除按钮时，由 [`NeoForm`](/components/ms-form) / [`NeoActions`](/components/ms-actions) / [`NeoModal`](/components/ms-modal) / [`NeoDrawer`](/components/ms-drawer) 自动接管 `Promise` 态下的 `loading`，防止用户重复点击。
+- **异步过程反馈**：点击提交、刷新或删除按钮时，由 [`NeoForm`](/components/neo-form) / [`NeoActions`](/components/neo-actions) / [`NeoModal`](/components/neo-modal) / [`NeoDrawer`](/components/neo-drawer) 自动接管 `Promise` 态下的 `loading`，防止用户重复点击。
 - **轻量结果提示**：普通保存、复制、状态切换使用轻量 `message` 反馈（2–3 秒自动消失）；涉及批量任务失败详情等需要留存阅读的结果，使用 `notification` 展示。
 - **导航与加载平滑过渡**：页面切换与异步请求期间通过骨架屏与顶部进度条保持布局稳定，避免整页白屏跳动。
 
 ## 5. 容错原则：高危操作必须有护栏
 
-- **破坏性操作二次确认（[`NeoConfirm`](/components/ms-confirm)）**：删除、停机、重置密钥等不可逆操作**必须**通过 `NeoConfirm`（或 `NeoActions` 内置 `confirm` 配置）拦截，明确告知影响对象与后果，并将确认按钮标记为危险态（`danger`）。
+- **破坏性操作二次确认（[`NeoConfirm`](/components/neo-confirm)）**：删除、停机、重置密钥等不可逆操作**必须**通过 `NeoConfirm`（或 `NeoActions` 内置 `confirm` 配置）拦截，明确告知影响对象与后果，并将确认按钮标记为危险态（`danger`）。
 - **表单即时校验与可恢复**：必填项与格式校验（如 `valueType: 'ip'` 网段校验）在失焦或提交时精确高亮到对应字段并给出可执行修正建议，绝不清空用户已填写内容。
 - **筛选状态可回溯**：`NeoTable` 默认将查询条件同步至 URL 参数，用户进入详情页后点击返回，或直接刷新浏览器，原有筛选与分页上下文完整保留。

@@ -2,7 +2,7 @@ import { Form } from 'antd';
 import { isEmpty, isFunction, isNil, omit } from 'lodash-es';
 import { useEffect, useImperativeHandle, useRef, useState } from 'react';
 
-import { MsField } from '../../../../index';
+import { NeoField } from '../../../../index';
 import {
   INPUT_PLACEHOLDER_VALUE_TYPES,
   SELECT_PLACEHOLDER_VALUE_TYPES,
@@ -10,10 +10,10 @@ import {
 } from '../../../constants';
 import { mapSelectMode, mapValueType } from '../utils';
 
-import type { MsAggrFieldProps } from './types';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import type { NeoAggrFieldProps } from './types';
+import { useLocale } from 'antd-neo/locale';
 
-function MsAggrField(props: MsAggrFieldProps) {
+function NeoAggrField(props: NeoAggrFieldProps) {
   const {
     form,
     title,
@@ -25,7 +25,7 @@ function MsAggrField(props: MsAggrFieldProps) {
 
   const [value, setValue] = useState<any>();
   const ref = useRef<any>(null);
-  const { currentLocale } = useLocale('MsForm');
+  const { currentLocale } = useLocale('NeoForm');
 
   const NAME_PATH = props.dataIndex;
   const formContext = Form.useFormInstance();
@@ -153,7 +153,7 @@ function MsAggrField(props: MsAggrFieldProps) {
   }));
 
   return (
-    <MsField
+    <NeoField
       {...(props as any)}
       value={value}
       onChange={handleChange as any}
@@ -164,4 +164,4 @@ function MsAggrField(props: MsAggrFieldProps) {
   );
 }
 
-export default MsAggrField;
+export default NeoAggrField;

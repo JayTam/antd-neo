@@ -2,12 +2,12 @@
  * title: 两栏布局弹窗
  * description:
  */
-import { MsForm, MsModal, MsRichText, setField } from '@jaytam/antd-ms';
+import { NeoForm, NeoModal, NeoRichText, setField } from 'antd-neo';
 import { Button, Form, Space } from 'antd';
-setField('richText', MsRichText);
+setField('richText', NeoRichText);
 
-const MyModal = MsModal.create(() => {
-  const modal = MsModal.useModal();
+const MyModal = NeoModal.create(() => {
+  const modal = NeoModal.useModal();
   const [form] = Form.useForm();
 
   const handleFinish = async (values: any) => {
@@ -15,7 +15,7 @@ const MyModal = MsModal.create(() => {
   };
 
   return (
-    <MsModal
+    <NeoModal
       {...modal.props}
       type="dual-column"
       title="评审纪要"
@@ -29,8 +29,8 @@ const MyModal = MsModal.create(() => {
         </Space>
       }
       rightContentRender={
-        <div className="ms-demo-left-content">
-          <MsForm
+        <div className="neo-demo-left-content">
+          <NeoForm
             noCard
             onFinish={handleFinish}
             form={form}
@@ -79,7 +79,7 @@ const MyModal = MsModal.create(() => {
         </div>
       }
     >
-      <MsForm
+      <NeoForm
         noCard
         onFinish={handleFinish}
         form={form}
@@ -129,14 +129,14 @@ const MyModal = MsModal.create(() => {
         ]}
         submitter={{ render: () => undefined }}
       />
-    </MsModal>
+    </NeoModal>
   );
 });
 
 export default () => {
   return (
     <>
-      <Button onClick={() => MsModal.open(MyModal)}>打开</Button>
+      <Button onClick={() => NeoModal.open(MyModal)}>打开</Button>
     </>
   );
 };

@@ -1,6 +1,6 @@
 import React, { useContext } from 'react';
 
-type MsToolsExtraContextType = {
+type NeoToolsExtraContextType = {
   setting: {
     initialLoading: boolean;
     open: () => void;
@@ -11,7 +11,7 @@ type MsToolsExtraContextType = {
   };
 };
 
-export const MsTableToolsExtraContext = React.createContext<MsToolsExtraContextType>({
+export const NeoTableToolsExtraContext = React.createContext<NeoToolsExtraContextType>({
   setting: {
     initialLoading: false,
     open: () => {},
@@ -22,6 +22,6 @@ export const MsTableToolsExtraContext = React.createContext<MsToolsExtraContextT
   },
 });
 
-export const useMsTableToolsExtraContext = () => {
-  return useContext(MsTableToolsExtraContext);
+export const useNeoTableToolsExtraContext = () => {
+  return useContext(NeoTableToolsExtraContext);
 };

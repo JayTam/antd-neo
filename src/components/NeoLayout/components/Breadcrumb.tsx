@@ -2,20 +2,20 @@ import { Breadcrumb } from 'antd';
 import { Link, useLocation } from 'react-router-dom';
 import { breadcrumbs, filterBreadcrumbs } from '../utils';
 
-import type { BreadcrumbsProps, MsLayoutRouteType } from '../types';
+import type { BreadcrumbsProps, NeoLayoutRouteType } from '../types';
 import Icon from './IconHome';
 import './menu.less';
 
-const MsBreadCrumb: React.FC<BreadcrumbsProps> = ({ routes = [], onClick, extraRender }) => {
+const NeoBreadCrumb: React.FC<BreadcrumbsProps> = ({ routes = [], onClick, extraRender }) => {
   const { pathname } = useLocation();
   const pathItem = filterBreadcrumbs(breadcrumbs(pathname, routes) ?? []);
 
-  const _onClick = (e: any, item: MsLayoutRouteType) => {
+  const _onClick = (e: any, item: NeoLayoutRouteType) => {
     onClick?.({ ...item, key: item?.path }, e);
   };
   return (
     <>
-      <div className="ms-breadcrumb">
+      <div className="neo-breadcrumb">
         <Breadcrumb>
           <Breadcrumb.Item onClick={(e: any) => _onClick(e, { path: '/' })}>
             <Link to={'/'}>
@@ -40,4 +40,4 @@ const MsBreadCrumb: React.FC<BreadcrumbsProps> = ({ routes = [], onClick, extraR
   );
 };
 
-export default MsBreadCrumb;
+export default NeoBreadCrumb;

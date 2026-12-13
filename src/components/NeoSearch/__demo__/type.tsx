@@ -3,7 +3,7 @@
  * description:
  * background: "#f0f3f4"
  */
-import { MsSearch, MsStatus } from '@jaytam/antd-ms';
+import { NeoSearch, NeoStatus } from 'antd-neo';
 import { Card, Checkbox, Col, Radio, Row } from 'antd';
 import { useState } from 'react';
 
@@ -75,7 +75,7 @@ function InstanceCard(props: any) {
         <p>网络类型：{NETWORK_ENUM.get(instance?.network)}</p>
         <Row justify="space-between">
           <div />
-          <MsStatus color={statusEnum.status}>{statusEnum.text}</MsStatus>
+          <NeoStatus color={statusEnum.status}>{statusEnum.text}</NeoStatus>
         </Row>
       </div>
     </Col>
@@ -110,7 +110,7 @@ export default function App() {
         )}
       </Card>
 
-      <MsSearch
+      <NeoSearch
         title="搜索类型"
         request={request}
         search={{ filterType: type as any }}
@@ -148,7 +148,7 @@ export default function App() {
             ))}
           </Row>
         )}
-      </MsSearch>
+      </NeoSearch>
     </>
   );
 }

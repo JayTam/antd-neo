@@ -3,9 +3,9 @@ import { FormContext } from 'antd/es/form/context';
 import { isNil } from 'lodash-es';
 import type { ReactNode } from 'react';
 import React, { useMemo } from 'react';
-import type { MsGroupProps } from '../types';
+import type { NeoGroupProps } from '../types';
 
-type GroupContainerProps = MsGroupProps & {
+type GroupContainerProps = NeoGroupProps & {
   titleRender?: ReactNode;
   contentRender?: ReactNode;
   children?: ReactNode;

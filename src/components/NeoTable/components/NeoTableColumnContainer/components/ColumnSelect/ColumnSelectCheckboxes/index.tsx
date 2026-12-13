@@ -1,9 +1,9 @@
 import { Checkbox, Col, Row } from 'antd';
-import type { MsTableColumnsWithKey } from '../../../types';
+import type { NeoTableColumnsWithKey } from '../../../types';
 import './index.less';
 
 type ColumnSelectCheckboxesProps = {
-  columns?: MsTableColumnsWithKey;
+  columns?: NeoTableColumnsWithKey;
 };
 
 function ColumnSelectCheckboxes(props: ColumnSelectCheckboxesProps) {

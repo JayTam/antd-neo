@@ -1,5 +1,5 @@
 import type { InputProps, InputRef, SelectProps } from 'antd';
-import type { MsFieldBaseProps } from '../../components/MsField/types';
+import type { NeoFieldBaseProps } from '../../components/NeoField/types';
 import type { IpCellProps } from './components/IpCell';
 
 export type IpProps = {
@@ -18,9 +18,9 @@ export type IpProps = {
   cidrPrefixSelectProps?: Omit<SelectProps, 'value' | 'onChange' | 'options'>;
 } & Pick<InputProps, 'style' | 'className'>;
 
-export type MsIpProps = MsFieldBaseProps<IpProps>;
+export type NeoIpProps = NeoFieldBaseProps<IpProps>;
 
-export type MsIpRef = {
+export type NeoIpRef = {
   /** 所有输入框的 input ref */
   ips: InputRef[];
   /** 聚焦第一个输入框 */

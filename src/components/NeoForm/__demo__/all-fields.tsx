@@ -2,8 +2,8 @@
  * title: 所有字段
  * description:
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsForm } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { NeoForm } from 'antd-neo';
 import { Form } from 'antd';
 
 const SELECT_ENUM = {
@@ -67,7 +67,7 @@ export default () => {
   const mode = Form.useWatch('mode', form);
   const dateType = Form.useWatch('dateType', form);
 
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '模式',
       dataIndex: 'mode',
@@ -274,5 +274,5 @@ export default () => {
     },
   ];
 
-  return <MsForm form={form} mode={mode} onFinish={onFinish} columns={columns} />;
+  return <NeoForm form={form} mode={mode} onFinish={onFinish} columns={columns} />;
 };

@@ -1,15 +1,15 @@
-import type { MsTableFiledNames } from '@jaytam/antd-ms/components/MsTable/types';
+import type { NeoTableFiledNames } from 'antd-neo/components/NeoTable/types';
 import type { InputProps, Select, SelectProps } from 'antd';
 import type { ComponentProps, ReactNode } from 'react';
-import type { MsFieldBasePropsWithRequest } from '../../components/MsField/types';
+import type { NeoFieldBasePropsWithRequest } from '../../components/NeoField/types';
 
 export type PaginationSelectProps = SelectProps & {
   searchKey?: string;
-  fieldNames?: MsTableFiledNames;
+  fieldNames?: NeoTableFiledNames;
   dropdownFooterLeftRender?: ReactNode;
   searchInputProps?: InputProps;
 };
 
-export type MsPaginationSelectProps = MsFieldBasePropsWithRequest<PaginationSelectProps>;
+export type NeoPaginationSelectProps = NeoFieldBasePropsWithRequest<PaginationSelectProps>;
 
-export type MsPaginationSelectRef = ComponentProps<typeof Select>['ref'];
+export type NeoPaginationSelectRef = ComponentProps<typeof Select>['ref'];

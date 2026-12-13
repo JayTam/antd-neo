@@ -1,12 +1,12 @@
-import type { MsFormProps } from '@jaytam/antd-ms';
-import MsDrawer from '../../../MsDrawer';
-import MsStepsFormContainer from '../../components/MsStepsFormContainer';
+import type { NeoFormProps } from 'antd-neo';
+import NeoDrawer from '../../../NeoDrawer';
+import NeoStepsFormContainer from '../../components/NeoStepsFormContainer';
 
-function MsDrawerStepForm<P, R, D>(props: MsFormProps<P, R, D>) {
+function NeoDrawerStepForm<P, R, D>(props: NeoFormProps<P, R, D>) {
   const { title, width, drawerProps } = props;
 
   return (
-    <MsStepsFormContainer
+    <NeoStepsFormContainer
       {...props}
       footerRender={null}
       titleRender={null}
@@ -15,20 +15,20 @@ function MsDrawerStepForm<P, R, D>(props: MsFormProps<P, R, D>) {
       }}
     >
       {(formDom, submitDom) => (
-        <MsDrawer
+        <NeoDrawer
           title={title}
           width={width}
           footer={submitDom}
           destroyOnClose={true}
           {...drawerProps}
-          // 由于 MsForm 中的 ModalForm 不支持 onCancel 异步，所以重写
+          // 由于 NeoForm 中的 ModalForm 不支持 onCancel 异步，所以重写
           onCancel={async () => drawerProps?.onCancel?.()}
         >
           {formDom}
-        </MsDrawer>
+        </NeoDrawer>
       )}
-    </MsStepsFormContainer>
+    </NeoStepsFormContainer>
   );
 }
 
-export default MsDrawerStepForm;
+export default NeoDrawerStepForm;

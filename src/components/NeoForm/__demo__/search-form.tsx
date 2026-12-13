@@ -2,8 +2,8 @@
  * title: 搜索表单-SearchForm
  * description:
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsForm } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { NeoForm } from 'antd-neo';
 
 const sleep = (time = 2000) => new Promise((resolve) => setTimeout(() => resolve(null), time));
 
@@ -12,7 +12,7 @@ export default () => {
     await sleep();
   };
 
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -51,5 +51,5 @@ export default () => {
     },
   ];
 
-  return <MsForm onFinish={onFinish} columns={columns} formType="SearchForm" />;
+  return <NeoForm onFinish={onFinish} columns={columns} formType="SearchForm" />;
 };

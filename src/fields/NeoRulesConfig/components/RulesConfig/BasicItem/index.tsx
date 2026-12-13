@@ -7,12 +7,12 @@ import TooltipVerifyField from '../../TooltipVerifyField';
 import { INIT_PK } from '../constant';
 import { type ThandleRules, useHandleRules } from '../../hooks/useHandleRules';
 
-import type { RcValueType } from '@jaytam/antd-ms/fields/MsRulesConfig/type';
+import type { RcValueType } from 'antd-neo/fields/NeoRulesConfig/type';
 import type { RcBasicItem, RcFieldItem } from '..';
 import { useMemoizedFn } from 'ahooks';
 
 import './index.less';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 type selectLabelValue = {
   label?: string;
@@ -71,7 +71,7 @@ const BasicItem: React.FC<
     combinatorValue,
   });
 
-  const { currentLocale, globalLocale } = useLocale('MsRulesConfig');
+  const { currentLocale, globalLocale } = useLocale('NeoRulesConfig');
 
   const newItems = useMemo(() => {
     if (isNumber(ruleMaxNumber)) {
@@ -223,8 +223,8 @@ const BasicItem: React.FC<
   );
 
   return (
-    <Space className="ms-rules-config-space" size={10} align="center" wrap={!!wrap}>
-      {/* 转化为schema配置MsField */}
+    <Space className="neo-rules-config-space" size={10} align="center" wrap={!!wrap}>
+      {/* 转化为schema配置NeoField */}
       {columns &&
         columns.length > 0 &&
         columns?.map((item) => (
@@ -242,11 +242,11 @@ const BasicItem: React.FC<
             {multiple ? (
               <Dropdown menu={{ items: newItems, onClick }}>
                 {conditionRender ? (
-                  <div className="ms-rules-config-custom-node">{conditionRender}</div>
+                  <div className="neo-rules-config-custom-node">{conditionRender}</div>
                 ) : (
                   <Button
                     type="text"
-                    className="ms-rules-config-hr-btn"
+                    className="neo-rules-config-hr-btn"
                     icon={<PlusCircleOutlined />}
                   />
                 )}
@@ -254,13 +254,13 @@ const BasicItem: React.FC<
             ) : (isNumber(ruleMaxNumber) && ruleNum < ruleMaxNumber) || !ruleMaxNumber ? (
               <>
                 {conditionRender ? (
-                  <div className="ms-rules-config-custom-node" onClick={addCondition}>
+                  <div className="neo-rules-config-custom-node" onClick={addCondition}>
                     {conditionRender}
                   </div>
                 ) : (
                   <Button
                     type="text"
-                    className="ms-rules-config-hr-btn"
+                    className="neo-rules-config-hr-btn"
                     icon={<PlusCircleOutlined />}
                     onClick={addCondition}
                   />
@@ -280,11 +280,11 @@ const BasicItem: React.FC<
                 cancelText={globalLocale.cancel}
               >
                 {deleteRender ? (
-                  <div className="ms-rules-config-del-customize">{deleteRender}</div>
+                  <div className="neo-rules-config-del-customize">{deleteRender}</div>
                 ) : (
                   <Button
                     type="text"
-                    className="ms-rules-config-del-btn"
+                    className="neo-rules-config-del-btn"
                     icon={<MinusCircleOutlined />}
                   />
                 )}

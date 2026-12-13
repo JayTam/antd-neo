@@ -1,5 +1,5 @@
 /**
- * @deprecated 将在 `@jaytam/antd-ms@3.0.0` 移除。请改用 `getAntdTheme()` / `antdMsTheme` + `MsConfigProvider.theme`。
+ * @deprecated 将在 `antd-neo` 下一个主版本移除。请改用 `getAntdTheme()` / `antdNeoTheme` + `NeoConfigProvider.theme`。
  * @see docs/research/antd-v4-to-v6-upgrade-plan.md §6.2
  */
 const modifyVarsConfig = {

@@ -14,7 +14,7 @@ import './index.less';
 
 import '@wangeditor/editor/dist/css/style.css';
 import { ConfigProvider, Form } from 'antd';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 const RichText = React.forwardRef<HTMLInputElement, RichTextProps>((props, ref) => {
   const {
@@ -38,7 +38,7 @@ const RichText = React.forwardRef<HTMLInputElement, RichTextProps>((props, ref) 
   } = props ?? {};
 
   const editorRef = useRef<IDomEditor | null>(null);
-  const { currentLocale, fullLocale } = useLocale('MsRichText');
+  const { currentLocale, fullLocale } = useLocale('NeoRichText');
 
   const richTextRef = useRef<HTMLDivElement>(null);
 
@@ -69,19 +69,19 @@ const RichText = React.forwardRef<HTMLInputElement, RichTextProps>((props, ref) 
     try {
       Boot.registerMenu({
         // 定义 menu key ：要保证唯一、不重复
-        key: 'ms-full-screen', // 全屏按钮
+        key: 'neo-full-screen', // 全屏按钮
         factory: () => fullScreen({ locale: fullLocale }),
       });
       Boot.registerMenu({
-        key: 'ms-reduce-screen', // 缩屏按钮
+        key: 'neo-reduce-screen', // 缩屏按钮
         factory: () => reduceScreen({ locale: fullLocale }),
       });
       Boot.registerMenu({
-        key: 'ms-edit', // 编辑按钮
+        key: 'neo-edit', // 编辑按钮
         factory: () => editMenu({ editText: props?.editText, locale: fullLocale }),
       });
       Boot.registerMenu({
-        key: 'ms-cancel', // 取消按钮
+        key: 'neo-cancel', // 取消按钮
         factory: () =>
           cancelMenu({
             cancelText: props?.cancelText,
@@ -122,15 +122,17 @@ const RichText = React.forwardRef<HTMLInputElement, RichTextProps>((props, ref) 
     const fullScreenChange = () => {
       // editor存在，并且不是全屏状态时，显示菜单全屏，隐藏缩屏
       if (editor && !document.fullscreenElement) {
-        showToolbarMenu(editor, 'ms-full-screen', true);
-        showToolbarMenu(editor, 'ms-reduce-screen', false);
-        richTextRef?.current?.getElementsByClassName('ms-rich-toolbar')[0]?.getBoundingClientRect();
+        showToolbarMenu(editor, 'neo-full-screen', true);
+        showToolbarMenu(editor, 'neo-reduce-screen', false);
+        richTextRef?.current
+          ?.getElementsByClassName('neo-rich-toolbar')[0]
+          ?.getBoundingClientRect();
       }
       setIsFullScreen(document.fullscreenElement ? true : false);
     };
     if (editor) {
       // 关闭缩屏菜单
-      showToolbarMenu(editor, 'ms-reduce-screen', false);
+      showToolbarMenu(editor, 'neo-reduce-screen', false);
 
       document.addEventListener('fullscreenchange', fullScreenChange);
     }
@@ -144,8 +146,8 @@ const RichText = React.forwardRef<HTMLInputElement, RichTextProps>((props, ref) 
     if (!editorRef?.current) return;
 
     if (isNil(readOnly)) {
-      showToolbarMenu(editorRef.current, 'ms-edit', false);
-      showToolbarMenu(editorRef.current, 'ms-cancel', true);
+      showToolbarMenu(editorRef.current, 'neo-edit', false);
+      showToolbarMenu(editorRef.current, 'neo-cancel', true);
       return;
     }
 
@@ -169,7 +171,7 @@ const RichText = React.forwardRef<HTMLInputElement, RichTextProps>((props, ref) 
       const richTextHeight = window.innerHeight;
       // 工具栏的高度
       const toolbarHeight =
-        richTextRef.current?.getElementsByClassName('ms-rich-toolbar')[0]?.getBoundingClientRect()
+        richTextRef.current?.getElementsByClassName('neo-rich-toolbar')[0]?.getBoundingClientRect()
           ?.height || 0;
 
       return richTextHeight - 2 - toolbarHeight;
@@ -242,10 +244,10 @@ const RichText = React.forwardRef<HTMLInputElement, RichTextProps>((props, ref) 
       index: 30,
       keys: checkInsertKeys({
         // 编辑按钮，显示按钮 & 编辑状态 & 没有传入的禁用状态
-        'ms-edit': showEditMenu && isNil(readOnly),
-        'ms-cancel': showCancelMenu && isNil(readOnly),
-        'ms-reduce-screen': true,
-        'ms-full-screen': true,
+        'neo-edit': showEditMenu && isNil(readOnly),
+        'neo-cancel': showCancelMenu && isNil(readOnly),
+        'neo-reduce-screen': true,
+        'neo-full-screen': true,
       }),
     };
     return (
@@ -258,7 +260,7 @@ const RichText = React.forwardRef<HTMLInputElement, RichTextProps>((props, ref) 
         }}
         editor={editorRef?.current}
         mode={toolbarMode}
-        className="ms-rich-toolbar"
+        className="neo-rich-toolbar"
         style={{ borderBottom: '1px solid #ccc', ...toolbarStyle }}
       />
     );
@@ -322,7 +324,7 @@ const RichText = React.forwardRef<HTMLInputElement, RichTextProps>((props, ref) 
         id={props.id}
         style={{ border: readOnly ? '1px solid #d9d9d9' : undefined, ...style }}
         className={cs([
-          'ms-rich-text',
+          'neo-rich-text',
           readOnly ? undefined : prefixCls + '-input-affix-wrapper',
           isFocus && !readOnly ? prefixCls + '-input-affix-wrapper-focused' : undefined,
           status === 'error' ? prefixCls + '-input-affix-wrapper-status-error' : undefined,
@@ -337,7 +339,7 @@ const RichText = React.forwardRef<HTMLInputElement, RichTextProps>((props, ref) 
           onCreated={handleCreated}
           onChange={handleChange}
           mode={editorMode}
-          className="ms-rich-editor"
+          className="neo-rich-editor"
           style={{
             minHeight,
             ...editorStyle,

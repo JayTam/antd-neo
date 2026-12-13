@@ -16,11 +16,11 @@ function TableHeaderWrapper(props: TableHeaderWrapperProps) {
     return (
       <thead {...restProps}>
         {children}
-        <tr className="ms-table-top-tr">
+        <tr className="neo-table-top-tr">
           <td colSpan={0} style={{ visibility: 'hidden' }}>
             {topRender}
           </td>
-          <td colSpan={columnNum} className="ms-form-table-top-tr">
+          <td colSpan={columnNum} className="neo-form-table-top-tr">
             {topRender}
           </td>
         </tr>

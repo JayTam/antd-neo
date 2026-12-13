@@ -64,16 +64,16 @@ export const itemRender = ({
   }
 
   return (
-    <div className={classNames('ms-upload-item-render-content')}>
-      <div className={classNames('ms-upload-item-render')}>
-        <div className={classNames('ms-upload-item')} title={file?.name}>
-          <span className={classNames('ms-upload-item-icon')}>{icon}</span>
+    <div className={classNames('neo-upload-item-render-content')}>
+      <div className={classNames('neo-upload-item-render')}>
+        <div className={classNames('neo-upload-item')} title={file?.name}>
+          <span className={classNames('neo-upload-item-icon')}>{icon}</span>
           {[...FILE_PICTURE, ...FILE_VIDEO].includes(fileExtension) && file?.url && isPreview ? (
             <a onClick={actions?.preview}>{file?.name}</a>
           ) : (
             <span
               className={classNames(
-                file?.status === 'error' ? 'ms-upload-item-error-name' : undefined,
+                file?.status === 'error' ? 'neo-upload-item-error-name' : undefined,
               )}
             >
               {file?.name}
@@ -83,13 +83,13 @@ export const itemRender = ({
 
         <Space style={{ marginLeft: '8px' }}>
           {file?.status === 'uploading' ? (
-            <LoadingOutlined spin className={classNames('ms-upload-item-icon-default')} />
+            <LoadingOutlined spin className={classNames('neo-upload-item-icon-default')} />
           ) : null}
           {/* 下载按钮 */}
           {isShowDownload ? (
             <DownloadOutlined
               onClick={actions?.download}
-              className={classNames('ms-upload-item-icon-default')}
+              className={classNames('neo-upload-item-icon-default')}
             />
           ) : null}
           {/* 删除按钮 */}
@@ -106,7 +106,7 @@ export const itemRender = ({
                   </span>
                 ) : (
                   <CloseOutlined
-                    className={classNames('ms-upload-item-icon-default')}
+                    className={classNames('neo-upload-item-icon-default')}
                     onClick={actions?.remove}
                   />
                 )
@@ -115,7 +115,7 @@ export const itemRender = ({
           ) : null}
         </Space>
       </div>
-      <div className={classNames('ms-upload-item-render-progress')}>
+      <div className={classNames('neo-upload-item-render-progress')}>
         {file?.percent && file?.percent > 0 && file?.percent < 100 ? (
           <Progress percent={file?.percent} showInfo={false} strokeLinecap="butt" />
         ) : null}

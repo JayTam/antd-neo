@@ -1,12 +1,12 @@
 import { TimePicker } from 'antd';
 import { forwardRef } from 'react';
 
-import { FORMATE_TYPE, formateTime } from '../../components/MsField/tools/formateDate';
+import { FORMATE_TYPE, formateTime } from '../../components/NeoField/tools/formateDate';
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
-import type { MsTimeProps, MsTimeRef } from './types';
+import type { NeoTimeProps, NeoTimeRef } from './types';
 
-const MsTime = forwardRef((props: MsTimeProps, ref: MsTimeRef) => {
+const NeoTime = forwardRef((props: NeoTimeProps, ref: NeoTimeRef) => {
   const { fieldProps } = props;
 
   const editDom = <TimePicker ref={ref} allowClear {...fieldProps} />;
@@ -16,4 +16,4 @@ const MsTime = forwardRef((props: MsTimeProps, ref: MsTimeRef) => {
   return useModeRender(props, editDom, readDom);
 });
 
-export default enhanceField(MsTime);
+export default enhanceField(NeoTime);

@@ -1,6 +1,6 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
+exports[`NeoStatus 组件 demo 测试 正确渲染 NeoStatus basic.tsx 1`] = `
 <div>
   <div>
     <div
@@ -11,14 +11,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(18, 176, 44);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             success
           </span>
@@ -28,14 +28,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round ms-status-processing"
+            class="neo-status-round neo-status-processing"
             style="background-color: rgb(0, 110, 255);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             processing
           </span>
@@ -45,14 +45,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(245, 69, 69);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             error
           </span>
@@ -62,14 +62,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(255, 136, 0);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             warning
           </span>
@@ -79,14 +79,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(194, 198, 204);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             default
           </span>
@@ -107,14 +107,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(245, 69, 69);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             red
           </span>
@@ -124,14 +124,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(255, 128, 0);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             coral
           </span>
@@ -141,14 +141,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(201, 168, 3);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             darkKhaki
           </span>
@@ -158,14 +158,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(18, 176, 44);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             green
           </span>
@@ -175,14 +175,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(0, 110, 255);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             royalBlue
           </span>
@@ -192,14 +192,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(8, 173, 167);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             cadetBlue
           </span>
@@ -209,14 +209,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(194, 198, 204);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             darkGrey
           </span>
@@ -226,14 +226,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(11, 113, 163);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             steelBlue
           </span>
@@ -243,14 +243,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(128, 78, 245);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             blueViolet
           </span>
@@ -260,14 +260,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(214, 84, 148);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             mediumVioletRed
           </span>
@@ -277,14 +277,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(214, 84, 148);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             mediumVioletRed
           </span>
@@ -294,14 +294,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(120, 149, 57);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             yellowGreen
           </span>
@@ -311,14 +311,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
         class="ant-space-item"
       >
         <div
-          class="ms-status"
+          class="neo-status"
         >
           <span
-            class="ms-status-round"
+            class="neo-status-round"
             style="background-color: rgb(49, 64, 173);"
           />
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             darkBlue
           </span>
@@ -329,7 +329,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
 </div>
 `;
 
-exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
+exports[`NeoStatus 组件 demo 测试 正确渲染 NeoStatus lightTag.tsx 1`] = `
 <div>
   <div
     class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
@@ -339,11 +339,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 255, 255); background-color: rgb(18, 176, 44);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           success
         </span>
@@ -353,11 +353,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 255, 255); background-color: rgb(0, 110, 255);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           processing
         </span>
@@ -367,11 +367,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 255, 255); background-color: rgb(245, 69, 69);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           error
         </span>
@@ -381,11 +381,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 255, 255); background-color: rgb(255, 136, 0);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           warning
         </span>
@@ -395,11 +395,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(70, 79, 92); background-color: rgb(230, 232, 235);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           default
         </span>
@@ -418,11 +418,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 255, 255); background-color: rgb(235, 91, 84);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           red
         </span>
@@ -432,11 +432,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 255, 255); background-color: rgb(240, 145, 48);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           coral
         </span>
@@ -446,11 +446,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 255, 255); background-color: rgb(202, 181, 74);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           darkKhaki
         </span>
@@ -460,11 +460,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 255, 255); background-color: rgb(64, 179, 103);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           green
         </span>
@@ -474,11 +474,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 255, 255); background-color: rgb(82, 139, 255);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           royalBlue
         </span>
@@ -488,11 +488,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 255, 255); background-color: rgb(36, 174, 169);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           cadetBlue
         </span>
@@ -502,11 +502,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(70, 79, 92); background-color: rgb(230, 232, 235);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           darkGrey
         </span>
@@ -516,11 +516,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 255, 255); background-color: rgb(59, 141, 181);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           steelBlue
         </span>
@@ -530,11 +530,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 255, 255); background-color: rgb(158, 126, 233);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           blueViolet
         </span>
@@ -544,11 +544,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 255, 255); background-color: rgb(205, 95, 122);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           mediumVioletRed
         </span>
@@ -558,11 +558,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 255, 255); background-color: rgb(121, 163, 78);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           yellowGreen
         </span>
@@ -572,11 +572,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 255, 255); background-color: rgb(103, 113, 188);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           darkBlue
         </span>
@@ -586,7 +586,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
 </div>
 `;
 
-exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-page.tsx 1`] = `
+exports[`NeoStatus 组件 demo 测试 正确渲染 NeoStatus neo-page.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -596,13 +596,13 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-page.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-page"
+        class="neo-page"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <div
               class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
@@ -649,7 +649,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-page.tsx 1`] = `
 </div>
 `;
 
-exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
+exports[`NeoStatus 组件 demo 测试 正确渲染 NeoStatus neo-table.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -659,10 +659,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-table"
+        class="neo-table"
       >
         <div
-          class="ms-table-filter"
+          class="neo-table-filter"
         >
           <div
             class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top css-var-root"
@@ -681,8 +681,8 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                   style="padding-inline: 4px;"
                 >
                   <form
-                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var ms-query-form"
-                    id="MsTableForm"
+                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var neo-query-form"
+                    id="NeoTableForm"
                   >
                     <div
                       class="ant-row css-var-root"
@@ -725,7 +725,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                                         aria-haspopup="listbox"
                                         autocomplete="new-password"
                                         class="ant-select-input"
-                                        id="MsTableForm_status"
+                                        id="NeoTableForm_status"
                                         role="combobox"
                                         type="text"
                                         value=""
@@ -886,7 +886,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
             class="ant-spin-container"
           >
             <div
-              class="ms-table-content"
+              class="neo-table-content"
             >
               <div
                 class="css-var-root ant-table-css-var ant-table-wrapper"
@@ -940,7 +940,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                                 >
                                   实例名称
                                   <span
-                                    class="ms-table-column-resizable-handle"
+                                    class="neo-table-column-resizable-handle"
                                   />
                                 </th>
                                 <th
@@ -950,7 +950,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                                 >
                                   IP地址
                                   <span
-                                    class="ms-table-column-resizable-handle"
+                                    class="neo-table-column-resizable-handle"
                                   />
                                 </th>
                                 <th
@@ -960,7 +960,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                                 >
                                   网络类型
                                   <span
-                                    class="ms-table-column-resizable-handle"
+                                    class="neo-table-column-resizable-handle"
                                   />
                                 </th>
                                 <th
@@ -970,7 +970,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                                 >
                                   运行状态
                                   <span
-                                    class="ms-table-column-resizable-handle"
+                                    class="neo-table-column-resizable-handle"
                                   />
                                 </th>
                                 <th
@@ -980,7 +980,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                                 >
                                   操作
                                   <span
-                                    class="ms-table-column-resizable-handle"
+                                    class="neo-table-column-resizable-handle"
                                   />
                                 </th>
                               </tr>
@@ -1107,7 +1107,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
               </div>
             </div>
             <div
-              class="ms-table-content-footer"
+              class="neo-table-content-footer"
             >
               <div
                 class="ant-row ant-row-space-between ant-row-middle css-var-root"
@@ -1269,7 +1269,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
 </div>
 `;
 
-exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus size.tsx 1`] = `
+exports[`NeoStatus 组件 demo 测试 正确渲染 NeoStatus size.tsx 1`] = `
 <div>
   <div>
     <div
@@ -1280,11 +1280,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus size.tsx 1`] = `
         class="ant-space-item"
       >
         <span
-          class="ant-tag ant-tag-filled ms-status-tag ms-status-tag-xm css-var-root"
+          class="ant-tag ant-tag-filled neo-status-tag neo-status-tag-xm css-var-root"
           style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
         >
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             迷你尺寸
           </span>
@@ -1294,11 +1294,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus size.tsx 1`] = `
         class="ant-space-item"
       >
         <span
-          class="ant-tag ant-tag-filled ms-status-tag ms-status-tag-sm css-var-root"
+          class="ant-tag ant-tag-filled neo-status-tag neo-status-tag-sm css-var-root"
           style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
         >
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             默认尺寸
           </span>
@@ -1308,11 +1308,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus size.tsx 1`] = `
         class="ant-space-item"
       >
         <span
-          class="ant-tag ant-tag-filled ms-status-tag ms-status-tag-m css-var-root"
+          class="ant-tag ant-tag-filled neo-status-tag neo-status-tag-m css-var-root"
           style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
         >
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             中型尺寸
           </span>
@@ -1322,11 +1322,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus size.tsx 1`] = `
         class="ant-space-item"
       >
         <span
-          class="ant-tag ant-tag-filled ms-status-tag ms-status-tag-lg css-var-root"
+          class="ant-tag ant-tag-filled neo-status-tag neo-status-tag-lg css-var-root"
           style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
         >
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             大型尺寸
           </span>
@@ -1337,7 +1337,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus size.tsx 1`] = `
 </div>
 `;
 
-exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
+exports[`NeoStatus 组件 demo 测试 正确渲染 NeoStatus tag.tsx 1`] = `
 <div>
   <div
     class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
@@ -1347,11 +1347,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(18, 176, 44); background: rgba(18, 176, 44, 0.1);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           success
         </span>
@@ -1361,11 +1361,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(0, 110, 255); background: rgba(0, 110, 255, 0.1);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           processing
         </span>
@@ -1375,11 +1375,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(245, 69, 69); background: rgba(245, 69, 69, 0.1);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           error
         </span>
@@ -1389,11 +1389,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 136, 0); background: rgba(255, 136, 0, 0.1);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           warning
         </span>
@@ -1403,11 +1403,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           default
         </span>
@@ -1426,11 +1426,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(245, 69, 69); background: rgb(254, 241, 240);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           red
         </span>
@@ -1440,11 +1440,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(255, 128, 0); background: rgb(255, 244, 232);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           coral
         </span>
@@ -1454,11 +1454,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(201, 168, 3); background: rgb(255, 251, 232);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           darkKhaki
         </span>
@@ -1468,11 +1468,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(18, 176, 44); background: rgb(236, 249, 238);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           green
         </span>
@@ -1482,11 +1482,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(0, 110, 255); background: rgb(234, 243, 255);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           royalBlue
         </span>
@@ -1496,11 +1496,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(8, 173, 167); background: rgb(232, 250, 250);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           cadetBlue
         </span>
@@ -1510,11 +1510,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           darkGrey
         </span>
@@ -1524,11 +1524,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(11, 113, 163); background: rgb(234, 243, 247);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           steelBlue
         </span>
@@ -1538,11 +1538,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(128, 78, 245); background: rgb(242, 237, 254);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           blueViolet
         </span>
@@ -1552,11 +1552,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(214, 84, 148); background: rgb(251, 238, 244);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           mediumVioletRed
         </span>
@@ -1566,11 +1566,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(214, 84, 148); background: rgb(251, 238, 244);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           mediumVioletRed
         </span>
@@ -1580,11 +1580,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(120, 149, 57); background: rgb(243, 246, 237);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           yellowGreen
         </span>
@@ -1594,11 +1594,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
       class="ant-space-item"
     >
       <span
-        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        class="ant-tag ant-tag-filled neo-status-tag css-var-root"
         style="color: rgb(49, 64, 173); background: rgb(236, 238, 247);"
       >
         <span
-          class="ms-status-text"
+          class="neo-status-text"
         >
           darkBlue
         </span>
@@ -1608,7 +1608,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
 </div>
 `;
 
-exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag-type.tsx 1`] = `
+exports[`NeoStatus 组件 demo 测试 正确渲染 NeoStatus tag-type.tsx 1`] = `
 <div>
   <div
     class="ant-space ant-space-vertical ant-space-gap-row-large ant-space-gap-col-large css-var-root"
@@ -1622,11 +1622,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag-type.tsx 1`] = `
           基础标签
         </h3>
         <span
-          class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+          class="ant-tag ant-tag-filled neo-status-tag css-var-root"
           style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
         >
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             标签一
           </span>
@@ -1641,11 +1641,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag-type.tsx 1`] = `
           省略文本的标签
         </h3>
         <span
-          class="ant-tag ant-tag-filled ms-status-tag ms-status-ellipsis css-var-root"
+          class="ant-tag ant-tag-filled neo-status-tag neo-status-ellipsis css-var-root"
           style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
         >
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             可省略文本的标签
           </span>
@@ -1660,11 +1660,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag-type.tsx 1`] = `
           带删除的标签
         </h3>
         <span
-          class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+          class="ant-tag ant-tag-filled neo-status-tag css-var-root"
           style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
         >
           <span
-            class="ms-status-text"
+            class="neo-status-text"
           >
             标签
           </span>
@@ -1707,7 +1707,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag-type.tsx 1`] = `
         >
           <span>
             <span
-              class="ms-status-text"
+              class="neo-status-text"
             >
               未选标签
             </span>
@@ -1722,7 +1722,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag-type.tsx 1`] = `
         >
           <span>
             <span
-              class="ms-status-text"
+              class="neo-status-text"
             >
               选中标签
             </span>
@@ -1738,7 +1738,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag-type.tsx 1`] = `
           带图标的标签
         </h3>
         <span
-          class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+          class="ant-tag ant-tag-filled neo-status-tag css-var-root"
           style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
         >
           <span
@@ -1762,7 +1762,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag-type.tsx 1`] = `
           </span>
           <span>
             <span
-              class="ms-status-text"
+              class="neo-status-text"
             >
               已逾期
             </span>

@@ -11,11 +11,11 @@ import type { NamePath } from 'rc-field-form/lib/interface';
 import type { RenderedCell } from 'rc-table/lib/interface';
 import type React from 'react';
 import type { CSSProperties, ReactNode } from 'react';
-import type { MsActionsProps } from '../MsActions';
-import type { MsBaseFormColumnType, MsFormColumns, MsFormProps } from '../MsForm/types';
-import type { MsTitleProps } from '../MsTitle/types';
+import type { NeoActionsProps } from '../NeoActions';
+import type { NeoBaseFormColumnType, NeoFormColumns, NeoFormProps } from '../NeoForm/types';
+import type { NeoTitleProps } from '../NeoTitle/types';
 import type { ComponentRequestProps } from '../types';
-import type { ColumnStateListType } from './components/MsTableColumnContainer/types';
+import type { ColumnStateListType } from './components/NeoTableColumnContainer/types';
 
 type TableRowSelection<T> = NonNullable<TableProps<T>['rowSelection']>;
 
@@ -38,12 +38,12 @@ type RenderNode<D> =
   | ((dataSource: readonly D[], loading: boolean, searchValues: Record<string, any>) => ReactNode);
 
 /** 表格 Column 配置 */
-export type MsTableColumnType<D = any> = Omit<
+export type NeoTableColumnType<D = any> = Omit<
   ColumnType<D>,
   'filters' | 'title' | 'dataIndex' | 'render' | 'editable' | 'ellipsis'
 > &
-  Omit<MsBaseFormColumnType<D>, 'emptyText' | 'valueEnumSyncToForm' | 'valueType'> & {
-    valueType?: MsBaseFormColumnType<D>['valueType'] | 'action';
+  Omit<NeoBaseFormColumnType<D>, 'emptyText' | 'valueEnumSyncToForm' | 'valueType'> & {
+    valueType?: NeoBaseFormColumnType<D>['valueType'] | 'action';
   } & {
     ellipsis?:
       | {
@@ -53,7 +53,7 @@ export type MsTableColumnType<D = any> = Omit<
         }
       | boolean;
     /** 子表格 */
-    columns?: MsTableColumnType<D>[];
+    columns?: NeoTableColumnType<D>[];
     /** 支持RectNode的title */
     tableTitle?: ReactNode;
     /** 透传 tooltip 属性 */
@@ -87,7 +87,7 @@ export type MsTableColumnType<D = any> = Omit<
       operation?: {
         startEdit: () => void;
         editing: boolean;
-        editingActions: Exclude<MsActionsProps['items'], undefined>;
+        editingActions: Exclude<NeoActionsProps['items'], undefined>;
       },
     ) => React.ReactNode;
     /** 可以复制	 */
@@ -99,27 +99,27 @@ export type MsTableColumnType<D = any> = Omit<
   };
 
 /** 表格 Column 配置 （表头分组） */
-export interface MsTableColumnGroupType<RecordType>
-  extends Omit<MsTableColumnType<RecordType>, 'dataIndex'> {
-  children: MsTableColumns<RecordType>;
+export interface NeoTableColumnGroupType<RecordType>
+  extends Omit<NeoTableColumnType<RecordType>, 'dataIndex'> {
+  children: NeoTableColumns<RecordType>;
 }
 
 /** 表格 columns，带表头分组 */
-export type MsTableColumns<DataType = any> = (
-  | MsTableColumnType<DataType>
-  | MsTableColumnGroupType<DataType>
+export type NeoTableColumns<DataType = any> = (
+  | NeoTableColumnType<DataType>
+  | NeoTableColumnGroupType<DataType>
 )[];
 
 /** 表格 columns，不带表头分组 */
-export type MsTableColumnsNoGroup<DataType = any> = MsTableColumnType<DataType>[];
+export type NeoTableColumnsNoGroup<DataType = any> = NeoTableColumnType<DataType>[];
 
 /** 表单和表格（去除分组）通用的 columns 类型 */
-export type MsTableFormColumns<DataType = any> =
-  | MsTableColumnsNoGroup<DataType>
-  | MsFormColumns<DataType>;
+export type NeoTableFormColumns<DataType = any> =
+  | NeoTableColumnsNoGroup<DataType>
+  | NeoFormColumns<DataType>;
 
 /** 表格 ref 方法 */
-export type MsTableActionType<D = any> = {
+export type NeoTableActionType<D = any> = {
   /**
    * @deprecated 该方法已弃用，改用 reload（不重置） 或 reloadAndRest（重置到第一页） 方法
    * @param params
@@ -137,7 +137,7 @@ export type MsTableActionType<D = any> = {
 };
 
 /** 表格字段映射 */
-export type MsTableFiledNames = {
+export type NeoTableFiledNames = {
   data?: string;
   current?: string;
   pageStart?: string;
@@ -145,13 +145,13 @@ export type MsTableFiledNames = {
   total?: string;
 };
 
-export type MsTableComponentProps<P, R, D> = MsTableProps<P, R, D> & {
-  tableColumns: MsTableColumns;
+export type NeoTableComponentProps<P, R, D> = NeoTableProps<P, R, D> & {
+  tableColumns: NeoTableColumns;
 };
 
 /** 表格组件Props */
-export interface MsTableProps<P = object, R = any, D = any>
-  extends Omit<MsTitleProps, 'loading'>,
+export interface NeoTableProps<P = object, R = any, D = any>
+  extends Omit<NeoTitleProps, 'loading'>,
     Omit<
       TableProps<D>,
       'title' | 'pagination' | 'rowSelection' | 'columns' | 'expandable' | 'rowKey' | 'onChange'
@@ -173,7 +173,7 @@ export interface MsTableProps<P = object, R = any, D = any>
     hasPrev?: boolean;
   };
   /** 表格字段映射 */
-  fieldNames?: MsTableFiledNames;
+  fieldNames?: NeoTableFiledNames;
   /**
    * 用于存储表格自定义列筛选及列排序的标识, 需要唯一，默认根据 columns 序列化生成md5
    * @deprecated 已经弃用，使用 columnState.storeName 代替，功能是一致的。
@@ -204,19 +204,19 @@ export interface MsTableProps<P = object, R = any, D = any>
   /** 底部 */
   footerRender?: RenderNode<D>;
   /** 工具栏配置 */
-  toolbar?: MsTableToolbarType;
+  toolbar?: NeoTableToolbarType;
   /** 排序字段映射 */
   sortNames?: { ascend: string; descend: string };
   /** 子表格 */
-  columns?: MsTableColumns<D>;
+  columns?: NeoTableColumns<D>;
   /**
    * 自定义左下角选择器按钮
    * @deprecated 已经弃用，改为使用 rowSelection.selectionButtons 或  rowSelection.selectionButtonsRender 实现
    */
   selectionButtonsRender?: (selectedRowKeys: React.Key[], selectedRows: D[]) => React.ReactNode;
   /** 打开/关闭选择器，对象属性和 Table 一致，无需设置selectedRowKeys 和 onChange，已经内置处理了 */
-  rowSelection?: false | MsTableSelectionType<D>;
-  expandable?: MsTableExpandableType<D>;
+  rowSelection?: false | NeoTableSelectionType<D>;
+  expandable?: NeoTableExpandableType<D>;
   /** 显示/隐藏分页器 */
   pagination?:
     | false
@@ -260,9 +260,9 @@ export interface MsTableProps<P = object, R = any, D = any>
   /** 空值占位显示 */
   columnEmptyText?: string | false;
   formRef?: React.Ref<FormInstance>;
-  actionRef?: React.Ref<MsTableActionType<D[]>>;
+  actionRef?: React.Ref<NeoTableActionType<D[]>>;
   /** 搜索配置项 */
-  search?: MsTableSearchType<P, R, D> | false;
+  search?: NeoTableSearchType<P, R, D> | false;
   /** 转换查询表单提交值 */
   beforeSearchSubmit?: (params: P & QueryType) => any;
   /** 声明params的keys, 当值变化时重置查询表单 */
@@ -286,7 +286,7 @@ export interface MsTableProps<P = object, R = any, D = any>
   /** 显示表格的loading */
   showSpinning?: boolean;
   /** 开启行编辑 */
-  editable?: MsTableEditableType;
+  editable?: NeoTableEditableType;
   /** 表头是否展示外边框和列边框	 */
   borderedHead?: boolean;
   /** 表头排序和筛选的事件 */
@@ -294,9 +294,9 @@ export interface MsTableProps<P = object, R = any, D = any>
   /** 不影响组件内的 onChange 逻辑 */
   afterChange?: OmitFirstArg<TableProps<D>['onChange']>;
   /** 列设置相关配置 */
-  columnState?: MsTableColumnStateType;
+  columnState?: NeoTableColumnStateType;
   /** 列导出相关配置 */
-  columnExport?: MsTableColumnExportType;
+  columnExport?: NeoTableColumnExportType;
   /** 内置属性 */
   _fullscreenRef?: any;
 }
@@ -311,7 +311,7 @@ type OmitFirstArg<F> = F extends (...args: [any, ...infer Rest]) => infer R
 /**
  * 选择功能的配置
  */
-export type MsTableSelectionType<DataType = any> = Omit<
+export type NeoTableSelectionType<DataType = any> = Omit<
   TableRowSelection<DataType>,
   'defaultSelectedRowKeys' | 'getCheckboxProps'
 > & {
@@ -326,7 +326,7 @@ export type MsTableSelectionType<DataType = any> = Omit<
   selectionButtons?: (
     selectedRowKeys: React.Key[],
     selectedRows: DataType[],
-  ) => Omit<MsActionsProps, 'lint' | 'children' | 'actionsType'>;
+  ) => Omit<NeoActionsProps, 'lint' | 'children' | 'actionsType'>;
   /** 自定义左下角选择器按钮，自定义渲染操作按钮 */
   selectionButtonsRender?: (
     selectedRowKeys: React.Key[],
@@ -339,7 +339,7 @@ export type MsTableSelectionType<DataType = any> = Omit<
 /**
  * 展开功能的配置
  */
-export type MsTableExpandableType<DataType = any> = TableProps<DataType>['expandable'] & {
+export type NeoTableExpandableType<DataType = any> = TableProps<DataType>['expandable'] & {
   /** 异步获取子表格数据 */
   loadChildrenData?: (record: DataType) => Promise<any>;
 };
@@ -347,9 +347,9 @@ export type MsTableExpandableType<DataType = any> = TableProps<DataType>['expand
 /**
  * 搜索功能的配置
  */
-export type MsTableSearchType<P, R, D> = {
+export type NeoTableSearchType<P, R, D> = {
   formProps?: Omit<
-    MsFormProps<P, R, D>,
+    NeoFormProps<P, R, D>,
     'name' | 'initialValues' | 'onFinish' | 'onReset' | 'onClear'
   >;
   /** 查询表单类型 */
@@ -403,7 +403,7 @@ export type MsTableSearchType<P, R, D> = {
 };
 
 /** 行编辑配置 */
-export type MsTableEditableType<DataType = any> = {
+export type NeoTableEditableType<DataType = any> = {
   onSave?: (
     values: DataType,
     record: DataType,
@@ -414,11 +414,11 @@ export type MsTableEditableType<DataType = any> = {
   saveText?: React.ReactNode;
   onCancel?: (record: DataType) => void;
   cancelText?: React.ReactNode;
-  actionRef?: React.Ref<MsTableEditableActionType>;
+  actionRef?: React.Ref<NeoTableEditableActionType>;
 };
 
 /** 行编辑的action方法 */
-export type MsTableEditableActionType = {
+export type NeoTableEditableActionType = {
   /** 新增一行，type：添加在头还是尾 */
   addRow: (defaultValue?: Record<string, any>, type?: 'start' | 'end') => string | undefined;
   /** 保存当前行数据，触发 onSave 事件 */
@@ -432,7 +432,7 @@ export type MsTableEditableActionType = {
 /**
  * 表格工具配置
  */
-export type MsTableToolbarType = {
+export type NeoTableToolbarType = {
   reload?: boolean | { resetPageIndex?: boolean; clearSelected?: boolean; btnProps?: ButtonProps };
   size?: boolean | { btnProps?: ButtonProps };
   setting?: boolean | { btnProps?: ButtonProps };
@@ -443,7 +443,7 @@ export type MsTableToolbarType = {
 /**
  * 表格列设置相关配置
  */
-export type MsTableColumnStateType = {
+export type NeoTableColumnStateType = {
   /** 持久化的键 */
   storeName?: string;
   /** 列状态的值，支持受控模式 */
@@ -465,7 +465,7 @@ export type MsTableColumnStateType = {
 /**
  * 表格列设置相关配置
  */
-export type MsTableColumnExportType = {
+export type NeoTableColumnExportType = {
   /** 持久化的键 */
   storeName?: string;
   /** 列状态的值，支持受控模式 */

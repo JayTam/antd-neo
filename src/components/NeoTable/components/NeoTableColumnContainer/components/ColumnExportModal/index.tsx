@@ -1,28 +1,28 @@
-import MsModal from '@jaytam/antd-ms/components/MsModal';
+import NeoModal from 'antd-neo/components/NeoModal';
 import { CloseOutlined } from '@ant-design/icons';
 import { Button, Col, Popconfirm, Row, Space } from 'antd';
 import { isNil } from 'lodash-es';
 import { useMemo, useState } from 'react';
-import type { ColumnStateListType, MsTableColumnsWithKey } from '../../types';
+import type { ColumnStateListType, NeoTableColumnsWithKey } from '../../types';
 import { columnsToColumnState } from '../../utils/state';
 import ColumnSelect from '../ColumnSelect';
 import ColumnSort from '../ColumnSort';
 import './index.less';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 type ColumnExportModalProps = {
-  columns: MsTableColumnsWithKey;
+  columns: NeoTableColumnsWithKey;
   defaultState: ColumnStateListType;
   resetState: ColumnStateListType;
   showSaveBtn: boolean;
   onSave: (state: ColumnStateListType, isExport: boolean) => Promise<void>;
 };
 
-const ColumnExportModal = MsModal.create((props: ColumnExportModalProps) => {
+const ColumnExportModal = NeoModal.create((props: ColumnExportModalProps) => {
   const { columns, defaultState, resetState, showSaveBtn, onSave } = props;
 
-  const modal = MsModal.useModal();
-  const { currentLocale, globalLocale } = useLocale('MsTable');
+  const modal = NeoModal.useModal();
+  const { currentLocale, globalLocale } = useLocale('NeoTable');
 
   const [columnState, setColumnState] = useState(defaultState);
 
@@ -32,7 +32,7 @@ const ColumnExportModal = MsModal.create((props: ColumnExportModalProps) => {
   const loading = useMemo(() => saveLoading || exportLoading, [exportLoading, saveLoading]);
 
   return (
-    <MsModal
+    <NeoModal
       {...modal.props}
       width="800px"
       footer={null}
@@ -118,7 +118,7 @@ const ColumnExportModal = MsModal.create((props: ColumnExportModalProps) => {
           </Button>
         </Space>
       </div>
-    </MsModal>
+    </NeoModal>
   );
 });
 

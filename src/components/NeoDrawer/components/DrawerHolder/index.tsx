@@ -1,10 +1,10 @@
-import { ModalHolder as NiceModalHolder } from '@jaytam/antd-ms/components/NiceModal';
-import type { MsDrawerHandlerType } from '../../types';
+import { ModalHolder as NiceModalHolder } from 'antd-neo/components/NiceModal';
+import type { NeoDrawerHandlerType } from '../../types';
 
 function DrawerHolder<Props extends Record<string, any> = any>(
   props: {
     drawer: React.FC<Props>;
-    handler: MsDrawerHandlerType;
+    handler: NeoDrawerHandlerType;
   } & Partial<Omit<Props, 'id'>>,
 ) {
   const { drawer, ...restProps } = props;

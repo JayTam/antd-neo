@@ -2,7 +2,7 @@
  * title: 远程请求
  * description: 远程请求可选项，在输入框搜索还是前端筛选，默认是基于可选项的 `label` 过滤。
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 
 const enumRequest = () => {
   const data = [
@@ -20,7 +20,7 @@ const enumRequest = () => {
 
 export default () => {
   return (
-    <MsField
+    <NeoField
       valueType="select"
       request={enumRequest}
       fieldProps={{ style: { width: 200 }, refreshButton: true }}

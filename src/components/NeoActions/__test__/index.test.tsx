@@ -1,12 +1,12 @@
-import { MsActions } from '@jaytam/antd-ms';
-import { asyncRenderPreset } from '@jaytam/antd-ms/tests/utils';
+import { NeoActions } from 'antd-neo';
+import { asyncRenderPreset } from 'antd-neo/tests/utils';
 import { screen } from '@testing-library/react';
-import type { MsActionsProps } from '../types';
+import type { NeoActionsProps } from '../types';
 import { itemsToRenderItems } from '../utils';
 
-const setup = async (props?: MsActionsProps) => {
+const setup = async (props?: NeoActionsProps) => {
   await asyncRenderPreset(
-    <MsActions
+    <NeoActions
       items={[
         { label: '按钮1' },
         { label: '按钮2' },
@@ -19,7 +19,7 @@ const setup = async (props?: MsActionsProps) => {
   );
 };
 
-describe('MsActions 组件', () => {
+describe('NeoActions 组件', () => {
   test('limit 为 0 展示全部', async () => {
     await setup({ lint: 0 });
     expect(screen.queryByText('按钮1')).not.toBeInTheDocument();
@@ -28,25 +28,25 @@ describe('MsActions 组件', () => {
 
   test('兼容老版本 children', async () => {
     await asyncRenderPreset(
-      <MsActions>
+      <NeoActions>
         <div key={1}>按钮1</div>
         <div key={2}>按钮2</div>
         <div key={3}>按钮3</div>
         <div key={4}>按钮4</div>
         <div key={5}>按钮5</div>
         <div key={6}>按钮6</div>
-      </MsActions>,
+      </NeoActions>,
     );
     expect(screen.getByText('按钮1')).toBeInTheDocument();
   });
 
   test('任何都不输入', async () => {
-    await asyncRenderPreset(<MsActions lint={10} />);
+    await asyncRenderPreset(<NeoActions lint={10} />);
     expect(screen.queryByText('按钮')).not.toBeInTheDocument();
   });
 });
 
-describe('MsActions 工具函数', () => {
+describe('NeoActions 工具函数', () => {
   test('itemsToRenderItems', () => {
     expect(itemsToRenderItems({})).toEqual([]);
   });

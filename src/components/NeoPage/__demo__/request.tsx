@@ -3,7 +3,7 @@
  * description:
  * background: "#f0f3f4"
  */
-import { MsPage } from '@jaytam/antd-ms';
+import { NeoPage } from 'antd-neo';
 
 const sleep = (time = 1000) => new Promise((resolve) => setTimeout(() => resolve(''), time));
 
@@ -17,7 +17,7 @@ const request = async () => {
 export default () => {
   return (
     <>
-      <MsPage title="远程请求" request={request}>
+      <NeoPage title="远程请求" request={request}>
         {(data) => (
           <div>
             <p>实例名称：{data?.name}</p>
@@ -25,7 +25,7 @@ export default () => {
             <p>IP地址：{data?.ip}</p>
           </div>
         )}
-      </MsPage>
+      </NeoPage>
     </>
   );
 };

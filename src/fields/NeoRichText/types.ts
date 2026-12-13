@@ -1,12 +1,12 @@
 import type { IDomEditor, IEditorConfig, IToolbarConfig, SlateElement } from '@wangeditor/editor';
 import type { CSSProperties, Ref } from 'react';
-import type { MsFieldBaseProps } from '../../components/MsField/types';
+import type { NeoFieldBaseProps } from '../../components/NeoField/types';
 
 type modeType = 'default' | 'simple';
 
-export type MsRichTextProps = MsFieldBaseProps<RichTextProps>;
+export type NeoRichTextProps = NeoFieldBaseProps<RichTextProps>;
 
-export type MsRichTextRef = Ref<HTMLInputElement>;
+export type NeoRichTextRef = Ref<HTMLInputElement>;
 
 export type RichTextProps = {
   id?: string;

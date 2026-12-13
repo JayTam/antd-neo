@@ -80,4 +80,4 @@ group:
 
 ## 业务组件
 
-### [标签/资源](/fields/ms-resource-tags#src-fields-ms-resource-tags-demo-list)
+### [标签/资源](/fields/neo-resource-tags#src-fields-neo-resource-tags-demo-list)

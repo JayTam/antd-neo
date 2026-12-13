@@ -2,15 +2,15 @@
  * title: Grid布局
  * description:
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsForm } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { NeoForm } from 'antd-neo';
 
 export default () => {
   const onFinish = async (values: any) => {
     console.log('submit', values);
   };
 
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -76,5 +76,5 @@ export default () => {
     },
   ];
 
-  return <MsForm column={2} onFinish={onFinish} columns={columns} />;
+  return <NeoForm column={2} onFinish={onFinish} columns={columns} />;
 };

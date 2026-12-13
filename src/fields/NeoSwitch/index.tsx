@@ -7,19 +7,19 @@ import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
 import ReConfirmContainer from './components/ReConfirmContainer';
 
-import type { MsSwitchProps, MsSwitchRef, SwitchProps } from './types';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import type { NeoSwitchProps, NeoSwitchRef, SwitchProps } from './types';
+import { useLocale } from 'antd-neo/locale';
 
 /**
  * 开关选择器
  */
-const MsSwitch = forwardRef((props: MsSwitchProps, ref: MsSwitchRef) => {
+const NeoSwitch = forwardRef((props: NeoSwitchProps, ref: NeoSwitchRef) => {
   const fieldProps = aliasCheckedToValue(props.fieldProps ?? {});
   const { request, popconfirmProps, onClick } = fieldProps;
 
   const [loading, setLoading] = useState(false);
   const [value, onChange] = useControllableValue(fieldProps);
-  const { currentLocale } = useLocale('MsSwitch');
+  const { currentLocale } = useLocale('NeoSwitch');
 
   /**
    * 变更选中状态的方法
@@ -111,4 +111,4 @@ function aliasCheckedToValue(fieldProps: SwitchProps | undefined): SwitchProps {
   return switchFieldProps;
 }
 
-export default enhanceField(MsSwitch);
+export default enhanceField(NeoSwitch);

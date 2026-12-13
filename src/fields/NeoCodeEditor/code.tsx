@@ -1,19 +1,19 @@
 import { forwardRef } from 'react';
 
 import useModeRender from '../../hooks/useModeRender';
-import MsCode from './Code/code';
+import NeoCode from './Code/code';
 
 import enhanceField from '../enhanceField';
-import type { MsCodeProps, MsCodeRef } from './types';
+import type { NeoCodeProps, NeoCodeRef } from './types';
 
-const MsFieldCode = forwardRef((props: MsCodeProps, ref: MsCodeRef) => {
+const NeoFieldCode = forwardRef((props: NeoCodeProps, ref: NeoCodeRef) => {
   const { fieldProps } = props;
 
-  const editDom = <MsCode ref={ref} {...fieldProps} />;
+  const editDom = <NeoCode ref={ref} {...fieldProps} />;
 
   const readDom = fieldProps?.value;
 
   return useModeRender(props, editDom, readDom);
 });
 
-export default enhanceField(MsFieldCode);
+export default enhanceField(NeoFieldCode);

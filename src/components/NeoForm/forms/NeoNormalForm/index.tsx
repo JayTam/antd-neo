@@ -1,19 +1,19 @@
 import { Button, Form, Skeleton } from 'antd';
 import { omit } from 'lodash-es';
 
-import MsBaseForm from '../../components/MsBaseForm';
-import MsFormCardContainer from '../../components/MsFormCardContainer';
-import MsSubmitterContainer from '../../components/MsFormSubmitterContainer';
-import MsFormResetButton from '../../components/MsFormResetButton';
+import NeoBaseForm from '../../components/NeoBaseForm';
+import NeoFormCardContainer from '../../components/NeoFormCardContainer';
+import NeoSubmitterContainer from '../../components/NeoFormSubmitterContainer';
+import NeoFormResetButton from '../../components/NeoFormResetButton';
 
-import { MsTitle } from '@jaytam/antd-ms';
-import type { MsFormProps } from '../../types';
+import { NeoTitle } from 'antd-neo';
+import type { NeoFormProps } from '../../types';
 import useFormSubmit from '../../hooks/useFormSubmit';
 import useFormInitLoading from '../../hooks/useFormLoading';
-import MsFormAnchor from '../../components/MsFormAnchor';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import NeoFormAnchor from '../../components/NeoFormAnchor';
+import { useLocale } from 'antd-neo/locale';
 
-function MsNormalForm<P, R, D>(props: MsFormProps<P, R, D>) {
+function NeoNormalForm<P, R, D>(props: NeoFormProps<P, R, D>) {
   const { form: formInstance, submitter } = props;
 
   const [form] = Form.useForm(formInstance);
@@ -23,7 +23,7 @@ function MsNormalForm<P, R, D>(props: MsFormProps<P, R, D>) {
   const { globalLocale } = useLocale();
 
   const titleRender = (
-    <MsTitle
+    <NeoTitle
       {...omit(props, 'children', 'className', 'style')}
       titleSize={props.noCard ? 'middle' : 'large'}
       titleType={props.titleType ?? (props.noCard ? 'gradient' : 'common')}
@@ -31,7 +31,7 @@ function MsNormalForm<P, R, D>(props: MsFormProps<P, R, D>) {
   );
 
   const footerRender = (
-    <MsSubmitterContainer {...props}>
+    <NeoSubmitterContainer {...props}>
       {loading ? (
         <>
           <Skeleton.Button active />
@@ -39,7 +39,7 @@ function MsNormalForm<P, R, D>(props: MsFormProps<P, R, D>) {
         </>
       ) : (
         <>
-          <MsFormResetButton disabled={submitLoading} {...props} />
+          <NeoFormResetButton disabled={submitLoading} {...props} />
           <Button
             type="primary"
             loading={submitLoading}
@@ -50,13 +50,13 @@ function MsNormalForm<P, R, D>(props: MsFormProps<P, R, D>) {
           </Button>
         </>
       )}
-    </MsSubmitterContainer>
+    </NeoSubmitterContainer>
   );
 
   return (
-    <MsFormCardContainer {...props}>
-      <MsFormAnchor {...props} />
-      <MsBaseForm
+    <NeoFormCardContainer {...props}>
+      <NeoFormAnchor {...props} />
+      <NeoBaseForm
         {...props}
         form={form}
         titleRender={titleRender}
@@ -65,8 +65,8 @@ function MsNormalForm<P, R, D>(props: MsFormProps<P, R, D>) {
         setLoading={setLoading}
         onFinish={handleFinish}
       />
-    </MsFormCardContainer>
+    </NeoFormCardContainer>
   );
 }
 
-export default MsNormalForm;
+export default NeoNormalForm;

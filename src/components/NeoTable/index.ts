@@ -1,25 +1,25 @@
-import Table from './components/MsTableWrapper';
+import Table from './components/NeoTableWrapper';
 import useEditableRow from './hooks/useEditableRow';
-import type { MsTableColumnStateType } from './types';
+import type { NeoTableColumnStateType } from './types';
 
 type CompoundedComponent = typeof Table & {
   useEditableRow: typeof useEditableRow;
 };
 
-const MsTable = Table as CompoundedComponent;
+const NeoTable = Table as CompoundedComponent;
 
-MsTable.useEditableRow = useEditableRow;
+NeoTable.useEditableRow = useEditableRow;
 
 export type {
-  MsTableActionType,
-  MsTableColumns,
-  MsTableColumnType,
-  MsTableEditableActionType,
-  MsTableEditableType,
-  MsTableProps,
-  MsTableSearchType,
-  MsTableToolbarType,
+  NeoTableActionType,
+  NeoTableColumns,
+  NeoTableColumnType,
+  NeoTableEditableActionType,
+  NeoTableEditableType,
+  NeoTableProps,
+  NeoTableSearchType,
+  NeoTableToolbarType,
 } from './types';
-export type { MsTableColumnStateType };
+export type { NeoTableColumnStateType };
 
-export default MsTable;
+export default NeoTable;

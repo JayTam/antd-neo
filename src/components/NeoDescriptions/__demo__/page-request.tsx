@@ -3,8 +3,8 @@
  * description:
  * background: "#f0f3f4"
  */
-import type { MsDescriptionsColumns } from '@jaytam/antd-ms';
-import { MsDescriptions, MsPage } from '@jaytam/antd-ms';
+import type { NeoDescriptionsColumns } from 'antd-neo';
+import { NeoDescriptions, NeoPage } from 'antd-neo';
 
 const request = async () => {
   const sleep = (time = 1000) => new Promise((resolve) => setTimeout(() => resolve(''), time));
@@ -33,7 +33,7 @@ interface DataType {
 }
 
 export default () => {
-  const columns: MsDescriptionsColumns<DataType> = [
+  const columns: NeoDescriptionsColumns<DataType> = [
     {
       title: '存储空间',
       dataIndex: 'storage',
@@ -66,24 +66,24 @@ export default () => {
   ];
 
   return (
-    <MsPage title="页面容器请求" request={request}>
+    <NeoPage title="页面容器请求" request={request}>
       {(data) => (
         <>
-          <MsDescriptions
+          <NeoDescriptions
             titleColumn={{ dataIndex: 'name' }}
             titleType="gradient"
             initialValues={data}
             columns={columns}
             divider
           />
-          <MsDescriptions
+          <NeoDescriptions
             titleColumn={{ dataIndex: 'name' }}
             titleType="gradient"
             initialValues={data}
             columns={columns}
             divider
           />
-          <MsDescriptions
+          <NeoDescriptions
             titleColumn={{ dataIndex: 'name' }}
             titleType="gradient"
             initialValues={data}
@@ -91,6 +91,6 @@ export default () => {
           />
         </>
       )}
-    </MsPage>
+    </NeoPage>
   );
 };

@@ -3,8 +3,8 @@
  * description: 不重新打开抽屉，仅更新抽屉内容
  */
 
-import type { MsDrawerHandlerType } from '@jaytam/antd-ms';
-import { MsDrawer } from '@jaytam/antd-ms';
+import type { NeoDrawerHandlerType } from 'antd-neo';
+import { NeoDrawer } from 'antd-neo';
 import { useRequest } from 'ahooks';
 import { Button, Skeleton, Space } from 'antd';
 import { useState } from 'react';
@@ -27,16 +27,16 @@ const request = (params: { userIndex?: number }): Promise<any> => {
 
 type MyDrawerProps = { userIndex?: number; onPrev?: () => void; onNext?: () => void };
 
-const MyDrawer = MsDrawer.create((props: MyDrawerProps) => {
+const MyDrawer = NeoDrawer.create((props: MyDrawerProps) => {
   const { userIndex } = props;
-  const drawer = MsDrawer.useDrawer();
+  const drawer = NeoDrawer.useDrawer();
 
   const { data, loading } = useRequest(() => request({ userIndex }), {
     refreshDeps: [userIndex],
   });
 
   return (
-    <MsDrawer
+    <NeoDrawer
       {...drawer.props}
       title="个人信息"
       footer={
@@ -59,19 +59,19 @@ const MyDrawer = MsDrawer.create((props: MyDrawerProps) => {
           <p>技能：{data.skills}</p>
         </>
       )}
-    </MsDrawer>
+    </NeoDrawer>
   );
 });
 
 export default () => {
   const [userIndex, setUserIndex] = useState(0);
-  const drawerHandler: MsDrawerHandlerType = {};
+  const drawerHandler: NeoDrawerHandlerType = {};
 
   return (
     <>
       {/* 不能在 open 中传参，要在 ModalHolder 组件上传参，否则不能动态更新 */}
       <Button onClick={() => drawerHandler.open?.()}>打开</Button>
-      <MsDrawer.DrawerHolder
+      <NeoDrawer.DrawerHolder
         drawer={MyDrawer}
         handler={drawerHandler}
         // 传入自定义抽屉参数

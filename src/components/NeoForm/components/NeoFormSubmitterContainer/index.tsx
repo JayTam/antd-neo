@@ -2,8 +2,8 @@ import { Card, Form, Row, Space } from 'antd';
 import classNames from 'classnames';
 import { isFunction, isNull } from 'lodash-es';
 
-import { useMsLayout } from '../../../MsLayout/context';
-import type { MsFormProps } from '../../types';
+import { useNeoLayout } from '../../../NeoLayout/context';
+import type { NeoFormProps } from '../../types';
 import React from 'react';
 
 /**
@@ -11,16 +11,16 @@ import React from 'react';
  * @param props
  * @returns
  */
-function MsSubmitterContainer<P, R, D>(props: MsFormProps<P, R, D>) {
+function NeoSubmitterContainer<P, R, D>(props: NeoFormProps<P, R, D>) {
   const { submitter, children, form: formInstance, formType = 'Form' } = props;
 
   const form = Form.useFormInstance() ?? formInstance;
   // 业务布局上下文
-  const msLayoutContext = useMsLayout();
+  const neoLayoutContext = useNeoLayout();
 
   function calcMenuWidth() {
-    if (msLayoutContext.inContext) {
-      return msLayoutContext.menuWidth;
+    if (neoLayoutContext.inContext) {
+      return neoLayoutContext.menuWidth;
     }
 
     return 0;
@@ -68,7 +68,7 @@ function MsSubmitterContainer<P, R, D>(props: MsFormProps<P, R, D>) {
     return (
       <Card
         bodyStyle={{ padding: 16 }}
-        className={classNames('ms-form-submitter', 'fixed')}
+        className={classNames('neo-form-submitter', 'fixed')}
         style={{ left: calcMenuWidth() }}
       >
         {submitterRender()}
@@ -79,4 +79,4 @@ function MsSubmitterContainer<P, R, D>(props: MsFormProps<P, R, D>) {
   return submitterRender();
 }
 
-export default MsSubmitterContainer;
+export default NeoSubmitterContainer;

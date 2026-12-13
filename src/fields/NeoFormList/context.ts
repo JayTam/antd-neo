@@ -1,21 +1,21 @@
 import { createContext, useContext } from 'react';
-import type { MsFormListContextType } from './types';
-import { useMsTableContext } from '@jaytam/antd-ms/components/MsTable/contexts/table';
+import type { NeoFormListContextType } from './types';
+import { useNeoTableContext } from 'antd-neo/components/NeoTable/contexts/table';
 
-export const MsFormListContext = createContext<MsFormListContextType>({
+export const NeoFormListContext = createContext<NeoFormListContextType>({
   loading: false,
   formItemProps: {},
   valuesNormal: false,
   inContext: false,
 });
 
-export function useMsFormListContext() {
-  return useContext(MsFormListContext);
+export function useNeoFormListContext() {
+  return useContext(NeoFormListContext);
 }
 
 export function useInFormList() {
-  const formListContext = useMsFormListContext();
-  const tableContext = useMsTableContext();
+  const formListContext = useNeoFormListContext();
+  const tableContext = useNeoTableContext();
 
   return {
     inFormList: formListContext.inContext || tableContext.inContext,

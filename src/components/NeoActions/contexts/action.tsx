@@ -5,10 +5,10 @@ type ActionContextType = {
   inMenu: boolean;
 };
 
-export const MsActionsContext = React.createContext<ActionContextType>({
+export const NeoActionsContext = React.createContext<ActionContextType>({
   inMenu: false,
 });
 
 export function useActionContext() {
-  return useContext(MsActionsContext);
+  return useContext(NeoActionsContext);
 }

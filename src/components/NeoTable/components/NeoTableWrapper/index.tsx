@@ -1,14 +1,14 @@
-import type { DefaultListPostRes } from '@jaytam/antd-ms/components/types';
+import type { DefaultListPostRes } from 'antd-neo/components/types';
 import type { ReactElement, Ref } from 'react';
 import { forwardRef, useMemo } from 'react';
-import MsTableComponent from '../../table';
+import NeoTableComponent from '../../table';
 
-import type { MsTableProps } from '../../types';
+import type { NeoTableProps } from '../../types';
 import { generateStoreName } from '../../utils/storeName';
-import MsTableColumnContainer from '../MsTableColumnContainer';
+import NeoTableColumnContainer from '../NeoTableColumnContainer';
 
-const MsTableWrapper = forwardRef(
-  <P, R, D>(props: MsTableProps<P, R, D>, ref: Ref<HTMLDivElement>) => {
+const NeoTableWrapper = forwardRef(
+  <P, R, D>(props: NeoTableProps<P, R, D>, ref: Ref<HTMLDivElement>) => {
     const {
       storeName: deprecatedStoreName,
       columnState: columnStateProps,
@@ -39,7 +39,7 @@ const MsTableWrapper = forwardRef(
     );
 
     return (
-      <MsTableColumnContainer
+      <NeoTableColumnContainer
         {...props}
         key={columnState?.storeName}
         columnState={columnState}
@@ -47,13 +47,13 @@ const MsTableWrapper = forwardRef(
         columns={filteredColumns}
       >
         {(tableColumns) => (
-          <MsTableComponent {...props} ref={ref} columns={columns} tableColumns={tableColumns} />
+          <NeoTableComponent {...props} ref={ref} columns={columns} tableColumns={tableColumns} />
         )}
-      </MsTableColumnContainer>
+      </NeoTableColumnContainer>
     );
   },
 );
 
-export default MsTableWrapper as <P, R, D = DefaultListPostRes<R>>(
-  props: MsTableProps<P, R, D> & { ref?: Ref<HTMLDivElement> },
+export default NeoTableWrapper as <P, R, D = DefaultListPostRes<R>>(
+  props: NeoTableProps<P, R, D> & { ref?: Ref<HTMLDivElement> },
 ) => ReactElement;

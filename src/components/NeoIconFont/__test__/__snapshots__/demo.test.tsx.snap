@@ -1,6 +1,6 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`MsIconFont 组件 demo 测试 正确渲染 MsIconFont index.tsx 1`] = `
+exports[`NeoIconFont 组件 demo 测试 正确渲染 NeoIconFont index.tsx 1`] = `
 <div>
   <div>
     <span
@@ -91,7 +91,7 @@ exports[`MsIconFont 组件 demo 测试 正确渲染 MsIconFont index.tsx 1`] = `
 </div>
 `;
 
-exports[`MsIconFont 组件 demo 测试 正确渲染 MsIconFont spin.tsx 1`] = `
+exports[`NeoIconFont 组件 demo 测试 正确渲染 NeoIconFont spin.tsx 1`] = `
 <div>
   <span
     class="anticon"

@@ -2,45 +2,45 @@
  * title: 尺寸
  * description:
  */
-import { MsConfirm } from '@jaytam/antd-ms';
+import { NeoConfirm } from 'antd-neo';
 import { Button, Space } from 'antd';
 
-const SmallConfirm = MsConfirm.create(() => {
-  const confirm = MsConfirm.useConfirm();
+const SmallConfirm = NeoConfirm.create(() => {
+  const confirm = NeoConfirm.useConfirm();
 
   return (
-    <MsConfirm {...confirm.props} title="确认要删除该实例吗？" size="small">
+    <NeoConfirm {...confirm.props} title="确认要删除该实例吗？" size="small">
       一些描述...
-    </MsConfirm>
+    </NeoConfirm>
   );
 });
 
-const MiddleConfirm = MsConfirm.create(() => {
-  const confirm = MsConfirm.useConfirm();
+const MiddleConfirm = NeoConfirm.create(() => {
+  const confirm = NeoConfirm.useConfirm();
 
   return (
-    <MsConfirm {...confirm.props} title="确认要删除该实例吗？" size="middle">
+    <NeoConfirm {...confirm.props} title="确认要删除该实例吗？" size="middle">
       一些描述...
-    </MsConfirm>
+    </NeoConfirm>
   );
 });
 
-const LargeConfirm = MsConfirm.create(() => {
-  const confirm = MsConfirm.useConfirm();
+const LargeConfirm = NeoConfirm.create(() => {
+  const confirm = NeoConfirm.useConfirm();
 
   return (
-    <MsConfirm {...confirm.props} title="确认要删除该实例吗？" size="large">
+    <NeoConfirm {...confirm.props} title="确认要删除该实例吗？" size="large">
       一些描述...
-    </MsConfirm>
+    </NeoConfirm>
   );
 });
 
 export default () => {
   return (
     <Space>
-      <Button onClick={() => MsConfirm.open(SmallConfirm)}>small(416px)</Button>
-      <Button onClick={() => MsConfirm.open(MiddleConfirm)}>middle(616px)</Button>
-      <Button onClick={() => MsConfirm.open(LargeConfirm)}>large(816px)</Button>
+      <Button onClick={() => NeoConfirm.open(SmallConfirm)}>small(416px)</Button>
+      <Button onClick={() => NeoConfirm.open(MiddleConfirm)}>middle(616px)</Button>
+      <Button onClick={() => NeoConfirm.open(LargeConfirm)}>large(816px)</Button>
     </Space>
   );
 };

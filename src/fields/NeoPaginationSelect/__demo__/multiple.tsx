@@ -2,7 +2,7 @@
  * title: 多选
  * description:
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 
 const enumRequest = (params: any) => {
   console.log('enumRequest', params);
@@ -27,7 +27,7 @@ const enumRequest = (params: any) => {
 
 export default () => {
   return (
-    <MsField
+    <NeoField
       valueType="paginationSelect"
       request={enumRequest}
       fieldProps={{

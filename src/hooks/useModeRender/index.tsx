@@ -1,8 +1,8 @@
 import type { ReactNode } from 'react';
-import { useFieldModeContext } from '../../components/MsForm/contexts/mode';
+import { useFieldModeContext } from '../../components/NeoForm/contexts/mode';
 
 /**
- * MsFiled不同mode的渲染方法，必须传编辑模式的dom
+ * NeoFiled不同mode的渲染方法，必须传编辑模式的dom
  * 编辑模式是必传，只读模式
  * @param props
  * @param editDom 编辑模式下的 dom

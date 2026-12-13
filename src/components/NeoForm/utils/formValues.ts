@@ -1,13 +1,13 @@
-import { isTimeInstance, transformToStringDeep } from '@jaytam/antd-ms/utils';
+import { isTimeInstance, transformToStringDeep } from 'antd-neo/utils';
 
 import type { NamePath } from 'rc-field-form/lib/interface';
 import type { Dayjs } from 'dayjs';
 import dayjs from 'dayjs';
 import { cloneDeep, get, isArray, isNil, set } from 'lodash-es';
-import type { MsTableColumns } from '../../MsTable';
-import type { MsTableFormColumns } from '../../MsTable/types';
-import { flatTableColumns } from '../../MsTable/utils/fomColumns';
-import type { MsFormColumns } from '../types';
+import type { NeoTableColumns } from '../../NeoTable';
+import type { NeoTableFormColumns } from '../../NeoTable/types';
+import { flatTableColumns } from '../../NeoTable/utils/fomColumns';
+import type { NeoFormColumns } from '../types';
 import { findTimeNamePathList } from './namePath';
 
 /**
@@ -18,9 +18,9 @@ import { findTimeNamePathList } from './namePath';
  */
 export function parseFormValues(
   values: Record<string, any> = {},
-  columns: MsTableFormColumns = [],
+  columns: NeoTableFormColumns = [],
 ) {
-  const formColumns = flatTableColumns(columns as MsTableColumns) as MsFormColumns;
+  const formColumns = flatTableColumns(columns as NeoTableColumns) as NeoFormColumns;
   const stringifyValues = transformToStringDeep(values);
   return parseTimeValues(stringifyValues, findTimeNamePathList(values, formColumns));
 }
@@ -33,9 +33,9 @@ export function parseFormValues(
  */
 export function stringifyFormValues(
   values: Record<string, any> = {},
-  columns: MsTableFormColumns = [],
+  columns: NeoTableFormColumns = [],
 ) {
-  const formColumns = flatTableColumns(columns as MsTableColumns) as MsFormColumns;
+  const formColumns = flatTableColumns(columns as NeoTableColumns) as NeoFormColumns;
   const stringifyValues = transformToStringDeep(values);
   return stringifyTimeValues(stringifyValues, findTimeNamePathList(values, formColumns));
 }
@@ -49,9 +49,9 @@ export function stringifyFormValues(
  */
 export function undefinedFormValues(
   values: Record<string, any> = {},
-  columns: MsTableFormColumns = [],
+  columns: NeoTableFormColumns = [],
 ) {
-  const formColumns = flatTableColumns(columns as MsTableColumns);
+  const formColumns = flatTableColumns(columns as NeoTableColumns);
   const newValues = cloneDeep(values);
   const undefinedNames = formColumns
     .filter((column) => column.search || column.filters)

@@ -1,9 +1,9 @@
-import type { MsTableProps } from '@jaytam/antd-ms';
-import { MsTable } from '@jaytam/antd-ms';
+import type { NeoTableProps } from 'antd-neo';
+import { NeoTable } from 'antd-neo';
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { MemoryRouter } from 'react-router';
 
-const setup = async (props?: MsTableProps) => {
+const setup = async (props?: NeoTableProps) => {
   const request = jest.fn().mockResolvedValue({
     data: {
       pageSize: 20,
@@ -20,7 +20,7 @@ const setup = async (props?: MsTableProps) => {
   let container;
   await act(async () => {
     const result = render(
-      <MsTable
+      <NeoTable
         request={request}
         columns={[
           {
@@ -47,7 +47,7 @@ const setup = async (props?: MsTableProps) => {
   return { request, container };
 };
 
-describe('MsTable pagination 普通分页器', () => {
+describe('NeoTable pagination 普通分页器', () => {
   test('渲染普通分页器', async () => {
     await setup({});
     expect(screen.getByText('共 100 项')).toBeInTheDocument();
@@ -59,7 +59,7 @@ describe('MsTable pagination 普通分页器', () => {
   });
 });
 
-describe('MsTable pagination cursor 游标分页', () => {
+describe('NeoTable pagination cursor 游标分页', () => {
   test('默认', async () => {
     const { request } = await setup({ paginationType: 'cursor' });
     expect(request).toHaveBeenCalledWith(expect.objectContaining({ pageType: 'next' }));

@@ -3,7 +3,7 @@
  * description: 注意 onOk 和 onCancel 都是异步函数，loading 状态组件内部控制
  */
 
-import { MsConfirm } from '@jaytam/antd-ms';
+import { NeoConfirm } from 'antd-neo';
 import { Button, notification } from 'antd';
 
 const sleep = (time = 2000) => {
@@ -12,11 +12,11 @@ const sleep = (time = 2000) => {
   });
 };
 
-const MyConfirm = MsConfirm.create(() => {
-  const confirm = MsConfirm.useConfirm();
+const MyConfirm = NeoConfirm.create(() => {
+  const confirm = NeoConfirm.useConfirm();
 
   return (
-    <MsConfirm
+    <NeoConfirm
       {...confirm.props}
       title="确认要删除该实例吗？"
       onOk={async () => {
@@ -29,14 +29,14 @@ const MyConfirm = MsConfirm.create(() => {
       }}
     >
       一些描述...
-    </MsConfirm>
+    </NeoConfirm>
   );
 });
 
 export default () => {
   return (
     <>
-      <Button onClick={() => MsConfirm.open(MyConfirm)}>打开</Button>
+      <Button onClick={() => NeoConfirm.open(MyConfirm)}>打开</Button>
     </>
   );
 };

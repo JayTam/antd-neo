@@ -1,9 +1,9 @@
-import type { MsFormProps } from '@jaytam/antd-ms';
-import type { MsTableSearchType } from '@jaytam/antd-ms/components/MsTable/types';
+import type { NeoFormProps } from 'antd-neo';
+import type { NeoTableSearchType } from 'antd-neo/components/NeoTable/types';
 
-export type MsAdvanceFormProps<P, R, D> = MsFormProps<P, R, D> & {
+export type NeoAdvanceFormProps<P, R, D> = NeoFormProps<P, R, D> & {
   submitLoading?: boolean;
-  searchConfig?: MsTableSearchType<P, R, D>;
+  searchConfig?: NeoTableSearchType<P, R, D>;
   mountInitialValues?: Record<string, any>;
   onSubmit?: () => void;
   /** 折叠高级筛选 */

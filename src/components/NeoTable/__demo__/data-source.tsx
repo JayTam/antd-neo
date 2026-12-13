@@ -3,8 +3,8 @@
  * description: 有时候列表数据不需要从服务端获取，可以直接传 `dataSource`，这种方式不会在工具栏出现刷新按钮和分页器，要想出现刷新按钮和分页器，推荐使用 `request`，由组件内部管理它们的状态
  * background: "#f0f3f4"
  */
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoTable } from 'antd-neo';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
 
 const dataSource = [
@@ -32,7 +32,7 @@ const dataSource = [
 ];
 
 function App() {
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -55,7 +55,7 @@ function App() {
     },
   ];
 
-  return <MsTable dataSource={dataSource} columns={columns} />;
+  return <NeoTable dataSource={dataSource} columns={columns} />;
 }
 
 export default App;

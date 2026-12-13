@@ -2,12 +2,12 @@
  * title: 设置显示字段
  * description: 对于分组和列表的字段，目前不支持控制它们的下层结构。
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
 
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoForm } from 'antd-neo';
 import { Button } from 'antd';
 import { useRef } from 'react';
-import type { MsFormActionType } from '../types';
+import type { NeoFormActionType } from '../types';
 
 const enumRequest = (params: any) => {
   console.log('enum request', params);
@@ -30,7 +30,7 @@ export default () => {
     console.log('submit', values);
   };
 
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -82,7 +82,7 @@ export default () => {
     },
   ];
 
-  const actionRef = useRef<MsFormActionType>(null);
+  const actionRef = useRef<NeoFormActionType>(null);
 
   return (
     <>
@@ -93,7 +93,7 @@ export default () => {
       >
         打开列设置
       </Button>
-      <MsForm
+      <NeoForm
         actionRef={actionRef}
         onFinish={onFinish}
         columns={columns}

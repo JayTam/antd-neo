@@ -1,17 +1,17 @@
 import { forwardRef } from 'react';
 import useFieldRequest from '../../hooks/useFieldRequest';
-import { useFieldModeContext } from '@jaytam/antd-ms/components/MsForm/contexts/mode';
+import { useFieldModeContext } from 'antd-neo/components/NeoForm/contexts/mode';
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
-import { TagsReadSkeleton, DefaultReadSkeleton } from '../MsSelect/skeletons';
+import { TagsReadSkeleton, DefaultReadSkeleton } from '../NeoSelect/skeletons';
 import './index.less';
-import type { MsTreeSelectProps, MsTreeSelectRef } from './types';
+import type { NeoTreeSelectProps, NeoTreeSelectRef } from './types';
 import EditTreeSelect from './components/EditTreeSelect';
 
 /**
  * 树型选择器
  */
-const MsTreeSelect = forwardRef((props: MsTreeSelectProps, ref: MsTreeSelectRef) => {
+const NeoTreeSelect = forwardRef((props: NeoTreeSelectProps, ref: NeoTreeSelectRef) => {
   const { initialLoading, loading, label, fieldProps } = useFieldRequest(props);
   const { options, ...restFieldProps } = fieldProps;
   const { mode, enumLoadingType } = useFieldModeContext(props);
@@ -40,4 +40,4 @@ const MsTreeSelect = forwardRef((props: MsTreeSelectProps, ref: MsTreeSelectRef)
   return dom;
 });
 
-export default enhanceField(MsTreeSelect);
+export default enhanceField(NeoTreeSelect);

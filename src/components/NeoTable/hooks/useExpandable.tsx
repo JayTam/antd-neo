@@ -5,7 +5,7 @@ import { ConfigProvider } from 'antd';
 import classNames from 'classnames';
 import { cloneDeep, get, isArray, isFunction, isNil } from 'lodash-es';
 import React, { useContext, useState } from 'react';
-import type { MsTableProps } from '../types';
+import type { NeoTableProps } from '../types';
 
 /**
  * 递归查找所有的keys
@@ -29,7 +29,7 @@ function findAllKeys(record: any, keyName: string, childrenColumnName: string) {
 }
 
 const useExpandable = <P, R, D>(
-  props: MsTableProps<P, R, D>,
+  props: NeoTableProps<P, R, D>,
   extraProps: { changeData: React.Dispatch<any> },
 ): { expandable: TableProps<D>['expandable']; clearExpandedRowKeys?: () => void } => {
   const { rowKey = 'id', expandable = {} } = props;

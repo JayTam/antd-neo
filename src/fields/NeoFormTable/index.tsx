@@ -1,11 +1,11 @@
-import { ModeContext, useFieldModeContext } from '@jaytam/antd-ms/components/MsForm/contexts/mode';
+import { ModeContext, useFieldModeContext } from 'antd-neo/components/NeoForm/contexts/mode';
 import { forwardRef, useMemo } from 'react';
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
 import FormTable from './formTable';
-import type { MsFormTableProps, MsFormTableRef } from './types';
+import type { NeoFormTableProps, NeoFormTableRef } from './types';
 
-const MsFormTable = forwardRef((props: MsFormTableProps, ref: MsFormTableRef) => {
+const NeoFormTable = forwardRef((props: NeoFormTableProps, ref: NeoFormTableRef) => {
   const { fieldProps } = props;
   const { mode, emptyText, enumLoadingType } = useFieldModeContext(props);
 
@@ -27,4 +27,4 @@ const MsFormTable = forwardRef((props: MsFormTableProps, ref: MsFormTableRef) =>
   return <ModeContext.Provider value={value}>{dom}</ModeContext.Provider>;
 });
 
-export default enhanceField(MsFormTable);
+export default enhanceField(NeoFormTable);

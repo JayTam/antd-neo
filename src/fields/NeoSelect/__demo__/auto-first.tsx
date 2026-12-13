@@ -2,7 +2,7 @@
  * title: 自动选第一项
  * description: 可选项每次变更都选中第一项
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 import { useState } from 'react';
 
 let key = 1;
@@ -24,7 +24,7 @@ export default () => {
   const [value, onChange] = useState();
 
   return (
-    <MsField
+    <NeoField
       value={value}
       onChange={onChange}
       valueType="select"

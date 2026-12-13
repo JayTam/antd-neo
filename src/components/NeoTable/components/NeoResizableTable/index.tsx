@@ -1,14 +1,14 @@
 import { Table, type TableProps } from 'antd';
-import { useColumnsResizable } from '../MsTableColumnTitle/hook';
-import type { MsTableProps } from '../../types';
+import { useColumnsResizable } from '../NeoTableColumnTitle/hook';
+import type { NeoTableProps } from '../../types';
 import { forwardRef } from 'react';
 
-type MsResizableTableProps = Omit<TableProps<any>, 'columns'> &
-  Pick<MsTableProps, 'columns' | 'columnsResizable'>;
+type NeoResizableTableProps = Omit<TableProps<any>, 'columns'> &
+  Pick<NeoTableProps, 'columns' | 'columnsResizable'>;
 
-const MsResizableTable = forwardRef(
+const NeoResizableTable = forwardRef(
   // antd5 Table ref is rc-table Reference; keep outer API as HTMLDivElement for callers
-  (props: MsResizableTableProps, ref: React.Ref<HTMLDivElement>) => {
+  (props: NeoResizableTableProps, ref: React.Ref<HTMLDivElement>) => {
     const { components = {}, columns = [], columnsResizable, ...restProps } = props;
 
     const { columns: resizableColumns, ResizableTitle } = useColumnsResizable(
@@ -30,4 +30,4 @@ const MsResizableTable = forwardRef(
   },
 );
 
-export default MsResizableTable;
+export default NeoResizableTable;

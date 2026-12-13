@@ -1,12 +1,12 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty basic.tsx 1`] = `
+exports[`NeoEmpty 组件 demo 测试 正确渲染 NeoEmpty basic.tsx 1`] = `
 <div>
   <div
     style="display: flex; justify-content: space-around; align-items: center;"
   >
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -16,14 +16,14 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty basic.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           暂无数据
         </div>
       </div>
     </div>
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -33,7 +33,7 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty basic.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           暂无数据
         </div>
@@ -51,13 +51,13 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty basic.tsx 1`] = `
 </div>
 `;
 
-exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty button.tsx 1`] = `
+exports[`NeoEmpty 组件 demo 测试 正确渲染 NeoEmpty button.tsx 1`] = `
 <div>
   <div
     class="ant-row ant-row-space-around css-var-root"
   >
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -67,12 +67,12 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty button.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           描述性文本或状态，提供建议或引导
         </div>
         <div
-          class="ms-empty-btn"
+          class="neo-empty-btn"
         >
           <button
             class="ant-btn css-var-root ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-sm"
@@ -86,7 +86,7 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty button.tsx 1`] = `
       </div>
     </div>
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -96,12 +96,12 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty button.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           描述性文本或状态，提供建议或引导
         </div>
         <div
-          class="ms-empty-btn"
+          class="neo-empty-btn"
         >
           <button
             class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-sm"
@@ -115,7 +115,7 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty button.tsx 1`] = `
       </div>
     </div>
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -125,12 +125,12 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty button.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           描述性文本或状态，提供建议或引导
         </div>
         <div
-          class="ms-empty-btn"
+          class="neo-empty-btn"
         >
           <button
             class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-sm"
@@ -155,13 +155,13 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty button.tsx 1`] = `
 </div>
 `;
 
-exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty custom.tsx 1`] = `
+exports[`NeoEmpty 组件 demo 测试 正确渲染 NeoEmpty custom.tsx 1`] = `
 <div>
   <div
     style="display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap;"
   >
     <div
-      class="css-var-root ant-empty ant-empty-normal ms-empty"
+      class="css-var-root ant-empty ant-empty-normal neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -206,14 +206,14 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty custom.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           暂无数据
         </div>
       </div>
     </div>
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -241,14 +241,14 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty custom.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           暂无数据
         </div>
       </div>
     </div>
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -264,7 +264,7 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty custom.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           暂无数据
         </div>
@@ -274,7 +274,7 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty custom.tsx 1`] = `
 </div>
 `;
 
-exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty demo7.tsx 1`] = `
+exports[`NeoEmpty 组件 demo 测试 正确渲染 NeoEmpty demo7.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -284,19 +284,19 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty demo7.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-page"
+        class="neo-page"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <div
-              class="ms-title-prefix"
+              class="neo-title-prefix"
             >
               <a
-                class="ms-page-back-btn"
+                class="neo-page-back-btn"
               >
                 <span
                   aria-label="left"
@@ -321,16 +321,16 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty demo7.tsx 1`] = `
               </a>
             </div>
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-x-large css-var-root"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-x-large css-var-root"
             >
               标题
             </h3>
           </div>
           <div
-            class="ms-title-extra"
+            class="neo-title-extra"
           >
             <div
-              class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+              class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
             />
           </div>
         </div>
@@ -386,7 +386,7 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty demo7.tsx 1`] = `
             </div>
           </div>
           <div
-            class="css-var-root ant-empty ms-empty"
+            class="css-var-root ant-empty neo-empty"
           >
             <div
               class="ant-empty-image"
@@ -396,12 +396,12 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty demo7.tsx 1`] = `
               class="ant-empty-footer"
             >
               <div
-                class="ms-empty-title"
+                class="neo-empty-title"
               >
                 描述性标题
               </div>
               <div
-                class="ms-empty-desc"
+                class="neo-empty-desc"
               >
                 描述性文本或状态，提供建议或引导
                 <span
@@ -419,13 +419,13 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty demo7.tsx 1`] = `
 </div>
 `;
 
-exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty image.tsx 1`] = `
+exports[`NeoEmpty 组件 demo 测试 正确渲染 NeoEmpty image.tsx 1`] = `
 <div>
   <div
     style="display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap;"
   >
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -435,14 +435,14 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty image.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           创建
         </div>
       </div>
     </div>
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -452,14 +452,14 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty image.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           暂无权限
         </div>
       </div>
     </div>
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -469,14 +469,14 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty image.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           暂无内容
         </div>
       </div>
     </div>
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -486,14 +486,14 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty image.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           选择
         </div>
       </div>
     </div>
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -503,7 +503,7 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty image.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           搜索为空
         </div>
@@ -513,7 +513,7 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty image.tsx 1`] = `
 </div>
 `;
 
-exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty other.tsx 1`] = `
+exports[`NeoEmpty 组件 demo 测试 正确渲染 NeoEmpty other.tsx 1`] = `
 <div>
   <div
     class="ant-card ant-card-bordered css-var-root"
@@ -523,19 +523,19 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty other.tsx 1`] = `
       style="padding: 20px;"
     >
       <div
-        class="ms-page"
+        class="neo-page"
       >
         <div
-          class="ms-title-container"
+          class="neo-title-container"
         >
           <div
-            class="ms-title"
+            class="neo-title"
           >
             <div
-              class="ms-title-prefix"
+              class="neo-title-prefix"
             >
               <a
-                class="ms-page-back-btn"
+                class="neo-page-back-btn"
               >
                 <span
                   aria-label="left"
@@ -560,21 +560,21 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty other.tsx 1`] = `
               </a>
             </div>
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-x-large css-var-root"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line neo-title-text neo-title-x-large css-var-root"
             >
               标题
             </h3>
           </div>
           <div
-            class="ms-title-extra"
+            class="neo-title-extra"
           >
             <div
-              class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+              class="ant-space ant-space-horizontal ant-space-align-center neo-actions css-var-root"
             />
           </div>
         </div>
         <div
-          class="css-var-root ant-empty ms-empty"
+          class="css-var-root ant-empty neo-empty"
         >
           <div
             class="ant-empty-image"
@@ -584,12 +584,12 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty other.tsx 1`] = `
             class="ant-empty-footer"
           >
             <div
-              class="ms-empty-title"
+              class="neo-empty-title"
             >
               描述性标题
             </div>
             <div
-              class="ms-empty-desc"
+              class="neo-empty-desc"
             >
               描述性文本或状态，提供建议或引导
               <span
@@ -606,13 +606,13 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty other.tsx 1`] = `
 </div>
 `;
 
-exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty size.tsx 1`] = `
+exports[`NeoEmpty 组件 demo 测试 正确渲染 NeoEmpty size.tsx 1`] = `
 <div>
   <div
     style="display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap;"
   >
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -622,14 +622,14 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty size.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           暂无权限(大尺寸 180*160)
         </div>
       </div>
     </div>
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -639,14 +639,14 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty size.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           暂无权限(默认尺寸 120*106)
         </div>
       </div>
     </div>
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -656,14 +656,14 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty size.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           暂无权限(小尺寸 90*80)
         </div>
       </div>
     </div>
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -673,7 +673,7 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty size.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           暂无权限(自定义尺寸)
         </div>
@@ -683,13 +683,13 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty size.tsx 1`] = `
 </div>
 `;
 
-exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty title.tsx 1`] = `
+exports[`NeoEmpty 组件 demo 测试 正确渲染 NeoEmpty title.tsx 1`] = `
 <div>
   <div
     class="ant-row ant-row-space-around css-var-root"
   >
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -699,14 +699,14 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty title.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-title"
+          class="neo-empty-title"
         >
           标题
         </div>
       </div>
     </div>
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -716,19 +716,19 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty title.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-title"
+          class="neo-empty-title"
         >
           标题
         </div>
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           描述性文本或状态
         </div>
       </div>
     </div>
     <div
-      class="css-var-root ant-empty ms-empty"
+      class="css-var-root ant-empty neo-empty"
     >
       <div
         class="ant-empty-image"
@@ -738,12 +738,12 @@ exports[`MsEmpty 组件 demo 测试 正确渲染 MsEmpty title.tsx 1`] = `
         class="ant-empty-footer"
       >
         <div
-          class="ms-empty-title"
+          class="neo-empty-title"
         >
           标题
         </div>
         <div
-          class="ms-empty-desc"
+          class="neo-empty-desc"
         >
           描述性文本或状态，提供建议或引导
            

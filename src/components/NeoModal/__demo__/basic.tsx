@@ -3,24 +3,24 @@
  * description:
  */
 
-import { MsModal } from '@jaytam/antd-ms';
+import { NeoModal } from 'antd-neo';
 import { Button } from 'antd';
 
-const MyModal = MsModal.create(() => {
-  const modal = MsModal.useModal();
+const MyModal = NeoModal.create(() => {
+  const modal = NeoModal.useModal();
   return (
-    <MsModal {...modal.props} title={'弹窗标题'}>
+    <NeoModal {...modal.props} title={'弹窗标题'}>
       <p>一些描述...</p>
       <p>一些描述...</p>
       <p>一些描述...</p>
-    </MsModal>
+    </NeoModal>
   );
 });
 
 export default () => {
   return (
     <>
-      <Button onClick={() => MsModal.open(MyModal)}>打开</Button>
+      <Button onClick={() => NeoModal.open(MyModal)}>打开</Button>
     </>
   );
 };

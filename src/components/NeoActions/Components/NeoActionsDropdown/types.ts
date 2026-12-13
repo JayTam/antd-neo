@@ -1,10 +1,10 @@
 import type { ReactNode } from 'react';
-import type { MsActionsProps, MsActionsRenderItems } from '../../types';
+import type { NeoActionsProps, NeoActionsRenderItems } from '../../types';
 
-export type MsActionsDropdownProps = {
-  items?: MsActionsRenderItems;
+export type NeoActionsDropdownProps = {
+  items?: NeoActionsRenderItems;
   ellipsisRender?: ReactNode;
 } & Pick<
-  MsActionsProps,
+  NeoActionsProps,
   'actionsType' | 'moreType' | 'size' | 'moreText' | 'moreRender' | 'moreDropDownProps'
 >;

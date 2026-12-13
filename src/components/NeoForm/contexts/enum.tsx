@@ -1,9 +1,9 @@
-import type { FieldValueEnumType } from '@jaytam/antd-ms/utils';
+import type { FieldValueEnumType } from 'antd-neo/utils';
 import React, { useContext } from 'react';
-import type { MsFormCacheValueEnumContextType } from '../types';
+import type { NeoFormCacheValueEnumContextType } from '../types';
 
 // 用于缓存 request 请求的 valueEnum
-export const ValueEnumContext = React.createContext<MsFormCacheValueEnumContextType>({
+export const ValueEnumContext = React.createContext<NeoFormCacheValueEnumContextType>({
   getValueEnum(key) {
     return undefined as any;
   },

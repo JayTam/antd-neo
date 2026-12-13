@@ -1,5 +1,5 @@
 ---
-title: MsIconFont
+title: NeoIconFont
 subtitle: 业务图标
 description: 业务图标组件，常见于菜单图标，重前端交互的应用或产品。
 toc: content
@@ -11,20 +11,20 @@ group:
 ## 何时使用
 
 - 通用操作使用 [Ant Design 图标](https://ant.design/components/icon-cn/)。
-- 自定义 SVG 使用 [Icon 的 component 属性](/components/ms-svg)。
-- 批量加载 Iconfont 图标使用 [MsIconFont](/components/ms-icon-font)。
+- 自定义 SVG 使用 [Icon 的 component 属性](/components/neo-svg)。
+- 批量加载 Iconfont 图标使用 [NeoIconFont](/components/neo-icon-font)。
 
 ## 如何使用
 
 1. 找产品设计师上传图标至 [iconfont.cn](http://iconfont.cn)，也可以自己在素材库找对应的图标添加到自己的项目；
 2. 找到 [iconfont](https://www.iconfont.cn/manage/index) 中参与的项目，选择**下载**至本地；
 3. 复制下载文件中的 iconfont.js 到工程的 public 文件下；
-4. 在 `MsConfigProvider` 中注册 public 中的 iconfont.js，见 [iconfont.cn 使用帮助](http://iconfont.cn/help/detail?spm=a313x.7781069.1998910419.15&helptype=code) 查看如何生成 js 地址。
+4. 在 `NeoConfigProvider` 中注册 public 中的 iconfont.js，见 [iconfont.cn 使用帮助](http://iconfont.cn/help/detail?spm=a313x.7781069.1998910419.15&helptype=code) 查看如何生成 js 地址。
 
 ```tsx
 import * as iconfont from '../public/iconfont.js';
 
-<MsConfigProvider iconScriptUrl={[iconfont]}>{container}</MsConfigProvider>;
+<NeoConfigProvider iconScriptUrl={[iconfont]}>{container}</NeoConfigProvider>;
 ```
 
 ## 代码演示

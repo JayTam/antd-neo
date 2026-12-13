@@ -3,8 +3,8 @@
  * description: 设置过 column.dependencies 的字段，表格列中的 valueEnum 映射将失效，需自行使用 column.render 实现映射
  * background: "#f0f3f4"
  */
-import type { MsTableActionType, MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableActionType, NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button } from 'antd';
 import { useRef } from 'react';
 
@@ -94,7 +94,7 @@ const areaRequest = (params: any) => {
 };
 
 const request = (params: any) => {
-  console.log('[MsTable] request params', params);
+  console.log('[NeoTable] request params', params);
   const { province = '1', city = '1-1', area = '1-1-1' } = params;
   const data = [
     {
@@ -136,9 +136,9 @@ const request = (params: any) => {
 };
 
 function App() {
-  const actionRef = useRef<MsTableActionType>(null);
+  const actionRef = useRef<NeoTableActionType>(null);
 
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -180,13 +180,13 @@ function App() {
     {
       title: '操作',
       fixed: false,
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
   return (
     <>
-      <MsTable
+      <NeoTable
         title="联动查询"
         actionRef={actionRef}
         request={request}

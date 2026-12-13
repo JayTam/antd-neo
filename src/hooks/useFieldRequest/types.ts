@@ -1,4 +1,4 @@
-import type { FieldValueEnumType, ValueEnumFieldNames } from '@jaytam/antd-ms/utils';
+import type { FieldValueEnumType, ValueEnumFieldNames } from 'antd-neo/utils';
 import type { FormInstance } from 'rc-field-form';
 
 /** 单个数组元素的 option */
@@ -11,15 +11,15 @@ export type RequestArrayType = {
 };
 
 /** request 的类型 */
-export type MsFieldRequest<P = any> = (params?: P) => Promise<any>;
+export type NeoFieldRequest<P = any> = (params?: P) => Promise<any>;
 
 /** 远程请求组件属性 */
-export type MsFiledRequestProps<P = any> = Omit<MsFiledRequestColumnType<P>, 'params'> & {
+export type NeoFiledRequestProps<P = any> = Omit<NeoFiledRequestColumnType<P>, 'params'> & {
   params?: P extends any ? Record<string, any> : P;
 } & Record<string, any>;
 
 /** 远程请求column公共属性 */
-export type MsFiledRequestColumnType<P = any> = {
+export type NeoFiledRequestColumnType<P = any> = {
   /** 是否初始化请求 */
   initialRequest?: boolean;
   /** 聚焦请求 */
@@ -27,7 +27,7 @@ export type MsFiledRequestColumnType<P = any> = {
   /** 缓存请求 */
   cacheRequest?: boolean;
   /** 远程请求 valueEnum */
-  request?: MsFieldRequest<P>;
+  request?: NeoFieldRequest<P>;
   /** 是否跳过请求，初始化和params值变更都会发起请求 */
   skipRequest?: (params: P extends any ? Record<string, any> : P) => boolean | undefined;
   /** 请求参数 */
@@ -45,7 +45,7 @@ export type MsFiledRequestColumnType<P = any> = {
 };
 
 /** 使用 useFieldRequest 之后，fieldProps 新增的通用类型 */
-export type MsFiledRequestFieldPropsType = {
+export type NeoFiledRequestFieldPropsType = {
   /** 默认选中第一项，优先级比 autoSelect=first 高 */
   defaultSelectFirst?: boolean;
   /**

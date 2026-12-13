@@ -1,18 +1,18 @@
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import MsQueryForm from '@jaytam/antd-ms/components/MsForm/forms/MsQueryForm';
-import useFilterNumber from '@jaytam/antd-ms/components/MsTable/hooks/useFilterNumber';
-import { needSubmitForm } from '@jaytam/antd-ms/components/MsTable/utils';
+import type { NeoFormColumns } from 'antd-neo';
+import NeoQueryForm from 'antd-neo/components/NeoForm/forms/NeoQueryForm';
+import useFilterNumber from 'antd-neo/components/NeoTable/hooks/useFilterNumber';
+import { needSubmitForm } from 'antd-neo/components/NeoTable/utils';
 import { useMount } from 'ahooks';
 import { Form } from 'antd';
 import { isFunction } from 'lodash-es';
 import { useMemo, useRef } from 'react';
-import { EditingActionController } from '../../../MsTableEditable';
+import { EditingActionController } from '../../../NeoTableEditable';
 import { resolveFilterColumns } from '../../utils';
-import PopoverForm from '../MsTableFilterForm/PopoverForm';
-import type { PopoverFormActionType } from '../MsTableFilterForm/PopoverForm/types';
-import type { MsTableQueryFilterFormProps } from './types';
+import PopoverForm from '../NeoTableFilterForm/PopoverForm';
+import type { PopoverFormActionType } from '../NeoTableFilterForm/PopoverForm/types';
+import type { NeoTableQueryFilterFormProps } from './types';
 
-function MsTableQueryFilterForm<P, R, D>(props: MsTableQueryFilterFormProps<P, R, D>) {
+function NeoTableQueryFilterForm<P, R, D>(props: NeoTableQueryFilterFormProps<P, R, D>) {
   const { columns = [], form: formInstance, extraProps = {}, initialValues, ...formProps } = props;
   const { searchConfig, mountInitialValues, query } = extraProps;
   const [form] = Form.useForm(formInstance);
@@ -45,19 +45,19 @@ function MsTableQueryFilterForm<P, R, D>(props: MsTableQueryFilterFormProps<P, R
     // query 类型，前三个
     const queryColumns = showColumns.filter(
       (column, index) => index < queryLength,
-    ) as MsFormColumns<D>;
+    ) as NeoFormColumns<D>;
 
     // filter 类型，除前三个之外
     const filterColumns = showColumns.filter(
       (_, index) => index >= queryLength,
-    ) as MsFormColumns<D>;
+    ) as NeoFormColumns<D>;
 
     // 所有筛选 columns
     const allColumns = [
       ...queryColumns.map((column) => ({ ...column, colProps: { style: { display: 'none' } } })),
       ...filterColumns,
       ...hideColumns,
-    ] as MsFormColumns<D>;
+    ] as NeoFormColumns<D>;
 
     return { queryColumns, allColumns, filterColumns };
   }, [QUERY_LIMIT, searchColumns]);
@@ -65,7 +65,7 @@ function MsTableQueryFilterForm<P, R, D>(props: MsTableQueryFilterFormProps<P, R
   const filterNum = useFilterNumber(filterColumns, query);
 
   /**
-   * 针对MsQueryForm中的选择类组件值改变就触发表单提交
+   * 针对NeoQueryForm中的选择类组件值改变就触发表单提交
    * 注意大坑：antd中一个form绑定多个Form，只有最有一个Form才能触发onValuesChange
    */
   const handleValuesChange = (changedValues: any, values: any) => {
@@ -105,8 +105,8 @@ function MsTableQueryFilterForm<P, R, D>(props: MsTableQueryFilterFormProps<P, R
 
   return (
     <EditingActionController>
-      <div ref={containerRef} className="ms-table-query-filter">
-        <MsQueryForm
+      <div ref={containerRef} className="neo-table-query-filter">
+        <NeoQueryForm
           {...formProps}
           form={form}
           columns={queryColumns}
@@ -128,4 +128,4 @@ function MsTableQueryFilterForm<P, R, D>(props: MsTableQueryFilterFormProps<P, R
   );
 }
 
-export default MsTableQueryFilterForm;
+export default NeoTableQueryFilterForm;

@@ -1,8 +1,8 @@
 import { createContext, useContext } from 'react';
-import type { MsFormTableContextType } from './types';
+import type { NeoFormTableContextType } from './types';
 
-export const MsFormTableContext = createContext<MsFormTableContextType>({});
+export const NeoFormTableContext = createContext<NeoFormTableContextType>({});
 
-export function useMsFormTableContext() {
-  return useContext(MsFormTableContext);
+export function useNeoFormTableContext() {
+  return useContext(NeoFormTableContext);
 }

@@ -1,4 +1,4 @@
-import type { MsTableProps } from '@jaytam/antd-ms';
+import type { NeoTableProps } from 'antd-neo';
 import { isFunction, isNil, mapValues } from 'lodash-es';
 
 import type { ReactNode } from 'react';
@@ -6,9 +6,9 @@ import { useEffect, useImperativeHandle, useMemo, useRef, useState } from 'react
 import { getUuid } from '../../../../../utils';
 import { EditableContext } from '../../../contexts/editable';
 import EditingActionController from '../EditingActionController';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
-type MsTableEditableContainerProps<P, R, D> = Omit<MsTableProps<P, R, D>, 'children'> & {
+type NeoTableEditableContainerProps<P, R, D> = Omit<NeoTableProps<P, R, D>, 'children'> & {
   tableAreaRef?: React.RefObject<HTMLDivElement>;
   innerActionRef?: React.RefObject<{ isEditing: boolean }>;
   children?: (dataSource: D[]) => ReactNode;
@@ -21,7 +21,7 @@ export const isNewRowSymbol = Symbol('is-new-row');
 /** 取消新增行编辑标识 */
 export const cancelNewRowEditSymbol = Symbol('cancel-new-row');
 
-function MsTableEditableContainer<P, R, D>(props: MsTableEditableContainerProps<P, R, D>) {
+function NeoTableEditableContainer<P, R, D>(props: NeoTableEditableContainerProps<P, R, D>) {
   const {
     rowKey = 'id',
     editable,
@@ -159,4 +159,4 @@ function MsTableEditableContainer<P, R, D>(props: MsTableEditableContainerProps<
   );
 }
 
-export default MsTableEditableContainer;
+export default NeoTableEditableContainer;

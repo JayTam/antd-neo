@@ -1,5 +1,5 @@
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { leafValueNotNil } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { leafValueNotNil } from 'antd-neo';
 import dayjs from 'dayjs';
 import {
   deepMerge,
@@ -680,7 +680,7 @@ describe('flatColumns拍平columns', () => {
     },
   ];
 
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '输入类组件',
       valueType: 'group',

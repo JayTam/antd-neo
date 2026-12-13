@@ -3,8 +3,8 @@
  * description:
  * background: "#f0f3f4"
  */
-import type { MsTableActionType, MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableActionType, NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button } from 'antd';
 import { useRef } from 'react';
 
@@ -66,9 +66,9 @@ const STATUS_ENUM = {
 };
 
 function App() {
-  const actionRef = useRef<MsTableActionType>(null);
+  const actionRef = useRef<NeoTableActionType>(null);
 
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -105,7 +105,7 @@ function App() {
       title: '操作',
       fixed: false,
       render: () => (
-        <MsActions
+        <NeoActions
           items={[
             { label: '编辑', onClick: () => handleUpdate() },
             { label: '删除', onClick: () => handleDelete() },
@@ -132,7 +132,7 @@ function App() {
   }
 
   return (
-    <MsTable
+    <NeoTable
       title="表头分组"
       actionRef={actionRef}
       borderedHead

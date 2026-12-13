@@ -2,14 +2,14 @@ import { Card } from 'antd';
 import classNames from 'classnames';
 import { isObject } from 'lodash-es';
 
-import type { MsFormProps } from '../../types';
+import type { NeoFormProps } from '../../types';
 
 /**
  * 表单卡片包裹容器
  * @param props
  * @returns
  */
-function MsFormCardContainer<P, R, D>(props: MsFormProps<P, R, D>) {
+function NeoFormCardContainer<P, R, D>(props: NeoFormProps<P, R, D>) {
   const { noCard = false, children, submitter, divider } = props;
   const style =
     isObject(submitter) && submitter.type === 'fixed' ? { marginBottom: 120 } : undefined;
@@ -18,8 +18,8 @@ function MsFormCardContainer<P, R, D>(props: MsFormProps<P, R, D>) {
     return (
       <div
         className={classNames(
-          divider ? 'ms-form-divider' : undefined,
-          divider === 'line' ? 'ms-form-divider-line' : undefined,
+          divider ? 'neo-form-divider' : undefined,
+          divider === 'line' ? 'neo-form-divider-line' : undefined,
         )}
       >
         {children}
@@ -33,4 +33,4 @@ function MsFormCardContainer<P, R, D>(props: MsFormProps<P, R, D>) {
   );
 }
 
-export default MsFormCardContainer;
+export default NeoFormCardContainer;

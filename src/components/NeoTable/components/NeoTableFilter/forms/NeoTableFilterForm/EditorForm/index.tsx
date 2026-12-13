@@ -1,15 +1,15 @@
 import { CloseOutlined } from '@ant-design/icons';
-import type { MsFormProps } from '@jaytam/antd-ms';
-import MsBaseForm from '@jaytam/antd-ms/components/MsForm/components/MsBaseForm';
+import type { NeoFormProps } from 'antd-neo';
+import NeoBaseForm from 'antd-neo/components/NeoForm/components/NeoBaseForm';
 import { Button, Form, Row, Space } from 'antd';
 import classNames from 'classnames';
 import { omit } from 'lodash-es';
-import type { MsTableSearchType } from '../../../../../types';
+import type { NeoTableSearchType } from '../../../../../types';
 import './index.less';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
-type EditFormProps<P, R, D> = MsFormProps<P, R, D> & {
-  searchConfig?: MsTableSearchType<P, R, D>;
+type EditFormProps<P, R, D> = NeoFormProps<P, R, D> & {
+  searchConfig?: NeoTableSearchType<P, R, D>;
   onSubmit?: () => void;
   onReset?: () => void;
   onClose?: () => void;
@@ -34,7 +34,7 @@ function EditForm<P, R, D>(props: EditFormProps<P, R, D>) {
   } = props;
 
   const [form] = Form.useForm(formInstance);
-  const { currentLocale } = useLocale('MsTable');
+  const { currentLocale } = useLocale('NeoTable');
 
   const formColumns = columns?.map((column) => {
     return {
@@ -60,19 +60,19 @@ function EditForm<P, R, D>(props: EditFormProps<P, R, D>) {
 
   return (
     <div
-      className={classNames('ms-editor-form-wrapper', searchConfig?.className)}
+      className={classNames('neo-editor-form-wrapper', searchConfig?.className)}
       style={searchConfig?.filterStyle}
     >
-      <Row className="ms-editor-form-header" justify="space-between">
-        <p className="ms-editor-form-title">{currentLocale.filterCondition}</p>
-        <CloseOutlined className="ms-editor-form-close" onClick={onClose} />
+      <Row className="neo-editor-form-header" justify="space-between">
+        <p className="neo-editor-form-title">{currentLocale.filterCondition}</p>
+        <CloseOutlined className="neo-editor-form-close" onClick={onClose} />
       </Row>
 
-      <MsBaseForm
+      <NeoBaseForm
         layout="horizontal"
         colon={false}
         {...formProps}
-        className={classNames('ms-editor-form', formProps.className)}
+        className={classNames('neo-editor-form', formProps.className)}
         style={formProps?.style ?? searchConfig?.style}
         form={form}
         columns={formColumns}

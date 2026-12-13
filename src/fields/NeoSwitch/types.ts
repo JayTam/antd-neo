@@ -1,6 +1,6 @@
 import type { SwitchProps as AntSwitchProps, PopconfirmProps } from 'antd';
 import type { Ref } from 'react';
-import type { MsFieldBaseProps } from '../../components/MsField/types';
+import type { NeoFieldBaseProps } from '../../components/NeoField/types';
 
 export type SwitchProps = AntSwitchProps & {
   value?: boolean;
@@ -9,10 +9,10 @@ export type SwitchProps = AntSwitchProps & {
   popconfirmProps?: PopconfirmProps;
 };
 
-export type MsSwitchProps = MsFieldBaseProps<SwitchProps>;
+export type NeoSwitchProps = NeoFieldBaseProps<SwitchProps>;
 
-export type MsSwitchRef = Ref<HTMLButtonElement>;
+export type NeoSwitchRef = Ref<HTMLButtonElement>;
 
-export type MsSwitchContextType = {
+export type NeoSwitchContextType = {
   handleConfirm: () => void;
 };

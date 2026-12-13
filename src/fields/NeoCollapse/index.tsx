@@ -1,5 +1,5 @@
-import { useMsFormContext } from '@jaytam/antd-ms/components/MsForm/contexts/form';
-import { ModeContext, useFieldModeContext } from '@jaytam/antd-ms/components/MsForm/contexts/mode';
+import { useNeoFormContext } from 'antd-neo/components/NeoForm/contexts/form';
+import { ModeContext, useFieldModeContext } from 'antd-neo/components/NeoForm/contexts/mode';
 import { useMount } from 'ahooks';
 import { Collapse as AntCollapse, Row } from 'antd';
 import cls from 'classnames';
@@ -8,12 +8,12 @@ import { isNil, uniqueId } from 'lodash-es';
 import type { ReactNode } from 'react';
 import { forwardRef, useMemo, useRef, useState } from 'react';
 import enhanceField from '../enhanceField';
-import GroupTitle from '../MsGroup/components/GroupTitle';
+import GroupTitle from '../NeoGroup/components/GroupTitle';
 import IndentContainer from './components/IndentContainer';
 import './index.less';
-import type { MsCollapseProps, MsCollapseRef } from './types';
+import type { NeoCollapseProps, NeoCollapseRef } from './types';
 
-const MsCollapse = forwardRef((props: MsCollapseProps, ref: MsCollapseRef) => {
+const NeoCollapse = forwardRef((props: NeoCollapseProps, ref: NeoCollapseRef) => {
   const { dataIndex, title, tooltip, children, fieldProps, formItemProps } = props;
   const {
     titleType = 'gradient',
@@ -29,14 +29,14 @@ const MsCollapse = forwardRef((props: MsCollapseProps, ref: MsCollapseRef) => {
     contentStyle,
   } = fieldProps ?? {};
 
-  const formContext = useMsFormContext();
+  const formContext = useNeoFormContext();
   const modeContext = useFieldModeContext(props);
   const [collapsed, setCollapsed] = useState(defaultCollapsed);
 
   const containerClassName = useMemo(() => {
     if (isNil(containerType)) return;
-    if (containerType === 'background') return 'ms-collapse-background';
-    if (containerType === 'line') return 'ms-collapse-line';
+    if (containerType === 'background') return 'neo-collapse-background';
+    if (containerType === 'line') return 'neo-collapse-line';
   }, [containerType]);
 
   const idRef = useRef(dataIndex?.toString() ?? fieldProps?.id ?? uniqueId());
@@ -55,7 +55,7 @@ const MsCollapse = forwardRef((props: MsCollapseProps, ref: MsCollapseRef) => {
   function renderCollapse(panelChildren?: ReactNode) {
     return (
       <Row
-        className={cls('ms-collapse', containerClassName, className)}
+        className={cls('neo-collapse', containerClassName, className)}
         style={style}
         ref={ref}
         id={idRef.current}
@@ -74,7 +74,7 @@ const MsCollapse = forwardRef((props: MsCollapseProps, ref: MsCollapseRef) => {
             className={titleType === 'block' ? 'block-panel' : undefined}
             header={
               <GroupTitle
-                className="ms-collapse-title"
+                className="neo-collapse-title"
                 title={title}
                 titleType={titleType}
                 tooltip={tooltip}
@@ -83,7 +83,7 @@ const MsCollapse = forwardRef((props: MsCollapseProps, ref: MsCollapseRef) => {
             }
             forceRender={forceRender}
           >
-            <div className={cls('ms-collapse-content', contentClassName)} style={contentStyle}>
+            <div className={cls('neo-collapse-content', contentClassName)} style={contentStyle}>
               <Row {...formContext.rowProps}>{panelChildren}</Row>
             </div>
           </AntCollapse.Panel>
@@ -115,4 +115,4 @@ const MsCollapse = forwardRef((props: MsCollapseProps, ref: MsCollapseRef) => {
   );
 });
 
-export default enhanceField(MsCollapse);
+export default enhanceField(NeoCollapse);

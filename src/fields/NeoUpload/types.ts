@@ -1,6 +1,6 @@
 import type { UploadProps as AntUploadProps, UploadFile } from 'antd';
 import type { ReactNode, Ref } from 'react';
-import type { MsFieldBaseProps } from '../../components/MsField/types';
+import type { NeoFieldBaseProps } from '../../components/NeoField/types';
 
 export type UploadProps = AntUploadProps & {
   uploadRender?: UploadRenderType;
@@ -21,9 +21,9 @@ export interface UploadChangeParam<T = UploadFile> {
   };
 }
 
-export type MsUploadProps = MsFieldBaseProps<UploadProps>;
+export type NeoUploadProps = NeoFieldBaseProps<UploadProps>;
 
-export type MsUploadRef = Ref<any>;
+export type NeoUploadRef = Ref<any>;
 
 export type UploadEditProps = {
   uploadConfig: AntUploadProps & { uploadSuffixRender?: ReactNode };

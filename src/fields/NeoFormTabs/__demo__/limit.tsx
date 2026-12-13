@@ -2,11 +2,11 @@
  * title: 数量限制
  * description: 超过 max 则隐藏新增按钮，低于 min 则隐藏删除按钮。
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsForm } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { NeoForm } from 'antd-neo';
 
 export default () => {
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '列表',
       valueType: 'formTabs',
@@ -29,5 +29,5 @@ export default () => {
     },
   ];
 
-  return <MsForm noCard columns={columns} />;
+  return <NeoForm noCard columns={columns} />;
 };

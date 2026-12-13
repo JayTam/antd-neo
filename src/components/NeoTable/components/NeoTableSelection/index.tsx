@@ -1,11 +1,11 @@
-import type { MsActionsItemType } from '@jaytam/antd-ms/components/MsActions/types';
+import type { NeoActionsItemType } from 'antd-neo/components/NeoActions/types';
 import { Button, Space } from 'antd';
 import { isBoolean, isFunction, isNil } from 'lodash-es';
-import MsActions from '../../../MsActions';
-import type { MsTableSelectionProps } from './types';
-import { replaceMessage, useLocale } from '@jaytam/antd-ms/locale';
+import NeoActions from '../../../NeoActions';
+import type { NeoTableSelectionProps } from './types';
+import { replaceMessage, useLocale } from 'antd-neo/locale';
 
-function MsTableSelection<P, R, D>(props: MsTableSelectionProps<P, R, D>) {
+function NeoTableSelection<P, R, D>(props: NeoTableSelectionProps<P, R, D>) {
   const {
     originRowSelection: rowSelection,
     selectedRows,
@@ -18,7 +18,7 @@ function MsTableSelection<P, R, D>(props: MsTableSelectionProps<P, R, D>) {
     tableProps = {},
   } = props;
 
-  const { currentLocale, globalLocale } = useLocale('MsTable');
+  const { currentLocale, globalLocale } = useLocale('NeoTable');
 
   if (rowSelection === false || isNil(rowSelection)) return <></>;
 
@@ -58,7 +58,7 @@ function MsTableSelection<P, R, D>(props: MsTableSelectionProps<P, R, D>) {
                 })}
               </div>
             )}
-            {<MsActions {...actionProps} actionsType="button" />}
+            {<NeoActions {...actionProps} actionsType="button" />}
           </Space>
         );
       }
@@ -86,7 +86,7 @@ function MsTableSelection<P, R, D>(props: MsTableSelectionProps<P, R, D>) {
             currentOpenSelectionKeyRef.current === item.key ||
             currentOpenSelectionKeyRef.current === index
           );
-        }) as MsActionsItemType;
+        }) as NeoActionsItemType;
 
         if (open) {
           return (
@@ -123,7 +123,7 @@ function MsTableSelection<P, R, D>(props: MsTableSelectionProps<P, R, D>) {
           );
         }
 
-        return <MsActions {...actionProps} items={items} actionsType="button" />;
+        return <NeoActions {...actionProps} items={items} actionsType="button" />;
       }
     }
   }
@@ -131,4 +131,4 @@ function MsTableSelection<P, R, D>(props: MsTableSelectionProps<P, R, D>) {
   return <></>;
 }
 
-export default MsTableSelection;
+export default NeoTableSelection;

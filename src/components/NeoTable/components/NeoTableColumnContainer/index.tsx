@@ -1,22 +1,22 @@
-import MsModal from '@jaytam/antd-ms/components/MsModal';
+import NeoModal from 'antd-neo/components/NeoModal';
 import { useMemo, useState } from 'react';
 import ColumnSetModal from './components/ColumnSetModal';
 import { useAsyncEffect } from 'ahooks';
-import type { ColumnStateListType, MsTableColumnContainerProps } from './types';
+import type { ColumnStateListType, NeoTableColumnContainerProps } from './types';
 import { addKeyInColumns } from './utils/column';
 import { columnStateToColumns, isEqualColumnState, mergeColumnState } from './utils/state';
 import ColumnExportModal from './components/ColumnExportModal';
 import { isFunction, isNil } from 'lodash-es';
 import useColumnExportState from './hooks/useColumnExportState';
 import useColumnSetState from './hooks/useColumnSetState';
-import { MsTableToolsExtraContext } from '../../contexts/toolsExtra';
+import { NeoTableToolsExtraContext } from '../../contexts/toolsExtra';
 import { columnExportStateToItems } from '../../utils/columnExport';
 
 /**
  * 列设置，列数据导出容器，集中处理相关逻辑
  * @param props
  */
-function MsTableColumnContainer<P, R, D>(props: MsTableColumnContainerProps<P, R, D>) {
+function NeoTableColumnContainer<P, R, D>(props: NeoTableColumnContainerProps<P, R, D>) {
   const {
     columns,
     children,
@@ -54,7 +54,7 @@ function MsTableColumnContainer<P, R, D>(props: MsTableColumnContainerProps<P, R
    * 打开列设置的弹窗
    */
   function handleOpenColumnSetModal() {
-    return MsModal.open(ColumnSetModal, {
+    return NeoModal.open(ColumnSetModal, {
       columns: settingColumns,
       defaultState: settingState.state,
       resetState: columnSetStateProps?.defaultValue,
@@ -102,7 +102,7 @@ function MsTableColumnContainer<P, R, D>(props: MsTableColumnContainerProps<P, R
       }
     }
 
-    return MsModal.open(ColumnExportModal, {
+    return NeoModal.open(ColumnExportModal, {
       columns: exportingColumns,
       defaultState,
       resetState: columnSetStateProps?.defaultValue,
@@ -151,15 +151,15 @@ function MsTableColumnContainer<P, R, D>(props: MsTableColumnContainerProps<P, R
   if (settingInitialLoading) return <></>;
 
   return (
-    <MsTableToolsExtraContext.Provider
+    <NeoTableToolsExtraContext.Provider
       value={{
         setting: { initialLoading: settingInitialLoading, open: handleOpenColumnSetModal },
         exporting: { initialLoading: exportingInitialLoading, open: handleOpenExportModal },
       }}
     >
       {children(tableColumns)}
-    </MsTableToolsExtraContext.Provider>
+    </NeoTableToolsExtraContext.Provider>
   );
 }
 
-export default MsTableColumnContainer;
+export default NeoTableColumnContainer;

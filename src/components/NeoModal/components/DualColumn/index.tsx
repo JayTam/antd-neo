@@ -4,9 +4,9 @@
  */
 import { Spin } from 'antd';
 import type { ReactNode } from 'react';
-import type { MsModalProps } from '../../types';
+import type { NeoModalProps } from '../../types';
 import './index.less';
-const DualColumn = (props: MsModalProps) => {
+const DualColumn = (props: NeoModalProps) => {
   // 定义一个正则表达式来验证宽度值
   const validWidthRegex = /^(?:\d+(px)|\d+(\.\d+)?%)$/;
 
@@ -35,17 +35,17 @@ const DualColumn = (props: MsModalProps) => {
 
   return (
     <Spin spinning={dualColumnLoading}>
-      <div className="ms-dual-column-modal-layout">
-        <div className="ms-dual-column-modal-left" style={style}>
-          <div className="ms-dual-column-left-content">
-            {title && <div className="ms-dual-column-left-title">{title}</div>}
+      <div className="neo-dual-column-modal-layout">
+        <div className="neo-dual-column-modal-left" style={style}>
+          <div className="neo-dual-column-left-content">
+            {title && <div className="neo-dual-column-left-title">{title}</div>}
             {children}
           </div>
-          {footerNode && <div className="ms-dual-column-modal-footer">{footerNode}</div>}
+          {footerNode && <div className="neo-dual-column-modal-footer">{footerNode}</div>}
         </div>
         {rightContentRender && (
-          <div className="ms-dual-column-modal-right" style={{ width }}>
-            <div className="ms-dual-column-modal-content">{rightContentRender}</div>
+          <div className="neo-dual-column-modal-right" style={{ width }}>
+            <div className="neo-dual-column-modal-content">{rightContentRender}</div>
           </div>
         )}
       </div>

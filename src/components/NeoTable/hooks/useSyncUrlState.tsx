@@ -1,6 +1,6 @@
 /* eslint-disable react-hooks/rules-of-hooks */
-import { useUrlState } from '@jaytam/antd-ms/hooks';
-import { isTimeInstance, omitEmptyDeep, transformToStringDeep } from '@jaytam/antd-ms/utils';
+import { useUrlState } from 'antd-neo/hooks';
+import { isTimeInstance, omitEmptyDeep, transformToStringDeep } from 'antd-neo/utils';
 import { isEmpty, isEqual, isFunction, isObject, isUndefined } from 'lodash-es';
 
 import type React from 'react';

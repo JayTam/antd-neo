@@ -1,9 +1,9 @@
-import type { MsFormColumns, MsTableColumns } from '@jaytam/antd-ms';
+import type { NeoFormColumns, NeoTableColumns } from 'antd-neo';
 import type { FormItemProps } from 'antd';
 import type { NamePath } from 'rc-field-form/lib/interface';
 import { cloneDeep, get, isArray, isNil, set } from 'lodash-es';
 
-import { SELECT_VALUE_TYPES } from '../MsForm/constants';
+import { SELECT_VALUE_TYPES } from '../NeoForm/constants';
 import { resolveFormColumns } from './utils/fomColumns';
 
 /**
@@ -14,7 +14,7 @@ import { resolveFormColumns } from './utils/fomColumns';
  * @returns 是否提交表单
  */
 export function needSubmitForm(
-  columns: MsTableColumns | MsFormColumns,
+  columns: NeoTableColumns | NeoFormColumns,
   changedValues: Record<string, any>,
   values: Record<string, any>,
 ) {
@@ -110,7 +110,7 @@ export function needSubmitForm(
  * 转换为原始数据类型
  * valuePrimitiveType = "number" | "boolean"
  */
-export const transformPrimitiveType = (values: Record<string, any>, columns: MsTableColumns) => {
+export const transformPrimitiveType = (values: Record<string, any>, columns: NeoTableColumns) => {
   const formColumns = resolveFormColumns(columns);
   const newValues = cloneDeep(values);
 

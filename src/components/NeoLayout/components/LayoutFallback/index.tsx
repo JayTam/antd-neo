@@ -1,16 +1,16 @@
-import { MsEmpty } from '@jaytam/antd-ms';
+import { NeoEmpty } from 'antd-neo';
 import { useUpdateLayoutEffect } from 'ahooks';
 import { Card } from 'antd';
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import './style.less';
 import type { FallbackRenderProps } from './types';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 const FallbackRender = (props: FallbackRenderProps) => {
   const { pathname } = useLocation();
   const { resetError } = props;
-  const { currentLocale } = useLocale('MsLayout');
+  const { currentLocale } = useLocale('NeoLayout');
 
   useUpdateLayoutEffect(() => {
     // 路由变化重新调整
@@ -28,7 +28,7 @@ const FallbackRender = (props: FallbackRenderProps) => {
         justifyContent: 'center',
       }}
     >
-      <MsEmpty
+      <NeoEmpty
         style={{
           marginTop: -24,
         }}

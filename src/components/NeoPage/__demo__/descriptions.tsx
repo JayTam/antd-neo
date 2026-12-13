@@ -4,7 +4,7 @@
  * background: "#f0f3f4"
  */
 
-import { MsDescriptions, MsPage } from '@jaytam/antd-ms';
+import { NeoDescriptions, NeoPage } from 'antd-neo';
 
 const sleep = (time = 1000) => new Promise((resolve) => setTimeout(() => resolve(''), time));
 
@@ -26,10 +26,10 @@ const request = async () => {
 export default () => {
   return (
     <>
-      <MsPage title="主标题">
-        <MsPage.SubPage title="子详情（子页面请求）" request={request} divider>
+      <NeoPage title="主标题">
+        <NeoPage.SubPage title="子详情（子页面请求）" request={request} divider>
           {(data) => (
-            <MsDescriptions
+            <NeoDescriptions
               initialValues={data}
               columns={[
                 {
@@ -64,8 +64,8 @@ export default () => {
               ]}
             />
           )}
-        </MsPage.SubPage>
-        <MsDescriptions
+        </NeoPage.SubPage>
+        <NeoDescriptions
           title="子详情（组件请求）"
           request={request}
           columns={[
@@ -100,7 +100,7 @@ export default () => {
             },
           ]}
         />
-      </MsPage>
+      </NeoPage>
     </>
   );
 };

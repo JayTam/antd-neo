@@ -1,5 +1,5 @@
-import type { MsFormColumns } from '@jaytam/antd-ms/components/MsForm';
-import type { MsTableColumns } from '../../types';
+import type { NeoFormColumns } from 'antd-neo/components/NeoForm';
+import type { NeoTableColumns } from '../../types';
 
 type ResolveConfig = {
   /** 忽略设置 mergeInputIncludeQuery 影响排序 */
@@ -7,12 +7,12 @@ type ResolveConfig = {
 };
 
 /**
- * 从MsTable columns 中解析出筛选项的 columns
- * @param columns MsTable columns
+ * 从NeoTable columns 中解析出筛选项的 columns
+ * @param columns NeoTable columns
  * @returns
  */
 export function resolveFilterColumns<D>(
-  columns: MsTableColumns<D> = [],
+  columns: NeoTableColumns<D> = [],
   config: ResolveConfig = {},
 ) {
   const { ignoreMergeInputIncludeQuerySort = false } = config;
@@ -33,7 +33,7 @@ export function resolveFilterColumns<D>(
         return -1;
       }
       return 0;
-    })
+    });
   // 开启 column.search 项
   const searchColumns = allColumns.filter((column) => column.search);
 
@@ -46,12 +46,12 @@ export function resolveFilterColumns<D>(
   }));
 
   return {
-    /** 手动声明 column.search=true 开启筛选的项，类型是 MsTableColumns */
+    /** 手动声明 column.search=true 开启筛选的项，类型是 NeoTableColumns */
     searchColumns,
-    /** 手动声明 column.search=true 开启筛选的项，类型是 MsFormColumns  */
-    searchFormColumns: searchColumns as MsFormColumns<D>,
+    /** 手动声明 column.search=true 开启筛选的项，类型是 NeoFormColumns  */
+    searchFormColumns: searchColumns as NeoFormColumns<D>,
     /** 仅开启了表头筛选 column.filters=true，但并未开启 column.search=true，需要渲染隐藏的表单保证表头筛选逻辑正常 */
-    hiddenFormColumns: hiddenColumns as MsFormColumns<D>,
-    onlyFilterFormColumns: onlyFilterColumns as MsFormColumns<D>,
+    hiddenFormColumns: hiddenColumns as NeoFormColumns<D>,
+    onlyFilterFormColumns: onlyFilterColumns as NeoFormColumns<D>,
   };
 }

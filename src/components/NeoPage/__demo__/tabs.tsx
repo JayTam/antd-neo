@@ -1,9 +1,9 @@
 /**
  * title: 选项卡
- * description: 配置tabs选项时，MsPage不添加children内容，否则tabs配置会失效渲染children内容。
+ * description: 配置tabs选项时，NeoPage不添加children内容，否则tabs配置会失效渲染children内容。
  * background: "#f0f3f4"
  */
-import { MsPage } from '@jaytam/antd-ms';
+import { NeoPage } from 'antd-neo';
 
 const request = (params: any) => {
   console.log('params', params);
@@ -18,7 +18,7 @@ const request = (params: any) => {
 export default () => {
   return (
     <>
-      <MsPage
+      <NeoPage
         title="标题"
         tabs={[
           { key: 'tab1', label: 'tab1', children: '我是tab1的渲染区域' },

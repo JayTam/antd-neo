@@ -1,4 +1,4 @@
-import { TABLE_FORM_NAME } from '@jaytam/antd-ms/components/MsTable/constants';
+import { TABLE_FORM_NAME } from 'antd-neo/components/NeoTable/constants';
 import type { DefaultOptionType } from 'antd/es/cascader';
 import { MD5 } from 'crypto-js';
 import { isArray, isObject } from 'lodash-es';

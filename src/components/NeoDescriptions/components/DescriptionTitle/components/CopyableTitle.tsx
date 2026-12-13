@@ -1,13 +1,13 @@
 import { CheckOutlined, CopyOutlined } from '@ant-design/icons';
-import type { CopyConfig } from '@jaytam/antd-ms/components/MsForm/types';
+import type { CopyConfig } from 'antd-neo/components/NeoForm/types';
 import { Button, Form, Tooltip } from 'antd';
 import copy from 'copy-to-clipboard';
 import { useState } from 'react';
-import type { MsDescriptionsColumnType } from '../../../types';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import type { NeoDescriptionsColumnType } from '../../../types';
+import { useLocale } from 'antd-neo/locale';
 
 type CopyableTitleProps<D> = {
-  titleColumn?: MsDescriptionsColumnType<D>;
+  titleColumn?: NeoDescriptionsColumnType<D>;
 };
 
 function CopyableTitle<D>(props: CopyableTitleProps<D>) {

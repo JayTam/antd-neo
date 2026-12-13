@@ -1,7 +1,7 @@
-import type { MsTableSearchType } from '@jaytam/antd-ms/components/MsTable/types';
-import type { MsFormProps } from '../../types';
+import type { NeoTableSearchType } from 'antd-neo/components/NeoTable/types';
+import type { NeoFormProps } from '../../types';
 
-export type MsAggrFormProps<P, R, D> = MsFormProps<P, R, D> & {
-  searchConfig?: MsTableSearchType<P, R, D>;
+export type NeoAggrFormProps<P, R, D> = NeoFormProps<P, R, D> & {
+  searchConfig?: NeoTableSearchType<P, R, D>;
   isShowValueInField?: boolean;
 };

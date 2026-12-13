@@ -2,7 +2,7 @@
  * title: 字段模式
  * description:
  */
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoForm } from 'antd-neo';
 import { Form } from 'antd';
 import { format } from 'crypto-js';
 
@@ -11,7 +11,7 @@ export default () => {
   const mode = Form.useWatch('mode', form);
 
   return (
-    <MsForm
+    <NeoForm
       noCard
       form={form}
       submitter={{ render: () => null }}

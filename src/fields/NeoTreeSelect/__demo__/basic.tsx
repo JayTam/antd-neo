@@ -2,7 +2,7 @@
  * title: 基本使用
  * description:
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 import { useState } from 'react';
 
 const CASCADER_ENUM = [
@@ -48,7 +48,7 @@ export default () => {
   const [value, onChange] = useState();
 
   return (
-    <MsField
+    <NeoField
       valueType="treeSelect"
       valueEnum={CASCADER_ENUM}
       fieldProps={{ style: { width: 200 }, value, onChange }}

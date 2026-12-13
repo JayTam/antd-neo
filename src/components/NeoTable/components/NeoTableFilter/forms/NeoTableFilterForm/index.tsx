@@ -1,17 +1,17 @@
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import MsQueryForm from '@jaytam/antd-ms/components/MsForm/forms/MsQueryForm';
-import useFilterNumber from '@jaytam/antd-ms/components/MsTable/hooks/useFilterNumber';
+import type { NeoFormColumns } from 'antd-neo';
+import NeoQueryForm from 'antd-neo/components/NeoForm/forms/NeoQueryForm';
+import useFilterNumber from 'antd-neo/components/NeoTable/hooks/useFilterNumber';
 import { useMount } from 'ahooks';
 import { Form } from 'antd';
 import { useRef } from 'react';
 import { needSubmitForm } from '../../../../utils';
-import { EditingActionController } from '../../../MsTableEditable';
+import { EditingActionController } from '../../../NeoTableEditable';
 import { resolveFilterColumns } from '../../utils';
 import PopoverForm from './PopoverForm';
 import type { PopoverFormActionType } from './PopoverForm/types';
-import type { MsTableFilterFormProps } from './types';
+import type { NeoTableFilterFormProps } from './types';
 
-function MsTableFilterForm<P, R, D>(props: MsTableFilterFormProps<P, R, D>) {
+function NeoTableFilterForm<P, R, D>(props: NeoTableFilterFormProps<P, R, D>) {
   const { columns = [], form: formInstance, extraProps = {}, initialValues, ...formProps } = props;
   const { searchConfig, mountInitialValues, query } = extraProps;
   const [form] = Form.useForm(formInstance);
@@ -27,10 +27,10 @@ function MsTableFilterForm<P, R, D>(props: MsTableFilterFormProps<P, R, D>) {
       return column.showInQueryWhenFilter ?? column.showInQuery;
     }
     return true;
-  }) as MsFormColumns<D>;
+  }) as NeoFormColumns<D>;
 
   /**
-   * 针对MsQueryForm中的选择类组件值改变就触发表单提交
+   * 针对NeoQueryForm中的选择类组件值改变就触发表单提交
    * 注意大坑：antd中一个form绑定多个Form，只有最有一个Form才能触发onValuesChange
    */
   const handleValuesChange = (changedValues: any, values: any) => {
@@ -52,8 +52,8 @@ function MsTableFilterForm<P, R, D>(props: MsTableFilterFormProps<P, R, D>) {
 
   return (
     <EditingActionController>
-      <div ref={containerRef} className="ms-table-filter">
-        <MsQueryForm
+      <div ref={containerRef} className="neo-table-filter">
+        <NeoQueryForm
           {...formProps}
           form={form}
           columns={queryColumns}
@@ -100,4 +100,4 @@ function MsTableFilterForm<P, R, D>(props: MsTableFilterFormProps<P, R, D>) {
   );
 }
 
-export default MsTableFilterForm;
+export default NeoTableFilterForm;

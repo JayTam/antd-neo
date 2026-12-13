@@ -3,8 +3,8 @@
  * description: 表单校验仅支持 filterType = filter | search，query 类型的表单不支持表单校验
  * background: "#f0f3f4"
  */
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button, Radio, Row } from 'antd';
 import { useState } from 'react';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
@@ -13,7 +13,7 @@ import request from './utils/request';
 function App() {
   const [type, setType] = useState<'query' | 'search' | 'filter'>('filter');
 
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'instanceName',
@@ -53,7 +53,7 @@ function App() {
     {
       title: '操作',
       fixed: false,
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
@@ -65,7 +65,7 @@ function App() {
           <Radio value="search">search</Radio>
         </Radio.Group>
       </Row>
-      <MsTable
+      <NeoTable
         title="tooltip提示和表单校验"
         request={request}
         columns={columns}

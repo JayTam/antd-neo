@@ -1,8 +1,8 @@
-import MsModal from '@jaytam/antd-ms/components/MsModal';
+import NeoModal from 'antd-neo/components/NeoModal';
 import type { ComponentType } from 'react';
 import type { EditingActionControllerProps } from './EditingActionController';
 import component from './EditingActionController';
-import type { LocaleType } from '@jaytam/antd-ms/locale';
+import type { LocaleType } from 'antd-neo/locale';
 
 type EditingActionControllerType = ComponentType<EditingActionControllerProps> & {
   checkEditingAction: (ref: React.RefObject<{ isEditing: boolean }>, locale: LocaleType) => boolean;
@@ -18,14 +18,14 @@ const EditingActionController = component as EditingActionControllerType;
  */
 EditingActionController.checkEditingAction = (ref, locale) => {
   if (ref.current?.isEditing) {
-    MsModal.warning({ title: locale?.global?.tip, content: locale?.MsTable?.tipSaveEdit });
+    NeoModal.warning({ title: locale?.global?.tip, content: locale?.NeoTable?.tipSaveEdit });
     return true;
   }
   return false;
 };
 
 EditingActionController.warnEditing = (locale) => {
-  MsModal.warning({ title: locale?.global?.tip, content: locale?.MsTable?.tipSaveEdit });
+  NeoModal.warning({ title: locale?.global?.tip, content: locale?.NeoTable?.tipSaveEdit });
 };
 
 export default EditingActionController;

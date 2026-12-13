@@ -1,9 +1,9 @@
-import type { MsTableActionType, MsTableProps } from '@jaytam/antd-ms';
+import type { NeoTableActionType, NeoTableProps } from 'antd-neo';
 import type { ReactNode } from 'react';
-import type { MsBaseFormColumnType } from '../MsForm/types';
+import type { NeoBaseFormColumnType } from '../NeoForm/types';
 
-export type MsSearchProps<P, R, D> = Pick<
-  MsTableProps<P, R, D>,
+export type NeoSearchProps<P, R, D> = Pick<
+  NeoTableProps<P, R, D>,
   | 'title'
   | 'request'
   | 'params'
@@ -42,9 +42,9 @@ export type MsSearchProps<P, R, D> = Pick<
   | 'showSpinning'
   | 'toolbarRender'
 > & {
-  columns: MsSearchColumns<P>;
-  actionRef?: React.Ref<MsSearchActionType>;
-  toolbar?: MsSearchToolbarType;
+  columns: NeoSearchColumns<P>;
+  actionRef?: React.Ref<NeoSearchActionType>;
+  toolbar?: NeoSearchToolbarType;
   postRes?: (response: R) => {
     data: D;
     total?: number;
@@ -55,12 +55,12 @@ export type MsSearchProps<P, R, D> = Pick<
   tableFooterLeftRender?: React.ReactNode;
 };
 
-type MsSearchToolbarType = {
+type NeoSearchToolbarType = {
   reload?: boolean;
   fullScreen?: boolean;
 };
 
-export type MsSearchColumnType<P = any> = MsBaseFormColumnType<P> & {
+export type NeoSearchColumnType<P = any> = NeoBaseFormColumnType<P> & {
   /** 搜索表单排序权重 */
   order?: number;
   /**
@@ -90,14 +90,14 @@ export type MsSearchColumnType<P = any> = MsBaseFormColumnType<P> & {
   };
 };
 
-export type MsSearchColumns<P = any> = MsSearchColumnType<P>[];
+export type NeoSearchColumns<P = any> = NeoSearchColumnType<P>[];
 
-export type MsSearchActionType = Pick<
-  MsTableActionType,
+export type NeoSearchActionType = Pick<
+  NeoTableActionType,
   'search' | 'reload' | 'reloadAndRest' | 'reset'
 >;
 
 /**
- * 帮助 MsSearch postRes 处理默认值的类型
+ * 帮助 NeoSearch postRes 处理默认值的类型
  */
 export type DefaultSearchListPostRes<R> = R extends { data?: { list: infer U } } ? U : R;

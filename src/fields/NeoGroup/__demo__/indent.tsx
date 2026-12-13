@@ -2,11 +2,11 @@
  * title: 分组缩进
  * description:
  */
-import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsForm } from '@jaytam/antd-ms';
+import type { NeoFormColumns } from 'antd-neo';
+import { NeoForm } from 'antd-neo';
 
 export default () => {
-  const columns: MsFormColumns = [
+  const columns: NeoFormColumns = [
     {
       title: '分组 - 缩进内容',
       valueType: 'group',
@@ -49,5 +49,5 @@ export default () => {
     },
   ];
 
-  return <MsForm noCard submitter={{ render: () => null }} columns={columns} />;
+  return <NeoForm noCard submitter={{ render: () => null }} columns={columns} />;
 };

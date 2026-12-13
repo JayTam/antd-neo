@@ -7,17 +7,17 @@ import { isFunction, isString } from 'lodash-es';
 import { forwardRef, useMemo } from 'react';
 import type { UploadEditProps } from '../types';
 import { itemRender } from '../utils/itemRender';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
-const DragDisabledImg = require('@jaytam/antd-ms/assets/images/upload/drag-disabled.png');
-const DragImg = require('@jaytam/antd-ms/assets/images/upload/drag.png');
+const DragDisabledImg = require('antd-neo/assets/images/upload/drag-disabled.png');
+const DragImg = require('antd-neo/assets/images/upload/drag.png');
 
 const { Dragger } = Upload;
 
 const DraggerUpload = forwardRef<any, UploadEditProps>((props, ref) => {
   const { uploadConfig, loading, uploadRender = '' } = props;
 
-  const { currentLocale } = useLocale('MsUpload');
+  const { currentLocale } = useLocale('NeoUpload');
 
   // 上传按钮
   const uploadButton = useMemo(() => {
@@ -35,11 +35,11 @@ const DraggerUpload = forwardRef<any, UploadEditProps>((props, ref) => {
             preview={false}
           />
           {uploadRender ? (
-            <p className={cs('ms-upload-drag-desc')}>{uploadRender}</p>
+            <p className={cs('neo-upload-drag-desc')}>{uploadRender}</p>
           ) : (
             <>
-              <p className={cs('ms-upload-drag-desc')}>{currentLocale.clickHere}</p>
-              <p className={cs('ms-upload-drag-desc')}>
+              <p className={cs('neo-upload-drag-desc')}>{currentLocale.clickHere}</p>
+              <p className={cs('neo-upload-drag-desc')}>
                 {currentLocale.dragHere}
                 <span>
                   {uploadConfig?.maxCount
@@ -60,8 +60,8 @@ const DraggerUpload = forwardRef<any, UploadEditProps>((props, ref) => {
     <Dragger
       ref={ref}
       {...uploadConfig}
-      className={cs('ms-upload-drag', uploadConfig?.className, {
-        'ms-upload-drag-disabled': uploadConfig?.disabled,
+      className={cs('neo-upload-drag', uploadConfig?.className, {
+        'neo-upload-drag-disabled': uploadConfig?.disabled,
       })}
       itemRender={(originNode: any, file: UploadFile, fileList: object[], actions: any) => {
         return itemRender({

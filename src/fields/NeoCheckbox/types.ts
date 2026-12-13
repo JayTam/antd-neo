@@ -1,8 +1,8 @@
-import type { MsFiledRequestFieldPropsType } from '@jaytam/antd-ms/hooks/useFieldRequest/types';
+import type { NeoFiledRequestFieldPropsType } from 'antd-neo/hooks/useFieldRequest/types';
 import type { GetProps } from 'antd';
 import type { Checkbox } from 'antd';
 import type { DefaultOptionType } from 'antd/es/select';
-import type { MsFieldBasePropsWithRequest } from '../../components/MsField/types';
+import type { NeoFieldBasePropsWithRequest } from '../../components/NeoField/types';
 
 type AntCheckboxGroupProps = GetProps<typeof Checkbox.Group>;
 
@@ -11,8 +11,8 @@ export type CheckboxProps = Omit<AntCheckboxGroupProps, 'value' | 'defaultValue'
   defaultValue?: any[];
   onChange?: (value: any[], selectOptions: DefaultOptionType[]) => void;
   loading?: boolean;
-} & MsFiledRequestFieldPropsType;
+} & NeoFiledRequestFieldPropsType;
 
-export type MsCheckboxProps = MsFieldBasePropsWithRequest<CheckboxProps>;
+export type NeoCheckboxProps = NeoFieldBasePropsWithRequest<CheckboxProps>;
 
-export type MsCheckboxRef = React.Ref<HTMLDivElement>;
+export type NeoCheckboxRef = React.Ref<HTMLDivElement>;

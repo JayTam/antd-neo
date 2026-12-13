@@ -1,7 +1,7 @@
 import type { TableColumnType, TableProps } from 'antd';
 import type { Ref } from 'react';
-import type { MsFieldBaseProps } from '../../components/MsField/types';
-import type { FormListProps } from '../MsFormList/types';
+import type { NeoFieldBaseProps } from '../../components/NeoField/types';
+import type { FormListProps } from '../NeoFormList/types';
 
 export type FormTableProps = Omit<FormListProps, 'gutter'> & {
   /** 操作列宽度 */
@@ -18,11 +18,11 @@ export type FormTableProps = Omit<FormListProps, 'gutter'> & {
   tableProps?: TableProps<any>;
 };
 
-export type MsFormTableProps = MsFieldBaseProps<FormTableProps>;
+export type NeoFormTableProps = NeoFieldBaseProps<FormTableProps>;
 
-export type MsFormTableRef = Ref<HTMLDivElement>;
+export type NeoFormTableRef = Ref<HTMLDivElement>;
 
-export type MsFormTableContextType = {
+export type NeoFormTableContextType = {
   inContext?: boolean;
   popupMountRef?: React.RefObject<HTMLDivElement>;
 };

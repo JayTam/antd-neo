@@ -1,18 +1,18 @@
-import { useFieldModeContext } from '@jaytam/antd-ms/components/MsForm/contexts/mode';
+import { useFieldModeContext } from 'antd-neo/components/NeoForm/contexts/mode';
 
 import { forwardRef } from 'react';
 import useFieldRequest from '../../hooks/useFieldRequest';
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
-import { TagsReadSkeleton, DefaultReadSkeleton } from '../MsSelect/skeletons';
+import { TagsReadSkeleton, DefaultReadSkeleton } from '../NeoSelect/skeletons';
 import './index.less';
-import type { MsCascaderComponentType, MsCascaderProps, MsCascaderRef } from './types';
+import type { NeoCascaderComponentType, NeoCascaderProps, NeoCascaderRef } from './types';
 import EditCascader from './components/EditCascader';
 
 /**
  * 级联选择器
  */
-const MsCascader = forwardRef((props: MsCascaderProps<any>, ref: MsCascaderRef) => {
+const NeoCascader = forwardRef((props: NeoCascaderProps<any>, ref: NeoCascaderRef) => {
   const { initialLoading, loading, getLabel, fieldProps, refreshOptions } = useFieldRequest(props);
   const { mode, enumLoadingType } = useFieldModeContext(props);
 
@@ -32,6 +32,6 @@ const MsCascader = forwardRef((props: MsCascaderProps<any>, ref: MsCascaderRef) 
   }
 
   return dom;
-}) as unknown as MsCascaderComponentType;
+}) as unknown as NeoCascaderComponentType;
 
-export default enhanceField(MsCascader);
+export default enhanceField(NeoCascader);

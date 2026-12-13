@@ -1,14 +1,14 @@
-import { useValueEnumCache } from '@jaytam/antd-ms/components/MsForm/contexts/enum';
+import { useValueEnumCache } from 'antd-neo/components/NeoForm/contexts/enum';
 
-import type { FieldValueEnumType } from '@jaytam/antd-ms/utils';
+import type { FieldValueEnumType } from 'antd-neo/utils';
 import { useDebounceFn, useDeepCompareEffect } from 'ahooks';
 import { isFunction, isNil, isUndefined, omit } from 'lodash-es';
 import { useCallback, useImperativeHandle, useMemo, useRef } from 'react';
 
-import { getFirstOption, getFirstOptionValue } from '../../components/MsField/tools/optionValue';
-import { getLabelInOptions, valueInOptions } from '../../components/MsField/tools/valueInOptions';
+import { getFirstOption, getFirstOptionValue } from '../../components/NeoField/tools/optionValue';
+import { getLabelInOptions, valueInOptions } from '../../components/NeoField/tools/valueInOptions';
 
-import type { MsFiledRequestProps } from './types';
+import type { NeoFiledRequestProps } from './types';
 import useInitialLeafValue from './useInitialLeafValue';
 import useLabelInValue from './useLabelInValue';
 import { useValueEnumInitialLoading, useValueEnumLoading } from './useValueEnumLoading';
@@ -36,7 +36,7 @@ type UseFieldRequestConfig = {
 /**
  * field 组件通用的远程请求可选项 hooks
  */
-function useFieldRequest<P = any>(props: MsFiledRequestProps<P>, config?: UseFieldRequestConfig) {
+function useFieldRequest<P = any>(props: NeoFiledRequestProps<P>, config?: UseFieldRequestConfig) {
   const {
     request,
     skipRequest,
@@ -49,7 +49,7 @@ function useFieldRequest<P = any>(props: MsFiledRequestProps<P>, config?: UseFie
     fieldProps = {},
     omitOriginFieldNames,
     valueEnumSyncToForm,
-    // 不使用 MsStatus 渲染只读模式
+    // 不使用 NeoStatus 渲染只读模式
     _disableStatus,
   } = props;
 

@@ -1,6 +1,6 @@
 import { Resizable } from 'react-resizable';
 import './index.less';
-import type { MsTableColumnTitleProps } from './types';
+import type { NeoTableColumnTitleProps } from './types';
 import { ConfigProvider } from 'antd';
 import React, { useState } from 'react';
 import cls from 'classnames';
@@ -10,7 +10,7 @@ import 'react-resizable/css/styles.css';
  * 表格可拖移宽度列
  * @param props
  */
-function MsTableColumnTitle(props: MsTableColumnTitleProps) {
+function NeoTableColumnTitle(props: NeoTableColumnTitleProps) {
   const { width, onResize, ...restProps } = props;
 
   const resizeWidth = Number(width?.toString().replace('px', ''));
@@ -30,7 +30,7 @@ function MsTableColumnTitle(props: MsTableColumnTitleProps) {
       handle={
         <span
           onClick={(e) => e.stopPropagation()}
-          className={cls('ms-table-column-resizable-handle', { resizing })}
+          className={cls('neo-table-column-resizable-handle', { resizing })}
         />
       }
       onResize={onResize}
@@ -51,4 +51,4 @@ function MsTableColumnTitle(props: MsTableColumnTitleProps) {
   );
 }
 
-export default MsTableColumnTitle;
+export default NeoTableColumnTitle;

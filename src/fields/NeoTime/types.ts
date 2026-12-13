@@ -1,7 +1,7 @@
 import type { TimePickerProps } from 'antd';
 import type { Ref } from 'react';
-import type { MsFieldBaseProps } from '../../components/MsField/types';
+import type { NeoFieldBaseProps } from '../../components/NeoField/types';
 
-export type MsTimeProps = MsFieldBaseProps<TimePickerProps>;
+export type NeoTimeProps = NeoFieldBaseProps<TimePickerProps>;
 
-export type MsTimeRef = Ref<any>;
+export type NeoTimeRef = Ref<any>;

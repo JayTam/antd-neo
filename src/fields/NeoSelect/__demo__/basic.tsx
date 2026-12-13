@@ -2,7 +2,7 @@
  * title: 基本使用
  * description:
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 
 const SELECT_ENUM = {
   1: '选项一',
@@ -12,6 +12,6 @@ const SELECT_ENUM = {
 
 export default () => {
   return (
-    <MsField valueType="select" valueEnum={SELECT_ENUM} fieldProps={{ style: { width: 200 } }} />
+    <NeoField valueType="select" valueEnum={SELECT_ENUM} fieldProps={{ style: { width: 200 } }} />
   );
 };

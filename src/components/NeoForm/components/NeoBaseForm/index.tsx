@@ -1,5 +1,5 @@
-import { transformColumnsToSchema } from '@jaytam/antd-ms/components/MsForm/utils/schema';
-import { omitEmptyDeep, omitNilDeep, omitPrivateDeep, trimValuesDeep } from '@jaytam/antd-ms/utils';
+import { transformColumnsToSchema } from 'antd-neo/components/NeoForm/utils/schema';
+import { omitEmptyDeep, omitNilDeep, omitPrivateDeep, trimValuesDeep } from 'antd-neo/utils';
 import { SchemaRender, setComponents } from '@antd-neo/schema-render';
 
 import type { FormProps } from 'antd';
@@ -12,21 +12,21 @@ import { transformPrimitiveType } from '../../utils/submitValues';
 
 import './index.less';
 
-import type { MsBaseFormProps } from './types';
+import type { NeoBaseFormProps } from './types';
 
-import config from '../../../MsField/config';
-import MsFormProvider from './components/MsFormProvider';
-import MsFormModeProvider from './components/MsFormModeProvider';
-import MsFormValueEnumProvider from './components/MsFormValueEnumProvider';
-import { useMsFormContext } from '../../contexts/form';
-import { useMsFormColumnContext } from '../../contexts/column';
+import config from '../../../NeoField/config';
+import NeoFormProvider from './components/NeoFormProvider';
+import NeoFormModeProvider from './components/NeoFormModeProvider';
+import NeoFormValueEnumProvider from './components/NeoFormValueEnumProvider';
+import { useNeoFormContext } from '../../contexts/form';
+import { useNeoFormColumnContext } from '../../contexts/column';
 import { scrollToError } from '../../utils/scollError';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 setComponents(config);
 
-export type { MsBaseFormProps };
+export type { NeoBaseFormProps };
 
-// 需要剔除的字段，所有 MsFormProps 的属性都需要剔除
+// 需要剔除的字段，所有 NeoFormProps 的属性都需要剔除
 const omitPropsKeys = [
   'initialValues',
   'columns',
@@ -81,7 +81,7 @@ const omitPropsKeys = [
   'scrollToFirstError',
 ];
 
-function MsBaseFormContent<P, R, D>(props: MsBaseFormProps<P, R, D>) {
+function NeoBaseFormContent<P, R, D>(props: NeoBaseFormProps<P, R, D>) {
   const {
     form: formInstance,
     columns = [],
@@ -113,11 +113,11 @@ function MsBaseFormContent<P, R, D>(props: MsBaseFormProps<P, R, D>) {
   } = props;
 
   const [form] = Form.useForm(formInstance);
-  const { openColumnSet } = useMsFormColumnContext();
-  const { currentLocale, fullLocale } = useLocale('MsForm');
+  const { openColumnSet } = useNeoFormColumnContext();
+  const { currentLocale, fullLocale } = useLocale('NeoForm');
   // 远程获取初始值
   const { loading, initialValues, runAsync } = useFormRequest({ ...props, form });
-  const formContext = useMsFormContext();
+  const formContext = useNeoFormContext();
 
   /**
    * 转换 onFinish 提交值
@@ -236,14 +236,14 @@ function MsBaseFormContent<P, R, D>(props: MsBaseFormProps<P, R, D>) {
   );
 }
 
-export default function <P, R, D>(props: MsBaseFormProps<P, R, D>) {
+export default function <P, R, D>(props: NeoBaseFormProps<P, R, D>) {
   return (
-    <MsFormProvider {...props}>
-      <MsFormValueEnumProvider {...props}>
-        <MsFormModeProvider {...props}>
-          <MsBaseFormContent {...props} />
-        </MsFormModeProvider>
-      </MsFormValueEnumProvider>
-    </MsFormProvider>
+    <NeoFormProvider {...props}>
+      <NeoFormValueEnumProvider {...props}>
+        <NeoFormModeProvider {...props}>
+          <NeoBaseFormContent {...props} />
+        </NeoFormModeProvider>
+      </NeoFormValueEnumProvider>
+    </NeoFormProvider>
   );
 }

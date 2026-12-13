@@ -1,12 +1,12 @@
-import { mergeNamePath } from '@jaytam/antd-ms/components/MsForm/utils/namePath';
-import transformColumnsToSchema from '@jaytam/antd-ms/components/MsForm/utils/schema/transformColumnsToSchema';
+import { mergeNamePath } from 'antd-neo/components/NeoForm/utils/namePath';
+import transformColumnsToSchema from 'antd-neo/components/NeoForm/utils/schema/transformColumnsToSchema';
 import { SchemaRender } from '@antd-neo/schema-render';
 
 import type { FormListFieldData } from 'antd';
 import { Form, Row } from 'antd';
 import { isFunction } from 'lodash-es';
 import type { FormTabsProps } from '../../types';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 type FormTabPageProps = {
   index: number;

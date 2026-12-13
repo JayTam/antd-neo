@@ -3,70 +3,70 @@
  * description:
  */
 
-import { MsStatus } from '@jaytam/antd-ms';
+import { NeoStatus } from 'antd-neo';
 import { Divider, Space } from 'antd';
 
 export default () => {
   return (
     <>
       <Space wrap>
-        <MsStatus type="tag" color="success">
+        <NeoStatus type="tag" color="success">
           success
-        </MsStatus>
-        <MsStatus type="tag" color="processing">
+        </NeoStatus>
+        <NeoStatus type="tag" color="processing">
           processing
-        </MsStatus>
-        <MsStatus type="tag" color="error">
+        </NeoStatus>
+        <NeoStatus type="tag" color="error">
           error
-        </MsStatus>
-        <MsStatus type="tag" color="warning">
+        </NeoStatus>
+        <NeoStatus type="tag" color="warning">
           warning
-        </MsStatus>
-        <MsStatus type="tag" color="default">
+        </NeoStatus>
+        <NeoStatus type="tag" color="default">
           default
-        </MsStatus>
+        </NeoStatus>
       </Space>
       <Divider />
       <Space wrap>
-        <MsStatus type="tag" color="red">
+        <NeoStatus type="tag" color="red">
           red
-        </MsStatus>
-        <MsStatus type="tag" color="coral">
+        </NeoStatus>
+        <NeoStatus type="tag" color="coral">
           coral
-        </MsStatus>
-        <MsStatus type="tag" color="darkKhaki">
+        </NeoStatus>
+        <NeoStatus type="tag" color="darkKhaki">
           darkKhaki
-        </MsStatus>
-        <MsStatus type="tag" color="green">
+        </NeoStatus>
+        <NeoStatus type="tag" color="green">
           green
-        </MsStatus>
-        <MsStatus type="tag" color="royalBlue">
+        </NeoStatus>
+        <NeoStatus type="tag" color="royalBlue">
           royalBlue
-        </MsStatus>
-        <MsStatus type="tag" color="cadetBlue">
+        </NeoStatus>
+        <NeoStatus type="tag" color="cadetBlue">
           cadetBlue
-        </MsStatus>
-        <MsStatus type="tag" color="darkGrey">
+        </NeoStatus>
+        <NeoStatus type="tag" color="darkGrey">
           darkGrey
-        </MsStatus>
-        <MsStatus type="tag" color="steelBlue">
+        </NeoStatus>
+        <NeoStatus type="tag" color="steelBlue">
           steelBlue
-        </MsStatus>
-        <MsStatus type="tag" color="blueViolet">
+        </NeoStatus>
+        <NeoStatus type="tag" color="blueViolet">
           blueViolet
-        </MsStatus>
-        <MsStatus type="tag" color="mediumVioletRed">
+        </NeoStatus>
+        <NeoStatus type="tag" color="mediumVioletRed">
           mediumVioletRed
-        </MsStatus>
-        <MsStatus type="tag" color="mediumVioletRed">
+        </NeoStatus>
+        <NeoStatus type="tag" color="mediumVioletRed">
           mediumVioletRed
-        </MsStatus>
-        <MsStatus type="tag" color="yellowGreen">
+        </NeoStatus>
+        <NeoStatus type="tag" color="yellowGreen">
           yellowGreen
-        </MsStatus>
-        <MsStatus type="tag" color="darkBlue">
+        </NeoStatus>
+        <NeoStatus type="tag" color="darkBlue">
           darkBlue
-        </MsStatus>
+        </NeoStatus>
       </Space>
     </>
   );

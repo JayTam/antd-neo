@@ -2,8 +2,8 @@
  * title: 基本使用
  * description:
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 
 export default () => {
-  return <MsField valueType="textArea" />;
+  return <NeoField valueType="textArea" />;
 };

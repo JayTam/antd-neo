@@ -3,9 +3,9 @@ import type { TableColumnType as ColumnType } from 'antd';
 import { cloneDeep } from 'lodash-es';
 import { useMemo, useState } from 'react';
 import type { ResizableProps } from 'react-resizable';
-import type { MsTableColumns } from '../../types';
-import { columnsToKeys } from '../MsTableColumnContainer/utils/column';
-import MsTableColumnTitle from './index';
+import type { NeoTableColumns } from '../../types';
+import { columnsToKeys } from '../NeoTableColumnContainer/utils/column';
+import NeoTableColumnTitle from './index';
 
 /**
  * 列宽度拖移
@@ -15,7 +15,7 @@ import MsTableColumnTitle from './index';
  * @param openColumnsResize
  * @returns
  */
-export function useColumnsResizable(originColumns: MsTableColumns, openColumnsResize = false) {
+export function useColumnsResizable(originColumns: NeoTableColumns, openColumnsResize = false) {
   const [widthList, setWidthList] = useState<(number | string | undefined)[]>([]);
   const columnKeys = columnsToKeys(originColumns);
   const columnWidths = originColumns.map((column) => column.width);
@@ -48,7 +48,7 @@ export function useColumnsResizable(originColumns: MsTableColumns, openColumnsRe
   }, [originColumns, widthList]);
 
   if (openColumnsResize) {
-    return { columns: columns as ColumnType<any>[], ResizableTitle: MsTableColumnTitle };
+    return { columns: columns as ColumnType<any>[], ResizableTitle: NeoTableColumnTitle };
   } else {
     return { columns: originColumns as ColumnType<any>[], ResizableTitle: undefined };
   }

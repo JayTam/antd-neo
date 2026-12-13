@@ -1,15 +1,15 @@
 import { Divider, Space } from 'antd';
 import toArray from 'rc-util/lib/Children/toArray';
 import { useMemo } from 'react';
-import type { MsActionsProps, MsActionsRenderItem, MsActionsRenderItems } from './types';
-import MsActionsDropdown from './Components/MsActionsDropdown';
+import type { NeoActionsProps, NeoActionsRenderItem, NeoActionsRenderItems } from './types';
+import NeoActionsDropdown from './Components/NeoActionsDropdown';
 import { itemsToRenderItems } from './utils';
 
 import './index.less';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
-const MsActions = (props: MsActionsProps) => {
-  const { globalLocale, currentLocale } = useLocale('MsActions');
+const NeoActions = (props: NeoActionsProps) => {
+  const { globalLocale, currentLocale } = useLocale('NeoActions');
   const {
     children,
     lint,
@@ -37,13 +37,13 @@ const MsActions = (props: MsActionsProps) => {
   /** 间隔样式 */
   const split = actionsType == 'link' && <Divider type="vertical" />;
 
-  const renderItems: MsActionsRenderItems = Array.isArray(items)
+  const renderItems: NeoActionsRenderItems = Array.isArray(items)
     ? itemsToRenderItems(props)
     : toArray(children);
 
   const { expendRenderItems, collapsedRenderItems } = useMemo(() => {
-    let expendRenderItems: MsActionsRenderItems = [];
-    let collapsedRenderItems: MsActionsRenderItems = [];
+    let expendRenderItems: NeoActionsRenderItems = [];
+    let collapsedRenderItems: NeoActionsRenderItems = [];
 
     if (limitNumber < 0) {
       expendRenderItems = renderItems;
@@ -66,12 +66,12 @@ const MsActions = (props: MsActionsProps) => {
   }, [limitNumber, renderItems, expendMoreWhenSingle]);
 
   return (
-    <Space className="ms-actions" size={spaceSize} split={split}>
+    <Space className="neo-actions" size={spaceSize} split={split}>
       {/* 展开在外面的 */}
-      {expendRenderItems.map((item: MsActionsRenderItem) => ('label' in item ? item.label : item))}
+      {expendRenderItems.map((item: NeoActionsRenderItem) => ('label' in item ? item.label : item))}
       {/* 更多下拉菜单 */}
       {collapsedRenderItems.length > 0 ? (
-        <MsActionsDropdown
+        <NeoActionsDropdown
           items={collapsedRenderItems}
           actionsType={actionsType}
           size={spaceSize}
@@ -85,4 +85,4 @@ const MsActions = (props: MsActionsProps) => {
   );
 };
 
-export default MsActions;
+export default NeoActions;

@@ -5,20 +5,20 @@ import { isFunction, isNil, isObject, isUndefined, omit, pick } from 'lodash-es'
 
 import type { ReactElement, Ref } from 'react';
 import React, { forwardRef, useImperativeHandle, useRef, useState } from 'react';
-import { ValueEnumContext } from '../MsForm/contexts/enum';
-import { parseFormValues, undefinedFormValues } from '../MsForm/utils/formValues';
-import { isRequired } from '../MsForm/utils/validate';
-import MsTableCardContainer from './components/MsTableCardContainer/index';
-import { useColumnsResizable } from './components/MsTableColumnTitle/hook';
+import { ValueEnumContext } from '../NeoForm/contexts/enum';
+import { parseFormValues, undefinedFormValues } from '../NeoForm/utils/formValues';
+import { isRequired } from '../NeoForm/utils/validate';
+import NeoTableCardContainer from './components/NeoTableCardContainer/index';
+import { useColumnsResizable } from './components/NeoTableColumnTitle/hook';
 import {
-  MsTableEditableCell,
-  MsTableEditableContainer,
-  MsTableEditableRow,
-} from './components/MsTableEditable';
-import MsTableFilter from './components/MsTableFilter';
-import MsTablePagination from './components/MsTablePagination';
-import MsTableSelection from './components/MsTableSelection';
-import useTableSelection from './components/MsTableSelection/useTableSelection';
+  NeoTableEditableCell,
+  NeoTableEditableContainer,
+  NeoTableEditableRow,
+} from './components/NeoTableEditable';
+import NeoTableFilter from './components/NeoTableFilter';
+import NeoTablePagination from './components/NeoTablePagination';
+import NeoTableSelection from './components/NeoTableSelection';
+import useTableSelection from './components/NeoTableSelection/useTableSelection';
 import {
   CURRENT_KEY,
   FRONTEND_PAGINATION_KEY,
@@ -28,7 +28,7 @@ import {
   TABLE_INTERNAL_KEYS,
   TABLE_SPACE,
 } from './constants';
-import { MsTableToolsContext } from './contexts/tools';
+import { NeoTableToolsContext } from './contexts/tools';
 import useScroll from './hooks/useScroll';
 import useExpandable from './hooks/useExpandable';
 import useQuery from './hooks/useQuery';
@@ -37,21 +37,21 @@ import useTableRequest from './hooks/useTableRequest';
 
 import './index.less';
 
-import type { MsTableColumnsNoGroup, MsTableComponentProps } from './types';
+import type { NeoTableColumnsNoGroup, NeoTableComponentProps } from './types';
 
-import { MsTitle } from '@jaytam/antd-ms';
-import { EditingActionController } from './components/MsTableEditable';
+import { NeoTitle } from 'antd-neo';
+import { EditingActionController } from './components/NeoTableEditable';
 import useSticky from './hooks/useSticky';
 import { resolveRender } from './utils/render';
 import { stringifySorter } from './utils/sorter';
 import { mergeFilters } from './utils/tableFilter';
-import { MsTableContext } from './contexts/table';
-import MsResizableTable from './components/MsResizableTable';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { NeoTableContext } from './contexts/table';
+import NeoResizableTable from './components/NeoResizableTable';
+import { useLocale } from 'antd-neo/locale';
 
-const MsTableComponent = forwardRef(
+const NeoTableComponent = forwardRef(
   <P extends object, R, D extends object>(
-    props: MsTableComponentProps<P, R, D>,
+    props: NeoTableComponentProps<P, R, D>,
     ref: Ref<HTMLDivElement>,
   ) => {
     const {
@@ -282,7 +282,7 @@ const MsTableComponent = forwardRef(
       restingRef.current = true;
       clearSelectedOnSearch();
       // 清空字段
-      const fieldDataList = (columns as MsTableColumnsNoGroup)
+      const fieldDataList = (columns as NeoTableColumnsNoGroup)
         ?.filter((column) => !isRequired(column, form))
         ?.filter((column) => !isNil(column.dataIndex))
         ?.map((column) => ({ name: column.dataIndex, value: undefined }));
@@ -358,7 +358,7 @@ const MsTableComponent = forwardRef(
     function tableFooterRender(dataSource: D[]) {
       if (footer) {
         return (
-          <div className="ms-table-content-footer">
+          <div className="neo-table-content-footer">
             <Row
               ref={tableFooterAreaRef}
               justify="space-between"
@@ -377,7 +377,7 @@ const MsTableComponent = forwardRef(
       if (!showSelection && !showPagination) return null;
 
       return (
-        <div className="ms-table-content-footer">
+        <div className="neo-table-content-footer">
           <Row
             ref={tableFooterAreaRef}
             justify="space-between"
@@ -388,7 +388,7 @@ const MsTableComponent = forwardRef(
               {/* 多选操作按钮 */}
               {showSelection && (
                 <EditingActionController>
-                  <MsTableSelection {...tableSelectionProps} tableProps={props} />
+                  <NeoTableSelection {...tableSelectionProps} tableProps={props} />
                 </EditingActionController>
               )}
             </Col>
@@ -396,7 +396,7 @@ const MsTableComponent = forwardRef(
               {/* 分页器 */}
               {showPagination && (
                 <EditingActionController>
-                  <MsTablePagination
+                  <NeoTablePagination
                     {...pagination}
                     onChange={handlePaginationChange}
                     dataSource={dataSource}
@@ -448,11 +448,11 @@ const MsTableComponent = forwardRef(
       }
 
       return (
-        // MsTableContext 不能放在 MsTableFilter 之上，不然会影响筛选器 getPopupContainer 挂载位置
-        <MsTableContext.Provider value={{ inContext: true, popupMountRef: tableAreaRef }}>
+        // NeoTableContext 不能放在 NeoTableFilter 之上，不然会影响筛选器 getPopupContainer 挂载位置
+        <NeoTableContext.Provider value={{ inContext: true, popupMountRef: tableAreaRef }}>
           {/* 表格 */}
-          <div className="ms-table-content" ref={tableAreaRef}>
-            <MsResizableTable
+          <div className="neo-table-content" ref={tableAreaRef}>
+            <NeoResizableTable
               {...resetProps}
               columnsResizable={columnsResizable}
               columns={tableColumns}
@@ -460,7 +460,7 @@ const MsTableComponent = forwardRef(
               rowKey={rowKey}
               dataSource={dataSource}
               className={cs(
-                borderedHead ? 'ms-table-bordered-thead' : undefined,
+                borderedHead ? 'neo-table-bordered-thead' : undefined,
                 resetProps.className,
               )}
               bordered={borderedHead ? true : resetProps.bordered}
@@ -468,8 +468,8 @@ const MsTableComponent = forwardRef(
                 ...resetProps.components,
                 body: {
                   // 编辑模式
-                  cell: isNil(editable) ? undefined : MsTableEditableCell,
-                  row: isNil(editable) ? undefined : MsTableEditableRow,
+                  cell: isNil(editable) ? undefined : NeoTableEditableCell,
+                  row: isNil(editable) ? undefined : NeoTableEditableRow,
                   ...resetProps.components?.body,
                 },
               }}
@@ -519,7 +519,7 @@ const MsTableComponent = forwardRef(
           </div>
           {/* 表格 footer */}
           {tableFooterRender(dataSource)}
-        </MsTableContext.Provider>
+        </NeoTableContext.Provider>
       );
     };
 
@@ -536,7 +536,7 @@ const MsTableComponent = forwardRef(
       });
       if (isUndefined(footerRender) === false) {
         return (
-          <Row className="ms-table-footer" ref={footerAreaRef} style={{ marginTop: TABLE_SPACE }}>
+          <Row className="neo-table-footer" ref={footerAreaRef} style={{ marginTop: TABLE_SPACE }}>
             {footerRenderResult}
           </Row>
         );
@@ -567,16 +567,16 @@ const MsTableComponent = forwardRef(
             },
           }}
         >
-          <MsTableToolsContext.Provider
+          <NeoTableToolsContext.Provider
             value={{
               reload: { loading, onReload: handleRefresh },
               size: { size, setSize },
               fullScreen: { isFullscreen, onToggleFullscreen: toggleFullscreen },
             }}
           >
-            <MsTableCardContainer {...props} _fullscreenRef={fullscreenRef}>
+            <NeoTableCardContainer {...props} _fullscreenRef={fullscreenRef}>
               {/* 编辑表格 */}
-              <MsTableEditableContainer
+              <NeoTableEditableContainer
                 {...props}
                 dataSource={data}
                 tableAreaRef={tableAreaRef}
@@ -586,13 +586,13 @@ const MsTableComponent = forwardRef(
                 {(dataSource) => (
                   <>
                     {/* 表格标题 */}
-                    <MsTitle
+                    <NeoTitle
                       {...omit(props, 'children', 'className', 'style', 'loading')}
                       titleSize={props.noCard ? 'middle' : 'large'}
                       titleType={props.titleType ?? (props.noCard ? 'gradient' : 'common')}
                     />
                     {/* 表格筛选 */}
-                    <MsTableFilter
+                    <NeoTableFilter
                       {...(props.search === false ? {} : props.search?.formProps)}
                       name={TABLE_FORM_NAME}
                       form={form}
@@ -628,15 +628,15 @@ const MsTableComponent = forwardRef(
                     {footerWrapperRender(dataSource)}
                   </>
                 )}
-              </MsTableEditableContainer>
-            </MsTableCardContainer>
-          </MsTableToolsContext.Provider>
+              </NeoTableEditableContainer>
+            </NeoTableCardContainer>
+          </NeoTableToolsContext.Provider>
         </ValueEnumContext.Provider>
       </>
     );
   },
 );
 
-export default MsTableComponent as <P, R, D>(
-  props: MsTableComponentProps<P, R, D> & { ref?: Ref<HTMLDivElement> },
+export default NeoTableComponent as <P, R, D>(
+  props: NeoTableComponentProps<P, R, D> & { ref?: Ref<HTMLDivElement> },
 ) => ReactElement;

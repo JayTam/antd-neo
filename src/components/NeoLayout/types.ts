@@ -1,7 +1,7 @@
 import type React from 'react';
 import type { CSSProperties, ReactNode } from 'react';
 
-export interface MsLayoutProps {
+export interface NeoLayoutProps {
   menu?: React.ReactNode;
   breadcrumb?: React.ReactNode;
   children?: React.ReactNode;
@@ -17,14 +17,14 @@ export interface MenuItem {
   type?: 'group';
   ['data-is-child-page']?: boolean;
 }
-export interface MsLayoutRouteType {
+export interface NeoLayoutRouteType {
   title?: string;
   alias?: string;
   path?: string;
   name?: string;
   key?: string;
   icon?: React.ReactNode;
-  routes?: MsLayoutRouteType[];
+  routes?: NeoLayoutRouteType[];
   hidden?: boolean;
   childShow?: boolean;
   link?: string;
@@ -36,13 +36,13 @@ export interface MsLayoutRouteType {
   type?: 'group';
 }
 
-export type RoutesItem = MsLayoutRouteType;
+export type RoutesItem = NeoLayoutRouteType;
 
-export type MsLayoutRoutes = MsLayoutRouteType[];
+export type NeoLayoutRoutes = NeoLayoutRouteType[];
 
-export interface MsMenuProps {
+export interface NeoMenuProps {
   title?: string;
-  routes: MsLayoutRouteType[];
+  routes: NeoLayoutRouteType[];
   icon?: React.ReactNode;
   width?: number;
   maxLevel?: number;
@@ -51,7 +51,7 @@ export interface MsMenuProps {
   roles?: string[];
   isChildShow?: boolean;
   style?: React.CSSProperties;
-  onClick?: (e: MsLayoutRouteType) => void;
+  onClick?: (e: NeoLayoutRouteType) => void;
   notFound?: (path: string) => void;
   baseUrl?: string;
   closeOpenkey?: boolean;
@@ -60,13 +60,13 @@ export interface MsMenuProps {
 }
 
 export interface BreadcrumbsProps {
-  routes: MsLayoutRouteType[];
-  onClick?: (e: MsLayoutRouteType, e2: MouseEvent) => void;
+  routes: NeoLayoutRouteType[];
+  onClick?: (e: NeoLayoutRouteType, e2: MouseEvent) => void;
   extraRender?: React.ReactNode;
 }
 
 export type MenuTitleProps = {
-  item?: MsLayoutRouteType;
+  item?: NeoLayoutRouteType;
   isCollapsible?: boolean;
 };
 

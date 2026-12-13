@@ -40,7 +40,7 @@ const BaseUpload = forwardRef<any, UploadEditProps>((props, ref) => {
       {...uploadConfig}
       className={cs(
         {
-          'ms-upload-block': uploadConfig?.uploadSuffixRender,
+          'neo-upload-block': uploadConfig?.uploadSuffixRender,
         },
         uploadConfig?.className,
       )}

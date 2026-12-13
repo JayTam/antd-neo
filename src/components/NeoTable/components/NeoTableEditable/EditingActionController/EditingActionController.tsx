@@ -1,10 +1,10 @@
 import { isNil } from 'lodash-es';
 import type { ReactNode } from 'react';
-import { MsModal } from '../../../../index';
+import { NeoModal } from '../../../../index';
 import { useTableEditableContext } from '../../../contexts/editable';
 
 import './index.less';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 export type EditingActionControllerProps = {
   children?: ReactNode;
@@ -20,7 +20,7 @@ function EditingActionController(props: EditingActionControllerProps) {
   const { fullWidth = false, children, wrapperDisplay } = props;
   const { editable, globalEditing } = useTableEditableContext();
 
-  const { currentLocale, globalLocale } = useLocale('MsTable');
+  const { currentLocale, globalLocale } = useLocale('NeoTable');
 
   // 非编辑表格上下文
   if (isNil(editable)) {
@@ -34,15 +34,15 @@ function EditingActionController(props: EditingActionControllerProps) {
 
   return (
     <div
-      className="ms-table-editing"
+      className="neo-table-editing"
       style={{ width: fullWidth ? '100%' : undefined, display: wrapperDisplay }}
     >
       {children}
       <div
-        className="ms-table-editing-mask"
+        className="neo-table-editing-mask"
         title={currentLocale.inEditNoOperate}
         onClick={() => {
-          MsModal.warning({ title: globalLocale.tip, content: currentLocale.tipSaveEdit });
+          NeoModal.warning({ title: globalLocale.tip, content: currentLocale.tipSaveEdit });
         }}
       />
     </div>

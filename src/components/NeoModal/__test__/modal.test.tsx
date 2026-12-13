@@ -1,12 +1,12 @@
-import { MsConfigProvider } from '@jaytam/antd-ms';
+import { NeoConfigProvider } from 'antd-neo';
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import BasicDemo from '../__demo__/basic';
 import LoadingDemo from '../__demo__/loading';
 
-describe('MsModal', () => {
-  test('MsModal.open 正常打开弹窗', async () => {
+describe('NeoModal', () => {
+  test('NeoModal.open 正常打开弹窗', async () => {
     await act(async () => {
-      render(<BasicDemo />, { wrapper: MsConfigProvider });
+      render(<BasicDemo />, { wrapper: NeoConfigProvider });
     });
 
     await act(async () => {
@@ -19,7 +19,7 @@ describe('MsModal', () => {
   test('确定按钮异步', async () => {
     jest.useFakeTimers();
     await act(async () => {
-      render(<LoadingDemo />, { wrapper: MsConfigProvider });
+      render(<LoadingDemo />, { wrapper: NeoConfigProvider });
     });
 
     await act(async () => {
@@ -44,7 +44,7 @@ describe('MsModal', () => {
   test('取消按钮异步', async () => {
     jest.useFakeTimers();
     await act(async () => {
-      render(<LoadingDemo />, { wrapper: MsConfigProvider });
+      render(<LoadingDemo />, { wrapper: NeoConfigProvider });
     });
 
     await act(async () => {

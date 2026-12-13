@@ -3,18 +3,18 @@
  * description:
  * background: "#f0f3f4"
  */
-import type { MsTableActionType, MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableActionType, NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button, message, Radio, Row } from 'antd';
 import { useRef, useState } from 'react';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
 import request from './utils/request';
 
 function App() {
-  const actionRef = useRef<MsTableActionType>(null);
+  const actionRef = useRef<NeoTableActionType>(null);
   const [selectType, setSelectType] = useState<'radio' | 'checkbox'>('checkbox');
 
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -42,7 +42,7 @@ function App() {
     {
       title: '操作',
       width: 120,
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
@@ -62,7 +62,7 @@ function App() {
         <Button onClick={() => actionRef.current?.clearSelected()}>取消选择</Button>
       </Row>
 
-      <MsTable
+      <NeoTable
         title="批量操作"
         request={request}
         columns={columns}
@@ -73,7 +73,7 @@ function App() {
           selectionButtonsRender: (selectedRowKeys, selectedRows) => {
             console.log('keys:', selectedRowKeys, 'rows:', selectedRows);
             return (
-              <MsActions
+              <NeoActions
                 actionsType="button"
                 items={[
                   { label: '批量删除', onClick: () => handleStartBatch(selectedRows) },

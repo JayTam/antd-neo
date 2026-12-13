@@ -3,8 +3,8 @@
  * description: 当后端返回的数据结构不是默认情况，可使用两种方式做映射，1. 使用 `postRes` 函数做转换（更灵活，但无法修改筛选表单的 页码、页面大小 字段的key） 2. 使用 `fieldNames` 配置做映射（不够灵活，但可修改筛选表单的 页码、页面大小 字段的key）。根据自己的需求来选择重置分页字段的方案。
  * background: "#f0f3f4"
  */
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
 
 const request = () => {
@@ -45,7 +45,7 @@ const request = () => {
 };
 
 function App() {
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -71,12 +71,12 @@ function App() {
     },
     {
       title: '操作',
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
   return (
-    <MsTable
+    <NeoTable
       title="重置分页字段"
       request={request}
       columns={columns}

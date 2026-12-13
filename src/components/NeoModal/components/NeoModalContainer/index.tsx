@@ -1,7 +1,7 @@
-import type { MsModalProps } from '../../types';
+import type { NeoModalProps } from '../../types';
 import DualColumn from '../DualColumn';
 
-const MsModalContainer = (props: MsModalProps) => {
+const NeoModalContainer = (props: NeoModalProps) => {
   const { preContentRender, suffixContentRender, type, children: _children } = props;
 
   const children = (
@@ -20,4 +20,4 @@ const MsModalContainer = (props: MsModalProps) => {
   return children;
 };
 
-export default MsModalContainer;
+export default NeoModalContainer;

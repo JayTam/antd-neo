@@ -1,14 +1,14 @@
 import { Form } from 'antd';
 import React from 'react';
-import FormListWrapper from '../MsFormList/components/FormListWrapper';
+import FormListWrapper from '../NeoFormList/components/FormListWrapper';
 import type { FormTabsProps } from './types';
 import type { TabsProps } from 'antd';
 import FormTabPage from './components/FormTabPage';
 import TabsCompose from './components/TabsCompose';
 import { useControllableValue } from 'ahooks';
 import { isArray, isFunction, isNil } from 'lodash-es';
-import { mergeNamePath } from '@jaytam/antd-ms/components/MsForm/utils/namePath';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { mergeNamePath } from 'antd-neo/components/NeoForm/utils/namePath';
+import { useLocale } from 'antd-neo/locale';
 
 const FormTabs = React.forwardRef<HTMLDivElement, FormTabsProps>((props, ref) => {
   const { tabsProps, tabLabelRender, tabDescRender, type } = props;
@@ -58,7 +58,7 @@ const FormTabs = React.forwardRef<HTMLDivElement, FormTabsProps>((props, ref) =>
         }
 
         return (
-          <div ref={ref} className="ms-form-tabs" id={tabsId}>
+          <div ref={ref} className="neo-form-tabs" id={tabsId}>
             <TabsCompose
               {...tabsProps}
               editType={type}

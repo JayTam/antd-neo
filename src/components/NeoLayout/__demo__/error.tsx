@@ -4,23 +4,23 @@
  * iframe: 600
  */
 
-import type { MsLayoutRoutes } from '@jaytam/antd-ms';
-import { MsLayout, MsPage } from '@jaytam/antd-ms';
+import type { NeoLayoutRoutes } from 'antd-neo';
+import { NeoLayout, NeoPage } from 'antd-neo';
 import { Button } from 'antd';
 import { useState } from 'react';
 
 export default () => {
-  const routes: MsLayoutRoutes = [
+  const routes: NeoLayoutRoutes = [
     {
       path: '/',
       exact: true,
       hidden: true,
-      redirect: '/components/ms-layout',
+      redirect: '/components/neo-layout',
     },
     {
       title: '文件系统列表',
       name: 'filesystem',
-      path: '/components/ms-layout',
+      path: '/components/neo-layout',
       component: './file/filesystem',
     },
     {
@@ -50,8 +50,8 @@ export default () => {
   };
 
   return (
-    <MsLayout routes={routes} title="文件存储NAS">
-      <MsPage backButton={false}>
+    <NeoLayout routes={routes} title="文件存储NAS">
+      <NeoPage backButton={false}>
         <Button
           type="primary"
           style={{ marginBottom: 10 }}
@@ -60,7 +60,7 @@ export default () => {
         >
           触发 JSX 渲染异常
         </Button>
-        <MsPage.SubPage request={mainRequest} params={mockParam} title="子页面">
+        <NeoPage.SubPage request={mainRequest} params={mockParam} title="子页面">
           {(data: any) => (
             <div>
               <p>实例名称：{data.name.length}</p>
@@ -68,8 +68,8 @@ export default () => {
               <p>IP地址：{data.ip}</p>
             </div>
           )}
-        </MsPage.SubPage>
-      </MsPage>
-    </MsLayout>
+        </NeoPage.SubPage>
+      </NeoPage>
+    </NeoLayout>
   );
 };

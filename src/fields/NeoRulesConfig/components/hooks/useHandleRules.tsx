@@ -1,5 +1,5 @@
 import { useCallback, useMemo, useState } from 'react';
-import { getUuid } from '@jaytam/antd-ms/utils/base';
+import { getUuid } from 'antd-neo/utils/base';
 import { cloneDeep } from 'lodash-es';
 import type {
   combinatorValueType,
@@ -8,16 +8,16 @@ import type {
   RcRulesData,
 } from '../RulesConfig';
 import produce from 'immer';
-import type { MsJson } from '../../type';
+import type { NeoJson } from '../../type';
 import { getItem, INIT_PK } from '../RulesConfig/constant';
 import { useDeepCompareEffect, useMemoizedFn, useUpdateEffect } from 'ahooks';
 import { type MenuProps, message } from 'antd';
 import { rulesDataFilter } from '../../utils';
-import { replaceMessage, useLocale } from '@jaytam/antd-ms/locale';
+import { replaceMessage, useLocale } from 'antd-neo/locale';
 
 export type ThandleRules = {
   fatherPk: string;
-  initObj: Record<string, MsJson>;
+  initObj: Record<string, NeoJson>;
   update: [RcRulesData, (v: any) => void];
   onChange?: (value: Record<keyof commonDataTypes, any> | undefined) => void;
   cancelRef: React.MutableRefObject<boolean>;
@@ -43,7 +43,7 @@ export const useHandleRules = ({
 }: ThandleRules) => {
   const [data, setData] = update;
   const [btnDisabled, setBtnDisabled] = useState<boolean>(false);
-  const { currentLocale, fullLocale } = useLocale('MsRulesConfig');
+  const { currentLocale, fullLocale } = useLocale('NeoRulesConfig');
 
   useUpdateEffect(() => {
     if (btnDisabled) {

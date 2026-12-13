@@ -1,5 +1,5 @@
 /* eslint-disable react-hooks/rules-of-hooks */
-import { DEFAULT_COL_CONFIG } from '@jaytam/antd-ms/components/MsTable/constants';
+import { DEFAULT_COL_CONFIG } from 'antd-neo/components/NeoTable/constants';
 import { configResponsive, useResponsive } from 'ahooks';
 import type { ColProps } from 'antd';
 import { isNumber } from 'lodash-es';

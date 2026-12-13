@@ -1,9 +1,9 @@
 import type { Ref } from 'react';
-import type { MsFieldBaseProps } from '../../components/MsField/types';
+import type { NeoFieldBaseProps } from '../../components/NeoField/types';
 import type { MonacoEditorProps } from './Code/types';
 
 export type CodeProps = MonacoEditorProps;
 
-export type MsCodeProps = MsFieldBaseProps<CodeProps>;
+export type NeoCodeProps = NeoFieldBaseProps<CodeProps>;
 
-export type MsCodeRef = Ref<HTMLInputElement>;
+export type NeoCodeRef = Ref<HTMLInputElement>;

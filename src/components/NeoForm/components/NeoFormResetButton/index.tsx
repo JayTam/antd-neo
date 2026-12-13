@@ -1,8 +1,8 @@
 import { Button, Form, Popconfirm } from 'antd';
-import type { MsFormProps } from '../../types';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import type { NeoFormProps } from '../../types';
+import { useLocale } from 'antd-neo/locale';
 
-function MsFormResetButton<P, R, D>(props: MsFormProps<P, R, D>) {
+function NeoFormResetButton<P, R, D>(props: NeoFormProps<P, R, D>) {
   const { form: formInstance, loading, submitter } = props;
   const { globalLocale } = useLocale();
 
@@ -36,4 +36,4 @@ function MsFormResetButton<P, R, D>(props: MsFormProps<P, R, D>) {
   );
 }
 
-export default MsFormResetButton;
+export default NeoFormResetButton;

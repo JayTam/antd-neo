@@ -1,13 +1,13 @@
 @ant-prefix: ant;
 // L4 pierce: depends on antd DOM (v5/v6); prefer L1–L3; Phase E cleanup
 
-.ms-slider {
+.neo-slider {
   position: relative;
   height: 100%;
   background-color: #fff;
   transition: all 0.2s ease-in-out;
 
-  .ms-slider-area {
+  .neo-slider-area {
     position: absolute;
     z-index: 10;
     box-sizing: border-box;
@@ -20,7 +20,7 @@
     transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
   }
 
-  .ms-slider-active {
+  .neo-slider-active {
     .@{ant-prefix}-menu-vertical .@{ant-prefix}-menu-submenu-selected {
       height: 36px;
       background: #e8f6ff;
@@ -28,7 +28,7 @@
     }
   }
 
-  .ms-main-title {
+  .neo-main-title {
     height: 40px;
     margin-bottom: 0;
     padding: 0 10px 0 22px;
@@ -39,13 +39,13 @@
     line-height: 40px;
   }
 
-  .ms-main-title-collapsed {
+  .neo-main-title-collapsed {
     position: relative;
     left: -4px;
     font-size: 16px;
   }
 
-  .ms-menu {
+  .neo-menu {
     height: calc(100% - 86px);
     overflow-x: hidden;
     overflow-y: auto;
@@ -78,7 +78,7 @@
     padding-left: 12px;
   }
 
-  .ms-menu > .@{ant-prefix}-menu {
+  .neo-menu > .@{ant-prefix}-menu {
     padding: 0 10px !important;
   }
 
@@ -124,7 +124,7 @@
     width: 56px;
   }
 
-  .ms-expansion {
+  .neo-expansion {
     position: absolute;
     right: 0;
     bottom: 0;
@@ -138,7 +138,7 @@
   }
 }
 
-.ms-breadcrumb {
+.neo-breadcrumb {
   display: flex;
   flex-shrink: 0;
   align-items: center;

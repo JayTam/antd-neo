@@ -3,8 +3,8 @@
  * description:
  * background: "#f0f3f4"
  */
-import type { MsSearchColumns } from '@jaytam/antd-ms';
-import { MsSearch, MsStatus } from '@jaytam/antd-ms';
+import type { NeoSearchColumns } from 'antd-neo';
+import { NeoSearch, NeoStatus } from 'antd-neo';
 import { Col, Row } from 'antd';
 
 type RecordType = { id: number; name: string; network: number; status: string };
@@ -19,7 +19,7 @@ interface ResType {
 }
 
 const request = (params: any): Promise<ResType> => {
-  console.log('[MsSearch] request params', params);
+  console.log('[NeoSearch] request params', params);
   const data = Array.from(Array(12))
     .fill({
       id: 1,
@@ -82,7 +82,7 @@ function InstanceCard(props: any) {
         <p>网络类型：{NETWORK_ENUM.get(instance?.network)}</p>
         <Row justify="space-between">
           <div />
-          <MsStatus color={statusEnum.status}>{statusEnum.text}</MsStatus>
+          <NeoStatus color={statusEnum.status}>{statusEnum.text}</NeoStatus>
         </Row>
       </div>
     </Col>
@@ -90,7 +90,7 @@ function InstanceCard(props: any) {
 }
 
 export default function App() {
-  const columns: MsSearchColumns<RecordType> = [
+  const columns: NeoSearchColumns<RecordType> = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -110,7 +110,7 @@ export default function App() {
   ];
 
   return (
-    <MsSearch title="基础使用" request={request} columns={columns}>
+    <NeoSearch title="基础使用" request={request} columns={columns}>
       {(list) => (
         <Row gutter={[12, 12]}>
           {list?.map((item) => (
@@ -118,6 +118,6 @@ export default function App() {
           ))}
         </Row>
       )}
-    </MsSearch>
+    </NeoSearch>
   );
 }

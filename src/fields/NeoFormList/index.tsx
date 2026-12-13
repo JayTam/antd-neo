@@ -1,12 +1,12 @@
-import { ModeContext, useFieldModeContext } from '@jaytam/antd-ms/components/MsForm/contexts/mode';
+import { ModeContext, useFieldModeContext } from 'antd-neo/components/NeoForm/contexts/mode';
 import { forwardRef } from 'react';
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
 import FormList from './formList';
 
-import type { MsFormListProps, MsFormListRef } from './types';
+import type { NeoFormListProps, NeoFormListRef } from './types';
 
-const MsFormList = forwardRef((props: MsFormListProps, ref: MsFormListRef) => {
+const NeoFormList = forwardRef((props: NeoFormListProps, ref: NeoFormListRef) => {
   const { fieldProps } = props;
   const modeContext = useFieldModeContext(props);
 
@@ -20,4 +20,4 @@ const MsFormList = forwardRef((props: MsFormListProps, ref: MsFormListRef) => {
   return <ModeContext.Provider value={modeContext}>{dom}</ModeContext.Provider>;
 });
 
-export default enhanceField(MsFormList);
+export default enhanceField(NeoFormList);

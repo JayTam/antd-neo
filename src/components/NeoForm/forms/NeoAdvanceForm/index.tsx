@@ -1,25 +1,25 @@
 import { DownOutlined } from '@ant-design/icons';
-import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
+import { cloneDeepWithReactNode } from 'antd-neo/utils';
 import { SchemaRender } from '@antd-neo/schema-render';
 import { useMount } from 'ahooks';
 import { Button, Form, Row, Space } from 'antd';
 import { isFunction } from 'lodash-es';
 import { useState } from 'react';
 
-import MsBaseForm from '../../components/MsBaseForm';
+import NeoBaseForm from '../../components/NeoBaseForm';
 import { transformColumnsToSchema } from '../../utils/schema';
-import useResponsiveSize from '../MsSearchForm/useResponsiveSize';
+import useResponsiveSize from '../NeoSearchForm/useResponsiveSize';
 
 import './index.less';
 
-import type { MsAdvanceFormProps } from './types';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import type { NeoAdvanceFormProps } from './types';
+import { useLocale } from 'antd-neo/locale';
 
 /**
  * 搜索表单
  * @param props
  */
-function MsAdvanceForm<P, R, D>(props: MsAdvanceFormProps<P, R, D>) {
+function NeoAdvanceForm<P, R, D>(props: NeoAdvanceFormProps<P, R, D>) {
   const {
     form: formInstance,
     request,
@@ -35,7 +35,7 @@ function MsAdvanceForm<P, R, D>(props: MsAdvanceFormProps<P, R, D>) {
   } = props;
 
   const [form] = Form.useForm(formInstance);
-  const { currentLocale, globalLocale, fullLocale } = useLocale('MsForm');
+  const { currentLocale, globalLocale, fullLocale } = useLocale('NeoForm');
 
   const [loading, setLoading] = useState(isFunction(request));
 
@@ -76,8 +76,8 @@ function MsAdvanceForm<P, R, D>(props: MsAdvanceFormProps<P, R, D>) {
   if (tableSearchColumns.length === 0) return null;
 
   return (
-    <div className="ms-advance-form">
-      <MsBaseForm
+    <div className="neo-advance-form">
+      <NeoBaseForm
         {...props}
         layout="vertical"
         columns={formColumns}
@@ -121,4 +121,4 @@ function MsAdvanceForm<P, R, D>(props: MsAdvanceFormProps<P, R, D>) {
   );
 }
 
-export default MsAdvanceForm;
+export default NeoAdvanceForm;

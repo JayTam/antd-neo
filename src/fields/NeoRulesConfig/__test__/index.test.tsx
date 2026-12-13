@@ -1,10 +1,10 @@
-import MsRulesConfig from '@jaytam/antd-ms/fields/MsRulesConfig/components/RulesConfig';
+import NeoRulesConfig from 'antd-neo/fields/NeoRulesConfig/components/RulesConfig';
 import { render, screen } from '@testing-library/react';
 
-describe('测试MsRulesConfig基础使用', () => {
-  it('测试MsRulesConfig的单层配置', () => {
+describe('测试NeoRulesConfig基础使用', () => {
+  it('测试NeoRulesConfig的单层配置', () => {
     const { container } = render(
-      <MsRulesConfig
+      <NeoRulesConfig
         columns={[
           {
             dataIndex: 'name',
@@ -41,9 +41,9 @@ describe('测试MsRulesConfig基础使用', () => {
     expect(inputElement).toHaveAttribute('placeholder', '请输入');
   });
 
-  it('测试MsRulesConfig的多层配置', () => {
+  it('测试NeoRulesConfig的多层配置', () => {
     const { container } = render(
-      <MsRulesConfig
+      <NeoRulesConfig
         multiple
         columns={[
           {
@@ -80,9 +80,9 @@ describe('测试MsRulesConfig基础使用', () => {
     expect(hoverBtn).toBeInTheDocument();
   });
 
-  it('测试单层MsRulesConfig的数据回显', () => {
+  it('测试单层NeoRulesConfig的数据回显', () => {
     render(
-      <MsRulesConfig
+      <NeoRulesConfig
         fileNames={{
           combinator: 'combinators_new',
           rules: 'rules_new',
@@ -138,9 +138,9 @@ describe('测试MsRulesConfig基础使用', () => {
     expect(screen.getByText('或')).toBeInTheDocument();
   });
 
-  it('测试多层MsRulesConfig的数据回显', async () => {
+  it('测试多层NeoRulesConfig的数据回显', async () => {
     render(
-      <MsRulesConfig
+      <NeoRulesConfig
         fileNames={{
           combinator: 'b',
           rules: 'c',

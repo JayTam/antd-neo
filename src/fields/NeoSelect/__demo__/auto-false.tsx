@@ -2,7 +2,7 @@
  * title: 关闭自动选择
  * description: autoSelect默认为"value"，若需关闭自动选择，autoSelect="false"
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 import { useState } from 'react';
 
 let key = 1;
@@ -24,7 +24,7 @@ export default () => {
   const [value, onChange] = useState();
 
   return (
-    <MsField
+    <NeoField
       value={value}
       onChange={onChange}
       valueType="select"

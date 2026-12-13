@@ -1,6 +1,6 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`MsConfigProvider 组件 demo 测试 正确渲染 MsConfigProvider iconfont.tsx 1`] = `
+exports[`NeoConfigProvider 组件 demo 测试 正确渲染 NeoConfigProvider iconfont.tsx 1`] = `
 <div>
   <div
     class="ant-app css-var-r3"
@@ -8,7 +8,7 @@ exports[`MsConfigProvider 组件 demo 测试 正确渲染 MsConfigProvider iconf
 </div>
 `;
 
-exports[`MsConfigProvider 组件 demo 测试 正确渲染 MsConfigProvider sentry.tsx 1`] = `
+exports[`NeoConfigProvider 组件 demo 测试 正确渲染 NeoConfigProvider sentry.tsx 1`] = `
 <div>
   <div
     class="ant-app css-var-r0"

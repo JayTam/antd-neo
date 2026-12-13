@@ -2,8 +2,8 @@
  * title: 超出有滚动条,依赖字段切换影响下一个字段值
  */
 
-import { MsField, hashNamesFilter } from '@jaytam/antd-ms';
-import type { MsRulesConfigProps } from '@jaytam/antd-ms';
+import { NeoField, hashNamesFilter } from 'antd-neo';
+import type { NeoRulesConfigProps } from 'antd-neo';
 import { Button, Form, Space, Radio, type RadioChangeEvent } from 'antd';
 import { useState, useMemo } from 'react';
 
@@ -11,7 +11,7 @@ export default () => {
   const [btnStatus, setBtnStatus] = useState<'1' | '2'>('1');
   const [form] = Form.useForm();
 
-  const fieldProps = useMemo<MsRulesConfigProps>(
+  const fieldProps = useMemo<NeoRulesConfigProps>(
     () => ({
       valueType: 'rulesConfig',
       ellipsis: false,
@@ -217,7 +217,7 @@ export default () => {
           rules={[{ required: true, message: '请配置规则' }]}
           label={'测试滚动条'}
         >
-          <MsField {...fieldProps} />
+          <NeoField {...fieldProps} />
         </Form.Item>
         <Space size={8} style={{ marginTop: 32 }}>
           <Button

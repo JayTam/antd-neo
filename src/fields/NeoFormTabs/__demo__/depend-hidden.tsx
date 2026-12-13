@@ -2,11 +2,11 @@
  * title: 依赖隐藏
  * description:
  */
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoForm } from 'antd-neo';
 
 export default () => {
   return (
-    <MsForm
+    <NeoForm
       noCard
       columns={[
         {

@@ -5,7 +5,7 @@
  * debug: true
  */
 
-import { MsPage } from '@jaytam/antd-ms';
+import { NeoPage } from 'antd-neo';
 
 const mainRequest = () => {
   return new Promise((resolve) => {
@@ -44,9 +44,9 @@ const childRequest = () => {
 export default () => {
   return (
     <>
-      <MsPage title="标题" request={mainRequest}>
-        <MsPage.SubPage title="子页面">{(data) => JSON.stringify(data)}</MsPage.SubPage>
-      </MsPage>
+      <NeoPage title="标题" request={mainRequest}>
+        <NeoPage.SubPage title="子页面">{(data) => JSON.stringify(data)}</NeoPage.SubPage>
+      </NeoPage>
     </>
   );
 };

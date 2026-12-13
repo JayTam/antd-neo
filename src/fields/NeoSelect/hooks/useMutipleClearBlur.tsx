@@ -12,7 +12,7 @@ type Props = {
 type Ref = Pick<RefSelectProps, 'blur' | 'focus'>;
 
 /**
- * 解决 antd 多选选择器，在点击选择器上的删除按钮时，无法触发失焦事件，影响在 MsTable 的交互体验
+ * 解决 antd 多选选择器，在点击选择器上的删除按钮时，无法触发失焦事件，影响在 NeoTable 的交互体验
  * @param props 组件参数，如果重写这几个属性请单独再次传入到此参数中，onClear, onDeselect, onDropdownVisibleChange, defaultOpen
  * @param ref 组件 Ref
  * @param isMutiple 是否多选

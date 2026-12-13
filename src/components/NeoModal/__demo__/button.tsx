@@ -3,13 +3,13 @@
  * description: 传入 okButtonProps 和 cancelButtonProps 可分别自定义确定按钮和取消按钮的 props。
  */
 
-import { MsModal } from '@jaytam/antd-ms';
+import { NeoModal } from 'antd-neo';
 import { Button } from 'antd';
 
-const MyModal = MsModal.create(() => {
-  const modal = MsModal.useModal();
+const MyModal = NeoModal.create(() => {
+  const modal = NeoModal.useModal();
   return (
-    <MsModal
+    <NeoModal
       {...modal.props}
       title={'标题'}
       okText="自定义确认"
@@ -20,14 +20,14 @@ const MyModal = MsModal.create(() => {
       <p>一些描述...</p>
       <p>一些描述...</p>
       <p>一些描述...</p>
-    </MsModal>
+    </NeoModal>
   );
 });
 
 export default () => {
   return (
     <>
-      <Button onClick={() => MsModal.open(MyModal)}>自定义Button属性</Button>
+      <Button onClick={() => NeoModal.open(MyModal)}>自定义Button属性</Button>
     </>
   );
 };

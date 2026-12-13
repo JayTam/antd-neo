@@ -2,7 +2,7 @@
  * title: 抽屉表单-DrawerForm
  * description:
  */
-import { MsDrawer, MsForm } from '@jaytam/antd-ms';
+import { NeoDrawer, NeoForm } from 'antd-neo';
 import { Button, Form } from 'antd';
 
 const request = () => {
@@ -25,10 +25,10 @@ const MODE_ENUM = {
   read: '只读',
 };
 
-const NetworkDrawer = MsDrawer.create((props: { name: string }) => {
+const NetworkDrawer = NeoDrawer.create((props: { name: string }) => {
   const { name } = props;
 
-  const drawer = MsDrawer.useDrawer();
+  const drawer = NeoDrawer.useDrawer();
   const [form] = Form.useForm();
   const mode = Form.useWatch('mode', form);
 
@@ -38,7 +38,7 @@ const NetworkDrawer = MsDrawer.create((props: { name: string }) => {
   };
 
   return (
-    <MsForm
+    <NeoForm
       title={name}
       form={form}
       mode={mode}
@@ -80,7 +80,7 @@ const NetworkDrawer = MsDrawer.create((props: { name: string }) => {
 
 export default () => {
   const openDrawer = () => {
-    MsDrawer.open(NetworkDrawer, { name: 'ECS-0001' }).then(console.log);
+    NeoDrawer.open(NetworkDrawer, { name: 'ECS-0001' }).then(console.log);
   };
 
   return <Button onClick={openDrawer}>打开抽屉</Button>;

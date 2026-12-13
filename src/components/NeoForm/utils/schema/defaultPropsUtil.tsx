@@ -1,4 +1,4 @@
-import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
+import { cloneDeepWithReactNode } from 'antd-neo/utils';
 
 import type { NamePath } from 'rc-field-form/lib/interface';
 import { isFunction, isNil, merge } from 'lodash-es';
@@ -7,12 +7,12 @@ import {
   ORIGIN_WIDTH_VALUE_TYPES,
   SELECT_PLACEHOLDER_VALUE_TYPES,
 } from '../../constants';
-import type { MsFormColumnType } from '../../types';
+import type { NeoFormColumnType } from '../../types';
 import { mergeNamePath } from '../namePath';
 import { resolveRules } from '../validate';
 import { parseInitialValue } from './initialValueUtil';
 import type { ListConfig } from './transformColumnsToSchema';
-import type { LocaleType } from '@jaytam/antd-ms/locale';
+import type { LocaleType } from 'antd-neo/locale';
 
 /**
  * 获取 column.formItemProps 的默认值
@@ -20,7 +20,7 @@ import type { LocaleType } from '@jaytam/antd-ms/locale';
  * @returns
  */
 const getDefaultFormItemProps = (
-  column: MsFormColumnType,
+  column: NeoFormColumnType,
   locale: LocaleType,
   basePathName?: NamePath,
   list?: ListConfig,
@@ -64,17 +64,17 @@ const getDefaultFormItemProps = (
  * 获取 column.fieldProps 的默认值
  * @param column
  */
-const getDefaultFieldProps = (column: MsFormColumnType, locale: LocaleType) => {
+const getDefaultFieldProps = (column: NeoFormColumnType, locale: LocaleType) => {
   const valueType = column.valueType ?? 'text';
   const fieldProps = isFunction(column.fieldProps) ? {} : column.fieldProps ?? {};
   const defaultStyle = ORIGIN_WIDTH_VALUE_TYPES.includes(valueType) ? {} : { width: '100%' };
   fieldProps.style = merge(defaultStyle, fieldProps.style);
   if (isNil(fieldProps.placeholder)) {
     if (INPUT_PLACEHOLDER_VALUE_TYPES.includes(valueType) && column.title) {
-      fieldProps.placeholder = locale?.MsForm?.pleaseInput + column.title;
+      fieldProps.placeholder = locale?.NeoForm?.pleaseInput + column.title;
     }
     if (SELECT_PLACEHOLDER_VALUE_TYPES.includes(valueType) && column.title) {
-      fieldProps.placeholder = locale?.MsForm?.pleaseSelect + column.title;
+      fieldProps.placeholder = locale?.NeoForm?.pleaseSelect + column.title;
     }
   }
   return fieldProps;
@@ -84,8 +84,8 @@ const getDefaultFieldProps = (column: MsFormColumnType, locale: LocaleType) => {
  * 获取 column.colProps 的默认值
  * @param column
  */
-const getDefaultColProps = (column: MsFormColumnType, columnNumber: number = 1) => {
-  const colProps: MsFormColumnType['colProps'] = column.colProps ?? {};
+const getDefaultColProps = (column: NeoFormColumnType, columnNumber: number = 1) => {
+  const colProps: NeoFormColumnType['colProps'] = column.colProps ?? {};
 
   column.colSize = column.colSize ?? 1;
   if (isNil(colProps.span) && isNil(colProps.flex)) {
@@ -100,7 +100,7 @@ const getDefaultColProps = (column: MsFormColumnType, columnNumber: number = 1) 
  * @param column
  */
 export const getDefaultColumnProps = (
-  column: MsFormColumnType,
+  column: NeoFormColumnType,
   columnNumber: number,
   locale: LocaleType,
   basePathName?: NamePath,

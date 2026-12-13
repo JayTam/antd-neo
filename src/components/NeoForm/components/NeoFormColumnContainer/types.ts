@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
-import type { MsFormProps } from '../../types';
+import type { NeoFormProps } from '../../types';
 
-export type MsFormColumnContainerProps<P, R, D> = Omit<MsFormProps<P, R, D>, 'children'> & {
-  children: (columns?: MsFormProps<P, R, D>['columns']) => ReactNode;
+export type NeoFormColumnContainerProps<P, R, D> = Omit<NeoFormProps<P, R, D>, 'children'> & {
+  children: (columns?: NeoFormProps<P, R, D>['columns']) => ReactNode;
 };

@@ -2,7 +2,7 @@
  * title: 基本使用
  * description:
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 import { useState } from 'react';
 
 const SELECT_ENUM = {
@@ -16,7 +16,7 @@ export default () => {
 
   return (
     <>
-      <MsField
+      <NeoField
         value={value}
         onChange={onChange}
         valueType="radio"

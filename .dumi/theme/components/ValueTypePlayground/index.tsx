@@ -1,9 +1,9 @@
-import type { MsFormColumns, MsFormColumnType } from '../../../../src/components/MsForm';
-import MsForm from '../../../../src/components/MsForm';
-import MsTable from '../../../../src/components/MsTable';
-import type { MsTableColumnType, MsTableColumns } from '../../../../src/components/MsTable';
-import MsDescriptions from '../../../../src/components/MsDescriptions';
-import type { MsDescriptionsColumns } from '../../../../src/components/MsDescriptions';
+import type { NeoFormColumns, NeoFormColumnType } from '../../../../src/components/NeoForm';
+import NeoForm from '../../../../src/components/NeoForm';
+import NeoTable from '../../../../src/components/NeoTable';
+import type { NeoTableColumnType, NeoTableColumns } from '../../../../src/components/NeoTable';
+import NeoDescriptions from '../../../../src/components/NeoDescriptions';
+import type { NeoDescriptionsColumns } from '../../../../src/components/NeoDescriptions';
 import moment from 'moment';
 import { useCallback, useMemo, useState } from 'react';
 import './index.less';
@@ -64,7 +64,7 @@ const VALUE_TYPE_OPTIONS: TypeMeta[] = [
   },
 ];
 
-function buildField(valueType: DemoValueType): MsFormColumnType {
+function buildField(valueType: DemoValueType): NeoFormColumnType {
   switch (valueType) {
     case 'select':
       return {
@@ -144,7 +144,8 @@ function ExtraLine({ kind }: { kind: ExtraKind }) {
   }
   return (
     <>
-      <span className="ams-p">fieldProps</span>: {'{'} suffixRender: <span className="ams-s">'GB'</span> {'}'},
+      <span className="ams-p">fieldProps</span>: {'{'} suffixRender:{' '}
+      <span className="ams-s">'GB'</span> {'}'},
     </>
   );
 }
@@ -160,23 +161,23 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
   const meta = VALUE_TYPE_OPTIONS.find((item) => item.type === valueType) ?? VALUE_TYPE_OPTIONS[0];
   const field = useMemo(() => buildField(valueType), [valueType]);
 
-  const formColumns = useMemo<MsFormColumns>(() => [field], [field]);
+  const formColumns = useMemo<NeoFormColumns>(() => [field], [field]);
   /**
    * 与组件库一致：同一列配置驱动表格展示 + 筛选表单。
-   * - filterType 走 MsTable 默认 query
+   * - filterType 走 NeoTable 默认 query
    * - 选择类默认 onChange 即搜（不要关 submitInQueryWhenChange）
    * - 不把 Form 的 initialValue 带进表格筛选，否则一进页就被预筛成一行
    */
-  const tableColumns = useMemo<MsTableColumns>(() => {
+  const tableColumns = useMemo<NeoTableColumns>(() => {
     const { initialValue: _omitInitial, ...columnField } = field;
-    const hot: MsTableColumnType = {
+    const hot: NeoTableColumnType = {
       ...columnField,
       search: true,
     };
     return [hot];
   }, [field]);
   /** 同一热字段开 editable，露出 Descriptions 行内编辑 */
-  const descColumns = useMemo<MsDescriptionsColumns>(
+  const descColumns = useMemo<NeoDescriptionsColumns>(
     () => [
       {
         ...field,
@@ -187,7 +188,7 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
     [field, valueType],
   );
 
-  /** 按 MsTable 约定吃筛选参数，客户端过滤演示数据 */
+  /** 按 NeoTable 约定吃筛选参数，客户端过滤演示数据 */
   const tableRequest = useCallback(
     async (params: Record<string, any> = {}) => {
       const key = String(field.dataIndex);
@@ -288,7 +289,8 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                 <span className="ams-n">4</span>
                 <code>
                   {'    '}
-                  <span className="ams-p">dataIndex</span>: <span className="ams-s">'{dataIndex}'</span>,
+                  <span className="ams-p">dataIndex</span>:{' '}
+                  <span className="ams-s">'{dataIndex}'</span>,
                 </code>
               </div>
               <div className="ams-line ams-hot">
@@ -371,7 +373,12 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
 
             <div className="ams-type-dock">
               <p className="ams-type-dock-label">切换 valueType</p>
-              <div className="ams-picker" id="ams-type-list" role="listbox" aria-label="选择 valueType">
+              <div
+                className="ams-picker"
+                id="ams-type-list"
+                role="listbox"
+                aria-label="选择 valueType"
+              >
                 {VALUE_TYPE_OPTIONS.map((item) => (
                   <button
                     key={item.type}
@@ -416,8 +423,12 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                   <span>Form</span>
                   <em>可编辑</em>
                 </header>
-                <div className={`ams-surface-body ams-surface-form-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
-                  <MsForm
+                <div
+                  className={`ams-surface-body ams-surface-form-body ams-hot-target${
+                    pulse ? ' is-pulse' : ''
+                  }`}
+                >
+                  <NeoForm
                     key={`form-${valueType}`}
                     noCard
                     valuesNormal
@@ -432,14 +443,18 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                   <span>Table</span>
                   <em>columns.search → query 筛选（组件库默认）</em>
                 </header>
-                <div className={`ams-surface-body ams-surface-table-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
-                  <MsTable
+                <div
+                  className={`ams-surface-body ams-surface-table-body ams-hot-target${
+                    pulse ? ' is-pulse' : ''
+                  }`}
+                >
+                  <NeoTable
                     key={`table-${valueType}`}
                     noCard
                     syncToUrl={false}
                     request={tableRequest}
                     columns={tableColumns}
-                    // 不覆盖 filterType，走 MsTable 默认 query（选择类 onChange 即搜）
+                    // 不覆盖 filterType，走 NeoTable 默认 query（选择类 onChange 即搜）
                     pagination={{ pageSize: 5 }}
                     toolbar={{
                       reload: true,
@@ -458,8 +473,12 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                   <span>Descriptions</span>
                   <em>editable → 编辑弹窗</em>
                 </header>
-                <div className={`ams-surface-body ams-surface-desc-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
-                  <MsDescriptions
+                <div
+                  className={`ams-surface-body ams-surface-desc-body ams-hot-target${
+                    pulse ? ' is-pulse' : ''
+                  }`}
+                >
+                  <NeoDescriptions
                     key={`desc-${valueType}`}
                     noCard
                     column={1}

@@ -1,6 +1,6 @@
 import type { IButtonMenu } from '@wangeditor/editor';
 import { showToolbarMenu } from './showMenuByEditor';
-import type { LocaleType } from '@jaytam/antd-ms/locale';
+import type { LocaleType } from 'antd-neo/locale';
 
 const fullScreen = (props?: { locale?: LocaleType }): IButtonMenu => {
   return {
@@ -36,14 +36,14 @@ const fullScreen = (props?: { locale?: LocaleType }): IButtonMenu => {
       } catch (err) {
         console.log('fullscreen failed', err);
       }
-      showToolbarMenu(editor, 'ms-full-screen', false);
-      showToolbarMenu(editor, 'ms-reduce-screen', true);
+      showToolbarMenu(editor, 'neo-full-screen', false);
+      showToolbarMenu(editor, 'neo-reduce-screen', true);
     },
   };
 };
 const reduceScreen = (props?: { locale?: LocaleType }): IButtonMenu => {
   return {
-    title: props?.locale?.MsRichText?.exitFullscreen || '',
+    title: props?.locale?.NeoRichText?.exitFullscreen || '',
     tag: 'button',
     alwaysEnable: true,
     iconSvg: `<svg t="1698837354434" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="5644" width="200" height="200"><path d="M304.4416 806.976l-149.9328 149.5616L64 866.0288l149.5936-146.2912H112.4416V588.8h320v316.5376h-128v-98.368z m0-593.408V111.7312h128v320h-320v-128h101.152L64 154.5088 154.5088 64 304.448 213.568zM716.8 808.1792v98.0608H595.2V588.8h313.6v131.8464h-98.9376L960 866.9376 869.4912 957.44 716.8 808.1856z m0-594.9248L869.4912 64 960 154.5088l-150.1376 150.1376H908.8v128H595.2v-320h121.6v100.6144z" fill="#4A4A4A" p-id="5645"></path></svg>`,
@@ -70,8 +70,8 @@ const reduceScreen = (props?: { locale?: LocaleType }): IButtonMenu => {
       } catch (err) {
         console.log('exit fullscreen failed', err);
       }
-      showToolbarMenu(editor, 'ms-full-screen', true);
-      showToolbarMenu(editor, 'ms-reduce-screen', false);
+      showToolbarMenu(editor, 'neo-full-screen', true);
+      showToolbarMenu(editor, 'neo-reduce-screen', false);
     },
   };
 };

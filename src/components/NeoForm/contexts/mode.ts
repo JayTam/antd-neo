@@ -1,9 +1,9 @@
 import React, { useContext, useMemo } from 'react';
 
-import type { MsFormModeContextType } from '../types';
+import type { NeoFormModeContextType } from '../types';
 
 // 用于全局控制编辑模式
-export const ModeContext = React.createContext<MsFormModeContextType>({
+export const ModeContext = React.createContext<NeoFormModeContextType>({
   mode: 'edit',
   enumLoadingType: 'default',
   emptyText: '-',

@@ -1,7 +1,7 @@
 @ant-prefix: ant;
 // L4 pierce: depends on antd DOM (v5/v6); prefer L1–L3; Phase E cleanup
 
-.ms-click-edit-wrap {
+.neo-click-edit-wrap {
   display: flex;
   align-items: center;
   box-sizing: border-box;
@@ -10,7 +10,7 @@
     background-color: #eceef1;
     cursor: pointer;
   }
-  .ms-click-edit-text {
+  .neo-click-edit-text {
     height: 32px;
     padding: 0 8px;
     overflow: hidden; /*超出部分隐藏*/
@@ -18,7 +18,7 @@
     white-space: nowrap; /*禁止换行*/
     text-overflow: ellipsis; /*省略号*/
   }
-  .ms-click-edit-select {
+  .neo-click-edit-select {
     display: inline-flex;
     align-items: center;
     justify-content: space-between;
@@ -28,14 +28,14 @@
     .select-icon {
       display: none;
     }
-    > .ms-select-text-ellipsis {
+    > .neo-select-text-ellipsis {
       overflow: hidden; /*超出部分隐藏*/
       white-space: nowrap; /*禁止换行*/
       text-overflow: ellipsis; /*省略号*/
     }
   }
   &:hover {
-    .ms-click-edit-select {
+    .neo-click-edit-select {
       .select-icon {
         display: inline;
         color: #464f5c;
@@ -52,7 +52,7 @@
     padding-left: 0px !important;
   }
 }
-.ms-click-in-edit-wrap {
+.neo-click-in-edit-wrap {
   background-color: #eceef1;
   .@{ant-prefix}-input-affix-wrapper-borderless {
     background-color: #fff !important;
@@ -66,7 +66,7 @@
 }
 
 //覆盖原始antd表单编辑框的样式
-.ms-click-edit-select-wrap {
+.neo-click-edit-select-wrap {
   .@{ant-prefix}-select-selector {
     min-height: 48px !important;
     padding-right: 16px !important;
@@ -89,7 +89,7 @@
 .user-popover-click-edit {
   padding-right: 0;
   padding-left: 0;
-  .ms-click-edit-select {
+  .neo-click-edit-select {
     padding-right: 0;
     padding-left: 0;
   }

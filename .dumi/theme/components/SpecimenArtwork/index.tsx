@@ -12,411 +12,411 @@ export interface CatalogMetaItem {
 
 export const COMPONENT_CATALOG: CatalogMetaItem[] = [
   {
-    id: 'MsLayout',
+    id: 'NeoLayout',
     cn: '应用外壳',
     group: '布局',
     desc: '整合左侧多级菜单与顶部面包屑导航栏的 L 型中后台布局外壳',
     tags: ['Sidebar + Nav', 'extraRender'],
-    link: '/components/ms-layout',
+    link: '/components/neo-layout',
   },
   {
-    id: 'MsPage',
+    id: 'NeoPage',
     cn: '页面容器',
     group: '布局',
     desc: '统一承载页头标题、状态徽标、Tabs 页签与子区块间距',
     tags: ['SubPage', 'Tabs'],
-    link: '/components/ms-page',
+    link: '/components/neo-page',
   },
   {
-    id: 'MsTitle',
+    id: 'NeoTitle',
     cn: '区块标题',
     group: '布局',
     desc: '提供渐变、旗帜、色块与常规四种标准化区块标题',
     tags: ['gradient', 'flag'],
-    link: '/components/ms-title',
+    link: '/components/neo-title',
   },
   {
-    id: 'MsForm',
+    id: 'NeoForm',
     cn: '多态表单',
     group: '数据录入',
     desc: 'Schema 驱动表单引擎，一键切换普通、弹窗与抽屉形态',
     tags: ['ModalForm', 'StepsForm'],
-    link: '/components/ms-form',
+    link: '/components/neo-form',
   },
   {
-    id: 'MsField',
+    id: 'NeoField',
     cn: '原子字段',
     group: '数据录入',
     desc: '按 valueType 独立渲染任意字段控件，内置读写双态',
     tags: ['edit / read', 'setField'],
-    link: '/components/ms-field',
+    link: '/components/neo-field',
   },
   {
-    id: 'MsTable',
+    id: 'NeoTable',
     cn: '查询表格',
     group: '数据展示',
     desc: '一份列配置同步生成筛选栏与表格，自动同步 URL 参数',
     tags: ['query', 'syncToUrl'],
-    link: '/components/ms-table',
+    link: '/components/neo-table',
   },
   {
-    id: 'MsDescriptions',
+    id: 'NeoDescriptions',
     cn: '详情描述',
     group: '数据展示',
     desc: '复用表单列配置的详情视图，内置字段级弹窗行内编辑',
     tags: ['editable', 'copyable'],
-    link: '/components/ms-descriptions',
+    link: '/components/neo-descriptions',
   },
   {
-    id: 'MsSearch',
+    id: 'NeoSearch',
     cn: '独立检索',
     group: '数据展示',
     desc: '解耦自表格的纯查询过滤栏，适配卡片流与图表视图',
     tags: ['query', 'filter'],
-    link: '/components/ms-search',
+    link: '/components/neo-search',
   },
   {
-    id: 'MsStatus',
+    id: 'NeoStatus',
     cn: '状态指示',
     group: '数据展示',
     desc: '五种语义色彩的状态圆点与标签，强化列表运行态辨识',
     tags: ['success', 'processing'],
-    link: '/components/ms-status',
+    link: '/components/neo-status',
   },
   {
-    id: 'MsModal',
+    id: 'NeoModal',
     cn: '模态弹窗',
     group: '反馈',
     desc: '内置异步确认加载态与显隐解耦的企业级标准弹窗',
     tags: ['Promise', 'onOk'],
-    link: '/components/ms-modal',
+    link: '/components/neo-modal',
   },
   {
-    id: 'MsDrawer',
+    id: 'NeoDrawer',
     cn: '侧滑抽屉',
     group: '反馈',
     desc: '对齐弹窗底部交互契约的抽屉容器，支持双栏详情布局',
     tags: ['DualColumn', 'footer'],
-    link: '/components/ms-drawer',
+    link: '/components/neo-drawer',
   },
   {
-    id: 'MsConfirm',
+    id: 'NeoConfirm',
     cn: '二次确认',
     group: '反馈',
     desc: '面向销毁、停用等高危动作的标准化二次确认对话框',
     tags: ['danger', 'async'],
-    link: '/components/ms-confirm',
+    link: '/components/neo-confirm',
   },
   {
-    id: 'MsEmpty',
+    id: 'NeoEmpty',
     cn: '空态引导',
     group: '反馈',
     desc: '在缺省插画基础上集成主次操作按钮，构建业务闭环',
     tags: ['actions', 'fallback'],
-    link: '/components/ms-empty',
+    link: '/components/neo-empty',
   },
   {
-    id: 'MsActions',
+    id: 'NeoActions',
     cn: '操作收纳',
     group: '操作',
     desc: '表格末列操作区，按阈值折叠多余按钮并内置确认提示',
     tags: ['limit', 'confirmProps'],
-    link: '/components/ms-actions',
+    link: '/components/neo-actions',
   },
   {
-    id: 'MsCopy',
+    id: 'NeoCopy',
     cn: '剪贴复制',
     group: '操作',
     desc: '轻量行内文本一键复制触发器，内置即时悬浮状态反馈',
     tags: ['clipboard', 'tooltip'],
-    link: '/components/ms-copy',
+    link: '/components/neo-copy',
   },
   {
-    id: 'MsIcon',
+    id: 'NeoIcon',
     cn: '通用图标',
     group: '通用',
     desc: '使用 Ant Design 的线框、实底与双色图标',
     tags: ['@ant-design/icons'],
-    link: '/components/ms-icon',
+    link: '/components/neo-icon',
   },
   {
-    id: 'MsIconFont',
+    id: 'NeoIconFont',
     cn: '业务图标',
     group: '通用',
     desc: '对接外部 Iconfont 脚本的业务导航与专属菜单图标',
     tags: ['scriptUrl'],
-    link: '/components/ms-icon-font',
+    link: '/components/neo-icon-font',
   },
   {
-    id: 'MsSvg',
+    id: 'NeoSvg',
     cn: '本地矢量',
     group: '通用',
     desc: '零运行时开销的本地 SVG 包装器，自动对齐字号基线',
     tags: ['inline-svg'],
-    link: '/components/ms-svg',
+    link: '/components/neo-svg',
   },
   {
-    id: 'MsConfigProvider',
+    id: 'NeoConfigProvider',
     cn: '全局配置',
     group: '通用',
     desc: '统一注入 Antd 6 主题 Token、国际化与接口解包契约',
     tags: ['getAntdTheme', 'postRes'],
-    link: '/components/ms-config-provider',
+    link: '/components/neo-config-provider',
   },
 ];
 
 export const FIELD_CATALOG: CatalogMetaItem[] = [
   {
-    id: 'MsText',
+    id: 'NeoText',
     valueType: 'text',
     cn: '单行文本',
     group: '输入',
     desc: '标准单行文本录入，只读态自动支持省略与一键复制',
     tags: ["'text'", 'edit / read'],
-    link: '/fields/ms-text',
+    link: '/fields/neo-text',
   },
   {
-    id: 'MsTextArea',
+    id: 'NeoTextArea',
     valueType: 'textArea',
     cn: '多行文本',
     group: '输入',
     desc: '多行文本域录入控件，内置自适应高度与字数统计',
     tags: ["'textArea'", 'edit / read'],
-    link: '/fields/ms-text-area',
+    link: '/fields/neo-text-area',
   },
   {
-    id: 'MsDigit',
+    id: 'NeoDigit',
     valueType: 'digit',
     cn: '纯数字',
     group: '输入',
     desc: '支持前后缀单位槽（如 GB / Mbps）的纯数值字段',
     tags: ["'digit'", 'suffixRender'],
-    link: '/fields/ms-digit',
+    link: '/fields/neo-digit',
   },
   {
-    id: 'MsInputNumber',
+    id: 'NeoInputNumber',
     valueType: 'number',
     cn: '步进数字',
     group: '输入',
     desc: '带步进器、精度控制与极值范围校验的数值输入框',
     tags: ["'number'", 'precision'],
-    link: '/fields/ms-input-number',
+    link: '/fields/neo-input-number',
   },
   {
-    id: 'MsPassword',
+    id: 'NeoPassword',
     valueType: 'password',
     cn: '密码密钥',
     group: '输入',
     desc: '支持明暗文切换展示的密码与 AccessKey 密钥字段',
     tags: ["'password'", 'masked'],
-    link: '/fields/ms-password',
+    link: '/fields/neo-password',
   },
   {
-    id: 'MsIp',
+    id: 'NeoIp',
     valueType: 'ip',
     cn: 'IP / CIDR',
     group: '输入',
     desc: '四段式 IPv4 与子网掩码输入，内置跳段与网段校验',
     tags: ["'ip'", 'CIDR 校验'],
-    link: '/fields/ms-ip',
+    link: '/fields/neo-ip',
   },
   {
-    id: 'MsCodeEditor',
+    id: 'NeoCodeEditor',
     valueType: 'codeEditor',
     cn: '代码编辑',
     group: '输入',
     desc: '基于 Monaco 内核的代码编辑器，支持 YAML 与 JSON',
     tags: ["'codeEditor'", 'Monaco'],
-    link: '/fields/ms-code-editor',
+    link: '/fields/neo-code-editor',
   },
   {
-    id: 'MsDiffEditor',
+    id: 'NeoDiffEditor',
     valueType: 'diffEditor',
     cn: '差异对比',
     group: '输入',
     desc: '双栏配置版本 Diff 对比视图，直观高亮增删改配置',
     tags: ["'diffEditor'", 'Diff 审计'],
-    link: '/fields/ms-diff-editor',
+    link: '/fields/neo-diff-editor',
   },
   {
-    id: 'MsRichText',
+    id: 'NeoRichText',
     valueType: 'richText',
     cn: '富文本',
     group: '输入',
     desc: '集成富文本编辑工具栏与安全消毒的只读 HTML 渲染',
     tags: ["'richText'", 'HTML'],
-    link: '/fields/ms-rich-text',
+    link: '/fields/neo-rich-text',
   },
   {
-    id: 'MsSelect',
+    id: 'NeoSelect',
     valueType: 'select',
     cn: '下拉选择',
     group: '选择',
     desc: '支持 valueEnum 状态色点映射与远程异步数据源加载',
     tags: ["'select'", 'request'],
-    link: '/fields/ms-select',
+    link: '/fields/neo-select',
   },
   {
-    id: 'MsPaginationSelect',
+    id: 'NeoPaginationSelect',
     valueType: 'paginationSelect',
     cn: '分页下拉',
     group: '选择',
     desc: '面向海量资源列表的远程搜索与分页加载下拉选择器',
     tags: ["'paginationSelect'", 'request'],
-    link: '/fields/ms-pagination-select',
+    link: '/fields/neo-pagination-select',
   },
   {
-    id: 'MsRadio',
+    id: 'NeoRadio',
     valueType: 'radio',
     cn: '单选按钮',
     group: '选择',
     desc: '支持常规单选与分段按钮形态，共享枚举与远程数据',
     tags: ["'radio'", 'valueEnum'],
-    link: '/fields/ms-radio',
+    link: '/fields/neo-radio',
   },
   {
-    id: 'MsCheckbox',
+    id: 'NeoCheckbox',
     valueType: 'checkbox',
     cn: '多选组合',
     group: '选择',
     desc: '支持多选、全选联动，只读态自动还原枚举标签文案',
     tags: ["'checkbox'", 'valueEnum'],
-    link: '/fields/ms-checkbox',
+    link: '/fields/neo-checkbox',
   },
   {
-    id: 'MsSwitch',
+    id: 'NeoSwitch',
     valueType: 'switch',
     cn: '布尔开关',
     group: '选择',
     desc: '轻量布尔状态切换，只读态自动映射为开启或关闭文案',
     tags: ["'switch'", 'boolean'],
-    link: '/fields/ms-switch',
+    link: '/fields/neo-switch',
   },
   {
-    id: 'MsCascader',
+    id: 'NeoCascader',
     valueType: 'cascader',
     cn: '级联选择',
     group: '选择',
     desc: '多层级路径联动选择控件，支持按需异步加载子节点',
     tags: ["'cascader'", 'request'],
-    link: '/fields/ms-cascader',
+    link: '/fields/neo-cascader',
   },
   {
-    id: 'MsTreeSelect',
+    id: 'NeoTreeSelect',
     valueType: 'treeSelect',
     cn: '树形选择',
     group: '选择',
     desc: '适配组织架构与资源目录树的单选及多选下拉选择器',
     tags: ["'treeSelect'", 'treeData'],
-    link: '/fields/ms-tree-select',
+    link: '/fields/neo-tree-select',
   },
   {
-    id: 'MsAutoComplete',
+    id: 'NeoAutoComplete',
     valueType: 'autoComplete',
     cn: '自动补全',
     group: '选择',
     desc: '兼具自由文本输入与远程候选词联想的智能补全控件',
     tags: ["'autoComplete'", 'request'],
-    link: '/fields/ms-auto-complete',
+    link: '/fields/neo-auto-complete',
   },
   {
-    id: 'MsUpload',
+    id: 'NeoUpload',
     valueType: 'upload',
     cn: '文件上传',
     group: '选择',
     desc: '支持点击与拖拽上传，内置多格式文档图标与体积校验',
     tags: ["'upload'", 'dragger'],
-    link: '/fields/ms-upload',
+    link: '/fields/neo-upload',
   },
   {
-    id: 'MsDate',
+    id: 'NeoDate',
     valueType: 'date',
     cn: '日期选择',
     group: '时间',
     desc: '标准化日期选择与格式转换，兼容时间戳与日期文本',
     tags: ["'date'", 'YYYY-MM-DD'],
-    link: '/fields/ms-date',
+    link: '/fields/neo-date',
   },
   {
-    id: 'MsDateRange',
+    id: 'NeoDateRange',
     valueType: 'dateRange',
     cn: '日期区间',
     group: '时间',
     desc: '起止日期范围选择，查询时可自动拆解为起止双字段',
     tags: ["'dateRange'", 'range'],
-    link: '/fields/ms-date-range',
+    link: '/fields/neo-date-range',
   },
   {
-    id: 'MsTime',
+    id: 'NeoTime',
     valueType: 'time',
     cn: '时间选择',
     group: '时间',
     desc: '时分秒时间点录入控件，统一编辑态与只读展示格式',
     tags: ["'time'", 'HH:mm:ss'],
-    link: '/fields/ms-time',
+    link: '/fields/neo-time',
   },
   {
-    id: 'MsTimeRange',
+    id: 'NeoTimeRange',
     valueType: 'timeRange',
     cn: '时间区间',
     group: '时间',
     desc: '起止时间窗口选择，适用于排班时段、营业时间与定时任务窗口',
     tags: ["'timeRange'", 'range'],
-    link: '/fields/ms-time-range',
+    link: '/fields/neo-time-range',
   },
   {
-    id: 'MsGroup',
+    id: 'NeoGroup',
     valueType: 'group',
     cn: '水平分组',
     group: '分组',
     desc: '将关联字段横向归组排版，统一管理区块标题与间距',
     tags: ["'group'", 'columns'],
-    link: '/fields/ms-group',
+    link: '/fields/neo-group',
   },
   {
-    id: 'MsCollapse',
+    id: 'NeoCollapse',
     valueType: 'collapse',
     cn: '折叠分组',
     group: '分组',
     desc: '支持默认收起低频高级参数的可折叠面板式表单容器',
     tags: ["'collapse'", 'panel'],
-    link: '/fields/ms-collapse',
+    link: '/fields/neo-collapse',
   },
   {
-    id: 'MsFormList',
+    id: 'NeoFormList',
     valueType: 'formList',
     cn: '动态列表',
     group: '列表',
     desc: '支持动态增删改排与跨行字段联动的数组型表单容器',
     tags: ["'formList'", 'array'],
-    link: '/fields/ms-form-list',
+    link: '/fields/neo-form-list',
   },
   {
-    id: 'MsFormTable',
+    id: 'NeoFormTable',
     valueType: 'formTable',
     cn: '内嵌编辑表',
     group: '列表',
     desc: '表单内嵌二维可编辑数据表格，支持单元格实时校验',
     tags: ["'formTable'", 'editable'],
-    link: '/fields/ms-form-table',
+    link: '/fields/neo-form-table',
   },
   {
-    id: 'MsFormTabs',
+    id: 'NeoFormTabs',
     valueType: 'formTabs',
     cn: '页签表单组',
     group: '列表',
     desc: '以可增删 Tabs 页签承载多套同构子表单（如多环境）',
     tags: ["'formTabs'", 'tabs'],
-    link: '/fields/ms-form-tabs',
+    link: '/fields/neo-form-tabs',
   },
   {
-    id: 'MsRulesConfig',
+    id: 'NeoRulesConfig',
     valueType: 'rulesConfig',
     cn: '规则编排器',
     group: '列表',
     desc: '可视化与/或逻辑树编排器，面向告警与策略路由场景',
     tags: ["'rulesConfig'", 'AND / OR'],
-    link: '/fields/ms-rules-config',
+    link: '/fields/neo-rules-config',
   },
 ];
 
@@ -459,7 +459,7 @@ function getArtworkInnerSvg(rawId: string): string {
   const blue = 'var(--site-accent)';
 
   switch (key) {
-    case 'MsTable':
+    case 'NeoTable':
       return `
         <rect x="14" y="10" width="152" height="76" rx="7" ${fillPlate} ${stroke}/>
         <rect x="22" y="18" width="42" height="9" rx="2.5" ${fillMuted}/>
@@ -476,7 +476,7 @@ function getArtworkInnerSvg(rawId: string): string {
         <circle cx="72" cy="68.2" r="2.8" fill="#EF4444"/><rect x="79" y="66" width="28" height="4.5" rx="2.25" ${fillMuted}/>
         <rect x="134" y="66" width="22" height="4.5" rx="2.25" fill="${blue}" fill-opacity="0.55"/>
       `;
-    case 'MsForm':
+    case 'NeoForm':
       return `
         <rect x="24" y="10" width="132" height="76" rx="7" ${fillPlate} ${stroke}/>
         <rect x="36" y="20" width="24" height="4" rx="2" ${fillMuted}/>
@@ -486,7 +486,7 @@ function getArtworkInnerSvg(rawId: string): string {
         <rect x="114" y="70" width="30" height="9" rx="3" fill="${blue}"/>
         <rect x="84" y="70" width="24" height="9" rx="3" ${fillMuted}/>
       `;
-    case 'MsDescriptions':
+    case 'NeoDescriptions':
       return `
         <rect x="16" y="14" width="148" height="68" rx="7" ${fillPlate} ${stroke}/>
         <line x1="16" y1="37" x2="164" y2="37" ${stroke}/><line x1="16" y1="59" x2="164" y2="59" ${stroke}/>
@@ -496,7 +496,7 @@ function getArtworkInnerSvg(rawId: string): string {
         <rect x="142" y="43" width="14" height="9" rx="2.5" fill="${blue}" fill-opacity="0.2"/>
         <rect x="24" y="68" width="36" height="5" rx="2.5" ${fillMuted}/><rect x="80" y="68" width="64" height="5" rx="2.5" ${fillMuted}/>
       `;
-    case 'MsLayout':
+    case 'NeoLayout':
       return `
         <rect x="14" y="12" width="152" height="72" rx="7" ${fillPlate} ${stroke}/>
         <path d="M14 19C14 15.134 17.134 12 21 12H52V84H21C17.134 84 14 80.866 14 77V19Z" fill="${blue}" fill-opacity="0.1"/>
@@ -511,7 +511,7 @@ function getArtworkInnerSvg(rawId: string): string {
         <rect x="134" y="17" width="24" height="6" rx="2" ${fillMuted}/>
         <rect x="60" y="36" width="96" height="40" rx="4" ${stroke}/>
       `;
-    case 'MsPage':
+    case 'NeoPage':
       return `
         <rect x="16" y="12" width="148" height="72" rx="7" ${fillPlate} ${stroke}/>
         <rect x="24" y="19" width="46" height="6" rx="3" fill="${blue}" fill-opacity="0.8"/>
@@ -521,7 +521,7 @@ function getArtworkInnerSvg(rawId: string): string {
         <rect x="24" y="59" width="63" height="18" rx="4" fill="currentColor" fill-opacity="0.04" ${stroke}/>
         <rect x="93" y="59" width="63" height="18" rx="4" fill="currentColor" fill-opacity="0.04" ${stroke}/>
       `;
-    case 'MsTitle':
+    case 'NeoTitle':
       return `
         <rect x="20" y="16" width="140" height="64" rx="7" ${fillPlate} ${stroke}/>
         <rect x="30" y="26" width="4" height="13" rx="2" fill="${blue}"/>
@@ -529,7 +529,7 @@ function getArtworkInnerSvg(rawId: string): string {
         <rect x="30" y="50" width="76" height="16" rx="4" fill="${blue}" fill-opacity="0.1"/>
         <rect x="36" y="55" width="48" height="6" rx="3" fill="${blue}"/>
       `;
-    case 'MsActions':
+    case 'NeoActions':
       return `
         <rect x="18" y="24" width="144" height="48" rx="8" ${fillPlate} ${stroke}/>
         <rect x="28" y="39" width="28" height="18" rx="4" fill="${blue}" fill-opacity="0.12"/>
@@ -541,20 +541,20 @@ function getArtworkInnerSvg(rawId: string): string {
         <circle cx="123" cy="48" r="2" fill="currentColor" fill-opacity="0.5"/>
         <circle cx="131" cy="48" r="2" fill="currentColor" fill-opacity="0.5"/>
       `;
-    case 'MsModal':
-    case 'MsConfirm':
+    case 'NeoModal':
+    case 'NeoConfirm':
       return `
         <rect x="14" y="12" width="152" height="72" rx="7" fill="currentColor" fill-opacity="0.05"/>
         <rect x="34" y="20" width="112" height="56" rx="7" ${fillPlate} stroke="${blue}" stroke-opacity="0.45" stroke-width="1.3"/>
-        <circle cx="48" cy="32" r="4.5" fill="${key === 'MsConfirm' ? '#F59E0B' : blue}"/>
+        <circle cx="48" cy="32" r="4.5" fill="${key === 'NeoConfirm' ? '#F59E0B' : blue}"/>
         <rect x="58" y="29.5" width="48" height="5" rx="2.5" ${fillMuted}/>
         <rect x="44" y="44" width="84" height="4.5" rx="2.25" ${fillMuted}/>
         <rect x="108" y="59" width="28" height="9" rx="3" fill="${
-          key === 'MsConfirm' ? '#EF4444' : blue
+          key === 'NeoConfirm' ? '#EF4444' : blue
         }"/>
         <rect x="76" y="59" width="26" height="9" rx="3" ${fillMuted}/>
       `;
-    case 'MsDrawer':
+    case 'NeoDrawer':
       return `
         <rect x="14" y="12" width="152" height="72" rx="7" fill="currentColor" fill-opacity="0.05" ${stroke}/>
         <path d="M92 12H159C162.866 12 166 15.134 166 19V77C166 80.866 162.866 84 159 84H92V12Z" ${fillPlate} stroke="${blue}" stroke-opacity="0.45" stroke-width="1.3"/>
@@ -563,14 +563,14 @@ function getArtworkInnerSvg(rawId: string): string {
         <rect x="102" y="51" width="52" height="10" rx="3" ${stroke}/>
         <rect x="130" y="68" width="24" height="8" rx="2.5" fill="${blue}"/>
       `;
-    case 'MsSearch':
+    case 'NeoSearch':
       return `
         <rect x="16" y="26" width="148" height="44" rx="8" ${fillPlate} ${stroke}/>
         <rect x="26" y="39" width="42" height="18" rx="4" ${stroke}/>
         <rect x="74" y="39" width="42" height="18" rx="4" ${stroke}/>
         <rect x="124" y="39" width="30" height="18" rx="4" fill="${blue}"/>
       `;
-    case 'MsStatus':
+    case 'NeoStatus':
       return `
         <rect x="26" y="20" width="128" height="56" rx="8" ${fillPlate} ${stroke}/>
         <circle cx="46" cy="36" r="4" fill="#10B981"/><rect x="56" y="33.5" width="32" height="5" rx="2.5" ${fillMuted}/>
@@ -578,7 +578,7 @@ function getArtworkInnerSvg(rawId: string): string {
         <circle cx="46" cy="58" r="4" fill="#F59E0B"/><rect x="56" y="55.5" width="32" height="5" rx="2.5" ${fillMuted}/>
         <circle cx="104" cy="58" r="4" fill="#EF4444"/><rect x="114" y="55.5" width="28" height="5" rx="2.5" ${fillMuted}/>
       `;
-    case 'MsField':
+    case 'NeoField':
       return `
         <rect x="22" y="18" width="136" height="26" rx="6" ${fillPlate} stroke="${blue}" stroke-width="1.3"/>
         <rect x="32" y="28.5" width="60" height="5" rx="2.5" fill="${blue}" fill-opacity="0.65"/>
@@ -586,21 +586,21 @@ function getArtworkInnerSvg(rawId: string): string {
         <circle cx="35" cy="65" r="3.5" fill="#10B981"/>
         <rect x="44" y="62.5" width="54" height="5" rx="2.5" ${fillMuted}/>
       `;
-    case 'MsCopy':
+    case 'NeoCopy':
       return `
         <rect x="26" y="28" width="128" height="40" rx="8" ${fillPlate} ${stroke}/>
         <rect x="38" y="45" width="68" height="6" rx="3" ${fillMuted}/>
         <rect x="120" y="38" width="20" height="20" rx="5" fill="${blue}" fill-opacity="0.14" stroke="${blue}" stroke-width="1.2"/>
         <path d="M126 48.5L129 51.5L134.5 45.5" stroke="${blue}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
       `;
-    case 'MsEmpty':
+    case 'NeoEmpty':
       return `
         <rect x="24" y="14" width="132" height="68" rx="8" ${fillPlate} ${stroke}/>
         <circle cx="90" cy="36" r="11" fill="${blue}" fill-opacity="0.12" stroke="${blue}" stroke-width="1.2"/>
         <rect x="66" y="53" width="48" height="4.5" rx="2.25" ${fillMuted}/>
         <rect x="74" y="64" width="32" height="9" rx="3" fill="${blue}"/>
       `;
-    case 'MsIcon':
+    case 'NeoIcon':
       return `
         <rect x="28" y="18" width="56" height="26" rx="6" ${fillPlate} ${stroke}/>
         <circle cx="56" cy="31" r="6" stroke="${blue}" stroke-width="1.6"/>
@@ -611,7 +611,7 @@ function getArtworkInnerSvg(rawId: string): string {
         <rect x="96" y="52" width="56" height="26" rx="6" ${fillPlate} ${stroke}/>
         <path d="M118 65H130M124 59V71" stroke="${blue}" stroke-width="1.8" stroke-linecap="round"/>
       `;
-    case 'MsIconFont':
+    case 'NeoIconFont':
       return `
         <rect x="24" y="18" width="132" height="60" rx="8" ${fillPlate} ${stroke}/>
         <rect x="36" y="30" width="36" height="36" rx="8" fill="${blue}" fill-opacity="0.12" stroke="${blue}" stroke-width="1.3"/>
@@ -620,7 +620,7 @@ function getArtworkInnerSvg(rawId: string): string {
         <rect x="84" y="46" width="42" height="5" rx="2.5" fill="${blue}" fill-opacity="0.55"/>
         <rect x="84" y="57" width="48" height="4" rx="2" ${fillMuted}/>
       `;
-    case 'MsSvg':
+    case 'NeoSvg':
       return `
         <rect x="24" y="16" width="132" height="64" rx="8" ${fillPlate} ${stroke}/>
         <path d="M52 58C52 38 128 38 128 58" stroke="${blue}" stroke-width="1.6" stroke-dasharray="3 3"/>
@@ -631,7 +631,7 @@ function getArtworkInnerSvg(rawId: string): string {
         <circle cx="52" cy="58" r="4" ${fillPlate} stroke="${blue}" stroke-width="1.6"/>
         <circle cx="128" cy="58" r="4" ${fillPlate} stroke="${blue}" stroke-width="1.6"/>
       `;
-    case 'MsConfigProvider':
+    case 'NeoConfigProvider':
       return `
         <rect x="22" y="16" width="136" height="64" rx="8" ${fillPlate} ${stroke}/>
         <circle cx="44" cy="36" r="7" fill="${blue}"/>

@@ -2,8 +2,8 @@
  * title: 详情页
  * background: "#f0f3f4"
  */
-import type { MsDescriptionsColumns } from '@jaytam/antd-ms';
-import { MsDescriptions, MsPage } from '@jaytam/antd-ms';
+import type { NeoDescriptionsColumns } from 'antd-neo';
+import { NeoDescriptions, NeoPage } from 'antd-neo';
 
 const sleep = (time = 1000) => new Promise((resolve) => setTimeout(() => resolve(''), time));
 
@@ -39,7 +39,7 @@ const STATUS_ENUM = {
 };
 
 export default () => {
-  const columns: MsDescriptionsColumns = [
+  const columns: NeoDescriptionsColumns = [
     {
       title: '存储空间',
       dataIndex: 'storage',
@@ -78,7 +78,7 @@ export default () => {
   ];
 
   return (
-    <MsPage
+    <NeoPage
       request={request}
       title={(data: any) => data?.name}
       titleStatusColumn={{ dataIndex: 'status', valueEnum: STATUS_ENUM }}
@@ -88,15 +88,15 @@ export default () => {
       //   // @ts-ignore
       //   const item = STATUS_ENUM[data.status];
       //   return (
-      //     <MsStatus color={item?.status} type="tag">
+      //     <NeoStatus color={item?.status} type="tag">
       //       {item?.text}
-      //     </MsStatus>
+      //     </NeoStatus>
       //   );
       // }}
     >
       {(dataSource) => (
-        <MsDescriptions title="基本信息" dataSource={dataSource} columns={columns} divider />
+        <NeoDescriptions title="基本信息" dataSource={dataSource} columns={columns} divider />
       )}
-    </MsPage>
+    </NeoPage>
   );
 };

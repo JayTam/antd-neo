@@ -1,25 +1,25 @@
 import type { ButtonProps, DropDownProps, PopconfirmProps } from 'antd';
-import type { MsActionButtonProps } from './Components/MsActionButton/types';
+import type { NeoActionButtonProps } from './Components/NeoActionButton/types';
 import type { ReactNode } from 'react';
 
 /** items 配置操作按钮 */
-export type MsActionsItemType = {
+export type NeoActionsItemType = {
   key?: React.Key;
   label: React.ReactNode;
   onClick?: () => void;
   /** 禁用 */
-  disabled?: boolean | MsActionsItemDisabledType[];
+  disabled?: boolean | NeoActionsItemDisabledType[];
   /** 隐藏 */
   hidden?: boolean;
   /** 嵌套配置 */
-  items?: MsActionsItemType[];
-  tooltip?: MsActionButtonProps['tooltip'];
+  items?: NeoActionsItemType[];
+  tooltip?: NeoActionButtonProps['tooltip'];
   /** 二次确认提示 */
-  confirmProps?: MsActionsItemConfirmType;
-} & Omit<MsActionsItemDisabledType, 'disabled'> &
+  confirmProps?: NeoActionsItemConfirmType;
+} & Omit<NeoActionsItemDisabledType, 'disabled'> &
   Omit<ButtonProps, 'disabled'>;
 
-export type MsActionsItemConfirmType = Pick<
+export type NeoActionsItemConfirmType = Pick<
   PopconfirmProps,
   | 'title'
   | 'onConfirm'
@@ -33,18 +33,18 @@ export type MsActionsItemConfirmType = Pick<
   | 'zIndex'
 > & { confirmTitle?: ReactNode };
 
-export type MsActionsItemDisabledType = {
+export type NeoActionsItemDisabledType = {
   disabled: boolean;
-} & Pick<MsActionButtonProps, 'disabledTooltip' | 'content' | 'popover' | 'tooltipProps'>;
+} & Pick<NeoActionButtonProps, 'disabledTooltip' | 'content' | 'popover' | 'tooltipProps'>;
 
-export type MsActionsItems = MsActionsItemType[];
+export type NeoActionsItems = NeoActionsItemType[];
 
 /** 通过 items 或 children 两种情况设置的  */
-export type MsActionsRenderItem = MsActionsItemType | React.ReactElement;
+export type NeoActionsRenderItem = NeoActionsItemType | React.ReactElement;
 
-export type MsActionsRenderItems = MsActionsRenderItem[];
+export type NeoActionsRenderItems = NeoActionsRenderItem[];
 
-export interface MsActionsProps {
+export interface NeoActionsProps {
   /**
    * @deprecated 使用 limit
    */
@@ -62,7 +62,7 @@ export interface MsActionsProps {
    */
   ellipsis?: boolean;
   /** 配置 actions */
-  items?: (MsActionsItemType | boolean)[];
+  items?: (NeoActionsItemType | boolean)[];
   /** 按钮的类型 */
   actionsType?: 'button' | 'link' | 'text';
   /** 更多按钮的样式 */

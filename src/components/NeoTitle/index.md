@@ -1,5 +1,5 @@
 ---
-title: MsTitle
+title: NeoTitle
 subtitle: 标题
 description: 标准化的标题样式。
 toc: content

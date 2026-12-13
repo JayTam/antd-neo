@@ -1,9 +1,9 @@
 import type { ButtonProps, FormListFieldData, FormListOperation } from 'antd';
 import type { ReactNode, Ref } from 'react';
-import type { MsFieldBaseProps } from '../../components/MsField/types';
+import type { NeoFieldBaseProps } from '../../components/NeoField/types';
 import type { TabsWrapperProps } from './components/TabsCompose';
 import type { FormInstance } from 'antd';
-import type { FormListProps } from '../MsFormList/types';
+import type { FormListProps } from '../NeoFormList/types';
 
 export type FormListOperationAction = {
   add: () => Promise<false | undefined>;
@@ -37,6 +37,6 @@ export type FormTabsProps = Omit<
   tabsProps?: TabsWrapperProps;
 };
 
-export type MsFormTabsProps = MsFieldBaseProps<FormTabsProps>;
+export type NeoFormTabsProps = NeoFieldBaseProps<FormTabsProps>;
 
-export type MsFormTabsRef = Ref<HTMLDivElement>;
+export type NeoFormTabsRef = Ref<HTMLDivElement>;

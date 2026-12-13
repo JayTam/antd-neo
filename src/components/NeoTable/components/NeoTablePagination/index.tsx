@@ -1,17 +1,17 @@
-import type { MsTableProps } from '@jaytam/antd-ms';
+import type { NeoTableProps } from 'antd-neo';
 import { Pagination } from 'antd';
-import MsTableCursorPagination from './MsTableCursorPagination';
-import type { MsTableCursorPaginationProps } from './MsTableCursorPagination/types';
-import { replaceMessage, useLocale } from '@jaytam/antd-ms/locale';
+import NeoTableCursorPagination from './NeoTableCursorPagination';
+import type { NeoTableCursorPaginationProps } from './NeoTableCursorPagination/types';
+import { replaceMessage, useLocale } from 'antd-neo/locale';
 
-type MsTablePaginationProps<P, R, D> = MsTableCursorPaginationProps<D> & {
-  tableProps: MsTableProps<P, R, D>;
+type NeoTablePaginationProps<P, R, D> = NeoTableCursorPaginationProps<D> & {
+  tableProps: NeoTableProps<P, R, D>;
 };
 
-function MsTablePagination<P, R, D>(props: MsTablePaginationProps<P, R, D>) {
+function NeoTablePagination<P, R, D>(props: NeoTablePaginationProps<P, R, D>) {
   const { tableProps, ...paginationProps } = props;
   const { paginationType = 'page', pagination = {} } = tableProps;
-  const { currentLocale } = useLocale('MsTable');
+  const { currentLocale } = useLocale('NeoTable');
 
   if (pagination === false) return <></>;
 
@@ -29,10 +29,10 @@ function MsTablePagination<P, R, D>(props: MsTablePaginationProps<P, R, D>) {
 
   /* 游标分页器 */
   if (paginationType === 'cursor') {
-    return <MsTableCursorPagination {...(paginationProps as any)} />;
+    return <NeoTableCursorPagination {...(paginationProps as any)} />;
   }
 
   return <></>;
 }
 
-export default MsTablePagination;
+export default NeoTablePagination;

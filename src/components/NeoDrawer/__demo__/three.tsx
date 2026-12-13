@@ -2,20 +2,20 @@
  * title: 三栏布局抽屉
  * description:
  */
-import { MsDrawer, MsForm, MsRichText, setField } from '@jaytam/antd-ms';
+import { NeoDrawer, NeoForm, NeoRichText, setField } from 'antd-neo';
 import { Button, Form, Space, Tabs } from 'antd';
-setField('richText', MsRichText);
+setField('richText', NeoRichText);
 
-const MyModal = MsDrawer.create((props: { title: string; width: string | number }) => {
+const MyModal = NeoDrawer.create((props: { title: string; width: string | number }) => {
   const { title, width } = props;
-  const drawer = MsDrawer.useDrawer();
+  const drawer = NeoDrawer.useDrawer();
   const [form] = Form.useForm();
   const handleFinish = async (values: any) => {
     console.log(values);
   };
 
   return (
-    <MsDrawer
+    <NeoDrawer
       {...drawer.props}
       type="dual-column"
       pureBackground={true}
@@ -33,8 +33,8 @@ const MyModal = MsDrawer.create((props: { title: string; width: string | number 
       //右边栏默认有背景色，不需要右边栏背景色可自定义样式
       rightContentStyle={{ background: 'transparent', borderLeft: '1px solid #e0e0e0' }}
       rightContentRender={
-        <div className="ms-demo-left-content">
-          <MsForm
+        <div className="neo-demo-left-content">
+          <NeoForm
             noCard
             onFinish={handleFinish}
             form={form}
@@ -118,7 +118,7 @@ const MyModal = MsDrawer.create((props: { title: string; width: string | number 
         </div>
       }
     >
-      <MsForm
+      <NeoForm
         noCard
         onFinish={handleFinish}
         form={form}
@@ -168,14 +168,14 @@ const MyModal = MsDrawer.create((props: { title: string; width: string | number 
         ]}
         submitter={{ render: () => undefined }}
       />
-    </MsDrawer>
+    </NeoDrawer>
   );
 });
 
 export default () => {
   return (
     <>
-      <Button onClick={() => MsDrawer.open(MyModal, { title: '新增提测', width: '80%' })}>
+      <Button onClick={() => NeoDrawer.open(MyModal, { title: '新增提测', width: '80%' })}>
         打开
       </Button>
     </>

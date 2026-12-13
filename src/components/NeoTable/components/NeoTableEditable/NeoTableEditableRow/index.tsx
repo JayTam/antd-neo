@@ -1,11 +1,11 @@
-import MsBaseForm from '@jaytam/antd-ms/components/MsForm/components/MsBaseForm';
+import NeoBaseForm from 'antd-neo/components/NeoForm/components/NeoBaseForm';
 import { Form } from 'antd';
 import { isNil, omit } from 'lodash-es';
 import { useImperativeHandle, useState } from 'react';
 
 import { useTableEditableContext } from '../../../contexts/editable';
 import { EditableRowContext } from '../../../contexts/editableRow';
-import { cancelNewRowEditSymbol, isNewRowSymbol } from '../MsTableEditableContainer';
+import { cancelNewRowEditSymbol, isNewRowSymbol } from '../NeoTableEditableContainer';
 import { useUpdateEffect } from 'ahooks';
 
 /**
@@ -105,7 +105,7 @@ function EditableRow(props: any) {
       }}
     >
       {/* component=false，不渲染form节点 */}
-      <MsBaseForm
+      <NeoBaseForm
         form={form}
         initialValues={record}
         component={false}
@@ -116,7 +116,7 @@ function EditableRow(props: any) {
         hideFormRenderRow
       >
         <tr {...omit(props, 'record')} />
-      </MsBaseForm>
+      </NeoBaseForm>
     </EditableRowContext.Provider>
   );
 }

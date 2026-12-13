@@ -1,13 +1,13 @@
-import MsBasePage from './components/BasePage';
+import NeoBasePage from './components/BasePage';
 
 import type { DefaultPostRes } from '../types';
-import type { MsPageProps } from './types';
+import type { NeoPageProps } from './types';
 
-const MsSubPage = <P, R, D = DefaultPostRes<R>>(props: MsPageProps<P, R, D>) => {
+const NeoSubPage = <P, R, D = DefaultPostRes<R>>(props: NeoPageProps<P, R, D>) => {
   const { titleType = 'gradient', ...restProps } = props;
 
   return (
-    <MsBasePage
+    <NeoBasePage
       pageType="subPage"
       backButton={false}
       noCard={true}
@@ -17,4 +17,4 @@ const MsSubPage = <P, R, D = DefaultPostRes<R>>(props: MsPageProps<P, R, D>) => 
   );
 };
 
-export default MsSubPage;
+export default NeoSubPage;

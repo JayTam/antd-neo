@@ -1,12 +1,12 @@
 import { QuestionCircleOutlined } from '@ant-design/icons';
-import { cloneDeepWithReactNode, emptyTextRender, valueEnumToOptions } from '@jaytam/antd-ms/utils';
+import { cloneDeepWithReactNode, emptyTextRender, valueEnumToOptions } from 'antd-neo/utils';
 import { Skeleton, Tooltip } from 'antd';
 import { isArray, isFunction, isNil, isObject, isString } from 'lodash-es';
-import MsCopy from '../../MsCopy';
-import MsStatus from '../../MsStatus';
+import NeoCopy from '../../NeoCopy';
+import NeoStatus from '../../NeoStatus';
 import { MULTIPLE_SELECT_MULTIPLE_FILTER, SINGLE_SELECT_TABLE_FILTER } from '../constants';
 
-import type { MsTableColumns, MsTableComponentProps, QueryType } from '../types';
+import type { NeoTableColumns, NeoTableComponentProps, QueryType } from '../types';
 import { findSortOrder } from '../utils/sorter';
 import useTableFilterSearch from './useTableFilterSearch';
 import type { ReactNode } from 'react';
@@ -24,7 +24,7 @@ type ExtraProps = {
  * 2. 列宽度默认 90 px
  * 3. 重写渲染函数
  */
-function useTableColumns<P, R, D>(props: MsTableComponentProps<P, R, D>, extraProps: ExtraProps) {
+function useTableColumns<P, R, D>(props: NeoTableComponentProps<P, R, D>, extraProps: ExtraProps) {
   const { tableColumns, columnEmptyText = '-', editable } = props;
   const { query, requestValeEnumMap } = extraProps;
 
@@ -33,7 +33,7 @@ function useTableColumns<P, R, D>(props: MsTableComponentProps<P, R, D>, extraPr
   /**
    * 递归解析 table columns
    */
-  function recursionTableColumns(columns: MsTableColumns) {
+  function recursionTableColumns(columns: NeoTableColumns) {
     return columns.map((_column, index) => {
       const column = cloneDeepWithReactNode(_column);
       const component = column.valueType ?? 'text';
@@ -41,8 +41,8 @@ function useTableColumns<P, R, D>(props: MsTableComponentProps<P, R, D>, extraPr
 
       if (column.tooltip) {
         column.title = (
-          <div className="ms-table-column-tooltip">
-            <span className="ms-table-column-title-tooltip">{column.title}</span>
+          <div className="neo-table-column-tooltip">
+            <span className="neo-table-column-title-tooltip">{column.title}</span>
             <Tooltip title={column.tooltip} {...column.tooltipProps}>
               <QuestionCircleOutlined style={{ marginLeft: 4, cursor: 'pointer' }} />
             </Tooltip>
@@ -176,25 +176,25 @@ function useTableColumns<P, R, D>(props: MsTableComponentProps<P, R, D>, extraPr
             // 标签展示
             if (matchedOption.status || matchedOption.icon) {
               resultNode = (
-                <MsStatus
+                <NeoStatus
                   color={matchedOption.status}
                   icon={matchedOption.icon}
                   {...column?.fieldProps}
                 >
                   {matchedOption.label}
-                </MsStatus>
+                </NeoStatus>
               );
             }
           }
         }
 
-        // 复制按钮：对齐原 MsInstance（省略文本 + 独立复制按钮；非字符串 title 不复制）
+        // 复制按钮：对齐原 NeoInstance（省略文本 + 独立复制按钮；非字符串 title 不复制）
         if (column.copyable) {
           const copyText = isString(resultText) ? resultText : '';
           resultNode = (
-            <MsCopy type="copyable" ellipsis text={copyText}>
+            <NeoCopy type="copyable" ellipsis text={copyText}>
               {resultNode ?? resultText}
-            </MsCopy>
+            </NeoCopy>
           );
         }
 

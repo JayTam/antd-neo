@@ -2,8 +2,8 @@
  * title: 扩展组件
  * description:
  */
-import type { MsFieldExtendComponentType } from '@jaytam/antd-ms';
-import { MsField } from '@jaytam/antd-ms';
+import type { NeoFieldExtendComponentType } from 'antd-neo';
+import { NeoField } from 'antd-neo';
 import { Col, Row } from 'antd';
 import { useState } from 'react';
 
@@ -27,18 +27,18 @@ const enumRequest = (params: any) => {
  * 扩展选择器组件
  * @returns
  */
-const SelectExtend: MsFieldExtendComponentType<'select'> = (props) => {
+const SelectExtend: NeoFieldExtendComponentType<'select'> = (props) => {
   const valueType = 'select';
 
   return (
     <>
       <Row>
-        <MsField {...props} valueType={valueType} />
+        <NeoField {...props} valueType={valueType} />
       </Row>
       <Row>
         <Col>你当前选中网络：</Col>
         <Col>
-          <MsField {...props} mode="read" valueType={valueType} />
+          <NeoField {...props} mode="read" valueType={valueType} />
         </Col>
       </Row>
     </>

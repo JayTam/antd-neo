@@ -9,7 +9,7 @@ const createMemoryRouterWrapper = (props: MemoryRouterProps) => {
   };
 };
 
-describe('MsTable useSyncUrlState', () => {
+describe('NeoTable useSyncUrlState', () => {
   test('syncToUrl=true，开启同步地址', () => {
     const { result } = renderHook(() => useSyncUrlState({}, true), {
       wrapper: createMemoryRouterWrapper({

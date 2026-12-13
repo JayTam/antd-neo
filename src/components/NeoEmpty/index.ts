@@ -1,2 +1,2 @@
 export { default } from './empty';
-export type { MsEmptyProps } from './types';
+export type { NeoEmptyProps } from './types';

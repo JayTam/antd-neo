@@ -2,7 +2,7 @@
  * title: 异步开关
  * description:
  */
-import { MsField } from '@jaytam/antd-ms';
+import { NeoField } from 'antd-neo';
 
 const requestSwitch = () => {
   return new Promise((resolve) => {
@@ -14,7 +14,7 @@ const requestSwitch = () => {
 
 export default () => {
   return (
-    <MsField
+    <NeoField
       valueType="switch"
       fieldProps={{
         request: requestSwitch,

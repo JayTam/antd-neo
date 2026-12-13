@@ -3,13 +3,13 @@
  * iframe: 600
  */
 
-import type { MsLayoutRoutes } from '@jaytam/antd-ms';
-import { MsLayout } from '@jaytam/antd-ms';
+import type { NeoLayoutRoutes } from 'antd-neo';
+import { NeoLayout } from 'antd-neo';
 import { Card, Radio } from 'antd';
 import { useState } from 'react';
 
 export default () => {
-  const routes: MsLayoutRoutes = [
+  const routes: NeoLayoutRoutes = [
     {
       path: '/',
       redirect: '/~demos/mslayout-demo-roles',
@@ -74,7 +74,7 @@ export default () => {
   const [roles, setRoles] = useState(['admin']);
   return (
     <div>
-      <MsLayout
+      <NeoLayout
         routes={routes}
         roles={roles}
         title="文件存储NAS"
@@ -99,7 +99,7 @@ export default () => {
             <Radio.Button value="admin3">我是admin3角色</Radio.Button>
           </Radio.Group>
         </Card>
-      </MsLayout>
+      </NeoLayout>
     </div>
   );
 };

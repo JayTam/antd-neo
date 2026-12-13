@@ -1,22 +1,22 @@
-import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
+import { cloneDeepWithReactNode } from 'antd-neo/utils';
 import { SchemaRender } from '@antd-neo/schema-render';
 import { Form, Row } from 'antd';
 import { isFunction, isNil, isUndefined, omit, pick } from 'lodash-es';
 import { isValidElement, useMemo } from 'react';
 
-import type { MsFormColumnType, MsTableColumnType } from '@jaytam/antd-ms';
-import MsBaseForm from '@jaytam/antd-ms/components/MsForm/components/MsBaseForm';
-import { SELECT_PLACEHOLDER_VALUE_TYPES } from '@jaytam/antd-ms/components/MsForm/constants';
-import { transformColumnsToSchema } from '@jaytam/antd-ms/components/MsForm/utils/schema';
-import { TABLE_SPACE } from '@jaytam/antd-ms/components/MsTable/constants';
+import type { NeoFormColumnType, NeoTableColumnType } from 'antd-neo';
+import NeoBaseForm from 'antd-neo/components/NeoForm/components/NeoBaseForm';
+import { SELECT_PLACEHOLDER_VALUE_TYPES } from 'antd-neo/components/NeoForm/constants';
+import { transformColumnsToSchema } from 'antd-neo/components/NeoForm/utils/schema';
+import { TABLE_SPACE } from 'antd-neo/components/NeoTable/constants';
 import SelectQuery from './SelectQuery';
-import type { MsQueryFormProps } from './types';
+import type { NeoQueryFormProps } from './types';
 import cls from 'classnames';
 
 import './index.less';
 import useFormInitLoading from '../../hooks/useFormLoading';
 import useFormSubmit from '../../hooks/useFormSubmit';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { useLocale } from 'antd-neo/locale';
 
 /** 支持回车触发搜索的类型 */
 const ENTER_SEARCH_TYPES = ['search', 'digit', 'number'];
@@ -24,7 +24,7 @@ const ENTER_SEARCH_TYPES = ['search', 'digit', 'number'];
 /**
  * 是否为普通的输入框类型
  */
-function isInputType(column: MsFormColumnType) {
+function isInputType(column: NeoFormColumnType) {
   if (column.fieldRender) {
     return false;
   }
@@ -37,7 +37,7 @@ function isInputType(column: MsFormColumnType) {
   return ['text', 'textArea'].includes(column.valueType);
 }
 
-function MsQueryForm<P, R, D>(props: MsQueryFormProps<P, R, D>) {
+function NeoQueryForm<P, R, D>(props: NeoQueryFormProps<P, R, D>) {
   const {
     form: formInstance,
     columns = [],
@@ -71,7 +71,7 @@ function MsQueryForm<P, R, D>(props: MsQueryFormProps<P, R, D>) {
         newColumn._colProps = (colProps) => pick(colProps, 'key', 'style');
         newColumn._formItemProps = (formItemProps) => ({
           ...formItemProps,
-          label: (newColumn as MsTableColumnType).showLabelWhenQuery ? formItemProps.label : null,
+          label: (newColumn as NeoTableColumnType).showLabelWhenQuery ? formItemProps.label : null,
         });
         newColumn._fieldProps = (handledFieldProps) => {
           // handledFieldProps 是经过处理之后的 fieldProps
@@ -147,9 +147,9 @@ function MsQueryForm<P, R, D>(props: MsQueryFormProps<P, R, D>) {
 
   return (
     <>
-      <MsBaseForm
+      <NeoBaseForm
         {...props}
-        className={cls('ms-query-form', props.className ?? searchConfig?.className)}
+        className={cls('neo-query-form', props.className ?? searchConfig?.className)}
         style={props.style ?? searchConfig?.style}
         labelCol={{}}
         form={form}
@@ -199,4 +199,4 @@ function MsQueryForm<P, R, D>(props: MsQueryFormProps<P, R, D>) {
   );
 }
 
-export default MsQueryForm;
+export default NeoQueryForm;

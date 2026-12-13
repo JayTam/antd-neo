@@ -4,30 +4,30 @@ import LocalForage from 'localforage';
 import { forOwn } from 'lodash-es';
 import { createContext, useContext } from 'react';
 
-import { antdMsTheme } from '../../design/antdTheme';
+import { antdNeoTheme } from '../../design/antdTheme';
 import { defaultLocaleData, LocaleContext } from '../../locale';
 import { Provider as NiceModalProvider } from '../NiceModal';
 import useSentry from './hooks/useSentry';
 import useStore, { DB_NAME } from './hooks/useStore';
-import type { MsConfigContextType, MsConfigProviderProps } from './types';
+import type { NeoConfigContextType, NeoConfigProviderProps } from './types';
 
 /**
- * MsConfigProvider 默认值
+ * NeoConfigProvider 默认值
  */
-export const defaultContextValue: MsConfigContextType = {
+export const defaultContextValue: NeoConfigContextType = {
   resourceApiVersion: 'v1',
   store: LocalForage.createInstance({ name: DB_NAME }),
   prefixCls: 'ant',
-  theme: antdMsTheme,
+  theme: antdNeoTheme,
   withApp: true,
 };
 
-export const MsConfigContext = createContext<MsConfigContextType>(defaultContextValue);
+export const NeoConfigContext = createContext<NeoConfigContextType>(defaultContextValue);
 
 /**
  * 修改默认值
  */
-export const setConfig = (config: Omit<MsConfigProviderProps, 'children'>) => {
+export const setConfig = (config: Omit<NeoConfigProviderProps, 'children'>) => {
   forOwn(config, (value, key) => {
     // @ts-ignore
     defaultContextValue[key] = value;
@@ -38,17 +38,17 @@ export const setConfig = (config: Omit<MsConfigProviderProps, 'children'>) => {
  * 通过 hooks 获取配置
  */
 export const useConfig = () => {
-  return useContext(MsConfigContext);
+  return useContext(NeoConfigContext);
 };
 
-const MsConfigProvider = (props: MsConfigProviderProps) => {
+const NeoConfigProvider = (props: NeoConfigProviderProps) => {
   const {
     sentryInfo = {},
-    storeNameSpace = 'ms-space',
+    storeNameSpace = 'neo-space',
     children,
     locale,
     prefixCls = 'ant',
-    theme = antdMsTheme,
+    theme = antdNeoTheme,
     withApp = true,
     ...restProps
   } = props;
@@ -63,7 +63,7 @@ const MsConfigProvider = (props: MsConfigProviderProps) => {
     message.destroy();
   });
 
-  const contextValue: MsConfigContextType = {
+  const contextValue: NeoConfigContextType = {
     ...restProps,
     store,
     storeNameSpace,
@@ -79,7 +79,7 @@ const MsConfigProvider = (props: MsConfigProviderProps) => {
   }
 
   return (
-    <MsConfigContext.Provider value={contextValue}>
+    <NeoConfigContext.Provider value={contextValue}>
       <LocaleContext.Provider value={locale || defaultLocaleData}>
         <ConfigProvider
           prefixCls={prefixCls}
@@ -90,8 +90,8 @@ const MsConfigProvider = (props: MsConfigProviderProps) => {
           {content}
         </ConfigProvider>
       </LocaleContext.Provider>
-    </MsConfigContext.Provider>
+    </NeoConfigContext.Provider>
   );
 };
 
-export default MsConfigProvider;
+export default NeoConfigProvider;

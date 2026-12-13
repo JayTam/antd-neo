@@ -1,8 +1,8 @@
-import type { MsTableColumns } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
 import { act, fireEvent, screen } from '@testing-library/react';
 import { userEvent } from '@testing-library/user-event';
-import type { ColumnStateListType } from '../components/MsTableColumnContainer/types';
-import { sortColumnStateByFixed } from '../components/MsTableColumnContainer/utils/state';
+import type { ColumnStateListType } from '../components/NeoTableColumnContainer/types';
+import { sortColumnStateByFixed } from '../components/NeoTableColumnContainer/utils/state';
 import setup from './setup';
 
 describe('sortColumnStateByFixed', () => {
@@ -132,7 +132,7 @@ describe('sortColumnStateByFixed', () => {
   });
 });
 
-describe('MsTable 列设置', () => {
+describe('NeoTable 列设置', () => {
   test('打开列设置弹窗', async () => {
     await setup({});
     await act(async () => {
@@ -142,7 +142,7 @@ describe('MsTable 列设置', () => {
   });
 
   test('点击可选字段的 "1列"，隐藏已选字段的 "1列"', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '1列',
         dataIndex: 'column1',
@@ -169,7 +169,7 @@ describe('MsTable 列设置', () => {
   });
 
   test('移动列', async () => {
-    const columns: MsTableColumns = [
+    const columns: NeoTableColumns = [
       {
         title: '1列',
         dataIndex: 'column1',

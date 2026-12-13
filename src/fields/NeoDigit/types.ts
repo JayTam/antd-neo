@@ -1,8 +1,8 @@
 import type { GetRef, InputNumber, InputNumberProps } from 'antd';
-import type { MsFieldBaseProps } from '../../components/MsField/types';
+import type { NeoFieldBaseProps } from '../../components/NeoField/types';
 
 export type DigitProps = InputNumberProps<any> & { onSearch?: (value: any) => void };
 
-export type MsDigitProps = MsFieldBaseProps<DigitProps>;
+export type NeoDigitProps = NeoFieldBaseProps<DigitProps>;
 
-export interface MsDigitRef extends GetRef<typeof InputNumber> {}
+export interface NeoDigitRef extends GetRef<typeof InputNumber> {}

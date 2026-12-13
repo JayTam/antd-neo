@@ -2,14 +2,14 @@
  * title: 基本使用
  * description:
  */
-import { MsField, MsRichText, setField } from '@jaytam/antd-ms';
+import { NeoField, NeoRichText, setField } from 'antd-neo';
 
-setField('richText', MsRichText);
+setField('richText', NeoRichText);
 
 export default () => {
   return (
     <>
-      <MsField valueType="richText" />
+      <NeoField valueType="richText" />
     </>
   );
 };

@@ -1,6 +1,6 @@
 import { isArray, isNumber } from 'lodash-es';
 import { Scrollbars } from 'react-custom-scrollbars';
-import { getUuid } from '@jaytam/antd-ms/utils/base';
+import { getUuid } from 'antd-neo/utils/base';
 import React, { useMemo, useRef } from 'react';
 import { generateRulesData, getRulesLength } from '../../utils';
 import BasicItem from './BasicItem';
@@ -15,10 +15,10 @@ import {
   useSafeState,
 } from 'ahooks';
 
-import type { RcValueType } from '@jaytam/antd-ms/fields/MsRulesConfig/type';
+import type { RcValueType } from 'antd-neo/fields/NeoRulesConfig/type';
 import type { JSX } from 'react/jsx-runtime';
 
-import type { MsFieldProps, MsFormColumnType } from '@jaytam/antd-ms';
+import type { NeoFieldProps, NeoFormColumnType } from 'antd-neo';
 
 import './index.less';
 
@@ -33,8 +33,8 @@ export type BaseRule = {
   validator?: (v: RcBasicItem) => Promise<['success' | 'error', string]>;
 };
 
-export type RcFieldItem<T = any> = MsFieldProps<any> &
-  Omit<MsFormColumnType<T>, 'dependencies' | 'hideInForm' | 'fieldReadRender'> & {
+export type RcFieldItem<T = any> = NeoFieldProps<any> &
+  Omit<NeoFormColumnType<T>, 'dependencies' | 'hideInForm' | 'fieldReadRender'> & {
     dataIndex: string;
     valueType?: RcValueType;
     selectdLabelName?: string;
@@ -91,7 +91,7 @@ export interface RcRulesConfig {
   wrap?: boolean;
 }
 
-const MsRulesConfig = React.forwardRef<HTMLDivElement, RcRulesConfig>(
+const NeoRulesConfig = React.forwardRef<HTMLDivElement, RcRulesConfig>(
   (
     {
       initialColumnValue,
@@ -258,7 +258,7 @@ const MsRulesConfig = React.forwardRef<HTMLDivElement, RcRulesConfig>(
 
     const rCContent = useMemoizedFn(() => {
       return (
-        <div ref={ref} className="ms-rules-config-content">
+        <div ref={ref} className="neo-rules-config-content">
           <RulesGroup
             key={INIT_PK}
             multiple={!!multiple}
@@ -279,7 +279,7 @@ const MsRulesConfig = React.forwardRef<HTMLDivElement, RcRulesConfig>(
             {renderGroupList(rulesData?.conditionList[0])}
           </RulesGroup>
           {/* 添加总结 */}
-          {footer && <div className="ms-rules-config-footer">{footer}</div>}
+          {footer && <div className="neo-rules-config-footer">{footer}</div>}
         </div>
       );
     });
@@ -310,4 +310,4 @@ const MsRulesConfig = React.forwardRef<HTMLDivElement, RcRulesConfig>(
   },
 );
 
-export default MsRulesConfig;
+export default NeoRulesConfig;

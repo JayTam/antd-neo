@@ -3,8 +3,8 @@
  * description:
  * background: "#f0f3f4"
  */
-import type { MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button, Card, Radio, Row } from 'antd';
 import { useState } from 'react';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
@@ -15,7 +15,7 @@ function App() {
   const [filterColumn, setFilterColumn] = useState(2);
   const [searchColumn, setSearchColumn] = useState<number | undefined>();
 
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -64,7 +64,7 @@ function App() {
     {
       title: '操作',
       fixed: false,
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '删除' }]} />,
+      render: () => <NeoActions items={[{ label: '编辑' }, { label: '删除' }]} />,
     },
   ];
 
@@ -108,7 +108,7 @@ function App() {
         )}
       </Card>
 
-      <MsTable
+      <NeoTable
         key={searchColumn}
         title="筛选器"
         request={request}

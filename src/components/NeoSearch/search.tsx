@@ -1,15 +1,15 @@
 import { isUndefined } from 'lodash-es';
-import MsTable from '../MsTable';
-import type { DefaultSearchListPostRes, MsSearchProps } from './types';
+import NeoTable from '../NeoTable';
+import type { DefaultSearchListPostRes, NeoSearchProps } from './types';
 
 /**
  * 搜索组件
  */
-function MsSearch<P, R, D = DefaultSearchListPostRes<R>>(props: MsSearchProps<P, R, D>) {
+function NeoSearch<P, R, D = DefaultSearchListPostRes<R>>(props: NeoSearchProps<P, R, D>) {
   const { toolbar, tableFooterLeftRender, columns } = props;
   const searchColumns = columns.map((column) => ({ ...column, search: true }));
 
-  // 分页器前面的自定义区域，继承MsTable的rowSelection配置
+  // 分页器前面的自定义区域，继承NeoTable的rowSelection配置
   const searchRowSelection = tableFooterLeftRender
     ? {
         type: 'radio',
@@ -19,7 +19,7 @@ function MsSearch<P, R, D = DefaultSearchListPostRes<R>>(props: MsSearchProps<P,
     : undefined;
 
   return (
-    <MsTable
+    <NeoTable
       {...(props as any)}
       rowSelection={searchRowSelection}
       columns={searchColumns}
@@ -29,4 +29,4 @@ function MsSearch<P, R, D = DefaultSearchListPostRes<R>>(props: MsSearchProps<P,
   );
 }
 
-export default MsSearch;
+export default NeoSearch;

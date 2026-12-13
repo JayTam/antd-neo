@@ -1,6 +1,6 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`MsConfirm 组件 demo 测试 正确渲染 MsConfirm arg.tsx 1`] = `
+exports[`NeoConfirm 组件 demo 测试 正确渲染 NeoConfirm arg.tsx 1`] = `
 <div>
   <button
     class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
@@ -13,7 +13,7 @@ exports[`MsConfirm 组件 demo 测试 正确渲染 MsConfirm arg.tsx 1`] = `
 </div>
 `;
 
-exports[`MsConfirm 组件 demo 测试 正确渲染 MsConfirm basic.tsx 1`] = `
+exports[`NeoConfirm 组件 demo 测试 正确渲染 NeoConfirm basic.tsx 1`] = `
 <div>
   <button
     class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
@@ -26,7 +26,7 @@ exports[`MsConfirm 组件 demo 测试 正确渲染 MsConfirm basic.tsx 1`] = `
 </div>
 `;
 
-exports[`MsConfirm 组件 demo 测试 正确渲染 MsConfirm handler.tsx 1`] = `
+exports[`NeoConfirm 组件 demo 测试 正确渲染 NeoConfirm handler.tsx 1`] = `
 <div>
   <div
     class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
@@ -59,7 +59,7 @@ exports[`MsConfirm 组件 demo 测试 正确渲染 MsConfirm handler.tsx 1`] = `
 </div>
 `;
 
-exports[`MsConfirm 组件 demo 测试 正确渲染 MsConfirm loading.tsx 1`] = `
+exports[`NeoConfirm 组件 demo 测试 正确渲染 NeoConfirm loading.tsx 1`] = `
 <div>
   <button
     class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
@@ -72,7 +72,7 @@ exports[`MsConfirm 组件 demo 测试 正确渲染 MsConfirm loading.tsx 1`] = `
 </div>
 `;
 
-exports[`MsConfirm 组件 demo 测试 正确渲染 MsConfirm promise.tsx 1`] = `
+exports[`NeoConfirm 组件 demo 测试 正确渲染 NeoConfirm promise.tsx 1`] = `
 <div>
   <div
     class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
@@ -105,7 +105,7 @@ exports[`MsConfirm 组件 demo 测试 正确渲染 MsConfirm promise.tsx 1`] = `
 </div>
 `;
 
-exports[`MsConfirm 组件 demo 测试 正确渲染 MsConfirm size.tsx 1`] = `
+exports[`NeoConfirm 组件 demo 测试 正确渲染 NeoConfirm size.tsx 1`] = `
 <div>
   <div
     class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"

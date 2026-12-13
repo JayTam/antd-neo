@@ -4,12 +4,12 @@
  * debug: true
  */
 
-import { MsDrawer } from '@jaytam/antd-ms';
+import { NeoDrawer } from 'antd-neo';
 import { Button } from 'antd';
 
-const MyModal = MsDrawer.create((props: { title: string }) => {
+const MyModal = NeoDrawer.create((props: { title: string }) => {
   const { title } = props;
-  const drawer = MsDrawer.useDrawer();
+  const drawer = NeoDrawer.useDrawer();
 
   const handleOk = () => {
     return new Promise((resolve) => {
@@ -21,12 +21,12 @@ const MyModal = MsDrawer.create((props: { title: string }) => {
     });
   };
 
-  return <MsDrawer {...drawer.props} onOk={handleOk} title={title} />;
+  return <NeoDrawer {...drawer.props} onOk={handleOk} title={title} />;
 });
 
 export default () => {
   const handleOpen = () => {
-    MsDrawer.open(MyModal, { title: '你好你好' }).then(console.log);
+    NeoDrawer.open(MyModal, { title: '你好你好' }).then(console.log);
   };
 
   return <Button onClick={handleOpen}>打开</Button>;

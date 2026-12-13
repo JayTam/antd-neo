@@ -2,17 +2,17 @@
  * title: 前端分页
  * background: "#f0f3f4"
  */
-import type { MsTableActionType, MsTableColumns } from '@jaytam/antd-ms';
-import { MsActions, MsTable } from '@jaytam/antd-ms';
+import type { NeoTableActionType, NeoTableColumns } from 'antd-neo';
+import { NeoActions, NeoTable } from 'antd-neo';
 import { Button } from 'antd';
 import { useRef } from 'react';
 import { NETWORK_ENUM, STATUS_ENUM } from './utils/constants';
 import request from './utils/frontPaginationRequest';
 
 function App() {
-  const actionRef = useRef<MsTableActionType>(null);
+  const actionRef = useRef<NeoTableActionType>(null);
 
-  const columns: MsTableColumns = [
+  const columns: NeoTableColumns = [
     {
       title: '实例名称',
       dataIndex: 'name',
@@ -41,7 +41,7 @@ function App() {
       title: '操作',
       fixed: false,
       render: () => (
-        <MsActions
+        <NeoActions
           items={[
             { label: '刷新', onClick: () => handleReload() },
             { label: '刷新并重置页码', onClick: () => handleReloadAndRest() },
@@ -68,7 +68,7 @@ function App() {
   }
 
   return (
-    <MsTable
+    <NeoTable
       title="前端分页"
       actionRef={actionRef}
       request={request}

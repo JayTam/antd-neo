@@ -1,27 +1,27 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
+exports[`NeoLayout 组件 demo 测试 正确渲染 NeoLayout error.tsx 1`] = `
 <div>
   <div
-    class="ms-layout"
+    class="neo-layout"
     style="height: calc(100vh - 0px);"
   >
     <div
-      class="ms-slider"
+      class="neo-slider"
       style="width: 184px;"
     >
       <div
-        class="ms-slider-area "
+        class="neo-slider-area "
         style="width: 100%;"
       >
         <h2
-          class="ms-main-title"
+          class="neo-main-title"
           style="padding-left: 22px;"
         >
           文件存储NAS
         </h2>
         <div
-          class="ms-menu"
+          class="neo-menu"
         >
           <ul
             class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-root ant-menu-css-var"
@@ -33,7 +33,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
             <li
               class="ant-menu-item ant-menu-item-selected ant-menu-item-only-child"
               data-is-child-page="false"
-              data-menu-id="rc-menu-uuid-test-id-/components/ms-layout"
+              data-menu-id="rc-menu-uuid-test-id-/components/neo-layout"
               role="menuitem"
               style="padding-left: 12px;"
               tabindex="-1"
@@ -66,7 +66,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
         </div>
       </div>
       <div
-        class="ms-expansion"
+        class="neo-expansion"
       >
         <span
           aria-label="menu-fold"
@@ -91,10 +91,10 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
       </div>
     </div>
     <div
-      class="ms-main"
+      class="neo-main"
     >
       <div
-        class="ms-breadcrumb"
+        class="neo-breadcrumb"
       >
         <nav
           class="ant-breadcrumb css-var-root"
@@ -134,10 +134,10 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
         </nav>
       </div>
       <div
-        class="ms-content-wrap"
+        class="neo-content-wrap"
       >
         <div
-          class="ms-content"
+          class="neo-content"
         >
           <div
             class="ant-card ant-card-bordered css-var-root"
@@ -147,7 +147,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
               style="padding: 20px;"
             >
               <div
-                class="ms-page"
+                class="neo-page"
               >
                 <button
                   class="ant-btn css-var-root ant-btn-primary ant-btn-dangerous ant-btn-color-dangerous ant-btn-variant-solid"
@@ -162,13 +162,13 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
                   class=""
                 >
                   <div
-                    class="ms-sub-page"
+                    class="neo-sub-page"
                   >
                     <div
-                      class="ms-title-container"
+                      class="neo-title-container"
                     >
                       <div
-                        class="ms-title"
+                        class="neo-title"
                       >
                         <div
                           class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
@@ -221,31 +221,31 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
 </div>
 `;
 
-exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout group.tsx 1`] = `
+exports[`NeoLayout 组件 demo 测试 正确渲染 NeoLayout group.tsx 1`] = `
 <div>
   <div
     style="position: relative;"
   >
     <div
-      class="ms-layout"
+      class="neo-layout"
       style="height: calc(100vh - 0px);"
     >
       <div
-        class="ms-slider"
+        class="neo-slider"
         style="width: 184px;"
       >
         <div
-          class="ms-slider-area "
+          class="neo-slider-area "
           style="width: 100%;"
         >
           <h2
-            class="ms-main-title"
+            class="neo-main-title"
             style="padding-left: 22px;"
           >
             专有网络VPC
           </h2>
           <div
-            class="ms-menu"
+            class="neo-menu"
           >
             <ul
               class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-root ant-menu-css-var"
@@ -407,7 +407,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout group.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ms-expansion"
+          class="neo-expansion"
         >
           <span
             aria-label="menu-fold"
@@ -432,10 +432,10 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout group.tsx 1`] = `
         </div>
       </div>
       <div
-        class="ms-main"
+        class="neo-main"
       >
         <div
-          class="ms-breadcrumb"
+          class="neo-breadcrumb"
         >
           <nav
             class="ant-breadcrumb css-var-root"
@@ -475,10 +475,10 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout group.tsx 1`] = `
           </nav>
         </div>
         <div
-          class="ms-content-wrap"
+          class="neo-content-wrap"
         >
           <div
-            class="ms-content"
+            class="neo-content"
           >
             <div
               class="ant-card ant-card-bordered css-var-root"
@@ -498,31 +498,31 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout group.tsx 1`] = `
 </div>
 `;
 
-exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout icon.tsx 1`] = `
+exports[`NeoLayout 组件 demo 测试 正确渲染 NeoLayout icon.tsx 1`] = `
 <div>
   <div
     style="position: relative;"
   >
     <div
-      class="ms-layout ms-layout-demo"
+      class="neo-layout neo-layout-demo"
       style="height: calc(100vh - 0px);"
     >
       <div
-        class="ms-slider"
+        class="neo-slider"
         style="width: 184px;"
       >
         <div
-          class="ms-slider-area "
+          class="neo-slider-area "
           style="width: 100%;"
         >
           <h2
-            class="ms-main-title"
+            class="neo-main-title"
             style="padding-left: 22px;"
           >
             文件存储NAS
           </h2>
           <div
-            class="ms-menu"
+            class="neo-menu"
           >
             <ul
               class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-root ant-menu-css-var"
@@ -682,7 +682,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout icon.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ms-expansion"
+          class="neo-expansion"
         >
           <span
             aria-label="menu-fold"
@@ -707,10 +707,10 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout icon.tsx 1`] = `
         </div>
       </div>
       <div
-        class="ms-main"
+        class="neo-main"
       >
         <div
-          class="ms-breadcrumb"
+          class="neo-breadcrumb"
         >
           <nav
             class="ant-breadcrumb css-var-root"
@@ -750,10 +750,10 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout icon.tsx 1`] = `
           </nav>
         </div>
         <div
-          class="ms-content-wrap"
+          class="neo-content-wrap"
         >
           <div
-            class="ms-content"
+            class="neo-content"
           >
             <div
               class="ant-card ant-card-bordered css-var-root"
@@ -773,28 +773,28 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout icon.tsx 1`] = `
 </div>
 `;
 
-exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout index.tsx 1`] = `
+exports[`NeoLayout 组件 demo 测试 正确渲染 NeoLayout index.tsx 1`] = `
 <div>
   <div
-    class="ms-layout ms-layout-demo"
+    class="neo-layout neo-layout-demo"
     style="height: calc(100vh - 0px);"
   >
     <div
-      class="ms-slider"
+      class="neo-slider"
       style="width: 184px;"
     >
       <div
-        class="ms-slider-area "
+        class="neo-slider-area "
         style="width: 100%;"
       >
         <h2
-          class="ms-main-title"
+          class="neo-main-title"
           style="padding-left: 22px;"
         >
           文件存储NAS
         </h2>
         <div
-          class="ms-menu"
+          class="neo-menu"
         >
           <ul
             class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-root ant-menu-css-var"
@@ -894,7 +894,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout index.tsx 1`] = `
         </div>
       </div>
       <div
-        class="ms-expansion"
+        class="neo-expansion"
       >
         <span
           aria-label="menu-fold"
@@ -919,10 +919,10 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout index.tsx 1`] = `
       </div>
     </div>
     <div
-      class="ms-main"
+      class="neo-main"
     >
       <div
-        class="ms-breadcrumb"
+        class="neo-breadcrumb"
       >
         <nav
           class="ant-breadcrumb css-var-root"
@@ -1014,10 +1014,10 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout index.tsx 1`] = `
         </div>
       </div>
       <div
-        class="ms-content-wrap"
+        class="neo-content-wrap"
       >
         <div
-          class="ms-content"
+          class="neo-content"
         >
           <div
             class="ant-card ant-card-bordered css-var-root"
@@ -1036,29 +1036,29 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout index.tsx 1`] = `
 </div>
 `;
 
-exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout roles.tsx 1`] = `
+exports[`NeoLayout 组件 demo 测试 正确渲染 NeoLayout roles.tsx 1`] = `
 <div>
   <div>
     <div
-      class="ms-layout"
+      class="neo-layout"
       style="height: calc(100vh - 0px);"
     >
       <div
-        class="ms-slider"
+        class="neo-slider"
         style="width: 184px;"
       >
         <div
-          class="ms-slider-area "
+          class="neo-slider-area "
           style="width: 100%;"
         >
           <h2
-            class="ms-main-title"
+            class="neo-main-title"
             style="padding-left: 22px;"
           >
             文件存储NAS
           </h2>
           <div
-            class="ms-menu"
+            class="neo-menu"
           >
             <ul
               class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-root ant-menu-css-var"
@@ -1183,7 +1183,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout roles.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ms-expansion"
+          class="neo-expansion"
         >
           <span
             aria-label="menu-fold"
@@ -1208,10 +1208,10 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout roles.tsx 1`] = `
         </div>
       </div>
       <div
-        class="ms-main"
+        class="neo-main"
       >
         <div
-          class="ms-breadcrumb"
+          class="neo-breadcrumb"
         >
           <nav
             class="ant-breadcrumb css-var-root"
@@ -1251,10 +1251,10 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout roles.tsx 1`] = `
           </nav>
         </div>
         <div
-          class="ms-content-wrap"
+          class="neo-content-wrap"
         >
           <div
-            class="ms-content"
+            class="neo-content"
           >
             <div
               class="ant-card ant-card-bordered css-var-root"

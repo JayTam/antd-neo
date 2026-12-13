@@ -1,4 +1,4 @@
-import { mergeNamePath } from '@jaytam/antd-ms/components/MsForm/utils/namePath';
+import { mergeNamePath } from 'antd-neo/components/NeoForm/utils/namePath';
 import { Col, Form, Table } from 'antd';
 import { isArray, isFunction, isNil, isObject } from 'lodash-es';
 import { useComposeRef } from 'rc-util/lib/ref';
@@ -6,9 +6,9 @@ import React, { useRef } from 'react';
 
 import type { NamePath } from 'rc-field-form/lib/interface';
 import type { TableColumnType as ColumnType } from 'antd';
-import FormListActions from '../MsFormList/components/FormListActions';
-import FormListAddButton from '../MsFormList/components/FormListAddButton';
-import FormListWrapper from '../MsFormList/components/FormListWrapper';
+import FormListActions from '../NeoFormList/components/FormListActions';
+import FormListAddButton from '../NeoFormList/components/FormListAddButton';
+import FormListWrapper from '../NeoFormList/components/FormListWrapper';
 import EditableCell from './components/EditableCell';
 import TableHeaderWrapper from './components/TableHeaderWrapper';
 import TableTitle from './components/TableTitle';
@@ -16,8 +16,8 @@ import cls from 'classnames';
 import './index.less';
 
 import type { FormTableProps } from './types';
-import { MsFormTableContext } from './context';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import { NeoFormTableContext } from './context';
+import { useLocale } from 'antd-neo/locale';
 
 type TableColumns = ColumnType<any>[];
 
@@ -57,9 +57,9 @@ const FormTable = React.forwardRef<HTMLDivElement, FormTableProps>((props, ref) 
    * 关于 _columns([], 0) 的使用说明：
    *
    * 我们通过调用 _columns([], 0) 来初始化 columns。这里可能看起来像是牺牲了动态性，但实际上：
-   * - columns 包含两部分：TableColumns 和 MsFormColumns。
+   * - columns 包含两部分：TableColumns 和 NeoFormColumns。
    * - TableColumns 部分的设计并不需要额外的动态性，因为它已经通过诸如 onCell, title 等函数实现了必要的动态行为。
-   * - 对于 MsFormColumns，尽管初始调用 _columns([], 0) 提供了一个静态起点，但在后续过程中，我们通过重写 onCell 函数来实现所需的动态化。
+   * - 对于 NeoFormColumns，尽管初始调用 _columns([], 0) 提供了一个静态起点，但在后续过程中，我们通过重写 onCell 函数来实现所需的动态化。
    *
    * 综上所述，虽然初始调用 _columns([], 0) 可能显得缺乏动态性，但结合整个配置和后续处理逻辑，它实际上满足了设计需求并支持了必要的灵活性。
    */
@@ -177,11 +177,11 @@ const FormTable = React.forwardRef<HTMLDivElement, FormTableProps>((props, ref) 
         return (
           <div
             ref={composeRef}
-            className={cls('ms-form-table', {
+            className={cls('neo-form-table', {
               'hide-bottom-border': hideAddButton || addButtonPosition === 'top',
             })}
           >
-            <MsFormTableContext.Provider value={{ popupMountRef: tableRef, inContext: true }}>
+            <NeoFormTableContext.Provider value={{ popupMountRef: tableRef, inContext: true }}>
               <Table
                 components={{
                   body: { cell: EditableCell },
@@ -223,7 +223,7 @@ const FormTable = React.forwardRef<HTMLDivElement, FormTableProps>((props, ref) 
                 }
               />
               <Form.ErrorList errors={errors} />
-            </MsFormTableContext.Provider>
+            </NeoFormTableContext.Provider>
           </div>
         );
       }}

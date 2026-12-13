@@ -3,7 +3,7 @@
  * description:
  */
 
-import { MsEmpty, MsIconFont } from '@jaytam/antd-ms';
+import { NeoEmpty, NeoIconFont } from 'antd-neo';
 import { Empty } from 'antd';
 
 export default () => {
@@ -16,17 +16,17 @@ export default () => {
         flexWrap: 'wrap',
       }}
     >
-      <MsEmpty image={Empty.PRESENTED_IMAGE_SIMPLE} />
-      <MsEmpty
+      <NeoEmpty image={Empty.PRESENTED_IMAGE_SIMPLE} />
+      <NeoEmpty
         image={
-          <MsIconFont
+          <NeoIconFont
             type="icon-order-list"
             compatibleType="icon-ram-permission"
             style={{ fontSize: 50 }}
           />
         }
       />
-      <MsEmpty
+      <NeoEmpty
         imageStyle={{ width: 50, height: 50 }}
         image="https://example.com/static/empty.png"
       />

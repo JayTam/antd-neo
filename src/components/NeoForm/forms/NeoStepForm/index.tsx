@@ -1,13 +1,13 @@
-import MsFormCardContainer from '../../components/MsFormCardContainer';
-import MsStepsFormContainer from '../../components/MsStepsFormContainer';
-import type { MsFormProps } from '../../types';
+import NeoFormCardContainer from '../../components/NeoFormCardContainer';
+import NeoStepsFormContainer from '../../components/NeoStepsFormContainer';
+import type { NeoFormProps } from '../../types';
 
-function MsStepForm<P, R, D>(props: MsFormProps<P, R, D>) {
+function NeoStepForm<P, R, D>(props: NeoFormProps<P, R, D>) {
   return (
-    <MsFormCardContainer {...props}>
-      <MsStepsFormContainer {...props}>{(formDom) => formDom}</MsStepsFormContainer>
-    </MsFormCardContainer>
+    <NeoFormCardContainer {...props}>
+      <NeoStepsFormContainer {...props}>{(formDom) => formDom}</NeoStepsFormContainer>
+    </NeoFormCardContainer>
   );
 }
 
-export default MsStepForm;
+export default NeoStepForm;

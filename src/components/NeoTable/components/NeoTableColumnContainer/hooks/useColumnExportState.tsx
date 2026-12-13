@@ -1,9 +1,9 @@
 import { useControllableValue } from 'ahooks';
-import type { MsTableColumnExportType } from '../../../types';
-import type { ColumnStateListType, MsTableColumnsWithKey } from '../types';
+import type { NeoTableColumnExportType } from '../../../types';
+import type { ColumnStateListType, NeoTableColumnsWithKey } from '../types';
 import { isFunction, isNil } from 'lodash-es';
 import { useMemo, useState } from 'react';
-import { MsConfigProvider } from '@jaytam/antd-ms';
+import { NeoConfigProvider } from 'antd-neo';
 import { columnsToColumnState } from '../utils/state';
 
 /**
@@ -16,8 +16,8 @@ function toExportState(state: ColumnStateListType) {
 }
 
 function useColumnExportState(
-  columnExportProps: MsTableColumnExportType,
-  columns: MsTableColumnsWithKey,
+  columnExportProps: NeoTableColumnExportType,
+  columns: NeoTableColumnsWithKey,
 ) {
   const {
     request,
@@ -27,7 +27,7 @@ function useColumnExportState(
     storeName,
     onSave,
   } = columnExportProps;
-  const { store } = MsConfigProvider.useConfig();
+  const { store } = NeoConfigProvider.useConfig();
 
   const syncSetting = useMemo(() => {
     if (isFunction(request)) return false;

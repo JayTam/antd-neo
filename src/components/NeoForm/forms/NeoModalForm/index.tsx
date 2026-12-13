@@ -1,15 +1,15 @@
 import { Button, Form, Skeleton } from 'antd';
 import { isFunction } from 'lodash-es';
 import { useState } from 'react';
-import MsModal from '../../../MsModal';
-import MsBaseForm from '../../components/MsBaseForm';
-import MsSubmitterContainer from '../../components/MsFormSubmitterContainer';
+import NeoModal from '../../../NeoModal';
+import NeoBaseForm from '../../components/NeoBaseForm';
+import NeoSubmitterContainer from '../../components/NeoFormSubmitterContainer';
 
-import type { MsFormProps } from '../../types';
+import type { NeoFormProps } from '../../types';
 import useFormInitLoading from '../../hooks/useFormLoading';
 import useFormSubmit from '../../hooks/useFormSubmit';
-import MsFormAnchor from '../../components/MsFormAnchor';
-import { useLocale } from '@jaytam/antd-ms/locale';
+import NeoFormAnchor from '../../components/NeoFormAnchor';
+import { useLocale } from 'antd-neo/locale';
 
 /** 动画执行时长 */
 const ANIMATION_DURATION = 300;
@@ -19,7 +19,7 @@ const ANIMATION_DURATION = 300;
  * @param props
  * @returns
  */
-function MsModalForm<P, R, D>(props: MsFormProps<P, R, D>) {
+function NeoModalForm<P, R, D>(props: NeoFormProps<P, R, D>) {
   const { title, width, modalProps, submitter, form: formInstance } = props;
   const { globalLocale } = useLocale();
 
@@ -48,11 +48,11 @@ function MsModalForm<P, R, D>(props: MsFormProps<P, R, D>) {
 
   return (
     <>
-      <MsModal
+      <NeoModal
         title={title}
         width={width}
         footer={
-          <MsSubmitterContainer {...props} form={form}>
+          <NeoSubmitterContainer {...props} form={form}>
             {loading ? (
               <>
                 <Skeleton.Button active />
@@ -77,25 +77,25 @@ function MsModalForm<P, R, D>(props: MsFormProps<P, R, D>) {
                 </Button>
               </>
             )}
-          </MsSubmitterContainer>
+          </NeoSubmitterContainer>
         }
         destroyOnClose={true}
         {...modalProps}
-        // 由于 MsForm 中的 ModalForm 不支持 onCancel 异步，所以重写
+        // 由于 NeoForm 中的 ModalForm 不支持 onCancel 异步，所以重写
         onCancel={async () => modalProps?.onCancel?.()}
       >
-        <MsFormAnchor {...props} />
+        <NeoFormAnchor {...props} />
 
-        <MsBaseForm
+        <NeoBaseForm
           {...props}
           form={form}
           loading={loading}
           setLoading={setLoading}
           onFinish={handleFinish}
         />
-      </MsModal>
+      </NeoModal>
     </>
   );
 }
 
-export default MsModalForm;
+export default NeoModalForm;

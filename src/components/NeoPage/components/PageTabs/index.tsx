@@ -1,9 +1,9 @@
 import { Skeleton, Tabs } from 'antd';
 
-import type { MsBasePageProps } from '../../types';
+import type { NeoBasePageProps } from '../../types';
 import './index.less';
 
-const PageTabs = <P, R, D>(props: MsBasePageProps<P, R, D>) => {
+const PageTabs = <P, R, D>(props: NeoBasePageProps<P, R, D>) => {
   const { loading, tabsProps = {} } = props;
 
   // @ts-ignore 当没有配置时候，不显示选项卡
@@ -13,7 +13,7 @@ const PageTabs = <P, R, D>(props: MsBasePageProps<P, R, D>) => {
 
   return (
     <Tabs
-      className="ms-page-tabs"
+      className="neo-page-tabs"
       size="small"
       destroyInactiveTabPane={true}
       type="card"

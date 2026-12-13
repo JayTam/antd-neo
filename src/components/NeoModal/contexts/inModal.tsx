@@ -1,7 +1,7 @@
 import React, { useContext } from 'react';
-import type { MsInModalDrawerContext } from '../types';
+import type { NeoInModalDrawerContext } from '../types';
 
-export const InModalDrawerContext = React.createContext<MsInModalDrawerContext>({
+export const InModalDrawerContext = React.createContext<NeoInModalDrawerContext>({
   inContext: false,
 });
 

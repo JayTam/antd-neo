@@ -14,9 +14,9 @@ import {
   type FormListOperation,
 } from 'antd';
 import { isFunction, isNil } from 'lodash-es';
-import type { FormTableProps } from '../../MsFormTable/types';
+import type { FormTableProps } from '../../NeoFormTable/types';
 import type { FormListOperationAction, FormListProps } from '../types';
-import { replaceMessage, useLocale } from '@jaytam/antd-ms/locale';
+import { replaceMessage, useLocale } from 'antd-neo/locale';
 
 type FormListActionsProps = {
   index: number;
@@ -37,7 +37,7 @@ function FormListActions(props: FormListActionsProps) {
     _loading: loading = false,
   } = listProps;
 
-  const { currentLocale, globalLocale } = useLocale('MsFormList');
+  const { currentLocale, globalLocale } = useLocale('NeoFormList');
 
   const current = index + 1;
 

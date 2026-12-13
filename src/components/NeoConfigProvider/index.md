@@ -1,5 +1,5 @@
 ---
-title: MsConfigProvider
+title: NeoConfigProvider
 subtitle: 全局配置
 description: 为组件提供统一的全局化配置。
 toc: content
@@ -10,17 +10,17 @@ group:
 
 ## 何时使用
 
-MsConfigProvider 使用 React 的 context 特性，只需在应用外围包裹一次即可全局生效。
+NeoConfigProvider 使用 React 的 context 特性，只需在应用外围包裹一次即可全局生效。
 
 ```tsx | pure
-import { MsConfigProvider } from '@jaytam/antd-ms';
+import { NeoConfigProvider } from 'antd-neo';
 import React from 'react';
 
 // ...
 const Demo: React.FC = () => (
-  <MsConfigProvider>
+  <NeoConfigProvider>
     <App />
-  </MsConfigProvider>
+  </NeoConfigProvider>
 );
 
 export default Demo;
@@ -41,9 +41,9 @@ export default Demo;
 | locale | 国际化文案 | `LocaleType` | 中文包资源 | 2.24.0 |
 | sentryInfo | sentry 相关配置 | `SentryInterface` | - |
 | resourceApiVersion | 资源接口版本号（历史业务字段配置；resourceTags / presetResourceTags 已移除） | `v1 \| v2` | v1 |
-| pageAutoBack | 是否开启 MsPage 返回按钮自动返回功能 | `boolean` | - | 2.21.12 |
+| pageAutoBack | 是否开启 NeoPage 返回按钮自动返回功能 | `boolean` | - | 2.21.12 |
 | prefixCls | 透传 antd `ConfigProvider` 的组件类名前缀 | `string` | `ant` | 升级 Phase A |
-| theme | antd v5+ Design Token（`ConfigProvider.theme`）；未传时默认 `antdMsTheme`。antd4 下仅存入 context，不注入 | `AntdMsTheme \| object` | `antdMsTheme` | 升级 Phase A |
+| theme | antd v5+ Design Token（`ConfigProvider.theme`）；未传时默认 `antdNeoTheme`。antd4 下仅存入 context，不注入 | `AntdNeoTheme \| object` | `antdNeoTheme` | 升级 Phase A |
 | withApp | antd≥5 时是否用 `App` 包裹（静态 message/modal 走上下文）；antd4 忽略 | `boolean` | `true` | 升级 Phase A |
 
 ### SentryInterface
@@ -58,20 +58,20 @@ export default Demo;
 
 在 layout.tsx 中使用，不要在 app.tsx 中使用，理由如下：
 
-MsModal/MsDrawer 是在 MsConfigProvider 组件中渲染的。umi app.tsx 的 rootContainer 是在 react-router 的上层，所以会导致弹窗中无法使用路由相关功能，将 MsConfigProvider 注册移动到布局层就可以。
+NeoModal/NeoDrawer 是在 NeoConfigProvider 组件中渲染的。umi app.tsx 的 rootContainer 是在 react-router 的上层，所以会导致弹窗中无法使用路由相关功能，将 NeoConfigProvider 注册移动到布局层就可以。
 
 ```tsx | pure
 // SecurityLayout.tsx
-import { MsConfigProvider, MsLayout } from '@jaytam/antd-ms';
+import { NeoConfigProvider, NeoLayout } from 'antd-neo';
 import { Outlet } from 'umi';
 
 function SecurityLayout() {
   return (
-    <MsConfigProvider>
-      <MsLayout>
+    <NeoConfigProvider>
+      <NeoLayout>
         <Outlet />
-      </MsLayout>
-    </MsConfigProvider>
+      </NeoLayout>
+    </NeoConfigProvider>
   );
 }
 
