@@ -1,5 +1,4 @@
-import { LoadingOutlined } from '@ant-design/icons';
-import { MsDownloadImageOutlined, MsShutOutlined } from '@jaytam/icons';
+import { CloseOutlined, DownloadOutlined, LoadingOutlined } from '@ant-design/icons';
 import type { UploadFile } from 'antd';
 import { Progress, Space } from 'antd';
 import classNames from 'classnames';
@@ -88,7 +87,7 @@ export const itemRender = ({
           ) : null}
           {/* 下载按钮 */}
           {isShowDownload ? (
-            <MsDownloadImageOutlined
+            <DownloadOutlined
               onClick={actions?.download}
               className={classNames('ms-upload-item-icon-default')}
             />
@@ -106,7 +105,7 @@ export const itemRender = ({
                     }
                   </span>
                 ) : (
-                  <MsShutOutlined
+                  <CloseOutlined
                     className={classNames('ms-upload-item-icon-default')}
                     onClick={actions?.remove}
                   />

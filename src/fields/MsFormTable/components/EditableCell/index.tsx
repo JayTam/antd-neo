@@ -1,7 +1,7 @@
 import { useFieldModeContext } from '@jaytam/antd-ms/components/MsForm/contexts/mode';
 import { transformColumnsToSchema } from '@jaytam/antd-ms/components/MsForm/utils/schema';
 import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
-import { SchemaRender } from '@jaytam/schema-render';
+import { SchemaRender } from '@antd-neo/schema-render';
 import { Form } from 'antd';
 import cls from 'classnames';
 import { merge } from 'lodash-es';

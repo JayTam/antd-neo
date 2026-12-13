@@ -1,4 +1,6 @@
 packages:
+  # Changesets needs the root package listed explicitly.
+  - '.'
   - 'packages/*'
 
 onlyBuiltDependencies:

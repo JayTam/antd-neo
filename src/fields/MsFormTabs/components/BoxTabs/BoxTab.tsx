@@ -1,5 +1,5 @@
 import type { TabsProps } from 'antd';
-import { MsShutOutlined } from '@jaytam/icons';
+import { CloseOutlined } from '@ant-design/icons';
 import { Popconfirm, Typography } from 'antd';
 
 import cls from 'classnames';
@@ -66,7 +66,7 @@ function BoxTab(props: BoxTabProps) {
         }}
       >
         {fields.length > min ? (
-          <MsShutOutlined
+          <CloseOutlined
             className="box-tabs-tab-del"
             onClick={(event) => {
               event?.stopPropagation();

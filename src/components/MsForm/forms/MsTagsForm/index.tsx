@@ -2,7 +2,7 @@ import { EditingActionController } from '@jaytam/antd-ms/components/MsTable/comp
 import { TABLE_SPACE } from '@jaytam/antd-ms/components/MsTable/constants';
 import useFilterNumber from '@jaytam/antd-ms/components/MsTable/hooks/useFilterNumber';
 import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
-import { SchemaRender } from '@jaytam/schema-render';
+import { SchemaRender } from '@antd-neo/schema-render';
 import { Form, Row } from 'antd';
 import { get, isNil, omit, pick } from 'lodash-es';
 import { useMemo } from 'react';

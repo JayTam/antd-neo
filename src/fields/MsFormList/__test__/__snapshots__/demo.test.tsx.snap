@@ -1974,21 +1974,24 @@ exports[`MsFieldMsFormList 组件 demo 测试 正确渲染 MsFieldMsFormList add
                             class="ms-form-list-add-btn-content"
                           >
                             <span
-                              class="anticon ms-form-list-add-icon"
+                              aria-label="plus"
+                              class="anticon anticon-plus ms-form-list-add-icon"
                               role="img"
                             >
                               <svg
                                 aria-hidden="true"
-                                class=""
+                                data-icon="plus"
                                 fill="currentColor"
                                 focusable="false"
                                 height="1em"
-                                viewBox="0 0 1024 1024"
+                                viewBox="64 64 896 896"
                                 width="1em"
-                                xmlns="http://www.w3.org/2000/svg"
                               >
                                 <path
-                                  d="M192 448h640q64 0 64 64t-64 64H192q-64 0-64-64t64-64Zm384-256v640q0 64-64 64t-64-64V192q0-64 64-64t64 64Z"
+                                  d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
+                                />
+                                <path
+                                  d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
                                 />
                               </svg>
                             </span>
@@ -2103,21 +2106,24 @@ exports[`MsFieldMsFormList 组件 demo 测试 正确渲染 MsFieldMsFormList bas
                           class="ms-form-list-add-btn-content"
                         >
                           <span
-                            class="anticon ms-form-list-add-icon"
+                            aria-label="plus"
+                            class="anticon anticon-plus ms-form-list-add-icon"
                             role="img"
                           >
                             <svg
                               aria-hidden="true"
-                              class=""
+                              data-icon="plus"
                               fill="currentColor"
                               focusable="false"
                               height="1em"
-                              viewBox="0 0 1024 1024"
+                              viewBox="64 64 896 896"
                               width="1em"
-                              xmlns="http://www.w3.org/2000/svg"
                             >
                               <path
-                                d="M192 448h640q64 0 64 64t-64 64H192q-64 0-64-64t64-64Zm384-256v640q0 64-64 64t-64-64V192q0-64 64-64t64 64Z"
+                                d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
+                              />
+                              <path
+                                d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
                               />
                             </svg>
                           </span>
@@ -2443,21 +2449,24 @@ exports[`MsFieldMsFormList 组件 demo 测试 正确渲染 MsFieldMsFormList del
                           class="ms-form-list-add-btn-content"
                         >
                           <span
-                            class="anticon ms-form-list-add-icon"
+                            aria-label="plus"
+                            class="anticon anticon-plus ms-form-list-add-icon"
                             role="img"
                           >
                             <svg
                               aria-hidden="true"
-                              class=""
+                              data-icon="plus"
                               fill="currentColor"
                               focusable="false"
                               height="1em"
-                              viewBox="0 0 1024 1024"
+                              viewBox="64 64 896 896"
                               width="1em"
-                              xmlns="http://www.w3.org/2000/svg"
                             >
                               <path
-                                d="M192 448h640q64 0 64 64t-64 64H192q-64 0-64-64t64-64Zm384-256v640q0 64-64 64t-64-64V192q0-64 64-64t64 64Z"
+                                d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
+                              />
+                              <path
+                                d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
                               />
                             </svg>
                           </span>
@@ -2654,21 +2663,24 @@ exports[`MsFieldMsFormList 组件 demo 测试 正确渲染 MsFieldMsFormList dep
                           class="ms-form-list-add-btn-content"
                         >
                           <span
-                            class="anticon ms-form-list-add-icon"
+                            aria-label="plus"
+                            class="anticon anticon-plus ms-form-list-add-icon"
                             role="img"
                           >
                             <svg
                               aria-hidden="true"
-                              class=""
+                              data-icon="plus"
                               fill="currentColor"
                               focusable="false"
                               height="1em"
-                              viewBox="0 0 1024 1024"
+                              viewBox="64 64 896 896"
                               width="1em"
-                              xmlns="http://www.w3.org/2000/svg"
                             >
                               <path
-                                d="M192 448h640q64 0 64 64t-64 64H192q-64 0-64-64t64-64Zm384-256v640q0 64-64 64t-64-64V192q0-64 64-64t64 64Z"
+                                d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
+                              />
+                              <path
+                                d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
                               />
                             </svg>
                           </span>
@@ -2961,21 +2973,24 @@ exports[`MsFieldMsFormList 组件 demo 测试 正确渲染 MsFieldMsFormList lim
                           class="ms-form-list-add-btn-content"
                         >
                           <span
-                            class="anticon ms-form-list-add-icon"
+                            aria-label="plus"
+                            class="anticon anticon-plus ms-form-list-add-icon"
                             role="img"
                           >
                             <svg
                               aria-hidden="true"
-                              class=""
+                              data-icon="plus"
                               fill="currentColor"
                               focusable="false"
                               height="1em"
-                              viewBox="0 0 1024 1024"
+                              viewBox="64 64 896 896"
                               width="1em"
-                              xmlns="http://www.w3.org/2000/svg"
                             >
                               <path
-                                d="M192 448h640q64 0 64 64t-64 64H192q-64 0-64-64t64-64Zm384-256v640q0 64-64 64t-64-64V192q0-64 64-64t64 64Z"
+                                d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
+                              />
+                              <path
+                                d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
                               />
                             </svg>
                           </span>
@@ -3096,21 +3111,24 @@ exports[`MsFieldMsFormList 组件 demo 测试 正确渲染 MsFieldMsFormList nes
                           class="ms-form-list-add-btn-content"
                         >
                           <span
-                            class="anticon ms-form-list-add-icon"
+                            aria-label="plus"
+                            class="anticon anticon-plus ms-form-list-add-icon"
                             role="img"
                           >
                             <svg
                               aria-hidden="true"
-                              class=""
+                              data-icon="plus"
                               fill="currentColor"
                               focusable="false"
                               height="1em"
-                              viewBox="0 0 1024 1024"
+                              viewBox="64 64 896 896"
                               width="1em"
-                              xmlns="http://www.w3.org/2000/svg"
                             >
                               <path
-                                d="M192 448h640q64 0 64 64t-64 64H192q-64 0-64-64t64-64Zm384-256v640q0 64-64 64t-64-64V192q0-64 64-64t64 64Z"
+                                d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
+                              />
+                              <path
+                                d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
                               />
                             </svg>
                           </span>

@@ -3,8 +3,8 @@ const isProduction = process.env.NODE_ENV === 'production';
 
 export default defineConfig({
   title: 'schema-render',
-  base: '/@jaytam/schema-render',
-  publicPath: '/@jaytam/schema-render/',
+  base: '/@antd-neo/schema-render',
+  publicPath: '/@antd-neo/schema-render/',
   outputPath: 'docs-dist',
   extraBabelPlugins: [
     [

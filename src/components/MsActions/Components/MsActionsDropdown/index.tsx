@@ -1,7 +1,7 @@
 import { Dropdown } from 'antd';
 import cls from 'classnames';
 import MsActionButton from '../MsActionButton';
-import { MsArrowDownSmOutlined, MsMoreHorizontalOutlined } from '@jaytam/icons';
+import { DownOutlined, EllipsisOutlined } from '@ant-design/icons';
 import type { MsActionsDropdownProps } from './types';
 import { renderItemsToMenuItems } from '../../utils';
 import { useMemo } from 'react';
@@ -36,7 +36,7 @@ function MsActionsDropdown(props: MsActionsDropdownProps) {
           className="ms-action-button-ellipsis"
           style={{ marginLeft: -(Math.abs(size) + 1) }}
         >
-          <MsMoreHorizontalOutlined style={{ marginLeft: 0 }} />
+          <EllipsisOutlined style={{ marginLeft: 0 }} />
         </MsActionButton>
       </Dropdown>
     );
@@ -46,13 +46,13 @@ function MsActionsDropdown(props: MsActionsDropdownProps) {
     if (moreRender) return moreRender;
 
     if (moreType == 'ellipsis') {
-      return <MsMoreHorizontalOutlined style={{ marginLeft: 0 }} />;
+      return <EllipsisOutlined style={{ marginLeft: 0 }} />;
     }
 
     return (
       <>
         <span>{moreText}</span>
-        <MsArrowDownSmOutlined />
+        <DownOutlined />
       </>
     );
   }

@@ -51,8 +51,7 @@ export default function Footer() {
             <p className="ams-footer-col-title">Workspace 子包</p>
             <ul className="ams-footer-list is-mono">
               <li>antd-neo</li>
-              <li>@jaytam/schema-render</li>
-              <li>@jaytam/icons</li>
+              <li>@antd-neo/schema-render</li>
             </ul>
           </div>
 

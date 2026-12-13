@@ -1,9 +1,9 @@
 import {
-  MsBackTopOutlined,
-  MsDragOutlined,
-  MsLineHeightOutlined,
-  MsShutOutlined,
-} from '@jaytam/icons';
+  VerticalAlignTopOutlined,
+  HolderOutlined,
+  LineHeightOutlined,
+  CloseOutlined,
+} from '@ant-design/icons';
 import { Tooltip } from 'antd';
 import { isNil } from 'lodash-es';
 import { Draggable } from 'react-beautiful-dnd';
@@ -48,7 +48,7 @@ function ColumnSortItem(props: ColumnSortItemProps) {
             {...dragProvided.dragHandleProps}
           >
             <div className="column-sort-item-content">
-              <MsDragOutlined className="drag-icon" />
+              <HolderOutlined className="drag-icon" />
               <span className="column-sort-item-text" title={getNameById(id, columns)}>
                 {getNameById(id, columns)}
               </span>
@@ -61,7 +61,7 @@ function ColumnSortItem(props: ColumnSortItemProps) {
                   <>
                     {groupId === 'left' ? null : (
                       <Tooltip title={currentLocale.fixLeft} mouseLeaveDelay={0}>
-                        <MsBackTopOutlined
+                        <VerticalAlignTopOutlined
                           className="action-icon"
                           onClick={() => onFixed?.(id, 'left')}
                         />
@@ -69,7 +69,7 @@ function ColumnSortItem(props: ColumnSortItemProps) {
                     )}
                     {groupId === 'no_fixed' ? null : (
                       <Tooltip title={currentLocale.noFix} mouseLeaveDelay={0}>
-                        <MsLineHeightOutlined
+                        <LineHeightOutlined
                           className="action-icon"
                           onClick={() => onFixed?.(id)}
                         />
@@ -77,7 +77,7 @@ function ColumnSortItem(props: ColumnSortItemProps) {
                     )}
                     {groupId === 'right' ? null : (
                       <Tooltip title={currentLocale.fixRight} mouseLeaveDelay={0}>
-                        <MsBackTopOutlined
+                        <VerticalAlignTopOutlined
                           className="action-icon fixed-right"
                           onClick={() => onFixed?.(id, 'right')}
                           style={{ transform: 'rotate(180deg)' }}
@@ -87,7 +87,7 @@ function ColumnSortItem(props: ColumnSortItemProps) {
                   </>
                 ) : null}
                 <Tooltip title={currentLocale.cancelSelect} mouseLeaveDelay={0}>
-                  <MsShutOutlined className="action-icon" onClick={() => onRemove?.(id)} />
+                  <CloseOutlined className="action-icon" onClick={() => onRemove?.(id)} />
                 </Tooltip>
               </div>
             )}

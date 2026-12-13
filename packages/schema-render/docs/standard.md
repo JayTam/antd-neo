@@ -57,4 +57,4 @@ order: 1
 
 ## 规范的实现
 
-具体可以参考 [@jaytam/schema-render](https://dream2023.gitee.io/@jaytam/schema-render/)
+具体可以参考 [@antd-neo/schema-render](https://github.com/JayTam/antd-neo/tree/main/packages/schema-render)

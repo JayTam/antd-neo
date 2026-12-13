@@ -6,12 +6,12 @@
 import type { MsLayoutRoutes } from '@jaytam/antd-ms';
 import { MsLayout } from '@jaytam/antd-ms';
 import {
-  MsBurialPointOutlined,
-  MsCatalogLibraryTablesOutlined,
-  MsLegalAffairsOutlined,
-  MsSystemOutlined,
-  MsVersionManageOutlined,
-} from '@jaytam/icons';
+  DotChartOutlined,
+  FolderOutlined,
+  MonitorOutlined,
+  SettingOutlined,
+  TeamOutlined,
+} from '@ant-design/icons';
 import { Card } from 'antd';
 
 export default () => {
@@ -27,7 +27,7 @@ export default () => {
       name: 'filesystem',
       path: '/file/filesystem',
       roles: ['admin'],
-      icon: <MsCatalogLibraryTablesOutlined />,
+      icon: <FolderOutlined />,
       routes: [
         {
           title: '文件系统列表',
@@ -57,13 +57,13 @@ export default () => {
       name: 'monitor',
       path: '/monitor',
       component: './monitor',
-      icon: <MsLegalAffairsOutlined />,
+      icon: <MonitorOutlined />,
     },
     {
       title: '测试-展开',
       name: 'test',
       path: '/test',
-      icon: <MsBurialPointOutlined />,
+      icon: <DotChartOutlined />,
       routes: [
         {
           title: '展开1',
@@ -83,7 +83,7 @@ export default () => {
       title: '权限组列表',
       name: 'accessGroup',
       path: '/file/accessGroup',
-      icon: <MsVersionManageOutlined />,
+      icon: <TeamOutlined />,
       routes: [
         {
           title: '权限组列表',
@@ -135,7 +135,7 @@ export default () => {
         routes={routes}
         title="文件存储NAS"
         className="ms-layout-demo"
-        icon={<MsSystemOutlined />}
+        icon={<SettingOutlined />}
       >
         <Card style={{ height: '500px' }}>我是内容渲染区域</Card>
       </MsLayout>

@@ -4,7 +4,7 @@
  */
 import type { MsFormColumns } from '@jaytam/antd-ms';
 import { MsForm } from '@jaytam/antd-ms';
-import { MsDeleteOutlined } from '@jaytam/icons';
+import { DeleteOutlined } from '@ant-design/icons';
 
 export default () => {
   const onFinish = async (values: any) => {
@@ -44,7 +44,7 @@ export default () => {
           showPreviewIcon: true, // 不传默认为：true；是否可预览
           showDownloadIcon: true, // 不传默认为：true；是否可下载
           showRemoveIcon: true, // 不传默认为：true；是否可移除
-          removeIcon: <MsDeleteOutlined style={{ color: 'red' }} />, //不传默认为：规范文档中的X
+          removeIcon: <DeleteOutlined style={{ color: 'red' }} />, //不传默认为：规范文档中的X
         },
       },
     },

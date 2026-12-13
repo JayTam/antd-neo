@@ -11,7 +11,7 @@ order: 2
 ### 通过 SchemaProvider 配置
 
 ```jsx | pure
-import { SchemaProvider } from '@jaytam/schema-render';
+import { SchemaProvider } from '@antd-neo/schema-render';
 // components 为 组件映射关系
 <SchemaProvider components={components}></SchemaProvider>;
 ```
@@ -24,7 +24,7 @@ import { SchemaProvider } from '@jaytam/schema-render';
 
 ```js | pure
 import { Form } from 'antd';
-import { setComponent } from '@jaytam/schema-render';
+import { setComponent } from '@antd-neo/schema-render';
 setComponent('form', Form);
 ```
 
@@ -34,7 +34,7 @@ setComponent('form', Form);
 
 ```js | pure
 import { Form, Button } from 'antd';
-import { setComponents } from '@jaytam/schema-render';
+import { setComponents } from '@antd-neo/schema-render';
 setComponents({ form: Form, btn: Button });
 ```
 
@@ -43,7 +43,7 @@ setComponents({ form: Form, btn: Button });
 `setComponent` 和 `setComponents` 是多次调用是 merge 的关系，想要清除，就需要调用 `clearComponent`：
 
 ```js | pure
-import { clearComponent } from '@jaytam/schema-render';
+import { clearComponent } from '@antd-neo/schema-render';
 
 clearComponent();
 ```
@@ -58,7 +58,7 @@ clearComponent();
 import React from 'react';
 import { Input } from 'antd';
 import { SettingOutlined } from '@ant-design/icons';
-import { SchemaRender, SchemaProvider } from '@jaytam/schema-render';
+import { SchemaRender, SchemaProvider } from '@antd-neo/schema-render';
 
 const App = () => {
   return (
@@ -82,7 +82,7 @@ export default App;
 
 ```jsx
 import React from 'react';
-import { SchemaRender } from '@jaytam/schema-render';
+import { SchemaRender } from '@antd-neo/schema-render';
 
 const App = () => {
   return (
@@ -112,7 +112,7 @@ export default App;
 ```jsx
 import React from 'react';
 import { Card, Alert } from 'antd';
-import { SchemaRender } from '@jaytam/schema-render';
+import { SchemaRender } from '@antd-neo/schema-render';
 
 const App = () => {
   return (
@@ -139,7 +139,7 @@ export default App;
 ```jsx
 import React from 'react';
 import { Layout } from 'antd';
-import { SchemaRender } from '@jaytam/schema-render';
+import { SchemaRender } from '@antd-neo/schema-render';
 
 const { Header, Footer, Sider, Content } = Layout;
 
@@ -217,7 +217,7 @@ schema 对象中最关键的就是 `component` 属性，它表明此对象是一
 
 ```jsx
 import React from 'react';
-import { SchemaRender } from '@jaytam/schema-render';
+import { SchemaRender } from '@antd-neo/schema-render';
 
 const DebuggerData = ({ children }) => {
   return (

@@ -1,6 +1,6 @@
 import { transformColumnsToSchema } from '@jaytam/antd-ms/components/MsForm/utils/schema';
 import { omitEmptyDeep, omitNilDeep, omitPrivateDeep, trimValuesDeep } from '@jaytam/antd-ms/utils';
-import { SchemaRender, setComponents } from '@jaytam/schema-render';
+import { SchemaRender, setComponents } from '@antd-neo/schema-render';
 
 import type { FormProps } from 'antd';
 import { Form, notification, Row } from 'antd';

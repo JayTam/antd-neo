@@ -3,7 +3,7 @@ import { Button, Form, type FormListFieldData } from 'antd';
 import { isFunction, isNil, isNumber } from 'lodash-es';
 import { useMemo, type CSSProperties } from 'react';
 import type { FormTabsProps } from '../../types';
-import { MsAddOutlined } from '@jaytam/icons';
+import { PlusOutlined } from '@ant-design/icons';
 import cls from 'classnames';
 import './index.less';
 import { useLocale } from '@jaytam/antd-ms/locale';
@@ -52,7 +52,7 @@ function FormTabsAddButton(props: FormTabsAddButtonProps) {
       style={style}
       {...addButtonProps}
     >
-      <MsAddOutlined className="box-tabs-add-icon" />
+      <PlusOutlined className="box-tabs-add-icon" />
       <p className="box-tabs-add-text">
         {isFunction(addButtonText) ? addButtonText(form) : addButtonText}
         {lengLimitText}

@@ -1,6 +1,6 @@
 import { mergeNamePath } from '@jaytam/antd-ms/components/MsForm/utils/namePath';
 import transformColumnsToSchema from '@jaytam/antd-ms/components/MsForm/utils/schema/transformColumnsToSchema';
-import { SchemaRender } from '@jaytam/schema-render';
+import { SchemaRender } from '@antd-neo/schema-render';
 
 import type { FormListFieldData } from 'antd';
 import { Form } from 'antd';

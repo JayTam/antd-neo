@@ -1,5 +1,5 @@
 import { MsEmpty } from '@jaytam/antd-ms/components';
-import { MsArrowDownSmOutlined, MsArrowRightSmOutlined } from '@jaytam/icons';
+import { DownOutlined, RightOutlined } from '@ant-design/icons';
 import type { GetProp } from 'antd';
 import { Checkbox, Collapse, Input, Typography } from 'antd';
 
@@ -101,7 +101,7 @@ function ColumnSelect(props: ColumnSelectProps) {
               ghost
               defaultActiveKey={defaultActiveKey}
               expandIcon={({ isActive }) =>
-                isActive ? <MsArrowDownSmOutlined /> : <MsArrowRightSmOutlined />
+                isActive ? <DownOutlined /> : <RightOutlined />
               }
             >
               {matchedGroupList.map((group) => (

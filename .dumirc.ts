@@ -94,7 +94,6 @@ export default defineConfig({
     atomDirs: [
       { type: 'component', dir: 'src/components' },
       { type: 'component', dir: 'src/utils' },
-      { type: 'component', dir: 'src/icons' },
       { type: 'component', dir: 'src/hooks' },
       { type: 'field', dir: 'src/fields' },
     ],
@@ -110,8 +109,7 @@ export default defineConfig({
     memo.resolve.alias
       .set('antd-neo', path.resolve(__dirname, 'src'))
       .set('@jaytam/antd-ms', path.resolve(__dirname, 'src'))
-      .set('@jaytam/icons', path.resolve(__dirname, 'packages/ms-icons/src'))
-      .set('@jaytam/schema-render', path.resolve(__dirname, 'packages/schema-render/src'));
+      .set('@antd-neo/schema-render', path.resolve(__dirname, 'packages/schema-render/src'));
 
     // Phase C：库与 dumi-theme-antd 统一 antd@6，无需再按 issuer 拆 antd5 alias。
 

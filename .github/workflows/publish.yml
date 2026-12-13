@@ -45,23 +45,8 @@ jobs:
       - name: 预检 CHANGELOG 头块
         run: pnpm tsx ./scripts/inject-changelog-header.ts --check
 
-      # 预构建剩余 workspace 包（洋葱：icons → schema-render → antd-neo）。
-      # changeset publish 本身不跑 build，只保证发布拓扑顺序（依赖先发）。
-      # 见 ADR-0009 D2（构建顺序 vs 发布顺序）。
-      - name: ms-icons 幂等守卫
-        run: |
-          pnpm --filter @jaytam/icons icons
-          if ! git diff --exit-code -- packages/ms-icons/src/icons; then
-            echo "::error::ms-icons 的 npm run icons 产生了未提交的源码改动，发布前必须先理解并提交或撤销。"
-            git diff --stat -- packages/ms-icons/src/icons
-            exit 1
-          fi
-
-      # 叶子包 + antd-neo
-      - name: 构建（叶子包 + antd-neo）
-        run: |
-          pnpm --filter @jaytam/icons --filter @jaytam/schema-render build
-          pnpm build
+      - name: 构建 schema-render 和 antd-neo
+        run: pnpm build
 
       - name: changeset version / publish
         id: changesets
@@ -74,7 +59,7 @@ jobs:
           title: Version Packages
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # NPM_TOKEN (granular automation, 限 @jaytam/* scope + 限包)。
+          # NPM_TOKEN (granular automation, 需要主包及 @antd-neo/* 子包的发布权限)。
           # setup-node 的 registry-url 会把 NODE_AUTH_TOKEN 写入 .npmrc _authToken。
           # 见 ADR-0010（NPM_TOKEN 过渡方案，OIDC+pnpm 不兼容的回退）。
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
@@ -104,19 +89,8 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
-      - name: ms-icons 幂等守卫
-        run: |
-          pnpm --filter @jaytam/icons icons
-          if ! git diff --exit-code -- packages/ms-icons/src/icons; then
-            echo "::error::ms-icons 的 npm run icons 产生了未提交的源码改动，发布前必须先理解并提交或撤销。"
-            git diff --stat -- packages/ms-icons/src/icons
-            exit 1
-          fi
-
-      - name: 构建（叶子包 + antd-neo）
-        run: |
-          pnpm --filter @jaytam/icons --filter @jaytam/schema-render build
-          pnpm build
+      - name: 构建 schema-render 和 antd-neo
+        run: pnpm build
 
       - name: changeset snapshot publish (canary)
         id: snapshot

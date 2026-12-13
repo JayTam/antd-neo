@@ -1,5 +1,5 @@
 import MsModal from '@jaytam/antd-ms/components/MsModal';
-import { MsShutOutlined } from '@jaytam/icons';
+import { CloseOutlined } from '@ant-design/icons';
 import { Button, Col, Popconfirm, Row, Space } from 'antd';
 import { isNil } from 'lodash-es';
 import { useMemo, useState } from 'react';
@@ -44,7 +44,7 @@ const ColumnExportModal = MsModal.create((props: ColumnExportModalProps) => {
       <div className="column-set-modal-header">
         <div className="column-set-modal-title">{currentLocale.exportField}</div>
         {!loading && (
-          <MsShutOutlined className="column-set-modal-close-icon" onClick={() => modal.close()} />
+          <CloseOutlined className="column-set-modal-close-icon" onClick={() => modal.close()} />
         )}
       </div>
       {/* content */}

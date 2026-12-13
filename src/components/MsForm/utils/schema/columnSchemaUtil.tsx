@@ -1,5 +1,5 @@
 import { transformToStringDeep } from '@jaytam/antd-ms/utils';
-import {} from '@jaytam/schema-render';
+import {} from '@antd-neo/schema-render';
 import type { FormInstance, FormItemProps } from 'antd';
 import { isFunction, isNil, omit } from 'lodash-es';
 import { LIST_VALUE_TYPES } from '../../constants';

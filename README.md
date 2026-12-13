@@ -69,7 +69,7 @@ export default () => (
 
 ## 🧩 组件概览
 
-`antd-neo` 提供业务容器、字段原语以及布局、Hooks 等多种能力（未来子包将统一归属 `@antd-neo/*` 组织范围），全部组件与 API 请查阅[组件总览][components-url]。
+`antd-neo` 提供业务容器、字段原语以及布局、Hooks 等多种能力（子包统一归属 `@antd-neo/*` 组织范围），全部组件与 API 请查阅[组件总览][components-url]。
 
 ### 子包
 
@@ -77,8 +77,7 @@ export default () => (
 
 | 包名 | 说明 |
 | --- | --- |
-| [`@jaytam/icons`](./packages/ms-icons) | 图标库 |
-| [`@jaytam/schema-render`](./packages/schema-render) | Schema 渲染引擎 |
+| [`@antd-neo/schema-render`](./packages/schema-render) | Schema 渲染引擎 |
 
 ## 🔗 相关链接
 

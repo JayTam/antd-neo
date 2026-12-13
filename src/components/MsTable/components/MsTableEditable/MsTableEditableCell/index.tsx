@@ -2,7 +2,7 @@ import type { MsFormColumns } from '@jaytam/antd-ms';
 import { SELECT_VALUE_TYPES } from '@jaytam/antd-ms/components/MsForm/constants';
 import { transformColumnsToSchema } from '@jaytam/antd-ms/components/MsForm/utils/schema';
 import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
-import { SchemaRender } from '@jaytam/schema-render';
+import { SchemaRender } from '@antd-neo/schema-render';
 import { ConfigProvider, Form, Popconfirm } from 'antd';
 import cs from 'classnames';
 import { isNil, merge } from 'lodash-es';

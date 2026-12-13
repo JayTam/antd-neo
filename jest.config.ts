@@ -40,10 +40,8 @@ export default async () => {
         '^antd-neo/(.*)$': '<rootDir>/src/$1',
         '^@jaytam/antd-ms$': '<rootDir>/src/index.ts',
         '^@jaytam/antd-ms/(.*)$': '<rootDir>/src/$1',
-        '^@jaytam/icons$': '<rootDir>/packages/ms-icons/src/index.ts',
-        '^@jaytam/icons/(.*)$': '<rootDir>/packages/ms-icons/src/$1',
-        '^@jaytam/schema-render$': '<rootDir>/packages/schema-render/src/index.tsx',
-        '^@jaytam/schema-render/(.*)$': '<rootDir>/packages/schema-render/src/$1',
+        '^@antd-neo/schema-render$': '<rootDir>/packages/schema-render/src/index.tsx',
+        '^@antd-neo/schema-render/(.*)$': '<rootDir>/packages/schema-render/src/$1',
       },
       testPathIgnorePatterns: [
         '/node_modules/',

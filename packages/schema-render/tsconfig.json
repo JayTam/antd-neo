@@ -14,7 +14,7 @@
     "resolveJsonModule": true,
     "paths": {
       "@/*": ["src/*"],
-      "@jaytam/schema-render": ["src/index.tsx"],
+      "@antd-neo/schema-render": ["src/index.tsx"],
       "@@/*": ["src/.umi/*"]
     },
     "allowSyntheticDefaultImports": true

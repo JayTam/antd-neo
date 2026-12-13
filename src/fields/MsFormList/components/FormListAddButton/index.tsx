@@ -1,4 +1,4 @@
-import { MsAddOutlined } from '@jaytam/icons';
+import { PlusOutlined } from '@ant-design/icons';
 import { Button, Form, Skeleton, type FormListFieldData } from 'antd';
 import { isFunction, isNil, isNumber } from 'lodash-es';
 import { useMemo, type CSSProperties } from 'react';
@@ -63,7 +63,7 @@ function FormListAddButton(props: FormListAddButtonProps) {
       className={cls('ms-form-list-add-btn', addButtonProps?.className)}
     >
       <div className="ms-form-list-add-btn-content">
-        <MsAddOutlined className="ms-form-list-add-icon" />
+        <PlusOutlined className="ms-form-list-add-icon" />
         <span className="ms-form-list-add-text">
           {isFunction(addButtonText) ? addButtonText(form) : addButtonText}
         </span>

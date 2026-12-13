@@ -1,4 +1,4 @@
-import { setParser } from '@jaytam/schema-render';
+import { setParser } from '@antd-neo/schema-render';
 
 // 默认值对象
 const componentsDefaultProps = {

@@ -51,7 +51,7 @@ setParser(classNameParser);
 // 组件测试
 import React from 'react';
 import { classNameParser } from './classNameParser.js';
-import { SchemaRender, SchemaProvider } from '@jaytam/schema-render';
+import { SchemaRender, SchemaProvider } from '@antd-neo/schema-render';
 
 const App = () => {
   const schema = {
@@ -90,7 +90,7 @@ export default App;
 
 ```js | pure
 import { Button, Upload } from 'antd';
-import { setComponents } from '@jaytam/schema-render';
+import { setComponents } from '@antd-neo/schema-render';
 
 // 组件映射
 const components = {
@@ -152,7 +152,7 @@ setParser(propsParser);
 import React from 'react';
 import { Button, Upload } from 'antd';
 import './propsParser.js';
-import { setComponents, SchemaRender } from '@jaytam/schema-render';
+import { setComponents, SchemaRender } from '@antd-neo/schema-render';
 
 const components = {
   btn: Button,
