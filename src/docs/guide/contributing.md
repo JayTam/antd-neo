@@ -91,3 +91,7 @@ pnpm run build:docs
 2. 新增组件或字段时，务必同步补充 `index.md` 文档、可运行 `__demo__` 示例以及单元测试；
 3. 提交前确保 `pnpm run lint:type`、`pnpm test` 与 `pnpm run build:docs` 全部通过；
 4. 推送分支并提交 Pull Request，通过 CI（`lint` / `test` / `build`）与 Vercel 预览验收后采用 Squash Merge 合入 `main`。
+
+## 6. 版本与发布
+
+改动影响使用者时，运行 `pnpm changeset`，选择受影响的包并提交变更说明。维护者在 GitHub Actions 中手动运行 `version` 准备版本 PR，合并后再手动运行 `publish`。默认模式为演练，详见[发布指南](https://github.com/JayTam/antd-neo/blob/main/.changeset/README.md)。

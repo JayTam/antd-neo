@@ -1,14 +1,22 @@
 name: ci
 
 on:
+  workflow_call:
+    inputs:
+      channel:
+        type: string
+        required: true
   pull_request:
   push:
     branches: [main]
 
 # 同一 PR/分支的新 run 取消旧的，省额度。
 concurrency:
-  group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  group: checks-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name != 'workflow_dispatch' }}
+
+permissions:
+  contents: read
 
 jobs:
   lint:
@@ -39,6 +47,7 @@ jobs:
           node-version: '24'
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - run: pnpm test:release
       - run: pnpm test
 
   build:
@@ -55,3 +64,18 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - name: 构建 schema-render 和 antd-neo
         run: pnpm build
+      - name: 检查 CHANGELOG
+        run: pnpm exec tsx scripts/inject-changelog-header.ts --check
+      - name: 核对 npm 版本、打包并演练
+        if: inputs.channel != ''
+        env:
+          CHANNEL: ${{ inputs.channel }}
+        run: node scripts/release/pack.mjs "$CHANNEL" "$RUNNER_TEMP/npm-packages"
+      - uses: actions/upload-artifact@v4
+        if: inputs.channel != ''
+        with:
+          name: npm-packages
+          path: ${{ runner.temp }}/npm-packages
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: true
