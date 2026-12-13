@@ -1,0 +1,57 @@
+name: version
+run-name: Prepare ${{ inputs.channel }} versions · ${{ github.ref_name }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: '准备版本 PR（beta 继续预发布，latest 转正或更新稳定版）'
+        type: choice
+        required: true
+        options: [beta, latest]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: version-packages
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      HUSKY: '0'
+      CHANNEL: ${{ inputs.channel }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: node scripts/release/prepare.mjs "$CHANNEL"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: pnpm exec tsx scripts/inject-changelog-header.ts --check
+      - id: changes
+        run: |
+          if [[ -n "$(git status --porcelain)" ]]; then
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: peter-evans/create-pull-request@v7
+        if: steps.changes.outputs.ready == 'true'
+        with:
+          branch: changeset-release/main
+          base: main
+          commit-message: 'chore(release): prepare ${{ inputs.channel }} versions'
+          title: 'chore(release): prepare ${{ inputs.channel }} versions'
+          body: |
+            请核对版本、内部依赖和 CHANGELOG。合并后不会自动发布。
+            确认发布时，在 main 手动运行 publish，选择 `${{ inputs.channel }}` 并先演练。
