@@ -1,4 +1,4 @@
-import { setComponent, setComponents } from '@jaytam/schema-render';
+import { setComponent, setComponents } from '@antd-neo/schema-render';
 
 import config from './config';
 import MsField from './field';

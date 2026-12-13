@@ -1,7 +1,7 @@
 /* 拖拽上传 */
 
 import { useLocale } from '@jaytam/antd-ms/locale';
-import { MsAdditionOutlined } from '@jaytam/icons';
+import { PlusOutlined } from '@ant-design/icons';
 import type { UploadFile } from 'antd';
 import { Button, Upload } from 'antd';
 import cs from 'classnames';
@@ -83,7 +83,7 @@ const DraggerPasteUpload = forwardRef<any, UploadEditProps>((props) => {
             )}
           </div>
           <div>
-            <Button type="link" icon={<MsAdditionOutlined />} disabled={uploadConfig?.disabled}>
+            <Button type="link" icon={<PlusOutlined />} disabled={uploadConfig?.disabled}>
               {currentLocale.clickAddlocalHeare}
             </Button>
           </div>

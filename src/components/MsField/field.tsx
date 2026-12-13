@@ -1,4 +1,4 @@
-import { SchemaRender } from '@jaytam/schema-render';
+import { SchemaRender } from '@antd-neo/schema-render';
 import { forwardRef } from 'react';
 
 import type { MsFieldComponentType, MsFieldProps } from './types';

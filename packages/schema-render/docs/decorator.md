@@ -35,14 +35,14 @@ export const componentDecorator = ({ children, schema }) => {
 ## 3、传递配置
 
 ```jsx | pure
-import { SchemaProvider } from '@jaytam/schema-render';
+import { SchemaProvider } from '@antd-neo/schema-render';
 <SchemaProvider componentDecorator={componentDecorator}></SchemaProvider>;
 ```
 
 或者使用函数的形式：
 
 ```js | pure
-import { setComponentDecorator } from '@jaytam/schema-render';
+import { setComponentDecorator } from '@antd-neo/schema-render';
 
 setComponentDecorator(componentDecorator);
 ```
@@ -54,7 +54,7 @@ setComponentDecorator(componentDecorator);
 ```jsx
 import React from 'react';
 import { Descriptions } from 'antd';
-import { SchemaProvider, SchemaRender } from '@jaytam/schema-render';
+import { SchemaProvider, SchemaRender } from '@antd-neo/schema-render';
 import { componentDecorator } from './componentDecorator.js';
 
 // 组件映射

@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    // Father rewrites paths to relative imports. Resolve workspace packages through their built entries.
+    "paths": {
+      "@@/*": [".dumi/tmp/*"],
+      "antd-neo": ["src"],
+      "antd-neo/*": ["src/*", "*"],
+      "antd-neo/hooks/*": ["src/hooks/*"],
+      "antd-neo/utils/*": ["src/utils/*"],
+      "@jaytam/antd-ms": ["src"],
+      "@jaytam/antd-ms/*": ["src/*", "*"],
+      "@jaytam/antd-ms/hooks/*": ["src/hooks/*"],
+      "@jaytam/antd-ms/utils/*": ["src/utils/*"]
+    }
+  }
+}

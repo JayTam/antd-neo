@@ -1,6 +1,6 @@
 import { DownOutlined } from '@ant-design/icons';
 import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
-import { SchemaRender } from '@jaytam/schema-render';
+import { SchemaRender } from '@antd-neo/schema-render';
 import { useMount } from 'ahooks';
 import { Button, Form, Row, Space } from 'antd';
 import { isFunction } from 'lodash-es';

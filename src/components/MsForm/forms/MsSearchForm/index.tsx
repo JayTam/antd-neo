@@ -1,5 +1,5 @@
 import { DownOutlined, UpOutlined } from '@ant-design/icons';
-import { SchemaRender } from '@jaytam/schema-render';
+import { SchemaRender } from '@antd-neo/schema-render';
 import { useMount } from 'ahooks';
 import { Button, Form, Row, Skeleton, Space } from 'antd';
 import { max } from 'lodash-es';

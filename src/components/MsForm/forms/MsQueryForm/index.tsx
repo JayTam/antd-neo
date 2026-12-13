@@ -1,5 +1,5 @@
 import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
-import { SchemaRender } from '@jaytam/schema-render';
+import { SchemaRender } from '@antd-neo/schema-render';
 import { Form, Row } from 'antd';
 import { isFunction, isNil, isUndefined, omit, pick } from 'lodash-es';
 import { isValidElement, useMemo } from 'react';

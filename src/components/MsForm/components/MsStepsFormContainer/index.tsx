@@ -1,6 +1,6 @@
 import { transformColumnsToSchema } from '@jaytam/antd-ms/components/MsForm/utils/schema';
 import { omitEmptyDeep, omitNilDeep, omitPrivateDeep, trimValuesDeep } from '@jaytam/antd-ms/utils';
-import { SchemaRender } from '@jaytam/schema-render';
+import { SchemaRender } from '@antd-neo/schema-render';
 import { useControllableValue } from 'ahooks';
 import { Button, Col, Form, Row, Skeleton, Steps } from 'antd';
 import { isArray, isFunction, omit } from 'lodash-es';

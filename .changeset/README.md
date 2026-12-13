@@ -20,15 +20,15 @@ pnpm changeset
 
 ## 发布
 
-不要手动 `changeset version` / `changeset publish`。发布走 GitHub Actions `release.yml`：
+正式发版由维护者在 GitHub Actions 中选择 `publish` 工作流，在 `main` 分支手动触发。合并到 `main` 不会自动发布。
 
-1. PR 合并到 `main` 后，`changesets/action` 自动开启/更新「Version Packages」PR，把堆叠的 changeset 折叠成版本 bump + CHANGELOG。
-2. 合并该 Release PR → `publish` job 自动 `pnpm changeset publish`（经 GitHub OIDC）+ push tags + 通知团队IM群。
+1. 有待处理的 changeset 时，工作流创建或更新「Version Packages」PR。核对版本号与 CHANGELOG 后合并。
+2. 确认准备发布时，再次手动触发工作流。没有待处理的 changeset 时，工作流会直接运行 `pnpm changeset publish`，发布 npm 上尚不存在的版本。首次发布已有版本号的包时也适用。
 
 ## beta / 预览发布
 
-PR 打上 `snapshot` label → `snapshot.yml` 跑 `changeset publish --snapshot --tag canary`，产出形如 `0.0.1-canary-<timestamp>` 的短命预览版本，不污染 `latest`、不写 CHANGELOG、不动 git。
+给 PR 添加 `snapshot` 标签会触发同一个 `publish` 工作流的 `canary` 任务。该任务使用 npm 的 `canary` 标签。
 
 ## 版本治理
 
-3 个包（`antd-neo`、`@jaytam/icons`、`@jaytam/schema-render`）均为**独立版本**，未配 `fixed`/`linked` group。内部依赖（如有）按 `updateInternalDependencies: patch` 跟随 patch bump。`@jaytam/ms-flow` / `@jaytam/ms-gantt` 已在 Phase A0 从 workspace 移除。
+2 个包（`antd-neo`、`@antd-neo/schema-render`）均为**独立版本**，未配 `fixed`/`linked` group。内部依赖（如有）按 `updateInternalDependencies: patch` 跟随 patch bump。`@jaytam/ms-flow` / `@jaytam/ms-gantt` 已在 Phase A0 从 workspace 移除。

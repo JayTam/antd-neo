@@ -4,14 +4,9 @@ order: 0
 
 # 开始
 
-<!-- ![npm version](https://img.shields.io/npm/v/@dream2023/@jaytam/schema-render?style=for-the-badge)
-![npm bundle size](https://img.shields.io/bundlephobia/minzip/@dream2023/@jaytam/schema-render?style=for-the-badge)
-![npm downloads](https://img.shields.io/npm/dt/@dream2023/@jaytam/schema-render?style=for-the-badge)
-![NPM](https://img.shields.io/npm/l/@dream2023/@jaytam/schema-render?style=for-the-badge) -->
-
 ## Introduction
 
-`@jaytam/schema-render` 是一个通用型 schema 转 React 的工具组件，其遵守 [Schema To React 规范](/standard)。
+`@antd-neo/schema-render` 是一个通用型 schema 转 React 的工具组件，其遵守 [Schema To React 规范](/standard)。
 
 ## Feature
 
@@ -26,7 +21,7 @@ order: 0
 **第 1 步：安装**
 
 ```bash | pure
-yarn add @jaytam/schema-render # npm install @jaytam/schema-render -S
+pnpm add @antd-neo/schema-render@beta
 ```
 
 **第 2 步：建立组件映射关系**
@@ -101,7 +96,7 @@ const schema = {
 **第 4 步：使用**
 
 ```jsx | pure
-import { SchemaRender, SchemaProvider } from '@jaytam/schema-render';
+import { SchemaRender, SchemaProvider } from '@antd-neo/schema-render';
 
 <SchemaProvider components={components}>
   <SchemaRender schema={schema}></SchemaRender>;
@@ -113,7 +108,7 @@ import { SchemaRender, SchemaProvider } from '@jaytam/schema-render';
 ```jsx
 import React from 'react';
 import { Collapse } from 'antd';
-import { SchemaProvider, SchemaRender } from '@jaytam/schema-render';
+import { SchemaProvider, SchemaRender } from '@antd-neo/schema-render';
 
 const { Panel } = Collapse;
 const components = {

@@ -135,8 +135,8 @@ export const COMPONENT_CATALOG: CatalogMetaItem[] = [
     id: 'MsIcon',
     cn: '通用图标',
     group: '通用',
-    desc: '提炼自高频中台操作场景的统一线性与面性矢量图标库',
-    tags: ['@jaytam/icons'],
+    desc: '使用 Ant Design 的线框、实底与双色图标',
+    tags: ['@ant-design/icons'],
     link: '/components/ms-icon',
   },
   {

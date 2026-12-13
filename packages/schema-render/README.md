@@ -1,10 +1,10 @@
-<h1 align="center">@jaytam/schema-render</h1>
+<h1 align="center">@antd-neo/schema-render</h1>
 
-![npm version](https://img.shields.io/npm/v/@jaytam/schema-render?style=for-the-badge) ![npm bundle size](https://img.shields.io/bundlephobia/minzip/@jaytam/schema-render?style=for-the-badge) ![Codecov](https://img.shields.io/codecov/c/github/dream2023/@jaytam/schema-render?style=for-the-badge) ![npm downloads](https://img.shields.io/npm/dt/@jaytam/schema-render?style=for-the-badge) ![NPM](https://img.shields.io/npm/l/@jaytam/schema-render?style=for-the-badge)
+![npm version](https://img.shields.io/npm/v/@antd-neo/schema-render?style=for-the-badge) ![npm bundle size](https://img.shields.io/bundlephobia/minzip/@antd-neo/schema-render?style=for-the-badge) ![npm downloads](https://img.shields.io/npm/dt/@antd-neo/schema-render?style=for-the-badge) ![NPM](https://img.shields.io/npm/l/@antd-neo/schema-render?style=for-the-badge)
 
 ## Introduction
 
-`@jaytam/schema-render` 是一个通用型 schema 转 React 组件的工具组件。其遵守 [Schema To React](https://dream2023.gitee.io/@jaytam/schema-render/规范) 规范。
+`@antd-neo/schema-render` 是一个通用型 schema 转 React 组件的工具组件。其遵守 [Schema To React](https://github.com/JayTam/antd-neo/blob/main/packages/schema-render/docs/standard.md) 规范。
 
 ## Feature
 
@@ -19,7 +19,7 @@
 **第 1 步：安装**
 
 ```bash
-yarn add @jaytam/schema-render # npm install @jaytam/schema-render -S
+pnpm add @antd-neo/schema-render@beta
 ```
 
 **第 2 步：建立组件映射关系**
@@ -43,7 +43,7 @@ const components = {
 **第 3 步：传递映射关系**
 
 ```js
-import { setComponents } from '@jaytam/schema-render';
+import { setComponents } from '@antd-neo/schema-render';
 setComponents(components);
 ```
 
@@ -101,7 +101,7 @@ const schema = {
 **第 5 步：使用**
 
 ```js
-import { SchemaRender } from '@jaytam/schema-render';
+import { SchemaRender } from '@antd-neo/schema-render';
 
 <SchemaRender schema={schema}></SchemaRender>;
 ```
@@ -111,7 +111,7 @@ import { SchemaRender } from '@jaytam/schema-render';
 ```jsx
 import React from 'react';
 import { Collapse } from 'antd';
-import { setComponents, SchemaRender } from '@jaytam/schema-render';
+import { setComponents, SchemaRender } from '@antd-neo/schema-render';
 
 const { Panel } = Collapse;
 const components = {
@@ -172,10 +172,6 @@ const App = () => {
 export default App;
 ```
 
-[![demo](./demo.png)](https://dream2023.gitee.io/@jaytam/schema-render/)
-
 ## Docs & Demo
 
-更多功能演示和 API 说明，请参见文档：
-
-[https://dream2023.gitee.io/@jaytam/schema-render](https://dream2023.gitee.io/@jaytam/schema-render)
+[使用说明与示例](https://github.com/JayTam/antd-neo/tree/main/packages/schema-render/docs)

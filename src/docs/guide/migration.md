@@ -26,6 +26,15 @@ group:
 pnpm add antd-neo@beta antd@^6.0.0 @ant-design/icons@^6.0.0 react-router-dom@^6.30.0
 ```
 
+直接使用 Schema 渲染器的项目请改用 `@antd-neo/schema-render@beta`。原独立图标库已移除，请按图标含义改用 `@ant-design/icons`，自定义 SVG 使用其默认导出的 `Icon`。
+
+```diff
+- import { MsAddOutlined } from '@jaytam/icons';
+- import { SchemaRender } from '@jaytam/schema-render';
++ import { PlusOutlined } from '@ant-design/icons';
++ import { SchemaRender } from '@antd-neo/schema-render';
+```
+
 ## 步骤二：组件前缀平滑迁移（`Neo*` 首推，`Ms*` 兼容保留）
 
 Antd Neo 1.0 Beta 为所有业务组件与类型提供了一等 **`Neo*`** 导出（如 `NeoTable`、`NeoForm`、`NeoLayout`、`NeoDescriptions`、`NeoField`、`NeoActions`、`NeoConfigProvider`），同时**100% 保留原有 `Ms*` 兼容别名**，你可以先换包上线，再按页面渐进替换前缀：

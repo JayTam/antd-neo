@@ -1,6 +1,6 @@
 import type { MsFormColumns, MsFormColumnType } from '@jaytam/antd-ms';
 import { cloneDeepWithReactNode, leafValueNotNil } from '@jaytam/antd-ms/utils';
-import { SchemaRender } from '@jaytam/schema-render';
+import { SchemaRender } from '@antd-neo/schema-render';
 import type { FormInstance, FormListFieldData } from 'antd';
 import type { NamePath } from 'rc-field-form/lib/interface';
 import { isArray, isFunction, isNil, pick } from 'lodash-es';
