@@ -20,7 +20,7 @@ antd-neo/
 ├── .dumi/                  # 文档站主题覆盖、自定义首页、Slot 与 Design Token 实验室
 ├── public/                 # 文档站静态资源（favicon.svg、logo.svg 等）
 ├── src/
-│   ├── components/         # 19 个中台业务组件（每个组件含源码、__demo__、__test__ 与 index.md）
+│   ├── components/         # 18 个中台业务组件（每个组件含源码、__demo__、__test__ 与 index.md）
 │   ├── fields/             # 28 种强语义字段原语
 │   ├── design/             # getAntdTheme()、antdNeoTheme 与 designToken
 │   ├── locale/             # zh_CN / en_US 国际化文案

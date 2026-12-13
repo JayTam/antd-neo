@@ -373,7 +373,7 @@ export default function CustomHomePage() {
 
               <p className="ams-hero-subtitle">
                 面向企业级中后台的通用 Schema 业务组件系统。用一份 <code>columns</code>{' '}
-                声明，同步驱动 <strong>19 个高阶业务容器</strong> 与{' '}
+                声明，同步驱动 <strong>18 个高阶业务容器</strong> 与{' '}
                 <strong>28 种强语义字段原语</strong>。
               </p>
 
@@ -409,7 +409,7 @@ export default function CustomHomePage() {
             <div className="ams-metrics-grid">
               <Link to="/components" className="ams-metric-cell">
                 <div className="ams-metric-head">
-                  <span className="ams-metric-val">19</span>
+                  <span className="ams-metric-val">18</span>
                   <span className="ams-metric-arrow" style={{ color: heroAccent }}>
                     ↗
                   </span>
@@ -2566,7 +2566,7 @@ export default function CustomHomePage() {
                 className="ams-cta-secondary"
                 style={{ height: 36, fontSize: 12.5 }}
               >
-                全部 19 个业务组件 →
+                全部 18 个业务组件 →
               </Link>
               <Link
                 to="/fields"

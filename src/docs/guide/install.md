@@ -126,4 +126,4 @@ import { NeoCodeEditor, NeoDiffEditor, NeoRichText } from 'antd-neo';
 
 - 了解 `columns` 三端同源机制 → [Schema 驱动与字段体系](/guide/schema)
 - 配置中英文切换与全局图标 → [国际化与全局配置](/guide/locale)
-- 浏览所有 19 个业务组件与 28 种字段 → [组件总览](/components) · [字段总览](/fields)
+- 浏览所有 18 个业务组件与 28 种字段 → [组件总览](/components) · [字段总览](/fields)

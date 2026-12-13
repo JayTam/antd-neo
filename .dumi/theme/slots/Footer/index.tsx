@@ -36,7 +36,7 @@ export default function Footer() {
                 <Link to="/guide/install">快速上手与迁移</Link>
               </li>
               <li>
-                <Link to="/components">业务组件总览 (19)</Link>
+                <Link to="/components">业务组件总览 (18)</Link>
               </li>
               <li>
                 <Link to="/fields">字段原语图谱 (28)</Link>

@@ -34,4 +34,8 @@ describe('antd-neo public exports', () => {
     const legacy = Object.keys(AntdNeo).filter((key) => /^(Ms[A-Z]|antdMsTheme$)/.test(key));
     expect(legacy).toEqual([]);
   });
+
+  it('does not export usePageSession', () => {
+    expect(AntdNeo).not.toHaveProperty('usePageSession');
+  });
 });

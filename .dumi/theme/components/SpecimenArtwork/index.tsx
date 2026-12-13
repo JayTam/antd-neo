@@ -132,14 +132,6 @@ export const COMPONENT_CATALOG: CatalogMetaItem[] = [
     link: '/components/neo-copy',
   },
   {
-    id: 'NeoIcon',
-    cn: '通用图标',
-    group: '通用',
-    desc: '使用 Ant Design 的线框、实底与双色图标',
-    tags: ['@ant-design/icons'],
-    link: '/components/neo-icon',
-  },
-  {
     id: 'NeoIconFont',
     cn: '业务图标',
     group: '通用',
@@ -599,17 +591,6 @@ function getArtworkInnerSvg(rawId: string): string {
         <circle cx="90" cy="36" r="11" fill="${blue}" fill-opacity="0.12" stroke="${blue}" stroke-width="1.2"/>
         <rect x="66" y="53" width="48" height="4.5" rx="2.25" ${fillMuted}/>
         <rect x="74" y="64" width="32" height="9" rx="3" fill="${blue}"/>
-      `;
-    case 'NeoIcon':
-      return `
-        <rect x="28" y="18" width="56" height="26" rx="6" ${fillPlate} ${stroke}/>
-        <circle cx="56" cy="31" r="6" stroke="${blue}" stroke-width="1.6"/>
-        <rect x="96" y="18" width="56" height="26" rx="6" ${fillPlate} stroke="${blue}" stroke-opacity="0.45" stroke-width="1.2"/>
-        <path d="M124 24L130 31L124 38L118 31L124 24Z" fill="${blue}"/>
-        <rect x="28" y="52" width="56" height="26" rx="6" ${fillPlate} ${stroke}/>
-        <rect x="50" y="59" width="12" height="12" rx="3" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.5"/>
-        <rect x="96" y="52" width="56" height="26" rx="6" ${fillPlate} ${stroke}/>
-        <path d="M118 65H130M124 59V71" stroke="${blue}" stroke-width="1.8" stroke-linecap="round"/>
       `;
     case 'NeoIconFont':
       return `
