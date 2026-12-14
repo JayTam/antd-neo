@@ -3,6 +3,7 @@ import { defineThemeConfig } from 'dumi-theme-antd/dist/defineThemeConfig';
 import MonacoWebpackPlugin from 'monaco-editor-webpack-plugin';
 
 import remarkMeta from './.dumi/remarkMeta';
+import pkg from './package.json';
 
 export default defineConfig({
   favicons: ['/favicon.svg', '/favicon.ico'],
@@ -61,7 +62,7 @@ export default defineConfig({
       },
     ],
     docVersions: {
-      '2.25.0': '',
+      [pkg.version]: '',
     },
     rtl: false,
     showLineNum: true,
@@ -97,9 +98,6 @@ export default defineConfig({
       { type: 'component', dir: 'src/hooks' },
       { type: 'field', dir: 'src/fields' },
     ],
-  },
-  define: {
-    'process.env.MSCLOUD_ENV_FE': 'sit',
   },
   chainWebpack: (memo: any) => {
     // dumi 编译期把子包名直接解析到各自源码 src/，不依赖子包 lib/ 构建产物。

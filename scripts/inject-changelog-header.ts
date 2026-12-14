@@ -10,7 +10,7 @@ import path from 'node:path';
  * 将 YAML frontmatter（`---\ntitle: 版本迭代\n...`）挤到文件中间，
  * 而 dumi/gray-matter 只识别位于文件首行的 frontmatter —— 一旦被挤走即失效。
  *
- * 本脚本用 HTML 注释标记 `<!-- antdms-changelog-header:START/END -->` 包裹头块，
+ * 本脚本用 HTML 注释标记 `<!-- antd-neo-changelog-header:START/END -->` 包裹头块，
  * 在 `changeset version` 之后运行，把头块重新提到文件最顶部。
  *
  * 用法：
@@ -18,8 +18,12 @@ import path from 'node:path';
  *   pnpm tsx scripts/inject-changelog-header.ts --check  # 仅校验，状态不健康则 exit 1
  */
 
-const START = '<!-- antdms-changelog-header:START -->';
-const END = '<!-- antdms-changelog-header:END -->';
+const START = '<!-- antd-neo-changelog-header:START -->';
+const END = '<!-- antd-neo-changelog-header:END -->';
+const LEGACY_MARKERS = [
+  [START, END],
+  ['<!-- antdms-changelog-header:START -->', '<!-- antdms-changelog-header:END -->'],
+] as const;
 
 // 头块正文：dumi frontmatter + 发布规则文案 + `# 更新日志` 标题。
 // 与原 .versionrc.js header 对齐（Phase E 删除 .versionrc.js 后由本常量接管）。
@@ -57,15 +61,17 @@ const VERSION_ENTRY_RE = /^#{1,3} \[?\d+\.\d+\.\d+/;
  * 读取 CHANGELOG.md，返回规范化后的内容（头块置顶 + 条目部分）。
  */
 function normalize(content: string): string {
-  const startIdx = content.indexOf(START);
-  const endIdx = content.indexOf(END);
+  for (const [startMarker, endMarker] of LEGACY_MARKERS) {
+    const startIdx = content.indexOf(startMarker);
+    const endIdx = content.indexOf(endMarker);
 
-  // 已存在 START..END 块：把它重提到顶。
-  if (startIdx !== -1 && endIdx !== -1 && endIdx > startIdx) {
-    const before = content.slice(0, startIdx);
-    const after = content.slice(endIdx + END.length);
-    const entries = (before + after).replace(/^\s+/, '').replace(/\s+$/, '\n');
-    return entries ? `${HEADER_BLOCK}\n${entries}` : `${HEADER_BLOCK}\n`;
+    // 已存在 START..END 块：把它重提到顶（并升级为最新标记）。
+    if (startIdx !== -1 && endIdx !== -1 && endIdx > startIdx) {
+      const before = content.slice(0, startIdx);
+      const after = content.slice(endIdx + endMarker.length);
+      const entries = (before + after).replace(/^\s+/, '').replace(/\s+$/, '\n');
+      return entries ? `${HEADER_BLOCK}\n${entries}` : `${HEADER_BLOCK}\n`;
+    }
   }
 
   // 无 START..END 块：处理遗留 standard-version 格式或全新空文件。
