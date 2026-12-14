@@ -39,7 +39,7 @@ const PageTitle = <P, R, D>(props: PageTitleProps<P, R, D>) => {
     extra,
   } = props;
 
-  const { back } = usePagePathname(props as NeoBasePageProps);
+  const { back } = usePagePathname();
   const { pageAutoBack } = NeoConfigProvider.useConfig();
   const { currentLocale } = useLocale('NeoPage');
   const hideTitle = !(isFunction(title) ? title(dataSource) : title);

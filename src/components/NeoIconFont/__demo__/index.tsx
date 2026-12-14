@@ -1,34 +1,19 @@
 /**
  * title: 基本使用
- * description: icon异常处理
+ * description: 未通过 iconScriptUrl 注册的图标，会走 compatibleType 或 currentRender
  */
 import { NeoIconFont } from 'antd-neo';
 
 const Page = () => {
   return (
     <div>
-      <NeoIconFont
-        style={{
-          fontSize: 20,
-          color: '#1890ff',
-        }}
-        type="icon-xuniwangguan"
-      />
       <div>
-        当图标生效时：compatibleType图标失效：
-        <NeoIconFont type="icon-yunjiankong1" compatibleType="icon-xuniwangguan" />
+        未注册图标时使用 compatibleType：
+        <NeoIconFont type="icon-missing" compatibleType="icon-fallback" />
       </div>
       <div>
-        当图标生效时：currentRender自定义内容失效：
-        <NeoIconFont type="icon-yunjiankong1" currentRender={<span>xx文本xx</span>} />
-      </div>
-      <div>
-        当图标失效时：compatibleType图标生效：
-        <NeoIconFont type="icon-yunjiankong1222222" compatibleType="icon-xuniwangguan" />
-      </div>
-      <div>
-        当图标失效时：currentRender自定义内容生效：
-        <NeoIconFont type="icon-yunjiankong1222222" currentRender={<span>xx文本xx</span>} />
+        未注册图标时使用 currentRender：
+        <NeoIconFont type="icon-missing" currentRender={<span>xx文本xx</span>} />
       </div>
     </div>
   );

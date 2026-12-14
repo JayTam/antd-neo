@@ -97,18 +97,6 @@ function NeoTableFilter<P, R, D>(props: NeoTableFilterProps<P, R, D>) {
     );
   }
 
-  // if (searchConfig.filterType === 'light-query-filter') {
-  //   return (
-  //     <NeoTableFilterLayout
-  //       {...baseLayoutProps}
-  //       menuPosition="filter"
-  //       rowReverse
-  //       formRender={<NeoTableQueryFilterForm {...formProps} defaultMergeInput={false} />}
-  //       tagsRender={search.hideFilterTags ? null : <NeoTableQueryFilterTagsForm {...formProps} />}
-  //     />
-  //   );
-  // }
-
   if (searchConfig.filterType === 'aggr') {
     return (
       <div className="neo-table-filter">
@@ -156,9 +144,6 @@ function NeoTableFilter<P, R, D>(props: NeoTableFilterProps<P, R, D>) {
     );
   }
 
-  /**
-   * @deprecated 废弃的类型，light-query-filter 代替，不过为了兼容继续保留
-   */
   if (searchConfig.filterType === 'light-query') {
     return (
       <div className="neo-table-filter">
@@ -191,9 +176,6 @@ function NeoTableFilter<P, R, D>(props: NeoTableFilterProps<P, R, D>) {
     );
   }
 
-  /**
-   * @deprecated 废弃的类型，light-query-filter 代替，不过为了兼容继续保留
-   */
   if (searchConfig.filterType === 'light-query-right') {
     if (!isUndefined(barRender)) return <>{barRender}</>;
 

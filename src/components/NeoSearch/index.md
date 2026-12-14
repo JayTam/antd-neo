@@ -64,7 +64,7 @@ version: 2.17.0
 | syncToUrl | 查询参数同步到 url 上，<mark>在弹窗或抽屉会自动关闭，无法打开</mark> | `boolean` | true |
 | polling | 开启/关闭轮询，轮询器配置(基于 ahooks useRequest) | `boolean \| `[PollingOptions](#pollingoptions) | false |
 | pollingBy | 轮询条件，控制下次请求是否轮询，需要先开启轮询配置 `polling=true` | `(data: DataType[]) => boolean` | - |
-| resetDepsParmaKeys | 重置整个查询表单，当指定 `params` 中 keys 的值更新之后 | `string[]` | ['region', 'regionCode'] |
+| resetDepsParmaKeys | 重置整个查询表单，当指定 `params` 中 keys 的值更新之后 | `string[]` | [] |
 | **搜索** |  |  |  |
 | search | 查询表单相关配置 | [SearchConfig](#search) | { filterType: "query" } |
 | beforeSearchSubmit | 搜索之前，对提交的数据结构修改 | `(params: T)=> T` | - |

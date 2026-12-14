@@ -11,7 +11,7 @@ group:
 ## 何时使用
 
 - 通用操作使用 [Ant Design 图标](https://ant.design/components/icon-cn/)。
-- 自定义 SVG 使用 [Icon 的 component 属性](/components/neo-svg)。
+- 自定义 SVG 使用 [Icon 的 component 属性](https://ant.design/components/icon-cn)。
 - 批量加载 Iconfont 图标使用 [NeoIconFont](/components/neo-icon-font)。
 
 ## 如何使用

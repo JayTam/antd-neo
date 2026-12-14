@@ -4,13 +4,8 @@ import { screen } from '@testing-library/react';
 import { defaultContextValue } from '../provider';
 
 function Child() {
-  const { storeNameSpace, resourceApiVersion } = NeoConfigProvider.useConfig();
-  return (
-    <>
-      {storeNameSpace}
-      {resourceApiVersion}
-    </>
-  );
+  const { storeNameSpace } = NeoConfigProvider.useConfig();
+  return <>{storeNameSpace}</>;
 }
 
 describe('NeoConfigProvider', () => {
@@ -28,21 +23,6 @@ describe('NeoConfigProvider', () => {
     NeoConfigProvider.setConfig({ storeNameSpace: 'testName' });
 
     expect(defaultContextValue.storeNameSpace).toBe('testName');
-  });
-
-  test('props sentry', async () => {
-    await asyncRenderPreset(
-      <NeoConfigProvider
-        sentryInfo={{
-          devEnable: true,
-          dsn: 'https://cdb10d63cc8445d08cffea9c38e55ef2@sentry.example.com/178',
-        }}
-      >
-        <Child />
-      </NeoConfigProvider>,
-    );
-
-    expect(window).toHaveProperty('__SENTRY__');
   });
 
   test('prefixCls / theme 写入 context', async () => {

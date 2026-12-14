@@ -13,8 +13,6 @@ NeoTable 旨在统一中后台列表页的交互规范并减少冗余代码，�
 
 - **交互增强**：筛选条件与 URL 参数自动同步（支持浏览器书签状态回溯）
 - ​**效率工具**：分页控制器、列配置器（显隐/排序）、定时刷新、批量操作等 ​
-- **企业场景**：深度集成资源标签体系等业务通用模块
-
 ## 何时使用
 
 - 需要与服务端进行 ​ **数据交互** ​（分页/排序/筛选）的表格场景
@@ -71,8 +69,8 @@ NeoTable 在 antd 的 Table 上进行了一层封装，支持了一些预设，�
 | columnsResizable | 列宽度拖动开关 | `boolean` | true |
 | columnState | 表格显示列相关配置 | [NeoTableColumnStateType](#columnstate) | - |
 | columnExport | 表格导出字段相关配置 | [NeoTableColumnExportType](#columnstate) | - | 2.22.5 |
-| resetDepsParmaKeys | 重置整个筛选表单，当指定 `params` 中 keys 的值更新之后 | `string[]` | ['region', 'regionCode'] |
-| editable | 编辑表格配置 | [NeoTableEditableType](#editable) | ['region', 'regionCode'] |
+| resetDepsParmaKeys | 重置整个筛选表单，当指定 `params` 中 keys 的值更新之后 | `string[]` | [] |
+| editable | 编辑表格配置 | [NeoTableEditableType](#editable) | - |
 | **搜索** |  |  |  |
 | search | 筛选表单相关配置 | [SearchConfig](#search) | { filterType: "query" } |
 | beforeSearchSubmit | 搜索之前，对提交的数据结构修改 | `(params: T)=> T` | - |

@@ -84,7 +84,7 @@ const NeoTableComponent = forwardRef(
       manualRequest = false,
       search = { filterType: 'query' },
       beforeSearchSubmit,
-      resetDepsParmaKeys = ['region', 'regionCode'],
+      resetDepsParmaKeys = [],
       showSpinning = true,
       formRef,
       actionRef,

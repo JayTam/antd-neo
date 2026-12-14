@@ -132,28 +132,12 @@ export const COMPONENT_CATALOG: CatalogMetaItem[] = [
     link: '/components/neo-copy',
   },
   {
-    id: 'NeoIcon',
-    cn: '通用图标',
-    group: '通用',
-    desc: '使用 Ant Design 的线框、实底与双色图标',
-    tags: ['@ant-design/icons'],
-    link: '/components/neo-icon',
-  },
-  {
     id: 'NeoIconFont',
     cn: '业务图标',
     group: '通用',
     desc: '对接外部 Iconfont 脚本的业务导航与专属菜单图标',
     tags: ['scriptUrl'],
     link: '/components/neo-icon-font',
-  },
-  {
-    id: 'NeoSvg',
-    cn: '本地矢量',
-    group: '通用',
-    desc: '零运行时开销的本地 SVG 包装器，自动对齐字号基线',
-    tags: ['inline-svg'],
-    link: '/components/neo-svg',
   },
   {
     id: 'NeoConfigProvider',
@@ -600,17 +584,6 @@ function getArtworkInnerSvg(rawId: string): string {
         <rect x="66" y="53" width="48" height="4.5" rx="2.25" ${fillMuted}/>
         <rect x="74" y="64" width="32" height="9" rx="3" fill="${blue}"/>
       `;
-    case 'NeoIcon':
-      return `
-        <rect x="28" y="18" width="56" height="26" rx="6" ${fillPlate} ${stroke}/>
-        <circle cx="56" cy="31" r="6" stroke="${blue}" stroke-width="1.6"/>
-        <rect x="96" y="18" width="56" height="26" rx="6" ${fillPlate} stroke="${blue}" stroke-opacity="0.45" stroke-width="1.2"/>
-        <path d="M124 24L130 31L124 38L118 31L124 24Z" fill="${blue}"/>
-        <rect x="28" y="52" width="56" height="26" rx="6" ${fillPlate} ${stroke}/>
-        <rect x="50" y="59" width="12" height="12" rx="3" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.5"/>
-        <rect x="96" y="52" width="56" height="26" rx="6" ${fillPlate} ${stroke}/>
-        <path d="M118 65H130M124 59V71" stroke="${blue}" stroke-width="1.8" stroke-linecap="round"/>
-      `;
     case 'NeoIconFont':
       return `
         <rect x="24" y="18" width="132" height="60" rx="8" ${fillPlate} ${stroke}/>
@@ -619,17 +592,6 @@ function getArtworkInnerSvg(rawId: string): string {
         <rect x="84" y="34" width="56" height="6" rx="3" ${fillMuted}/>
         <rect x="84" y="46" width="42" height="5" rx="2.5" fill="${blue}" fill-opacity="0.55"/>
         <rect x="84" y="57" width="48" height="4" rx="2" ${fillMuted}/>
-      `;
-    case 'NeoSvg':
-      return `
-        <rect x="24" y="16" width="132" height="64" rx="8" ${fillPlate} ${stroke}/>
-        <path d="M52 58C52 38 128 38 128 58" stroke="${blue}" stroke-width="1.6" stroke-dasharray="3 3"/>
-        <line x1="52" y1="38" x2="128" y2="38" stroke="${blue}" stroke-opacity="0.45" stroke-width="1.2"/>
-        <circle cx="52" cy="38" r="3.5" fill="${blue}"/>
-        <circle cx="128" cy="38" r="3.5" fill="${blue}"/>
-        <rect x="86" y="39" width="8" height="8" rx="2" ${fillPlate} stroke="${blue}" stroke-width="1.5"/>
-        <circle cx="52" cy="58" r="4" ${fillPlate} stroke="${blue}" stroke-width="1.6"/>
-        <circle cx="128" cy="58" r="4" ${fillPlate} stroke="${blue}" stroke-width="1.6"/>
       `;
     case 'NeoConfigProvider':
       return `
